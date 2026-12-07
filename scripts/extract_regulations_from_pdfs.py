@@ -34,6 +34,7 @@ from scripts.extractors import (
     EUExtractor,
     JPExtractor,
     CAExtractor,
+    ASEANExtractor,
 )
 
 
@@ -42,6 +43,7 @@ EXTRACTORS = {
     "EU": EUExtractor,
     "JP": JPExtractor,
     "CA": CAExtractor,
+    "ASEAN": ASEANExtractor,
 }
 
 

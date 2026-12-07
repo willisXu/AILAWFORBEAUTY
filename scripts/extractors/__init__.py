@@ -9,6 +9,7 @@ from .cn_extractor import CNExtractor
 from .eu_extractor import EUExtractor
 from .jp_extractor import JPExtractor
 from .ca_extractor import CAExtractor
+from .asean_extractor import ASEANExtractor
 
 __all__ = [
     'BasePDFExtractor',
@@ -16,4 +17,5 @@ __all__ = [
     'EUExtractor',
     'JPExtractor',
     'CAExtractor',
+    'ASEANExtractor',
 ]
