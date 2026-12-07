@@ -427,8 +427,9 @@ class CNExtractor(BasePDFExtractor):
             record["scope"] = scope
         if "max_concentration" in by_role:
             record["max_concentration"] = max_conc_text
-            # First percentage of the limit column (the general / first listed case)
-            record["max_conc_percent"] = self.first_percentage(max_conc_text)
+            # Ceiling (and floor when the cell lists several product types),
+            # see BasePDFExtractor.limit_fields
+            record.update(self.limit_fields(max_conc_text))
         if other:
             record["other_restrictions"] = other
         if label_req:

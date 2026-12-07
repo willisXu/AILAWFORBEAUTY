@@ -314,6 +314,46 @@ class BasePDFExtractor(ABC):
         values = sorted(set(self.extract_percentages(text)))
         return values[0] if len(values) == 1 else None
 
+    IMPURITY_WORDS = ("between", "impurit", "w/w of", "µg", "ug/g", "ppm", "trace")
+
+    def percentage_bounds(self, text: str, strict: bool = False) -> "Optional[Tuple[float, float]]":
+        """
+        (lowest, highest) distinct percentage in a limit cell, or None when it
+        carries no percentage. With strict=True (Hotlist-style cells) impurity /
+        trace limits and 'between' ranges yield None as well.
+        """
+        if not text:
+            return None
+        if strict:
+            lowered = str(text).lower()
+            if any(word in lowered for word in self.IMPURITY_WORDS):
+                return None
+            if re.search(r"%\s*(?:w/w\s*)?of\s", lowered):
+                return None
+        values = sorted(set(self.extract_percentages(text)))
+        if not values:
+            return None
+        return values[0], values[-1]
+
+    def limit_fields(self, text: str, strict: bool = False) -> "Dict[str, Optional[float]]":
+        """
+        Numeric limit fields for a record, from the maximum-concentration text.
+
+        max_conc_percent is the ceiling: no listed product type allows more, so a
+        concentration above it is non-compliant everywhere. When the cell lists
+        several cases (rinse-off / leave-on / oral ...), min_conc_percent carries
+        the strictest value; between the two the verdict depends on the product
+        type and the checker asks for manual verification instead of passing.
+        """
+        bounds = self.percentage_bounds(text, strict=strict)
+        if bounds is None:
+            return {"max_conc_percent": None}
+        lowest, highest = bounds
+        fields: "Dict[str, Optional[float]]" = {"max_conc_percent": highest}
+        if lowest < highest:
+            fields["min_conc_percent"] = lowest
+        return fields
+
     def save_json(self, data: Dict[str, Any], filename: str):
         """
         保存JSON文件

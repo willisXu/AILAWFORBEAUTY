@@ -6,8 +6,8 @@
   "pdf_path": "data/raw/CA/附件4_加拿大Cosmetic Ingredient Hotlist 250228.pdf",
   "metadata": {
     "jurisdiction": "CA",
-    "extracted_at": "2026-12-07T05:16:36.918327Z",
-    "total_ingredients": 573,
+    "extracted_at": "2026-12-07T06:12:57.058329Z",
+    "total_ingredients": 583,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
     "source": "Health Canada - Cosmetic Ingredient Hotlist",
@@ -18,9 +18,60 @@
   "categories": {
     "prohibited": {
       "name": "Prohibited Ingredients",
-      "start_page": 2,
-      "ingredients_count": 488,
+      "start_page": 1,
+      "ingredients_count": 493,
       "ingredients": [
+        {
+          "ingredient_name": "1,2-Epoxybutane",
+          "cas_no": "106-88-7",
+          "cas_numbers": [
+            "106-88-7"
+          ],
+          "synonyms": "",
+          "status": "prohibited",
+          "restriction": ""
+        },
+        {
+          "ingredient_name": "1,3-Butadiene",
+          "cas_no": "106-99-0",
+          "cas_numbers": [
+            "106-99-0"
+          ],
+          "synonyms": "",
+          "status": "prohibited",
+          "restriction": ""
+        },
+        {
+          "ingredient_name": "1,3-Dimethylpentylamine and its salts",
+          "cas_no": "105-41-9",
+          "cas_numbers": [
+            "105-41-9"
+          ],
+          "synonyms": "",
+          "status": "prohibited",
+          "restriction": ""
+        },
+        {
+          "ingredient_name": "11-α-Hydroxypregn-4-ene-3,20-dione and its esters",
+          "cas_no": "80-75-1",
+          "cas_numbers": [
+            "80-75-1"
+          ],
+          "synonyms": "",
+          "status": "prohibited",
+          "restriction": ""
+        },
+        {
+          "ingredient_name": "1- and 2-Naphthylamines and their salts",
+          "cas_no": "134-32-7",
+          "cas_numbers": [
+            "134-32-7",
+            "91-59-8"
+          ],
+          "synonyms": "",
+          "status": "prohibited",
+          "restriction": ""
+        },
         {
           "ingredient_name": "1-Butyl-3-(N-crotonoylsulfanilyl) urea",
           "cas_no": "52964-42-8",
@@ -4876,9 +4927,82 @@
     },
     "restricted": {
       "name": "Restricted Ingredients",
-      "start_page": 35,
-      "ingredients_count": 85,
+      "start_page": 34,
+      "ingredients_count": 90,
       "ingredients": [
+        {
+          "ingredient_name": "1-Naphthol, and its salts",
+          "cas_no": "90-15-3",
+          "cas_numbers": [
+            "90-15-3"
+          ],
+          "synonyms": "",
+          "status": "restricted",
+          "conditions_of_use": "a) In Hair dyes as an oxidizing colouring agent b) In combination with hydrogen peroxide",
+          "max_concentration": "a) 2% b) 1%",
+          "max_conc_percent": 2.0,
+          "min_conc_percent": 1.0,
+          "warnings": "",
+          "restriction": "Conditions of use: a) In Hair dyes as an oxidizing colouring agent b) In combination with hydrogen peroxide | Maximum concentration permitted: a) 2% b) 1%"
+        },
+        {
+          "ingredient_name": "2-Bromo-2-nitropropane-1,3-diol",
+          "cas_no": "52-51-7",
+          "cas_numbers": [
+            "52-51-7"
+          ],
+          "synonyms": "",
+          "status": "restricted",
+          "conditions_of_use": "a) Not permitted in cosmetics that contain amines or amides. b) Other cosmetics",
+          "max_concentration": "b) 0.1%",
+          "max_conc_percent": 0.1,
+          "warnings": "",
+          "restriction": "Conditions of use: a) Not permitted in cosmetics that contain amines or amides. b) Other cosmetics | Maximum concentration permitted: b) 0.1%"
+        },
+        {
+          "ingredient_name": "5-Bromo-5-nitro-1,3-dioxane",
+          "cas_no": "30007-47-7",
+          "cas_numbers": [
+            "30007-47-7"
+          ],
+          "synonyms": "",
+          "status": "restricted",
+          "conditions_of_use": "a) Not permitted in cosmetics that contain amines or amides. b) Other cosmetics",
+          "max_concentration": "b) 0.1%",
+          "max_conc_percent": 0.1,
+          "warnings": "",
+          "restriction": "Conditions of use: a) Not permitted in cosmetics that contain amines or amides. b) Other cosmetics | Maximum concentration permitted: b) 0.1%"
+        },
+        {
+          "ingredient_name": "7,11-Dimethyl-4,6,10-dodecatrien-3-one",
+          "cas_no": "26651-96-7",
+          "cas_numbers": [
+            "26651-96-7"
+          ],
+          "synonyms": "",
+          "status": "restricted",
+          "conditions_of_use": "",
+          "max_concentration": "2% as an impurity in methylionones",
+          "max_conc_percent": null,
+          "warnings": "",
+          "restriction": "Maximum concentration permitted: 2% as an impurity in methylionones"
+        },
+        {
+          "ingredient_name": "8-Hydroxyquinoline and its sulfate",
+          "cas_no": "148-24-3",
+          "cas_numbers": [
+            "148-24-3",
+            "134-31-6"
+          ],
+          "synonyms": "8-Hydroxyquinoline sulfate; Oxyquinoline; Oxyquinoline Sulfate",
+          "status": "restricted",
+          "conditions_of_use": "a) As stabilizers for hydrogen peroxide in rinse-off hair products b) As stabilizers for hydrogen peroxide in leave-on hair products",
+          "max_concentration": "a) 0.3% b) 0.03%",
+          "max_conc_percent": 0.3,
+          "min_conc_percent": 0.03,
+          "warnings": "",
+          "restriction": "Conditions of use: a) As stabilizers for hydrogen peroxide in rinse-off hair products b) As stabilizers for hydrogen peroxide in leave-on hair products | Maximum concentration permitted: a) 0.3% b) 0.03%"
+        },
         {
           "ingredient_name": "Alkali earth metal sulfides",
           "cas_no": "21109-95-5",
@@ -5047,7 +5171,8 @@
           "status": "restricted",
           "conditions_of_use": "a) As a preservative (i.e. benzalkonium chloride with chain lengths ≤ 14 C). b) As a conditioning agent in rinse-off hair care products, (i.e. benzalkonium chloride with chain lengths ≥ 16 C).",
           "max_concentration": "a) 0.1% b) 3%",
-          "max_conc_percent": null,
+          "max_conc_percent": 3.0,
+          "min_conc_percent": 0.1,
           "warnings": "b) All products containing more than 0.1%: \"Avoid contact with eyes.\"",
           "restriction": "Conditions of use: a) As a preservative (i.e. benzalkonium chloride with chain lengths ≤ 14 C). b) As a conditioning agent in rinse-off hair care products, (i.e. benzalkonium chloride with chain lengths ≥ 16 C). | Maximum concentration permitted: a) 0.1% b) 3% | Warnings: b) All products containing more than 0.1%: \"Avoid contact with eyes.\""
         },
@@ -5061,7 +5186,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Not permitted in products to be applied to mucous membranes. b) Leave-on products c) Rinse-off products",
           "max_concentration": "b) 0.2% c) 0.3%",
-          "max_conc_percent": null,
+          "max_conc_percent": 0.3,
+          "min_conc_percent": 0.2,
           "warnings": "",
           "restriction": "Conditions of use: a) Not permitted in products to be applied to mucous membranes. b) Leave-on products c) Rinse-off products | Maximum concentration permitted: b) 0.2% c) 0.3%"
         },
@@ -5119,7 +5245,8 @@
           "status": "restricted",
           "conditions_of_use": "a) As a pH adjuster b) Other cosmetics",
           "max_concentration": "a) 0.1% b) 5%",
-          "max_conc_percent": null,
+          "max_conc_percent": 5.0,
+          "min_conc_percent": 0.1,
           "warnings": "b) “\"Do not use on broken or abraded skin, not to be used by children under three years of age.\"”",
           "restriction": "Conditions of use: a) As a pH adjuster b) Other cosmetics | Maximum concentration permitted: a) 0.1% b) 5% | Warnings: b) “\"Do not use on broken or abraded skin, not to be used by children under three years of age.\"”"
         },
@@ -5235,7 +5362,8 @@
           "status": "restricted",
           "conditions_of_use": "",
           "max_concentration": "a) 0.14% calculated as chlorhexidine free base b) 0.19% calculated as chlorhexidine diacetate c) 0.20% calculated as chlorhexidine digluconate d) 0.16% calculated as chlorhexidine dihydrochloride",
-          "max_conc_percent": null,
+          "max_conc_percent": 0.2,
+          "min_conc_percent": 0.14,
           "warnings": "",
           "restriction": "Maximum concentration permitted: a) 0.14% calculated as chlorhexidine free base b) 0.19% calculated as chlorhexidine diacetate c) 0.20% calculated as chlorhexidine digluconate d) 0.16% calculated as chlorhexidine dihydrochloride"
         },
@@ -5350,7 +5478,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Leave-on products b) Rinse-off products",
           "max_concentration": "0.035% 3.5%",
-          "max_conc_percent": null,
+          "max_conc_percent": 3.5,
+          "min_conc_percent": 0.035,
           "warnings": "",
           "restriction": "Conditions of use: a) Leave-on products b) Rinse-off products | Maximum concentration permitted: 0.035% 3.5%"
         },
@@ -5378,7 +5507,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Body lotion b) Foot lotion c) Face make-up",
           "max_concentration": "0.1% 0.5% 0.6%",
-          "max_conc_percent": null,
+          "max_conc_percent": 0.6,
+          "min_conc_percent": 0.1,
           "warnings": "",
           "restriction": "Conditions of use: a) Body lotion b) Foot lotion c) Face make-up | Maximum concentration permitted: 0.1% 0.5% 0.6%"
         },
@@ -5443,7 +5573,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Not permitted in aerosol products. b) Non-aerosol products that release formaldehyde vapours when used according to directions. c) Oral products d) Non-oral products as a preservative e) Nail hardeners, must be sold with nail shields and directions for use.",
           "max_concentration": "b) 0.01% c) 0.1% d) 0.2% e) 5.0%",
-          "max_conc_percent": null,
+          "max_conc_percent": 5.0,
+          "min_conc_percent": 0.01,
           "warnings": "e) “\"This product contains formaldehyde which has the potential to cause skin sensitivity.\"”",
           "restriction": "Conditions of use: a) Not permitted in aerosol products. b) Non-aerosol products that release formaldehyde vapours when used according to directions. c) Oral products d) Non-oral products as a preservative e) Nail hardeners, must be sold with nail shields and directions for use. | Maximum concentration permitted: b) 0.01% c) 0.1% d) 0.2% e) 5.0% | Warnings: e) “\"This product contains formaldehyde which has the potential to cause skin sensitivity.\"”"
         },
@@ -5527,7 +5658,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Oxidizing colouring agent for hair dyes b) Nail products c) Cyanoacrylate adhesive products for eyelash and eyebrow extensions",
           "max_concentration": "a) 0.3% b) 0.1% If hydroquinone and p-hydroxyanisole are used in the same product, the total concentration of the 2 ingredients may not exceed 0.1% c) 0.1%",
-          "max_conc_percent": null,
+          "max_conc_percent": 0.3,
+          "min_conc_percent": 0.1,
           "warnings": "a) \"Avoid skin contact\" \"Do not use to dye eyelashes or eyebrows\" \"Rinse eyes immediately if the product comes into contact with eyes\" c) \"Avoid skin contact\" \"Read directions carefully before using\"",
           "restriction": "Conditions of use: a) Oxidizing colouring agent for hair dyes b) Nail products c) Cyanoacrylate adhesive products for eyelash and eyebrow extensions | Maximum concentration permitted: a) 0.3% b) 0.1% If hydroquinone and p-hydroxyanisole are used in the same product, the total concentration of the 2 ingredients may not exceed 0.1% c) 0.1% | Warnings: a) \"Avoid skin contact\" \"Do not use to dye eyelashes or eyebrows\" \"Rinse eyes immediately if the product comes into contact with eyes\" c) \"Avoid skin contact\" \"Read directions carefully before using\""
         },
@@ -5667,7 +5799,8 @@
           "status": "restricted",
           "conditions_of_use": "Permitted as a naturally occurring component in botanical extracts. a) Fine fragrances b) Eau de toilette c) In a fragrance cream d) Other leave-on products and in oral hygiene products e) Rinse-off products",
           "max_concentration": "a) 0.01% b) 0.004% c) 0.002% d) 0.0002% e) 0.001%",
-          "max_conc_percent": null,
+          "max_conc_percent": 0.01,
+          "min_conc_percent": 0.0002,
           "warnings": "",
           "restriction": "Conditions of use: Permitted as a naturally occurring component in botanical extracts. a) Fine fragrances b) Eau de toilette c) In a fragrance cream d) Other leave-on products and in oral hygiene products e) Rinse-off products | Maximum concentration permitted: a) 0.01% b) 0.004% c) 0.002% d) 0.0002% e) 0.001%"
         },
@@ -5884,7 +6017,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Leave-on products intended for full body application b) Other cosmetics",
           "max_concentration": "0.01% 0.05%",
-          "max_conc_percent": null,
+          "max_conc_percent": 0.05,
+          "min_conc_percent": 0.01,
           "warnings": "",
           "restriction": "Conditions of use: a) Leave-on products intended for full body application b) Other cosmetics | Maximum concentration permitted: 0.01% 0.05%"
         },
@@ -5902,7 +6036,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Leave-on products intended for full body application b) Other cosmetics",
           "max_concentration": "0.2% total retinol equivalents 1.0% total retinol equivalents",
-          "max_conc_percent": null,
+          "max_conc_percent": 1.0,
+          "min_conc_percent": 0.2,
           "warnings": "",
           "restriction": "Conditions of use: a) Leave-on products intended for full body application b) Other cosmetics | Maximum concentration permitted: 0.2% total retinol equivalents 1.0% total retinol equivalents"
         },
@@ -6014,7 +6149,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Not permitted in aerosol products. b) Depilatory products c) Other cosmetics",
           "max_concentration": "b) 3.5% strontium c) 6.6% in salt, or 2.1% elemental strontium, whichever represents the smallest amount of strontium (depending on the salt).",
-          "max_conc_percent": null,
+          "max_conc_percent": 6.6,
+          "min_conc_percent": 2.1,
           "warnings": "",
           "restriction": "Conditions of use: a) Not permitted in aerosol products. b) Depilatory products c) Other cosmetics | Maximum concentration permitted: b) 3.5% strontium c) 6.6% in salt, or 2.1% elemental strontium, whichever represents the smallest amount of strontium (depending on the salt)."
         },
@@ -6042,7 +6178,8 @@
           "status": "restricted",
           "conditions_of_use": "Note: Certain products may fall under more than 1 product category and may have multiple applicable conditions Read entire entry to determine all applicable conditions a) Not permitted in products intended solely for use in the genital area of those who have ovaries b) Products that could come in contact with the genital area (for example, diapering products, body powder, bath products) c) Products in loose powder form that may be used for diapering d) Other products in loose powder form intended for use on the face or body e) Other products in loose powder form (for example, dry shampoo, foot powder) f) Other cosmetics",
           "max_concentration": "c) 51% d) 77%",
-          "max_conc_percent": null,
+          "max_conc_percent": 77.0,
+          "min_conc_percent": 51.0,
           "warnings": "b) \"Do not use in the genital area of those who have ovaries\"",
           "restriction": "Conditions of use: Note: Certain products may fall under more than 1 product category and may have multiple applicable conditions Read entire entry to determine all applicable conditions a) Not permitted in products intended solely for use in the genital area of those who have ovaries b) Products that could come in contact with the genital area (for example, diapering products, body powder, bath products) c) Products in loose powder form that may be used for diapering d) Other products in loose powder form intended for use on the face or body e) Other products in loose powder form (for example, dry shampoo, foot powder) f) Other cosmetics | Maximum concentration permitted: c) 51% d) 77% | Warnings: b) \"Do not use in the genital area of those who have ovaries\""
         },
@@ -6070,7 +6207,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Eyelash curling products b) Hair dyes, waving or straightening products c) Hair dyes, waving or straightening products for professional use d) Depilatory products",
           "max_concentration": "a) 11% (as thioglycolic acid) with a pH less than or equal to 9.5 b) 8% (as thioglycolic acid) with a pH less than or equal to 9.5 c) 11% (as thioglycolic acid) with a pH less than or equal to 9.5 d) 5% (as thioglycolic acid) with a pH less than or equal to 12.7",
-          "max_conc_percent": null,
+          "max_conc_percent": 11.0,
+          "min_conc_percent": 5.0,
           "warnings": "a) \"For professional use only.\", \"Avoid direct skin contact, wear suitable gloves.\", \"Avoid contact with eyes and, in the event of contact with eyes, rinse immediately with plenty of water and seek medical attention.\" b)\"Avoid direct skin contact, wear suitable gloves.\", \"Not for use in the area of the eye.\" \"Avoid direct skin contact, wear suitable gloves.\", \"Not for use in the area of the eye.\" d) “\"Avoid contact with eyes and, in the event of contact with eyes, rinse immediately with plenty of water and seek medical attention.\"”",
           "restriction": "Conditions of use: a) Eyelash curling products b) Hair dyes, waving or straightening products c) Hair dyes, waving or straightening products for professional use d) Depilatory products | Maximum concentration permitted: a) 11% (as thioglycolic acid) with a pH less than or equal to 9.5 b) 8% (as thioglycolic acid) with a pH less than or equal to 9.5 c) 11% (as thioglycolic acid) with a pH less than or equal to 9.5 d) 5% (as thioglycolic acid) with a pH less than or equal to 12.7 | Warnings: a) \"For professional use only.\", \"Avoid direct skin contact, wear suitable gloves.\", \"Avoid contact with eyes and, in the event of contact with eyes, rinse immediately with plenty of water and seek medical attention.\" b)\"Avoid direct skin contact, wear suitable gloves.\", \"Not for use in the area of the eye.\" \"Avoid direct skin contact, wear suitable gloves.\", \"Not for use in the area of the eye.\" d) “\"Avoid contact with eyes and, in the event of contact with eyes, rinse immediately with plenty of water and seek medical attention.\"”"
         },
@@ -6099,7 +6237,8 @@
           "status": "restricted",
           "conditions_of_use": "a) Mouthwashes b) Other cosmetics c) All oral products must meet the following conditions: Manufacturers must ensure that polychlorinated dibenzo-p-dioxin (PCDD) and polychlorinated dibenzofuran (PCDF) impurities must not be present in quantities that exceed: i. 0,1 ng/g 2,3,7,8-tetra-chlorodibenzo-p-dioxin and 2,3,7,8-tetra-chlorodibenzofuran. ii. 10 µg/g total other PCDD/PCDF impurities, with no individual impurity greater than 5 µg/g. Manufacturers must possess the following: i. Raw material specifications for triclosan; ii. Identification of the method of analysis used to determine the levels of PCDDs and PCDFs in triclosan; iii. Finished product specifications.",
           "max_concentration": "a) 0.03% b) 0.3%",
-          "max_conc_percent": null,
+          "max_conc_percent": 0.3,
+          "min_conc_percent": 0.03,
           "warnings": "a) “\"Avoid swallowing.\"” “\"The product is not to be used by children under the age of 12.\"”",
           "restriction": "Conditions of use: a) Mouthwashes b) Other cosmetics c) All oral products must meet the following conditions: Manufacturers must ensure that polychlorinated dibenzo-p-dioxin (PCDD) and polychlorinated dibenzofuran (PCDF) impurities must not be present in quantities that exceed: i. 0,1 ng/g 2,3,7,8-tetra-chlorodibenzo-p-dioxin and 2,3,7,8-tetra-chlorodibenzofuran. ii. 10 µg/g total other PCDD/PCDF impurities, with no individual impurity greater than 5 µg/g. Manufacturers must possess the following: i. Raw material specifications for triclosan; ii. Identification of the method of analysis used to determine the levels of PCDDs and PCDFs in triclosan; iii. Finished product specifications. | Maximum concentration permitted: a) 0.03% b) 0.3% | Warnings: a) “\"Avoid swallowing.\"” “\"The product is not to be used by children under the age of 12.\"”"
         },

@@ -2,7 +2,7 @@
   "jurisdiction": "ASEAN",
   "table_type": "uv_filters",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:27:16.795059+00:00",
+  "generated_at": "2026-12-07T06:14:05.965428+00:00",
   "total_records": 34,
   "records": [
     {
@@ -82,6 +82,7 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 6.0,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Chemical name: 2-Hydroxy-4-methoxy-benzophenone/Oxybenzone; Maximum concentration: a) 6% b) 2.2% c) 0.5%; Other limitations: For a) and b) Not more than 0.5 % to protect product formulation a) Face products, hand products, and lip products, excluding propellant and pump spray products If used at 0.5 % to protect product formulation, the levels used as UV filter must not exceed 5.5 %. b) Body products, including propellant and pump spray products If used at 0.5 % to protect product formulation, the levels used as UV filter must not exceed 1.7 %. Other products; Label: For a) and b): Contains Benzophenone-3",
       "Legal_Basis": "Annex VII",
       "_original": {
@@ -151,7 +152,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Max_Conc_Percent": 9.0,
+      "Max_Conc_Percent": 10.0,
+      "Min_Conc_Percent": 9.0,
       "Conditions": "Maximum concentration: a) 9 % b) 10 %; Other limitations: a) Propellant spray products b) Other products",
       "Legal_Basis": "Annex VII",
       "_original": {

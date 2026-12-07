@@ -2,7 +2,7 @@
   "jurisdiction": "ASEAN",
   "table_type": "restricted",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:27:16.795059+00:00",
+  "generated_at": "2026-12-07T06:14:05.965428+00:00",
   "total_records": 228,
   "records": [
     {
@@ -12,6 +12,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 5.0,
+      "Min_Conc_Percent": 0.1,
       "Conditions": "Field of application: (a) Talc (b) Products for oral hygiene (c) Other products (excluding bath products and hair waving products); Maximum concentration: a) 5% (as boric acid) b) 0.1% (as boric acid) c) 3% (as boric acid); Other limitations: (a) 1. Not to be used in products for children under 3 years of age 2. Not to be used on peeling or irritated skin if the concentration of free soluble borates exceeds 1.5% (boric acid) (b) Not to be used in products for children under 3 years of age (c) 1. Not to be used in products for children under 3 years of age 2. Not to be used on peeling or irritated skin if the concentration of free soluble borates exceeds 1.5% (as boric acid) Except Indonesia and Singapore – under review; Label: (a) 1. Not to be used in products for children under 3 years of age 2. Not to be used on peeling or irritated skin (b) 1. Not to be swallowed 2. Not to be used in products for children under 3 years of age (c) 1. Not to be used in products for children under 3 years of age 2. Not to be used on peeling or irritated skin; EU ref: See also 1b",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -26,6 +27,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 18.0,
+      "Min_Conc_Percent": 8.0,
       "Conditions": "Field of application: (a) Bath products (b) Hair products; Maximum concentration: (a) 18% (as boric acid) (b) 8% (as boric acid); Other limitations: (a) Not to be used in products for children under 3 years of age Except Indonesia and Singapore – under review; Label: (a) Not to be used for children under 3 years of age (b) Rinse well; EU ref: See also 1a",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -39,7 +41,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 8.0,
+      "Max_Conc_Percent": 11.0,
+      "Min_Conc_Percent": 2.0,
       "Conditions": "Field of application: (a) Hair waving or straightening products: 1. General use 2. Professional use (b) Depilatories (c) Other hair care products which are removed after application; Maximum concentration: (a) 1. 8% ready for use at pH 7 – 9.5 2. 11% ready for use at pH 7- 9.5 (b) 5% ready for use at at pH 7-12.7 (c) 2% ready for use at pH 7-9.5 For general use of hair waving or straightening products the maximum concentration for combination of Thioglycolic acid and thiolactic acid must not exceed 8% calculated as Thioglycolic . Acid; Other limitations: (a) (b) (c) The directions for use drawn up in the national or official language(s) must obligatorily incorporate the following sentences: • Avoid contact with eyes • In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice. • Wear suitable gloves (a) and (c) only.; Label: (a) 1. • Contains thioglycolate • Follow the instructions • Keep out of reach of children 2. • For professional use only • Contains thioglycolate • Follow the instructions • Keep out of reach of children (b) and (c) • Contains thioglycolate • Follow the instructions • Keep out of reach of children",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -53,7 +56,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 8.0,
+      "Max_Conc_Percent": 11.0,
+      "Min_Conc_Percent": 8.0,
       "Conditions": "Field of application: Hair waving or straightening products: 1. General use 2. Professional use; Maximum concentration: 1. 8% ready for use at pH 6-9.5 2. 11% ready for use at pH 6-9.5 Percentages calculated as thioglycolic acid.; Other limitations: The directions for use drawn up in the national or official language(s) must obligatorily incorporate the following sentences: • May cause sensitisation in the event of skin contact. • Avoid contact with eyes. • In the event of contact with eyes, rinse immediately with plenty of water and seek medical advice. • Wear suitable gloves.; Label: 1. • Contains thioglycolate • Follow the instructions • Keep out of reach of children 2. • For professional use only • Contains thioglycolate • Follow the instructions • Keep out of reach of children",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -110,6 +114,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 5.0,
+      "Min_Conc_Percent": 3.0,
       "Conditions": "Chemical name: Chlorates of alkali metals; Sodium Chlorate; Field of application: (a) Toothpaste (b) Other uses; Maximum concentration: (a) 5% (b) 3%",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -221,7 +226,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 12.0,
+      "Max_Conc_Percent": 35.0,
+      "Min_Conc_Percent": 0.1,
       "Conditions": "Field of application: (a) Hair products (b) Skin products (c) Nail hardening products (d) Oral Hygiene products, including mouth rinse, toothpaste. (e) Tooth whitening or bleaching products (i) For general consumer use (ii) For use by the consumer under the supervision of a qualified dental practitioner (iii) For application by a qualified dental practitioner only; Maximum concentration: (a) 12% of H O (40 volumes), present or released (b) 4% of H O , present or released (c) 2% of H O , present or released (d) 0.1 % of H O , present or released (e) (i) 0.1% H O present or released (ii) >0.1 to < 6% H O present or released (iii) >6% to 35% H O present or released Thailand Only: Tooth whitening products with >6% H O present or release is regulated as Medical Device.; Other limitations: (e) (ii) For supply only through a qualified dental practitioner. Not for direct sale to the general public. iii) Only to be used by a qualified dental practitioner. Not for direct sale to the general public.; Label: For (a) Wear suitable gloves For (a) (b) (c) and (e): Contains hydrogen peroxide. Avoid contact with eyes. Rinse immediately if product comes into contact with them. (e) (ii) and (iii) To be printed on the label Not to be used on a person under 18 years of age. Percentage of Hydrogen Peroxide to be declared. (ii) Not for direct sale to the public. For supply only through qualified dental practitioner. Read & follow the instructions and use the product accordingly. Do not use the product within two weeks prior to, or immediately after dental restoration. Not for use by pregnant women or habitual tobacco and/or alcohol users. Stop using immediately if you experience any tooth sensitivity, gum irritation, toothache, defective restorations, gingivitis, nausea etc. Store out of reach of children. (iii) Not for direct sale to the public. Only to be used by a qualified dental practitioner. Do not use the product within two weeks prior to, or immediately after dental restoration. Not for use by pregnant women or habitual tobacco and/or alcohol users. Stop using immediately in cases of tooth sensitivity, gum irritation, toothache, defective restorations, gingivitis, nausea etc.",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -264,6 +270,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 5.0,
+      "Min_Conc_Percent": 2.0,
       "Conditions": "Chemical name: Potassium or sodium hydroxide; Field of application: (a) Nail cuticle solvent (b) Hair straightener 1. General use 2. Professional use (c) pH adjuster for depilatories (d) Other uses as pH adjuster; Maximum concentration: (a) 5% by weight( (b) 1. 2% by weight( 2. 4.5% by weight; Other limitations: For other uses of Potassium Hydroxide, see Annex III, 15d. (c) pH < 12.7 (d) pH < 11; Label: (a) • Contains alkali • Avoid contact with eyes • Can cause blindness • Keep out of reach of children (b) 1. • Contains alkali • Avoid contact with eyes • Can cause blindness • Keep out of reach of children 2. • For professional use only • Avoid contact with eyes • Can cause blindness (c) • Keep out of reach of children • Avoid contact with eyes",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -277,7 +284,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 2.0,
+      "Max_Conc_Percent": 4.5,
+      "Min_Conc_Percent": 2.0,
       "Conditions": "Field of application: (a) Hair straightener 1. General use 2. Professional use (b) pH adjuster – for depilatories (c) Other uses as pH adjuster (for rinse-off products only); Maximum concentration: (a) 1. 2% by weight 2. 4.5% by weight; Other limitations: (b) pH < 12.7 (c) pH < 11; Label: (a) 1. • Contains alkali • Avoid contact with eyes • Can cause blindness • Keep out of reach of children 2. • For Professional use only • Avoid contact with eyes • Can cause blindness (b) • Contains alkali • Keep out of reach of children • Avoid contact with eyes",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -362,6 +370,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.5,
+      "Min_Conc_Percent": 0.2,
       "Conditions": "Chemical name: Quinine and its salts; Field of application: (a) Shampoos (b) Hair lotions; Maximum concentration: (a) 0.5% calculated as quinine base (b) 0.2% calculated as quinine base",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -389,7 +398,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 2.0,
+      "Max_Conc_Percent": 6.0,
+      "Min_Conc_Percent": 2.0,
       "Conditions": "Chemical name: Alkali sulphides; Field of application: (a) Depilatories (b) Depilatories; Maximum concentration: (a) 2% calculated as sulphur (b) 6% calculated as sulphur; Other limitations: (a) and (b): pH ≤ 12.7; Label: (a) • Keep out of reach of children • Avoid contact with eyes (b) • Keep out of reach of children • Avoid contact with eyes",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -753,6 +763,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 20.0,
+      "Min_Conc_Percent": 5.4,
       "Conditions": "Field of application: Anti-perspirants; Maximum concentration: ▪ 20% as anhydrous aluminium zirconium chloride hydroxide ▪ 5.4% as zirconium; Other limitations: 1. The ratio of the number of aluminium atoms to that of zirconium atoms must be between 2 and 10 2. The ratio of the number of (Al + Zr) atoms to that of chlorine atoms must be between 0.9 and 2.1 3. Prohibited in aerosol dispensers (sprays); Label: Do not apply to irritated or damaged skin",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -767,6 +778,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.3,
+      "Min_Conc_Percent": 0.03,
       "Conditions": "Chemical name: Quinolin-8-ol and bis (8-hydroxyquinolium) sulphate; Field of application: (a) Stabilizer for hydrogen peroxide in rinse-off hair care products. (b) Stabilizer for hydrogen peroxide in non-rinse-off hair products.; Maximum concentration: (a) 0.3% calculated as base (b) 0.03% calculated as base",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -795,6 +807,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 1.5,
+      "Min_Conc_Percent": 0.2,
       "Conditions": "Chemical name: Etidronic acid and its salts; Field of application: (a) Hair care products (b) Soap; Maximum concentration: (a) 1.5% expressed as etidronic acid (b) 0.2% expressed as etidronic acid",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -837,6 +850,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 3.5,
+      "Min_Conc_Percent": 2.1,
       "Conditions": "Chemical name: Strontium chloride hexahydrate; Field of application: (a) Oral hygiene products (b) Shampoo and face products; Maximum concentration: (a) 3.5% calculated as strontium. When mixed with other permitted strontium compounds the total strontium content must not exceed 3.5% (b) 2.1% calculated as strontium. When mixed with other permitted strontium compounds, the total strontium content must not exceed 2.1%; Label: • Contains strontium chloride • Frequent use by children is not advisable",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -948,6 +962,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 3.0,
+      "Min_Conc_Percent": 0.1,
       "Conditions": "Chemical name: Benzalkonium chloride, bromide and saccharinate; Benzalkonium Bromide; Benzalkonium Chloride; Field of application: (a) Rinse-off hair (head) care products (b) Other products; Maximum concentration: (a) 3% (as benzalkonium chloride) (b) 0.1% (as benzalkonium chloride); Other limitations: (a) In the final products the concentrations of benzalkonium chloride, bromide and saccharinate with an alkyl chain of C , or less must not exceed 0.1% (as benzalkonium chloride( As a preservative, see Annex VI, Part 1, No.54 For purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product.; Label: (a) Avoid contact with eyes (b) Avoid contact with eyes",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -1017,6 +1032,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.03,
       "Conditions": "Chemical name: 5-tert-Butyl-2,4,6-trinitro-m-xylene; Field of application: All cosmetic products, with the exception of oral care products; Maximum concentration: (a) 1.0 % in fine fragrance (b) 0.4 % in eau de toilette (c) 0.03 % in other products",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -1031,6 +1047,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 1.4,
+      "Min_Conc_Percent": 0.042,
       "Conditions": "Chemical name: 4’-tert-Butyl-2’,6’-dimethyl-3’,5’-dinitroacetophenone; Field of application: All cosmetic products, with the exception of oral care products; Maximum concentration: (a) 1.4 % in fine fragrance (b) 0.56 % in eau de toilette (c) 0.042 % in other products",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -1045,6 +1062,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 3.0,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Chemical name: Benzoic acid, 2-hydroxy-; Field of application: (a) Rinse-off hair products (b) Other products except body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant, nail polish (c) Body lotion, eye shadow, mascara, eyeliner, lipstick, roll-on deodorant, nail polish; Maximum concentration: (a) 3.0 % (b) 2.0% (c) 0.5%; Other limitations: (a) (b) (c) Not to be used in preparations for children under three years of age. Not to be use in applications that may lead to exposure of the end-user’s lungs by inhalation. Not to be used in oral products. For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product. These levels are inclusive of any use of salicylic acid. As a preservative, see Annex VI, Part 1, No 3; Label: (a) (b) (c) Not to be used for children under three years of age",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -1058,7 +1076,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.67,
+      "Max_Conc_Percent": 6.7,
+      "Min_Conc_Percent": 0.4,
       "Conditions": "Field of application: (a) Oxidative hair dye products (b) Hair straightening products (c) Self- tanning products for the face (d) Other self- tanning products; Maximum concentration: (a) 0.67 % expressed as free SO (b) 6.7 % expressed as free SO (c) 0.45 % expressed as free SO (d) 0.40 % expressed as free SO; Other limitations: For purposes other than inhibiting the development of microorganisms in the product. This purpose has to be apparent from the presentation of the product As a preservative, see Annex VI, Part 1, No 9",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -1086,7 +1105,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.1,
+      "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.1,
       "Conditions": "Chemical name: Pyrithione Zinc; Field of application: Leave-on hair products Rinse-off hair products; Maximum concentration: 0.1% 1.0%; Other limitations: For purposes other than inhibiting the development of microorganisms in the product, this purpose has to be apparent from the presentation of the product As a preservative, see Annex VI, Part 1, No 8",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -1142,6 +1162,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 4.0,
+      "Min_Conc_Percent": 2.0,
       "Conditions": "Chemical name: Ethylene glycol monobutyl ether (EGBE); Field of application: (a) Solvent in oxidative hair dye products (b) Solvent in non-oxidative hair dye products 2.0; Maximum concentration: (a) 4.0% (b) 2.0%; Other limitations: (a) No use in aerosol dispensers (sprays) (b) No use in aerosol dispensers (sprays)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -1337,7 +1358,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 1.2,
+      "Max_Conc_Percent": 1.8,
+      "Min_Conc_Percent": 1.2,
       "Conditions": "Chemical name: 4,4′-[1,3- Propanediylbis(oxy)]bisbenzene-1,3-diamine and its tetrahydrochloride salt; 1,3-bis-(2,4-Diaminophenoxy) propane; Field of application: (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Maximum concentration: (b) 1.2% as free base (1.8% as tetrahydro chloride salt); Other limitations: (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1.2% calculated as free base (1.8% as tetrahydrochloride salt). The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use. The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: (a) The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past. Do not use to dye eyelashes or eyebrows (b) Can cause allergic reaction Do not use to dye eyelashes or eyebrows; EU ref: (226)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2262,6 +2284,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 2.5,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Chemical name: C16-alkyltrimethylammonium chloride; C18-alkyltrimethylammonium chloride; Cetrimonium chloride; Field of application: (a) Rinse-off hair products (b) Leave-on hair products (c) Face products; Maximum concentration: (a) 2.5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride (b) 1.0 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride (c) 0.5 % for the individual concentrations or the sum of the individual concentrations of cetrimonium chloride and steartrimonium chloride; Other limitations: For purposes other than inhibiting the development of micro- organisms in the product. The purpose has to be apparent from the presentation of the product. As a preservative, see Annex VI Part 1, No 44.",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2276,6 +2299,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 5.0,
+      "Min_Conc_Percent": 3.0,
       "Conditions": "Chemical name: C22-alkyltrimethylammonium chloride; Field of application: (a) Rinse-off hair products (b) Leave-on hair products (c) Face products; Maximum concentration: (a) 5.0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. (b) 3.0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286. (c) 3.0 % for the individual concentration of behentrimonium chloride or the sum of the individual concentrations of cetrimonium chloride, steartrimonium chloride and behentrimonium chloride, while at the same time respecting the relevant maximum concentration for the sum of cetrimonium chloride and steartrimonium chloride set out in entry 286.; Other limitations: For purposes other than inhibiting the development of micro- organisms in the product. The purpose has to be apparent from the presentation of the product As a preservative, see Annex VI Part 1, No 44.",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2290,6 +2314,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.3,
+      "Min_Conc_Percent": 0.2,
       "Conditions": "Chemical name: 5-Chloro-2- (2,4- dichlorophenoxy) phenol; Field of application: (a) Toothpastes Hand soaps Body soaps/Shower gels Deodorants (non-spray) Face powders and blemish concealers Nail products for cleaning the fingernails and toenails before the application of artificial nail systems Shampoos Hair Conditioners Facial Cleansers (b) Mouthwashes; Maximum concentration: (a) 0.3 % (b) 0.2 %; Note: Singapore: Not permitted for non-preservative use.; EU ref: (Annex VI -25)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2625,7 +2650,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 7.0,
+      "Max_Conc_Percent": 10.0,
+      "Min_Conc_Percent": 2.6,
       "Conditions": "Chemical name: 2-(ethoxyethoxy)-ethanol; Diethylene glycol monoethyl ether (DEGEE); Field of application: (a) Oxidative hair dye products (b) Non-oxidative hair dye products (c) Rinse-off products other than hair dye products (d) Other non-spray cosmetic products (e) The following spray products: fine fragrances, hairsprays, anti-perspirants and deodorants.; Maximum concentration: (a) 7% (b) 5% (c) 10% (d) 2.6% (e) 2.6%; Other limitations: (a) to (e): The level of ethylene glycol impurity in Ethoxydiglycol must be ≤0.1% Not to be used in eye products and oral products.; EU ref: (297)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2639,7 +2665,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 3.0,
+      "Max_Conc_Percent": 4.0,
+      "Min_Conc_Percent": 3.0,
       "Conditions": "Chemical name: Polidocanol; Field of application: (a) Leave-on products (b) Rinse-off products; Maximum concentration: (a) 3.0% (b) 4.0%; EU ref: (257)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2791,7 +2818,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.01,
+      "Max_Conc_Percent": 0.1,
+      "Min_Conc_Percent": 0.01,
       "Conditions": "Chemical name: Tagetes minuta flower extract; Field of application: a) Leave-on products b) Rinse-off products; Maximum concentration: a) 0.01% b) 0.1%; Other limitations: For (a) and (b). Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0.35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural /artificial UV light. For (a) and (b): In case of combined use with Tagetes patula (entry 325) or Tagetes erecta (entry 327), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (d); EU ref: (308)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2805,7 +2833,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.01,
+      "Max_Conc_Percent": 0.1,
+      "Min_Conc_Percent": 0.01,
       "Conditions": "Chemical name: Tagetes patula flower extract; Field of application: a) Leave-on products b) Rinse-off products; Maximum concentration: a) 0.01% b) 0.1%; Other limitations: For (a) and (b). Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0.35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural /artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 324) or Tagetes erecta (entry 327), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (d); EU ref: (309)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2820,6 +2849,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 2.0,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Chemical name: 1-(4-Chlorophenoxy)- 1-(imidazol-1-yl)-3,3- dimethylbutan-2-one; Field of application: a) Rinse-off Anti-Dandruff Shampoo b) Rinse-off Anti-Dandruff Conditioners For (b):; Maximum concentration: a) 2.0% b) 0.5%; Other limitations: For (a) and (b): for purposes other than inhibiting the development of micro-organisms in the product. This purpose has to be apparent from the presentation of the product.; EU ref: (310)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2833,7 +2863,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.01,
+      "Max_Conc_Percent": 0.1,
+      "Min_Conc_Percent": 0.01,
       "Conditions": "Chemical name: Tagetes erecta flower extract; Field of application: a) Leave-on products b) Rinse-off products; Maximum concentration: a) 0.01% b) 0.1%; Other limitations: For (a) and (b). Alpha terthienyl (terthiophen) content in the extract/oil ≤ 0.35 %. For (a): Not to be used in sunscreen products and products marketed for exposure to natural /artificial UV light. For (a) and (b): In case of combined use with Tagetes minuta (entry 324) or Tagetes patula (entry 325), the total combined content of Tagetes in ready for use preparation shall not exceed the maximum concentration limits set out in column (d); EU ref: (1383 Annex II)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2986,6 +3017,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 25.0,
+      "Min_Conc_Percent": 1.1,
       "Conditions": "Chemical name: Titanium dioxide in powder form containing 1% or more of particles with aerodynamic diameter ≤10 μm; Field of application: a) face products in loose powder form b) hair aerosol spray products c) other products; Maximum concentration: a) 25 %; (b) 1.4 % for general consumers, and 1.1% for professional use; Other limitations: (a) (b) Only in the pigmentary form c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation’;; EU ref: (321)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -2999,7 +3031,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.1,
+      "Max_Conc_Percent": 0.2,
+      "Min_Conc_Percent": 0.1,
       "Conditions": "Field of application: (a) Leave-on products (b) Rinse-off products; Maximum concentration: (a) 0.1 % (b) 0.2 %; Other limitations: For (a): Not to be used in sunscreen products and products marketed for exposure to natural or artificial UV light. For (a) and (b): — Do not use with nitrosating agents — Maximum nitrosamine content: 50 μg/kg — Keep in nitrite-free containers; EU ref: (323)",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -3041,7 +3074,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.001,
+      "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.001,
       "Conditions": "Chemical name: 2,6-Di-Tert-Butyl-4-Methylphenol; Field of application: a) Mouthwash b) Toothpaste c) Other leave-on and rinse-off products; Maximum concentration: a) 0.001 % b) 0.1 % c) 1 %",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -3056,6 +3090,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 45.0,
+      "Min_Conc_Percent": 20.0,
       "Conditions": "Field of application: Hair bleaching products; Maximum concentration: 45% Persulphate before mixing with hydrogen peroxide. Not to exceed 20% after mixing.; Label: Avoid contact with eyes. Test for allergic reaction before use. Stop using and rinse with water if irritation, burning or rash occurs at contact area. Do not use if there is scratch on scalp or dermatitis. Do not scratch heavily during hair wash. Keep out of reach of children and in a cool place.",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -3069,7 +3104,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 10.0,
+      "Max_Conc_Percent": 30.0,
+      "Min_Conc_Percent": 10.0,
       "Conditions": "Field of application: (a) Skin products (i) For general use (ii) For professional use (iii) For use by a qualified medical practitioner For Thailand only: (iii) For use by a qualified medical practitioner (b) Other products; Maximum concentration: (a) Skin products (i) ≤ 10% total when calculated as the acids (ii) > 10% - 20% total when calculated as the acids (iii) > 20%, total when calculated as the acids (iii) > 20%-30% total when calculated as the acids (b) Other products None; Other limitations: (a) Skin products (i) Final formulation ≥ pH 3.5 (ii) Final formulation ≥ pH 3.0 (iii) Final formulation ≥ pH 3.0 for products up to 30% total when calculated as the acids. (iii) Final formulation ≥ pH 3.0. (b) Other products None; Label: (a) Skin products All Sunburn alert: This product contains an alpha hydroxy acid (AHA) that may increase your skin’s sensitivity to the sun and particularly the possibility of sunburn. Use a sunscreen, wear sun protective clothing, and limit sun exposure while using this product and for a week afterwards. (ii) For professional use only (iii) For use by a qualified medical practitioner only. (b) Other products None",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -3096,7 +3132,8 @@
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 6.25,
+      "Max_Conc_Percent": 10.0,
+      "Min_Conc_Percent": 6.25,
       "Conditions": "Chemical name: 1,3-Dihydroxy- 2-propanone; Field of application: a) Hair dye substance in non- oxidative hair dye products (b) Self-tanning products Use for dyeing eyelashes and eyebrows is not permitted.; Maximum concentration: (a) 6.25 % (b) 10 %; Other limitations: For (a) and (b):",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -3111,6 +3148,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 8.5,
+      "Min_Conc_Percent": 2.0,
       "Conditions": "Field of application: (a) Hair waving or straightening products (b) Depilatories (c) Other hair care products which are removed after application; Maximum concentration: (a) 8.5% ready for use at pH<9.5 (b) 5% ready for use pH 7-12.7 (c) 2% ready for use pH 7-9.5 For general use of hair waving or straightening products the maximum concentration for combination of Thioglycolic acid and thiolactic acid must not exceed 8% calculated as Thioglycolic Acid.; Other limitations: For (a), (b) and (c): The direction for use drawn up in the national or official language(s) must incorporate the following sentences: - Avoid contact with eyes - In the event of contact with eyes, rinse immediately with plenty of water and seek medical assistance. - Wear suitable gloves (a) and (c) only; Label: (a), (b) and (c) • Contains thiolactic acid • Follow the instructions • Keep out of reach of children.",
       "Legal_Basis": "Annex III",
       "_original": {
@@ -3181,6 +3219,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.2,
       "Conditions": "Field of application: (a) Face (neck), hand Leave-on and all rinse-off products (b) Body Leave-on Products; Maximum concentration: (a) 1.0 % (b) 0.2 %; EU ref: (375)",
       "Legal_Basis": "Annex III",
       "_original": {

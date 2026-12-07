@@ -2,7 +2,7 @@
   "jurisdiction": "JP",
   "table_type": "uv_filters",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:22:22.319177+00:00",
+  "generated_at": "2026-12-07T06:14:05.951988+00:00",
   "total_records": 34,
   "records": [
     {
@@ -103,7 +103,8 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 10.0,
-      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 5.0 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
+      "Min_Conc_Percent": 5.0,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 5.0 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -232,7 +233,8 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 10.0,
-      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
+      "Min_Conc_Percent": 0.05,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -271,7 +273,8 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 7.5,
-      "Conditions": "Cosmetics not used for mucosa, rinse-off: 7.5 g/100 g; Cosmetics not used for mucosa, leave-on: 7.5 g/100 g; Cosmetics that may be used for mucosa: 2.5 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
+      "Min_Conc_Percent": 2.5,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 7.5 g/100 g; Cosmetics not used for mucosa, leave-on: 7.5 g/100 g; Cosmetics that may be used for mucosa: 2.5 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -310,7 +313,8 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 10.0,
-      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 7.0 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
+      "Min_Conc_Percent": 7.0,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 7.0 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -336,7 +340,8 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 20.0,
-      "Conditions": "Cosmetics not used for mucosa, rinse-off: 20 g/100 g; Cosmetics not used for mucosa, leave-on: 20 g/100 g; Cosmetics that may be used for mucosa: 8.0 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
+      "Min_Conc_Percent": 8.0,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 20 g/100 g; Cosmetics not used for mucosa, leave-on: 20 g/100 g; Cosmetics that may be used for mucosa: 8.0 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -374,7 +379,8 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 10.0,
-      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.10 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
+      "Min_Conc_Percent": 0.1,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.10 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -387,7 +393,8 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 10.0,
-      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 1.0 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
+      "Min_Conc_Percent": 1.0,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 1.0 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"

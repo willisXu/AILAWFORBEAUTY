@@ -2,7 +2,7 @@
   "jurisdiction": "ASEAN",
   "table_type": "preservatives",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:27:16.795059+00:00",
+  "generated_at": "2026-12-07T06:14:05.965428+00:00",
   "total_records": 53,
   "records": [
     {
@@ -12,6 +12,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 2.5,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: Rinse off products, except oral care products; 2.5 % (acid) Oral care products; 1.7 % (acid) Leave-on products; 0.5 % (acid)",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -82,6 +83,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.2,
+      "Min_Conc_Percent": 0.15,
       "Conditions": "Maximum concentration: Rinse-off products; 0.2% (as phenol) Leave-on products; 0.15% (as phenol); Label: Avoid contact with eyes.",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -96,6 +98,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: Hair products; 1.0 % Other products; 0.5%; Limitations: Rinse off products only. Not for use in products for oral hygiene",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -137,7 +140,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.4,
+      "Max_Conc_Percent": 0.8,
+      "Min_Conc_Percent": 0.4,
       "Conditions": "Chemical name: 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts; Methylparaben potassium ethylparaben potassium paraben sodium methylparaben sodium ethylparaben; ethylparaben sodium paraben potassium methylparaben; calcium paraben; Maximum concentration: 0.4% (as acid) for single ester 0.8% (as acid) for mixtures of esters",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -151,7 +155,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.14,
+      "Max_Conc_Percent": 0.8,
+      "Min_Conc_Percent": 0.14,
       "Conditions": "Chemical name: Butyl 4-hydroxybenzoate and its salts; Propyl 4- hydroxybenzoate and its salts Butylparaben; sodium butylparaben potassium butylparaben potassium propylparaben; Maximum concentration: 0.14 % (as acid) for the sum of the individual concentrations 0.8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0.14 %; Limitations: Not to be used in leave-on products designed for application on the nappy area of children under three years of age.; Label: For leave-on products designed for children under three years of age: “Do not use on the nappy area”’",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -306,6 +311,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.3,
+      "Min_Conc_Percent": 0.2,
       "Conditions": "Chemical name: 5-Chloro-2- (2,4- dichlorophenoxy) phenol; Maximum concentration: (a) 0.3% (b) 0.2%; Limitations: (a) Toothpastes Hand soaps Body soaps/Shower gels Deodorants (non-spray) Face powders and blemish concealers Nail products for cleaning the fingernails and toenails before the application of artificial nail systems Shampoo Hair conditioner Facial cleanser (b) Mouthwashes",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -389,7 +395,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.2,
+      "Max_Conc_Percent": 0.5,
+      "Min_Conc_Percent": 0.2,
       "Conditions": "Chemical name: 1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one); Maximum concentration: Hair lotions; 0.2% Face creams; 0.2% Rinse-off shampoo; 0.5% Rinse-off hair conditioner : 0.5%",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -432,6 +439,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Chemical name: 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon , piroctone Olamine; Maximum concentration: 1% 0.5%; Limitations: Rinse-off products For other products",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -684,6 +692,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.02,
+      "Min_Conc_Percent": 0.0075,
       "Conditions": "Chemical name: Iodopropynyl butylcarbamate (IPBC); Maximum concentration: (a) rinse-off products: 0.02 % (b) leave-on products: 0.01 % except in deodorants & antiperspirants: 0.0075 %; Limitations: Not to be used in oral hygiene and lip care products (a) Not to be used in preparations for children under three years of age, except in bath products/shower gels and shampoos. (b) Not to be used in body lotion and body cream (*) Not to be used in preparations for children under three years of age.; Label: (a) Not to be used for children under three years of age (**) (b) Not to be used for children under three years of age (***)",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -711,7 +720,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.15,
+      "Max_Conc_Percent": 0.4,
+      "Min_Conc_Percent": 0.15,
       "Conditions": "Maximum concentration: (a) mouthwashes: 0.15% (b) other products: 0.4 %; Limitations: (a) Not to be used in preparations for children under 10 years of age. (b) Not to be used in lip products, oral products and spray products.; Label: (a) Not to be used for children under 10 years of age.",
       "Legal_Basis": "Annex VI",
       "_original": {
@@ -726,6 +736,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.2,
+      "Min_Conc_Percent": 0.0024,
       "Conditions": "Chemical name: 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate; Maximum concentration: 0.2 %, corresponding to 0.0024 % of silver; Limitations: Not to be used in oral products and eye products",
       "Legal_Basis": "Annex VI",
       "_original": {

@@ -2,7 +2,7 @@
   "jurisdiction": "JP",
   "table_type": "restricted",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:22:22.319177+00:00",
+  "generated_at": "2026-12-07T06:14:05.951988+00:00",
   "total_records": 18,
   "records": [
     {
@@ -114,7 +114,8 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.5,
-      "Conditions": "Cosmetics to be washed away immediately after use such as soap or shampoo: 0.50 g/100 g; Cosmetics other than those washed away immediately after use such as soap or shampoo: 0.30 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
+      "Min_Conc_Percent": 0.3,
+      "Conditions": "Cosmetics to be washed away immediately after use such as soap or shampoo: 0.50 g/100 g; Cosmetics other than those washed away immediately after use such as soap or shampoo: 0.30 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"

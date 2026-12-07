@@ -402,17 +402,23 @@ class JPExtractor(BasePDFExtractor):
         for key in order:
             item = merged[key]
             max_conc = max(item["values"]) if item["values"] and not item["unlimited"] else None
+            distinct = sorted(set(item["values"]))
+            # Floor = strictest type; between floor and ceiling the verdict depends on the product type
+            min_conc = distinct[0] if max_conc is not None and len(distinct) > 1 else None
             conditions = "; ".join(dict.fromkeys(item["scopes"]))
-            if max_conc is not None and len(set(item["values"])) > 1:
-                conditions += " (Max_Conc_Percent = least restrictive type; check the type-specific limit)"
-            records.append({
+            if min_conc is not None:
+                conditions += " (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)"
+            record = {
                 "ingredient_name": item["name"],
                 "cas_no": self.extract_cas_number(item["name"]),
                 "max_amount": "; ".join(item["raw"]),
                 "max_conc_percent": max_conc,
                 "conditions": conditions,
                 "list_type": list_type,
-            })
+            }
+            if min_conc is not None:
+                record["min_conc_percent"] = min_conc
+            records.append(record)
         return records
 
 

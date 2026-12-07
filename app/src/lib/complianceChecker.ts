@@ -34,7 +34,10 @@ export interface Clause {
   inci: string
   cas: string
   category: ClauseCategory
-  conditions: { max_pct?: number | null; product_type?: string[] }
+  // max_pct: ceiling (no listed product type allows more). min_pct: the strictest
+  // case when the source lists several product types; between the two the
+  // verdict depends on the product type and is reported as insufficient_info.
+  conditions: { max_pct?: number | null; min_pct?: number | null; product_type?: string[] }
   notes: string
   warnings: string
   source_ref: string
@@ -121,6 +124,7 @@ function clauseFromRule(raw: any, jurisdiction: string, position: number): Claus
     category: raw.category,
     conditions: {
       max_pct: toNumber(conditions.max_pct),
+      min_pct: toNumber(conditions.min_pct),
       product_type: Array.isArray(conditions.product_type) ? conditions.product_type : [],
     },
     notes: String(raw.notes || stringConditions || ''),
@@ -136,6 +140,7 @@ function clauseFromParsed(record: any, jurisdiction: string, table: string, posi
   if (String(record.Status || '').toUpperCase() === 'NOT_SPECIFIED') return null
 
   const maxPct = toNumber(record.Max_Conc_Percent)
+  const minPct = toNumber(record.Min_Conc_Percent)
   const conditionsText = typeof record.Conditions === 'string' ? record.Conditions.trim() : ''
 
   return {
@@ -144,7 +149,7 @@ function clauseFromParsed(record: any, jurisdiction: string, table: string, posi
     inci: name,
     cas: normalizeCas(record.CAS_No),
     category: PARSED_TABLES[table],
-    conditions: { max_pct: maxPct, product_type: [] },
+    conditions: { max_pct: maxPct, min_pct: minPct, product_type: [] },
     notes: String(record.Notes || conditionsText || ''),
     warnings: '',
     source_ref: String(record.Legal_Basis || `${jurisdiction} ${PARSED_TABLE_LABELS[table]}`),
@@ -315,6 +320,36 @@ function unique(values: string[]): string[] {
 }
 
 /**
+ * True when the concentration is within the ceiling but above the strictest
+ * listed case: the source gives different limits per product type, which the
+ * table does not carry per case, so the verdict needs manual verification.
+ */
+function limitDependsOnProductType(clause: Clause, concentration: number): boolean {
+  const { max_pct: maxPct, min_pct: minPct } = clause.conditions
+  if (maxPct === null || maxPct === undefined || minPct === null || minPct === undefined) return false
+  return minPct < maxPct && concentration > minPct && concentration <= maxPct
+}
+
+function productTypeLimitResult(
+  ingredient: Ingredient,
+  jurisdiction: string,
+  clause: Clause,
+  clauses: Clause[],
+  warnings: string[]
+): ComplianceResult {
+  const { max_pct: maxPct, min_pct: minPct } = clause.conditions
+  return {
+    ingredient_name: ingredient.name,
+    jurisdiction,
+    status: 'insufficient_info',
+    matched_clauses: clauses,
+    rationale: `限量依產品類型而異（${minPct}%–${maxPct}%），濃度 ${ingredient.concentration}% 需依使用條件核對 The limit depends on the product type (${minPct}%–${maxPct}%); verify ${ingredient.concentration}% against the conditions. ${clause.source_ref}`.trim(),
+    required_fields: ['verify_product_type_limit'],
+    warnings: unique([...warnings, ...(clause.notes ? [clause.notes] : [])])
+  }
+}
+
+/**
  * Evaluate restriction compliance
  */
 function evaluateRestrictions(
@@ -326,6 +361,7 @@ function evaluateRestrictions(
   const requiredFields: string[] = []
   const warnings: string[] = []
   let limitKnown = false
+  let typeDependent: Clause | null = null
 
   for (const clause of clauses) {
     const maxPct = clause.conditions.max_pct
@@ -343,6 +379,8 @@ function evaluateRestrictions(
           rationale: `濃度 ${ingredient.concentration}% 超過最大限制 ${maxPct}% Concentration exceeds maximum. ${clause.source_ref}`.trim(),
           warnings: clause.warnings ? [clause.warnings] : []
         }
+      } else if (!typeDependent && limitDependsOnProductType(clause, ingredient.concentration as number)) {
+        typeDependent = clause
       }
     }
 
@@ -376,6 +414,10 @@ function evaluateRestrictions(
       required_fields: unique(requiredFields),
       warnings
     }
+  }
+
+  if (typeDependent) {
+    return productTypeLimitResult(ingredient, jurisdiction, typeDependent, clauses, warnings)
   }
 
   // Listed as restricted but the database carries no numeric limit: flag for
@@ -413,6 +455,7 @@ function evaluateAllowed(
   const requiredFields: string[] = []
   const warnings: string[] = []
   let limitKnown = false
+  let typeDependent: Clause | null = null
 
   for (const clause of clauses) {
     const maxPct = clause.conditions.max_pct
@@ -430,6 +473,8 @@ function evaluateAllowed(
           rationale: `濃度超過最大限制 Concentration exceeds maximum ${maxPct}%. ${clause.source_ref}`.trim(),
           warnings: clause.warnings ? [clause.warnings] : []
         }
+      } else if (!typeDependent && limitDependsOnProductType(clause, ingredient.concentration as number)) {
+        typeDependent = clause
       }
     }
 
@@ -449,6 +494,10 @@ function evaluateAllowed(
   }
 
   const category = clauses[0].category
+
+  if (typeDependent) {
+    return productTypeLimitResult(ingredient, jurisdiction, typeDependent, clauses, warnings)
+  }
 
   // Positive lists (preservatives, UV filters, colorants) nearly always carry a
   // maximum concentration; without it in the database nothing was actually checked.

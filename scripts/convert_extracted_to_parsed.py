@@ -10,7 +10,8 @@ data/parsed/目录下的前端兼容格式。
 - CN_Name: 中文名
 - Status: 状态（PROHIBITED/RESTRICTED/ALLOWED/LISTED）（必须）
 - Table_Type: 表格类型
-- Max_Conc_Percent: 最大浓度百分比（可选）
+- Max_Conc_Percent: 最大浓度百分比上限（可选；限量栏列出多种产品类型时为最宽松值）
+- Min_Conc_Percent: 多种产品类型中最严格的限量（可选；仅在与 Max_Conc_Percent 不同时写出）
 - Product_Type: 产品类型（可选）
 - Conditions: 条件/限制（可选）
 
@@ -111,12 +112,18 @@ def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdic
     max_amount = ingredient.get('max_amount') or ingredient.get('Max_Conc_Percent') or ''
     conditions = ingredient.get('conditions') or ingredient.get('Conditions') or restrictions or ''
 
-    # 最大浓度：提取器已按各辖区规则解析出数值时直接采用（可能为 None，表示无单一数值上限）
+    # 最大浓度：提取器已按各辖区规则解析出数值时直接采用（可能为 None，表示无数值上限）
+    # max_conc_percent 为上限（所有产品类型都不得超过）；若限量栏列出多种产品类型，
+    # min_conc_percent 为其中最严格的值，两者之间的浓度由前端判为 insufficient_info（需人工核对）
     max_conc_percent = None
+    min_conc_percent = None
     if 'max_conc_percent' in ingredient:
         value = ingredient.get('max_conc_percent')
         if isinstance(value, (int, float)) and not isinstance(value, bool):
             max_conc_percent = float(value)
+        floor = ingredient.get('min_conc_percent')
+        if isinstance(floor, (int, float)) and not isinstance(floor, bool):
+            min_conc_percent = float(floor)
     elif max_amount:
         # 旧格式：尝试从字符串中提取数字（例如 "0.5 g" -> 0.5）
         match = re.search(r'([\d.]+)', str(max_amount))
@@ -138,6 +145,8 @@ def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdic
     # 添加可选字段
     if max_conc_percent is not None:
         mapped_record['Max_Conc_Percent'] = max_conc_percent
+        if min_conc_percent is not None and min_conc_percent < max_conc_percent:
+            mapped_record['Min_Conc_Percent'] = min_conc_percent
 
     if conditions:
         mapped_record['Conditions'] = conditions

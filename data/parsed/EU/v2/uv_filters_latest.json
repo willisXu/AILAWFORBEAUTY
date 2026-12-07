@@ -2,7 +2,7 @@
   "jurisdiction": "EU",
   "table_type": "uv_filters",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:22:22.240133+00:00",
+  "generated_at": "2026-12-07T06:14:05.869174+00:00",
   "total_records": 28,
   "records": [
     {
@@ -40,6 +40,7 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 6.0,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: a) 6% b) 2,2% c) 0,5% Footnote 1: However, cosmetic products containing '2-Hydroxy-4-methoxy-benzophenone/Oxybenzone' and complying with the restrictions set out in Regulation (EC) No 1223/2009 as applicable on 27 July 2022 may be placed on the Union market until 28 January 2023 and be made available on the Union market until 28 July 2023. | Other: a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %. b) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 1,7 %. | Conditions of use/warnings: For a) and b): Contains Benzophenone-3 (*) Footnote (*): Not required if concentration is 0,5 % or less and when it is used only for product protection purposes.",
       "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
@@ -95,7 +96,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Max_Conc_Percent": 9.0,
+      "Max_Conc_Percent": 10.0,
+      "Min_Conc_Percent": 9.0,
       "Conditions": "Maximum concentration: a) 9% b) 10% Footnote (*3): Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.",
       "Legal_Basis": "Annex VI - UV Filters",
       "_original": {

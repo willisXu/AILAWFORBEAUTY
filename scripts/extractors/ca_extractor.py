@@ -76,7 +76,8 @@ class CAExtractor(BasePDFExtractor):
 
     def classify_table(self, table: List[List[Any]]) -> Optional[str]:
         """'prohibited', 'restricted' or None, from the header rows of the table."""
-        joined = " ".join(self._norm(cell) for row in table[:3] for cell in row if cell)
+        header_rows = [row for row in table if self.is_header_row(row)] or table[:3]
+        joined = " ".join(self._norm(cell) for row in header_rows for cell in row if cell)
         if "conditions of use" in joined or "maximum concentration" in joined or "ingredient information" in joined:
             return "restricted"
         if "synonyms" in joined and ("ingredient" in joined or "cas" in joined):
@@ -123,9 +124,10 @@ class CAExtractor(BasePDFExtractor):
         if status == "restricted":
             record["conditions_of_use"] = text["conditions_of_use"]
             record["max_concentration"] = text["max_concentration"]
-            # Only an unambiguous single limit becomes a number; multi-case and
-            # range limits stay text (see BasePDFExtractor.single_percentage)
-            record["max_conc_percent"] = self.single_percentage(text["max_concentration"])
+            # Ceiling and, for multi-case cells ('a) 0.1% b) 3%'), the strictest
+            # floor; impurity / trace limits and ranges stay text only
+            # (see BasePDFExtractor.limit_fields with strict=True)
+            record.update(self.limit_fields(text["max_concentration"], strict=True))
             record["warnings"] = text["warnings"]
             parts = []
             if text["conditions_of_use"]:
@@ -157,6 +159,8 @@ class CAExtractor(BasePDFExtractor):
                     kept[field] = f"{kept[field]} | {extra}" if kept.get(field) else extra
             if kept.get("max_conc_percent") is None and record.get("max_conc_percent") is not None:
                 kept["max_conc_percent"] = record["max_conc_percent"]
+                if record.get("min_conc_percent") is not None:
+                    kept["min_conc_percent"] = record["min_conc_percent"]
             for cas in record.get("cas_numbers", []):
                 if cas not in kept["cas_numbers"]:
                     kept["cas_numbers"].append(cas)
@@ -241,7 +245,10 @@ class CAExtractor(BasePDFExtractor):
                     columns = RESTRICTED_COLUMNS if section == "restricted" else PROHIBITED_COLUMNS
                     records = raw[section]
 
-                    for row in table:
+                    header_idx = [idx for idx, row in enumerate(table) if self.is_header_row(row)]
+                    first_data = header_idx[-1] + 1 if header_idx else 0
+                    header_rows += first_data
+                    for row in table[first_data:]:
                         if self.is_header_row(row):
                             header_rows += 1
                             continue

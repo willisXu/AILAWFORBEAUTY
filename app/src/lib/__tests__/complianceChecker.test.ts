@@ -21,6 +21,7 @@ import {
   normalizeInciName,
   preloadRules,
 } from '../complianceChecker'
+import { isPrintable } from '../pdfFont'
 
 const REAL_JURISDICTIONS = ['EU', 'JP', 'CN', 'CA', 'ASEAN']
 const FILES_PER_JURISDICTION = 6 // rules/latest.json + 5 parsed tables
@@ -80,6 +81,12 @@ const SYNTH_FILES: Record<string, unknown> = {
         INCI_Name: 'Commaol', CAS_No: '', Status: 'RESTRICTED', Table_Type: 'restricted',
         Max_Conc_Percent: '0,5', Legal_Basis: 'SYNTH Annex III/4',
       },
+      // limit differs per product type: ceiling 3 % (rinse-off), floor 0.5 % (leave-on)
+      {
+        INCI_Name: 'Bandol', CAS_No: '7000-00-4', Status: 'RESTRICTED', Table_Type: 'restricted',
+        Max_Conc_Percent: 3, Min_Conc_Percent: 0.5,
+        Conditions: 'Maximum concentration: a) rinse-off 3 % b) leave-on 0.5 %', Legal_Basis: 'SYNTH Annex III/5',
+      },
     ],
   },
   '/data/parsed/SYNTH/preservatives_latest.json': {
@@ -91,6 +98,16 @@ const SYNTH_FILES: Record<string, unknown> = {
       {
         INCI_Name: 'Boundol', CAS_No: '6000-00-8', Status: 'ALLOWED', Table_Type: 'preservatives',
         Max_Conc_Percent: 0.5, Legal_Basis: 'SYNTH Annex V/2',
+      },
+      // ceiling 2.5 % (rinse-off) / floor 0.5 % (leave-on)
+      {
+        INCI_Name: 'Rangeol', CAS_No: '8000-00-0', Status: 'ALLOWED', Table_Type: 'preservatives',
+        Max_Conc_Percent: 2.5, Min_Conc_Percent: 0.5, Legal_Basis: 'SYNTH Annex V/3',
+      },
+      // a floor that is not below the ceiling carries no information and must be ignored
+      {
+        INCI_Name: 'Flatol', CAS_No: '', Status: 'ALLOWED', Table_Type: 'preservatives',
+        Max_Conc_Percent: 1, Min_Conc_Percent: 1, Legal_Basis: 'SYNTH Annex V/4',
       },
     ],
   },
@@ -267,6 +284,41 @@ describe('synthetic jurisdiction: decision branches', () => {
     assert.equal(result.status, 'compliant')
     assert.equal(result.matched_clauses.length, 0)
   })
+
+  test('restricted limit that differs per product type: floor passes, ceiling fails, in between -> verify', async () => {
+    const low = await checkIngredient({ name: 'Bandol', concentration: 0.5 }, 'SYNTH', PRODUCT)
+    assert.equal(low.status, 'restricted_compliant')
+
+    const between = await checkIngredient({ name: 'bandol', cas_no: '7000-00-4', concentration: 1 }, 'SYNTH', PRODUCT)
+    assert.equal(between.status, 'insufficient_info')
+    assert.deepEqual(between.required_fields, ['verify_product_type_limit'])
+    assert.match(between.rationale, /0\.5%–3%/)
+    assert.match(between.rationale, /SYNTH Annex III\/5/)
+    assert.ok(between.warnings?.some(w => /leave-on 0\.5 %/.test(w)), 'the per-type conditions are surfaced')
+
+    const over = await checkIngredient({ name: 'Bandol', concentration: 3.5 }, 'SYNTH', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+  })
+
+  test('permitted-list limit that differs per product type', async () => {
+    const low = await checkIngredient({ name: 'Rangeol', concentration: 0.4 }, 'SYNTH', PRODUCT)
+    assert.equal(low.status, 'compliant')
+
+    const between = await checkIngredient({ name: 'Rangeol', concentration: 2 }, 'SYNTH', PRODUCT)
+    assert.equal(between.status, 'insufficient_info')
+    assert.deepEqual(between.required_fields, ['verify_product_type_limit'])
+    assert.match(between.rationale, /0\.5%–2\.5%/)
+
+    const over = await checkIngredient({ name: 'Rangeol', concentration: 2.6 }, 'SYNTH', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+  })
+
+  test('a floor equal to the ceiling does not create a verification band', async () => {
+    const ok = await checkIngredient({ name: 'Flatol', concentration: 0.9 }, 'SYNTH', PRODUCT)
+    assert.equal(ok.status, 'compliant')
+    const over = await checkIngredient({ name: 'Flatol', concentration: 1.1 }, 'SYNTH', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+  })
 })
 
 // ---------------------------------------------------------------------------
@@ -293,6 +345,37 @@ describe('real data files', () => {
     assert.ok(unknown.required_fields?.includes('concentration'))
   })
 
+  test('EU benzophenone-3 (Annex VI: 6 % face, 2.2 % body, 0.5 % other): 0.3% ok, 2% verify, 7% over', async () => {
+    const low = await checkIngredient({ name: 'Benzophenone-3', cas_no: '131-57-7', concentration: 0.3 }, 'EU', PRODUCT)
+    assert.equal(low.status, 'compliant')
+
+    const between = await checkIngredient({ name: 'Benzophenone-3', cas_no: '131-57-7', concentration: 2 }, 'EU', PRODUCT)
+    assert.equal(between.status, 'insufficient_info')
+    assert.deepEqual(between.required_fields, ['verify_product_type_limit'])
+    assert.match(between.rationale, /0\.5%–6%/)
+
+    const over = await checkIngredient({ name: 'Benzophenone-3', cas_no: '131-57-7', concentration: 7 }, 'EU', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+  })
+
+  test('EU benzoic acid: the legacy clause (0.5 % leave-on) and the Annex V ceiling (2.5 %) agree at the ends', async () => {
+    // Between 0.5 % and 2.5 % the legacy single-limit clause reports non_compliant, which
+    // takes precedence over the parsed row's product-type band (strictest known rule wins).
+    const low = await checkIngredient({ name: 'Benzoic Acid', cas_no: '65-85-0', concentration: 0.3 }, 'EU', PRODUCT)
+    assert.equal(low.status, 'compliant')
+    const between = await checkIngredient({ name: 'Benzoic Acid', cas_no: '65-85-0', concentration: 2 }, 'EU', PRODUCT)
+    assert.equal(between.status, 'non_compliant')
+    const over = await checkIngredient({ name: 'Benzoic Acid', cas_no: '65-85-0', concentration: 3 }, 'EU', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+  })
+
+  test('CN 2-phenoxyethanol 0.5% is within the STSC 1.0% preservative limit; 1.5% exceeds it', async () => {
+    const ok = await checkIngredient({ name: '2-Phenoxyethanol', cas_no: '122-99-6', concentration: 0.5 }, 'CN', PRODUCT)
+    assert.equal(ok.status, 'compliant')
+    const over = await checkIngredient({ name: '2-Phenoxyethanol', cas_no: '122-99-6', concentration: 1.5 }, 'CN', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+  })
+
   test('header-like name "Ingredient" is filtered in every jurisdiction', async () => {
     const results = await checkFormulation([{ name: 'Ingredient' }], REAL_JURISDICTIONS, PRODUCT)
     for (const jurisdiction of REAL_JURISDICTIONS) {
@@ -311,6 +394,64 @@ describe('real data files', () => {
     for (const jurisdiction of REAL_JURISDICTIONS) {
       const statuses = results[jurisdiction].ingredient_results.map((r: any) => r.status)
       assert.ok(statuses.includes('banned'), `${jurisdiction}: ${statuses.join(', ')}`)
+    }
+  })
+})
+
+// ---------------------------------------------------------------------------
+// The PDF export embeds a Noto Sans TC subset (src/lib/fonts/notoSansTC.ts). Every
+// string that reaches the PDF from the data or the checker must have glyphs in it,
+// otherwise it prints as □. Fails when a data update introduces a new character:
+// rerun app/tools/build-pdf-font.py.
+describe('PDF font subset covers the data and the checker output', () => {
+  function jsonFiles(dir: string, pattern: RegExp): string[] {
+    if (!fs.existsSync(dir)) return []
+    const out: string[] = []
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name)
+      if (entry.isDirectory()) out.push(...jsonFiles(full, pattern))
+      else if (pattern.test(entry.name)) out.push(full)
+    }
+    return out
+  }
+
+  test('every Legal_Basis / source_ref in data/parsed and data/rules is printable', () => {
+    const files = [
+      ...jsonFiles(path.join(repoRoot, 'data', 'parsed'), /_latest\.json$/),
+      ...jsonFiles(path.join(repoRoot, 'data', 'rules'), /^latest\.json$/),
+    ]
+    assert.ok(files.length >= 10, `expected data files under ${repoRoot}, found ${files.length}`)
+    const unprintable: string[] = []
+    for (const file of files) {
+      const payload = JSON.parse(fs.readFileSync(file, 'utf8'))
+      const rows: any[] = [...(payload.records || []), ...(payload.clauses || [])]
+      for (const row of rows) {
+        const text = String(row.Legal_Basis || row.source_ref || '')
+        if (!isPrintable(text)) unprintable.push(`${path.relative(repoRoot, file)}: ${text}`)
+      }
+    }
+    assert.deepEqual(unprintable, [])
+  })
+
+  test('checker rationales for every verdict are printable', async () => {
+    const cases = [
+      checkIngredient({ name: 'Nastyol' }, 'SYNTH', PRODUCT),
+      checkIngredient({ name: 'Limitol', concentration: 2 }, 'SYNTH', { product_type: 'rinse-off' }),
+      checkIngredient({ name: 'Limitol', concentration: 5 }, 'SYNTH', { product_type: 'rinse-off' }),
+      checkIngredient({ name: 'Limitol', concentration: 1 }, 'SYNTH', {}),
+      checkIngredient({ name: 'Vagueol', concentration: 1 }, 'SYNTH', PRODUCT),
+      checkIngredient({ name: 'Keepol', concentration: 0.1 }, 'SYNTH', PRODUCT),
+      checkIngredient({ name: 'Bandol', concentration: 1 }, 'SYNTH', PRODUCT),
+      checkIngredient({ name: 'Rangeol', concentration: 0.1 }, 'SYNTH', PRODUCT),
+      checkIngredient({ name: 'Aqua' }, 'SYNTH', PRODUCT),
+    ]
+    const results = await Promise.all(cases)
+    // checkIngredient throws for an unloadable jurisdiction; checkFormulation reports it
+    const unavailable = await checkFormulation([{ name: 'Aqua' }], ['XX'], PRODUCT)
+    results.push(unavailable.XX.ingredient_results[0])
+    assert.ok(new Set(results.map(r => r.status)).size >= 4, 'the cases cover several verdicts')
+    for (const result of results) {
+      assert.ok(isPrintable(result.rationale), `${result.status}: ${result.rationale}`)
     }
   })
 })

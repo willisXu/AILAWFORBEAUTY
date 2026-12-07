@@ -204,12 +204,46 @@ source until this branch's first push; it is now merged here so the site has bot
 其他：`deploy.yml` 只複製 `data/parsed` 與 `data/rules`（不再把原始 PDF 發佈到站點）、加入 `concurrency`；
 `process_uploaded_file.py` 僅儲存有資料的表、同步到前端讀取目錄、避免與 API 已提交的同名檔案 `SameFileError`。
 
+### 8. 資料品質、ASEAN 擷取與 CI 守門 Data Quality, ASEAN Extraction and CI Gate (Phase 5)
+
+三個工作包在獨立 worktree 完成、各自經獨立驗證後合併；驗證者提出的修正在合併時一併處理。
+
+**資料品質 Data quality（EU / CA / CN / JP 擷取器的欄位對應重寫）**
+
+| 之前 Before | 之後 After |
+|---|---|
+| EU Annex III 從第 24 頁才開始讀（遺漏條目 2a–97，含對苯二酚、水楊酸）；Annex III–VI 無 CAS、無上限 | III 296 筆（CAS 95.6%、上限 165）、V 50（CAS／上限 100%）、VI 28（100%）、IV 143（CAS 97%） |
+| CA 欄界錯位（CAS 首位數字落在名稱欄）、33 列表頭成為成分、限用表重複整張禁用表（695 筆） | 禁用 493（CAS 87%）、限用 90（CAS 98%、52 個數值上限）；表頭 0、重複 0 |
+| CN 表 3–7 只有名稱 | 使用範圍／最大允許濃度／其他限制保留為 `Conditions`，上限 118／51／27；下標錯字修復（`Alkyl(C12-C22)`）；頁面斷行片段合併；著色劑以 CI 編號為名 |
+| JP 105 筆碎片 | 附表 1 的 30 項、附表 2 的 18 項（13 個上限）、附表 3／4 分別為防腐劑 48／防曬劑 34 |
+
+**ASEAN**：新增 `scripts/extractors/asean_extractor.py`，從 HSA 鏡像的 ACD 附錄（Version 2026-1，290 頁）擷取五張表：Annex II 1,722（CAS 96%）、III 228（上限 219）、IV 157、VI 53、VII 34，取代原本只有 Annex II、42% 為碎片的 2,830 筆資料。`data/rules/ASEAN/latest.json` 重建為 1,722 條禁用條款，並保留 `2026-1.json` 快照供 `generate-diff.yml` 使用。
+
+**前端與 CI Frontend and CI**
+
+- PDF 匯出改用內嵌 Noto Sans TC 子集（`app/tools/build-pdf-font.py`：749 字形、132 KB，含希臘字母），中文 rationale 經 jsPDF → pdfplumber 往返驗證可逐字讀回
+- jspdf 2.5 → 4.2、xlsx 0.18.5 → SheetJS 0.20.3（官方 tarball）、next 14.1.0 → 14.2.35；jspdf／字型／xlsx 延遲載入，首頁 First Load JS 331 kB → 108 kB
+- `npm audit --omit=dev`：9 項（2 critical、6 high）→ 僅剩 next 14.2.x 的伺服器端公告（靜態匯出不受影響），由 `npm run audit:prod` 搭配 `app/audit-allowlist.json`（到期 2027-06-30）守門，其他 high／critical 一律失敗
+- 新增 `complianceChecker` 單元測試（node:test，33 項：合成轄區覆蓋每個判定分支、真實資料抽查、字型涵蓋檢查）；Python 測試修復並新增 `test_cn_extractor.py`（40 項通過）；`scripts/requirements.txt` 只保留實際匯入的套件
+- `.github/workflows/ci.yml`（`web` + `python` 工作）為可重用工作流；`deploy.yml` 以 `test` 工作呼叫它並 `needs: test`
+
+**限量政策 Limit policy（合併時的決定）**
+
+驗證者指出「取限量欄的第一個百分比」在 EU Annex III 的 29 筆多情況條目中有 17 筆不是最嚴格值（過氧化氫 12% vs 0.1%、硫代甘醇酸 8% vs 2%、苯甲酸 2.5% vs 0.5%、Benzophenone-3 6% vs 0.5%），會把應該核對的濃度判成合規。現改為 `Max_Conc_Percent` = 上限（最寬鬆情況）、`Min_Conc_Percent` = 最嚴格情況；檢查器在兩者之間回報 `insufficient_info`（`verify_product_type_limit`）並顯示各情況條文，高於上限仍為 `non_compliant`。五個轄區一致套用（CA 原本遇多值即留空，現亦改為上下限），`BasePDFExtractor.limit_fields()` 為共用實作。
+
+**驗證者發現並於合併時修復 Verifier findings fixed at merge**
+
+- CA `classify_table()` 只看前三列，使各節第一頁被整頁跳過：5 個禁用物質（1,3-丁二烯等）退回「合規」、5 個限用條目遺漏 → 改以表頭列定位並從其後開始讀資料，CA 488/85 → 493/90
+- ASEAN「Moved or Deleted (See Ref. No. …)」列被當成成分 → 擷取時跳過（1,723 → 1,722，含下一項）
+- ASEAN 同一物質在兩個 Ref 下只保留一筆（五氯乙烷 Ref 264／1170）→ 以（名稱、CAS、Ref）去重
+- ASEAN Annex III 頁首的「Release Version」未被版本正則識別 → 放寬
+- 字型子集缺希臘字母（上傳成分名如 α-Tocopherol 會印成 □）→ 加入 U+0370–03FF 與 ▪
+
 ## 部署驗證 Deployment Verification
 
 - GitHub Pages 站點：<https://willisxu.github.io/AILAWFORBEAUTY/>
-- `deploy.yml` 會在任何 `claude/**` 或 `main` 分支推送時自動建置並部署至 `gh-pages`
-  （注意：最後推送的分支即為上線版本，建議改為只部署單一正式分支）
-- 已確認上線的 bundle 包含並行化的 `checkFormulation` / `preloadRules` 與新的上傳進度 UI
+- `deploy.yml` 只在 `claude/knowledge-base-onedrive-01GxfSqHywkuYBxiFwVUxszS` 推送時執行，且先經 `ci.yml`（型別檢查、單元測試、建置、`audit:prod`、pytest）通過後才部署至 `gh-pages`
+- 已確認上線的 bundle 包含並行化的 `checkFormulation` / `preloadRules`、上傳進度 UI 與延遲載入的 PDF 字型
 - 已確認 `data/rules/<jurisdiction>/latest.json` 與 `data/parsed/<jurisdiction>/*_latest.json` 可從站點正常載入（HTTP 200）
 
 ## 代碼質量改進 Code Quality Improvements
@@ -302,9 +336,13 @@ except Exception as e:
 ## 未來優化建議 Future Optimization Suggestions
 
 ### 短期 Short Term (1-2週)
-1. 添加單元測試覆蓋新增的驗證邏輯
+1. ~~添加單元測試覆蓋新增的驗證邏輯~~（已完成：`npm test` 33 項、pytest 40 項，CI 守門）
 2. 為性能監控添加可視化儀表板
-3. 將 `main` 分支與預設分支同步，或將預設分支改回 `main`，簡化部署與 API 設定
+3. 將 GitHub 預設分支改為 `claude/knowledge-base-onedrive-01GxfSqHywkuYBxiFwVUxszS`（或把它合併回 `main` 並改部署 `main`），簡化部署與 API 設定
+4. 在 Vercel 設定 `UPLOAD_TOKEN` 與 `GITHUB_BRANCH`，否則上傳 API 回 503
+5. 升級 Next.js ≥ 15.5.29（需 React 19），讓 `npm audit --omit=dev` 不再需要允許清單
+6. 檢查器以 `Synonyms`／多名稱欄位建立別名索引，讓 CN 的 INCI 名稱欄與 EU 多名稱條目可用名稱比對
+7. 退役 `scripts/parsers/asean_parser_v2.py`（仍讀取 2024-2 的舊原始檔），避免手動執行時覆寫新的 ASEAN 表
 
 ### 中期 Medium Term (1-2月)
 1. 實現成分匹配結果緩存
@@ -327,13 +365,14 @@ except Exception as e:
 - ✅ 增強可維護性 (Enhanced maintainability)
 
 **影響範圍 Impact Scope:**
-- 前端: `complianceChecker.ts`, `RegulationFileUpload.tsx`, `config/api.ts`
-- 後端: `process_uploaded_file.py`, `api/upload-regulation.js`
-- 工具: `utils/performance.py`
-- 部署: `.github/workflows/process-uploaded-regulation.yml`, `vercel.json`
+- 前端: `complianceChecker.ts`, `pdfFont.ts`, `ComplianceMatrix.tsx`, `CrossMarketComparison.tsx`, `RegulationFileUpload.tsx`, `config/api.ts`, `__tests__/`
+- 後端: `extractors/{base,eu,ca,cn,jp,asean}_extractor.py`, `convert_extracted_to_parsed.py`, `process_uploaded_file.py`, `api/upload-regulation.js`
+- 資料: `data/{extracted,parsed,rules}/{EU,JP,CN,CA,ASEAN}`
+- 工具: `utils/performance.py`, `app/tools/build-pdf-font.py`, `app/tools/audit-gate.mjs`
+- 部署: `.github/workflows/{ci,deploy,process-uploaded-regulation,extract-pdf-regulations}.yml`, `vercel.json`
 
 ---
 
-最後更新 Last Updated: 2026-09-29
+最後更新 Last Updated: 2026-12-07
 
-版本 Version: 1.0
+版本 Version: 1.3

@@ -41,6 +41,7 @@ OUTPUT = APP_DIR / "src" / "lib" / "fonts" / "notoSansTC.ts"
 BASE_RANGES = [
     (0x0020, 0x007E),  # Basic Latin
     (0x00A0, 0x00FF),  # Latin-1 Supplement (é, ß, °, µ, ×, ...)
+    (0x0370, 0x03FF),  # Greek (α-Tocopherol, β-Carotene, γ, μ in uploaded ingredient names)
     (0x2010, 0x2027),  # dashes, quotes, bullets, ellipsis
     (0x2030, 0x203A),  # per mille, primes, guillemets
     (0x3000, 0x303F),  # CJK symbols and punctuation (、。「」【】)
@@ -48,7 +49,7 @@ BASE_RANGES = [
 ]
 
 # Individual symbols used in the UI / rationale strings.
-EXTRA_CHARS = "≤≥≠±×÷∞⊗✓✗⚠■□●○▲▼→←↑↓①②③④⑤⑥⑦⑧⑨⑩"
+EXTRA_CHARS = "≤≥≠±×÷∞⊗✓✗⚠■□▪●○▲▼→←↑↓①②③④⑤⑥⑦⑧⑨⑩"
 
 NON_ASCII = re.compile(r"[^\x00-\x7f]")
 

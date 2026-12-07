@@ -132,11 +132,11 @@ export default function MultiTableDisplay({
       case 'prohibited':
         return [...commonFields, 'Rationale', 'Legal_Basis']
       case 'restricted':
-        return [...commonFields, 'Max_Conc_Percent', 'Product_Type', 'Conditions', 'Warnings']
+        return [...commonFields, 'Max_Conc_Percent', 'Min_Conc_Percent', 'Product_Type', 'Conditions', 'Warnings']
       case 'preservatives':
       case 'uv_filters':
       case 'colorants':
-        return [...commonFields, 'Max_Conc_Percent', 'Product_Type', 'Conditions', 'Colour_Index_Number']
+        return [...commonFields, 'Max_Conc_Percent', 'Min_Conc_Percent', 'Product_Type', 'Conditions', 'Colour_Index_Number']
       case 'whitelist':
         return [...commonFields, 'Function', 'Origin', 'Category']
       default:

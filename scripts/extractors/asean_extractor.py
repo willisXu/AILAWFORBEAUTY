@@ -37,8 +37,9 @@ SOURCE_URL = "https://file.go.gov.sg/annexes-of-the-asean-cosmetic-directive.pdf
 
 CAS_PATTERN = re.compile(r"(?<![\d-])\d{2,7}-\d{2}-\d(?![\d-])")
 PERCENT_PATTERN = re.compile(r"(\d+(?:[.,]\d+)?)\s*%")
+# Annex III pages print "Release Version: 2026-1, 22nd June 2026" instead of "Version No.: ..."
 VERSION_PATTERN = re.compile(
-    r"Version\s*No\.?\s*:\s*(\d{4}-\d+)\s*,\s*(\d{1,2})\s*(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})"
+    r"(?:Version\s*No\.?|Release\s*Version)\s*:\s*(\d{4}-\d+)\s*,\s*(\d{1,2})\s*(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})"
 )
 MONTHS = {
     "january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6,
@@ -46,8 +47,9 @@ MONTHS = {
 }
 
 # Rows that only mark a deleted / moved / blank entry
+# ("Entry deleted", "Entries 12-14 moved", "Moved or Deleted (See Ref. No. 1067)")
 PLACEHOLDER_PATTERN = re.compile(
-    r"^\s*entr(?:y|ies)\b.*\b(?:deleted|blank|moved)\b", re.IGNORECASE
+    r"^\s*(?:entr(?:y|ies)\b.*\b(?:deleted|blank|moved)\b|(?:moved\s+or\s+)?deleted\b)", re.IGNORECASE
 )
 
 # Header cells (any annex)
@@ -589,14 +591,31 @@ def _choose_inci(names: List[str]) -> Tuple[str, List[str]]:
     return chosen, synonyms
 
 
-def _first_percent(text: str) -> Optional[float]:
-    match = PERCENT_PATTERN.search(text or "")
-    if not match:
+def _percent_bounds(text: str) -> Optional[Tuple[float, float]]:
+    """(lowest, highest) distinct percentage in a limit cell, or None."""
+    values = set()
+    for match in PERCENT_PATTERN.finditer(text or ""):
+        try:
+            values.add(float(match.group(1).replace(",", ".")))
+        except ValueError:
+            continue
+    if not values:
         return None
-    try:
-        return float(match.group(1).replace(",", "."))
-    except ValueError:
-        return None
+    return min(values), max(values)
+
+
+def _set_limit(record: Dict[str, Any], bounds: Optional[Tuple[float, float]]) -> None:
+    """
+    max_conc_percent = ceiling (no listed product type allows more);
+    min_conc_percent = strictest case when the cell lists several. Between the
+    two the checker asks for verification against the per-type conditions.
+    """
+    if bounds is None:
+        return
+    lowest, highest = bounds
+    record["max_conc_percent"] = highest
+    if lowest < highest:
+        record["min_conc_percent"] = lowest
 
 
 def _flatten(text: str) -> str:
@@ -948,7 +967,10 @@ class ASEANExtractor(BasePDFExtractor):
         seen = set()
         unique: List[Dict[str, Any]] = []
         for ingredient in ingredients:
-            key = (ingredient["INCI_Name"].lower(), ingredient.get("CAS_No") or "")
+            # Same substance under two ACD reference numbers (e.g. Pentachloroethane
+            # refs 264 and 1170) stays as two entries so every reference is represented
+            key = (ingredient["INCI_Name"].lower(), ingredient.get("CAS_No") or "",
+                   str(ingredient.get("reference_number") or ""))
             if key in seen:
                 continue
             seen.add(key)
@@ -1025,11 +1047,12 @@ class ASEANExtractor(BasePDFExtractor):
                 continue
             name, synonyms = _choose_inci(names)
             synonyms += [item for item in list_items if item not in synonyms]
-            max_pct = _first_percent(max_conc)
-            if max_pct is None:
+            bounds = _percent_bounds(max_conc)
+            if bounds is None:
                 fallback = re.search(r"must\s+not\s+exceed\s*(\d+(?:[.,]\d+)?)\s*%", other_limits or "", re.IGNORECASE)
                 if fallback:
-                    max_pct = float(fallback.group(1).replace(",", "."))
+                    value = float(fallback.group(1).replace(",", "."))
+                    bounds = (value, value)
             conditions = _conditions([
                 ("Chemical name", "; ".join(synonyms)),
                 ("Field of application", field),
@@ -1040,8 +1063,7 @@ class ASEANExtractor(BasePDFExtractor):
                 ("EU ref", ref_note),
             ])
             record = self._base_record(name, cas_list, "restricted", "Annex III", reference, conditions, synonyms, page)
-            if max_pct is not None:
-                record["Max_Conc_Percent"] = max_pct
+            _set_limit(record, bounds)
             record["max_concentration_text"] = _flatten(max_conc)
             record["field_of_application"] = _flatten(field)
             record["other_limitations"] = _flatten(other_limits)
@@ -1078,7 +1100,7 @@ class ASEANExtractor(BasePDFExtractor):
             record["other_limitations"] = _flatten(other_limits)
             simple_limit = re.match(r"^\s*(\d+(?:[.,]\d+)?)\s*%\s*max", _flatten(other_limits), re.IGNORECASE)
             if simple_limit:
-                record["Max_Conc_Percent"] = float(simple_limit.group(1).replace(",", "."))
+                record["max_conc_percent"] = float(simple_limit.group(1).replace(",", "."))
             ingredients.append(record)
         return ingredients, skipped
 
@@ -1103,9 +1125,7 @@ class ASEANExtractor(BasePDFExtractor):
                 ("Note", "; ".join(notes + ([ref_note] if ref_note else []))),
             ])
             record = self._base_record(name, cas_list, table, legal_basis, reference, conditions, synonyms, page)
-            max_pct = _first_percent(max_conc)
-            if max_pct is not None:
-                record["Max_Conc_Percent"] = max_pct
+            _set_limit(record, _percent_bounds(max_conc))
             record["max_concentration_text"] = _flatten(max_conc)
             record["other_limitations"] = _flatten(limits)
             record["label_warnings"] = _flatten(label)

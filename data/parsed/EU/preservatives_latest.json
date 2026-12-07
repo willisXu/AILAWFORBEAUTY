@@ -2,7 +2,7 @@
   "jurisdiction": "EU",
   "table_type": "preservatives",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:22:22.240133+00:00",
+  "generated_at": "2026-12-07T06:14:05.869174+00:00",
   "total_records": 50,
   "records": [
     {
@@ -26,6 +26,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 2.5,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: a) 2.5% (acid) b) 1.7% (acid) c) 0.5% (acid)",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {
@@ -81,7 +82,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.15,
+      "Max_Conc_Percent": 0.2,
+      "Min_Conc_Percent": 0.15,
       "Conditions": "Maximum concentration: The use of o-phenylphenol as a preservative should be allowed with a maximum concentration of 0,15 % (as phenol) in leave-on and 0,2 % (as phenol) in rinse-off cosmetic products. Contact with eyes should be avoided. The use of sodium o-phenylphenate, potassium o-phenylphenate and MEA o-phenylphenate as preservatives should not be allowed.",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {
@@ -123,7 +125,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.14,
+      "Max_Conc_Percent": 0.8,
+      "Min_Conc_Percent": 0.14,
       "Conditions": "Maximum concentration: - 0,14% (as acid) for the sum of the individual concentrations - 0,8% (as acid) for mixtures of substances mentioned in entry 12 and 12a, here the sum of the individual concentrations of butyl and propylparaben and their salts does not exceed 0,14% | Other: Not to be used in leave-on products designed for application on the nappy area of children under three years of age. | Conditions of use/warnings: For leave-on products designed for children under three years of age: \"Do not use on the nappy area\"",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {
@@ -137,7 +140,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.4,
+      "Max_Conc_Percent": 0.8,
+      "Min_Conc_Percent": 0.4,
       "Conditions": "Maximum concentration: 0,4% (as acid) for single ester 0,8% (as acid) for mixtures of esters",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {
@@ -375,7 +379,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.2,
+      "Max_Conc_Percent": 0.5,
+      "Min_Conc_Percent": 0.2,
       "Conditions": "Maximum concentration: (a) 0,2 % (b) 0,2 % (c) 0,2 % (d) 0,5 %",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {
@@ -418,6 +423,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: a) 1.0% b) 0.5%",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {
@@ -642,6 +648,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.02,
+      "Min_Conc_Percent": 0.0075,
       "Conditions": "Maximum concentration: a) 0.02% b) 0.01% c) 0.0075% | Other: Not to be used in oral and lip products a) Not to be used in products for children under 3 years of age, except in bath products / shower gels and shampoos b) Not to be used in body lotion and body cream (13) b) and c) Not to be used in products for children under 3 years of age | Conditions of use/warnings: a) Not to be used for children under three years of age (11) b) and c) Not to be used for children under three years of age (12)",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {
@@ -669,7 +676,8 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.15,
+      "Max_Conc_Percent": 0.4,
+      "Min_Conc_Percent": 0.15,
       "Conditions": "Maximum concentration: (a) 0,15 % (b) 0,4 % | Other: (a) Not to be used in preparations for children under 10 years of age (b) Not to be used in lip products, oral products (other than mouthwashes), and spray products | Conditions of use/warnings: (a) Not to be used for children under 10 years of age",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {
@@ -684,6 +692,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.2,
+      "Min_Conc_Percent": 0.0024,
       "Conditions": "Maximum concentration: 0,2% corresponding to 0,0024% of silver | Other: Not to be used in oral producrs and eye products",
       "Legal_Basis": "Annex V - Preservatives",
       "_original": {

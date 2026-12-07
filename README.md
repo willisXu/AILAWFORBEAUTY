@@ -19,6 +19,8 @@ All ingredient matching runs in the browser.
 - ✅ 法規瀏覽：各市場的禁用／限用／准用防腐劑／防曬劑／著色劑清單 (Regulations Browser: prohibited / restricted / preservatives / UV filters / colorants per market)
 - ✅ 跨市場比較 (Cross-market comparison)
 - ✅ 官方 PDF 擷取管線，結果版本化並提交到倉庫 (PDF extraction pipeline with versioned, committed output)
+- ✅ PDF 匯出內嵌 Noto Sans TC 子集，中文與希臘字母正確顯示 (PDF export embeds a Noto Sans TC subset so Chinese and Greek letters render correctly)
+- ✅ CI 守門：型別檢查、單元測試、生產依賴稽核與 Python 測試通過後才部署 (CI gate: type check, unit tests, production dependency audit and Python tests must pass before deploy)
 - ✅ 瀏覽器端處理，成分表不離開使用者裝置 (Browser-side processing; ingredient lists never leave the device)
 
 ## 合規判定 Compliance verdicts
@@ -29,11 +31,21 @@ All ingredient matching runs in the browser.
 | `non_compliant` | 濃度超過上限或產品類型不允許 Exceeds the concentration limit or product type not allowed |
 | `restricted_compliant` | 列於限用清單且符合已知條件 Restricted and within the known conditions |
 | `compliant` | 未列於任何清單，或列於准用清單且符合上限 Not listed, or permitted and within the limit |
-| `insufficient_info` | 缺少濃度、資料庫無上限資料、或法規資料無法載入——**需人工核對** Missing concentration, no limit data, or rules could not be loaded — **verify manually** |
+| `insufficient_info` | 缺少濃度、資料庫無上限資料、限量依產品類型而異且濃度介於最嚴與最寬值之間、或法規資料無法載入——**需人工核對** Missing concentration, no limit data, a product-type-dependent limit with the concentration between the strictest and the most permissive case, or rules could not be loaded — **verify manually** |
 
 系統不會把「缺少資訊」判成「合規」：空白濃度、准用／限用清單中沒有濃度上限的條目、以及載入失敗的市場，一律回報 `insufficient_info`。
 
 The checker never turns missing information into a pass: blank concentrations, list entries without a limit in the database, and markets whose rule files failed to load are all reported as `insufficient_info`.
+
+### 依產品類型而異的限量 Limits that differ by product type
+
+官方清單常為同一成分列出多個限量（例如 EU Annex V 苯甲酸：沖洗式 2.5%、口腔 1.7%、駐留式 0.5%）。資料表以 `Max_Conc_Percent` 記錄上限（最寬鬆的情況），以 `Min_Conc_Percent` 記錄最嚴格的情況：
+
+- 濃度高於上限 → `non_compliant`（任何產品類型都不允許）
+- 濃度不高於最嚴格值 → `compliant` / `restricted_compliant`
+- 介於兩者之間 → `insufficient_info`（`verify_product_type_limit`），並顯示各情況的條文供人工核對
+
+Official lists often give several limits for one substance (EU Annex V benzoic acid: 2.5 % rinse-off, 1.7 % oral, 0.5 % leave-on). Tables store the ceiling in `Max_Conc_Percent` and the strictest case in `Min_Conc_Percent`: above the ceiling → `non_compliant`; at or below the strictest case → compliant; in between → `insufficient_info` (`verify_product_type_limit`) with the per-case text shown for review. Legacy clauses in `data/rules` carry a single limit each; when one reports an exceedance it takes precedence.
 
 ## 系統架構 Architecture
 
@@ -51,8 +63,9 @@ The checker never turns missing information into a pass: blank concentrations, l
                   GitHub Pages
 ```
 
-- **前端 Frontend**：Next.js 14 靜態匯出（`app/`），`basePath` 為 `/AILAWFORBEAUTY`。合規邏輯在 `app/src/lib/complianceChecker.ts`。
-- **擷取 Extraction**：`scripts/extractors/<j>_extractor.py`（pdfplumber），每個市場一個擷取器。
+- **前端 Frontend**：Next.js 14 靜態匯出（`app/`），`basePath` 為 `/AILAWFORBEAUTY`。合規邏輯在 `app/src/lib/complianceChecker.ts`；jsPDF、字型與 xlsx 皆延遲載入。
+- **擷取 Extraction**：`scripts/extractors/<j>_extractor.py`（pdfplumber），每個市場一個擷取器（EU、JP、CN、CA、ASEAN）。
+- **測試與 CI Tests and CI**：`app/src/lib/__tests__`（node:test，`npm test`）與 `scripts/tests`（pytest）。`.github/workflows/ci.yml` 在每次 Pages 部署前執行型別檢查、單元測試、建置、`npm run audit:prod` 與 Python 測試；任一失敗即不部署。
 - **上傳 API Upload API（選用 Optional）**：`api/upload-regulation.js`，部署於 Vercel；需要 `UPLOAD_TOKEN`，見 `docs/REGULATION_FILE_UPLOAD.md`。
 
 ## 快速開始 Quick Start
@@ -62,8 +75,14 @@ The checker never turns missing information into a pass: blank concentrations, l
 ```bash
 cd app
 npm ci
-npm run dev        # http://localhost:3000/AILAWFORBEAUTY/
+npm run dev           # http://localhost:3000/AILAWFORBEAUTY/
+npm test              # 合規檢查器單元測試 checker unit tests
+npm run audit:prod    # 生產依賴稽核 production dependency audit
 ```
+
+`npm audit --omit=dev` 剩下的只有 next@14.2.x 的伺服器端公告（本站為靜態匯出，不執行 Next.js 伺服器），它們列於 `app/audit-allowlist.json`（到期日 2027-06-30）；任何其他 high／critical 公告都會讓 `audit:prod` 與 CI 失敗。
+
+The only remaining `npm audit --omit=dev` findings are server-side Next.js 14.2.x advisories, which do not apply to this static export; they are listed in `app/audit-allowlist.json` (expires 2027-06-30). Any other high/critical advisory fails `audit:prod` and CI.
 
 ### 更新法規資料 Update regulation data
 
@@ -72,14 +91,20 @@ pip install -r scripts/requirements.txt
 
 # 1. 把官方 PDF 放到 data/raw/<J>/（J = EU, JP, CN, CA, ASEAN）
 # 2. 擷取 Extract
-python scripts/extract_regulations_from_pdfs.py --jurisdictions CN EU
+python scripts/extract_regulations_from_pdfs.py --jurisdictions CN EU ASEAN
 # 3. 轉成前端格式並同步到 data/parsed 與 app/public Convert and sync
-python scripts/convert_extracted_to_parsed.py --jurisdictions CN EU --sync
+python scripts/convert_extracted_to_parsed.py --jurisdictions CN EU ASEAN --sync
+# 4. 確認結果 Check
+cd app && npm test
 ```
 
 也可在 [Actions](../../actions) 手動執行 `Extract PDF Regulations` 工作流程。
 
 The `Extract PDF Regulations` workflow can also be run manually from the Actions page.
+
+PDF 匯出使用的字型子集（`app/src/lib/fonts/notoSansTC.ts`）涵蓋程式字串與資料檔 `Legal_Basis` 中出現的字元；`npm test` 會檢查每筆資料是否都能印出。若新資料引入新的中文字，請執行 `python app/tools/build-pdf-font.py <NotoSansTC[wght].ttf>` 重建（需 `pip install fonttools brotli` 與 Google Fonts 的 Noto Sans TC 可變字型）。
+
+The PDF font subset covers the characters in the app strings and in the data files' `Legal_Basis`; `npm test` fails if a record cannot be printed. When new data introduces new characters, rebuild it with `python app/tools/build-pdf-font.py <NotoSansTC[wght].ttf>` (needs `pip install fonttools brotli` and the Google Fonts Noto Sans TC variable font).
 
 ### 成分表格式 Ingredient list format
 
@@ -98,12 +123,14 @@ The `Extract PDF Regulations` workflow can also be run manually from the Actions
 ```
 .
 ├── app/                        # Next.js 前端 (static export)
-│   └── src/
-│       ├── components/         # UploadSection, ComplianceMatrix, RegulationsBrowser, ...
-│       └── lib/                # complianceChecker.ts, dataFetcher.ts, basePath.ts
+│   ├── src/
+│   │   ├── components/         # UploadSection, ComplianceMatrix, RegulationsBrowser, ...
+│   │   └── lib/                # complianceChecker.ts, dataFetcher.ts, pdfFont.ts, fonts/, __tests__/
+│   ├── tools/                  # build-pdf-font.py (字型子集), audit-gate.mjs (npm run audit:prod)
+│   └── audit-allowlist.json    # 已審閱的 Next.js 伺服器端公告
 ├── api/                        # Vercel serverless functions (upload-regulation, parsed-tables)
 ├── scripts/
-│   ├── extractors/             # PDF 擷取器 (per jurisdiction)
+│   ├── extractors/             # PDF 擷取器 (eu, jp, cn, ca, asean)
 │   ├── extract_regulations_from_pdfs.py
 │   ├── convert_extracted_to_parsed.py
 │   ├── process_uploaded_file.py
@@ -115,22 +142,31 @@ The `Extract PDF Regulations` workflow can also be run manually from the Actions
 │   ├── parsed/                 # 前端讀取的六表 JSON
 │   └── rules/                  # 舊版條款 (含濃度上限)
 ├── docs/
-└── .github/workflows/          # deploy, extract-pdf-regulations, process-uploaded-regulation, ...
+└── .github/workflows/          # ci (test gate), deploy, extract-pdf-regulations, process-uploaded-regulation, ...
 ```
 
 ## 支援市場 Supported Markets
 
 | 市場 Market | 資料來源 Data Source |
 |------------|---------------------|
-| 🇪🇺 EU | Regulation (EC) No 1223/2009 Annexes II–VI |
-| 🇯🇵 JP | 化粧品基準 Standards for Cosmetics |
+| 🇪🇺 EU | Regulation (EC) No 1223/2009 Annexes II–VI（CosIng 匯出，2024-04-24） |
+| 🇯🇵 JP | 化粧品基準 Standards for Cosmetics（附表 1–4） |
 | 🇨🇳 CN | 化妝品安全技術規範（2015 年版）表 2-1 至表 7 |
 | 🇨🇦 CA | Health Canada Cosmetic Ingredient Hotlist |
-| 🌏 ASEAN | ASEAN Cosmetic Directive Annexes |
+| 🌏 ASEAN | ASEAN Cosmetic Directive Annexes II, III, IV, VI, VII（HSA 鏡像，Version 2026-1） |
 
 資料更新由上傳新版官方文件觸發，不是自動排程抓取；各表的版本與擷取時間記錄在 JSON 的 `version` / `generated_at` 欄位。
 
 Updates are driven by uploading a new official document, not by scheduled scraping; each table records its `version` and `generated_at`.
+
+### 比對注意事項 Matching notes
+
+- CN 表 3–7 與 JP 附表不印 CAS 號，只能以名稱比對。CN 以「英文名稱」欄為名（如 `2-Phenoxyethanol`），「INCI 名稱」欄（`Phenoxyethanol`）記於 `Conditions`；CN 與 EU 的著色劑以 Colour Index 編號（`CI 12085`）為名。
+- EU 多名稱條目（`BENZOIC ACID; SODIUM BENZOATE`、對羥基苯甲酸酯群組）只能以 CAS 比對。成分表請盡量附 CAS 號。
+- ASEAN 2026-1 版 Homosalate（Annex VII）上限為 7.34%；Annex III 第二部分（暫准物質）在該 PDF 中沒有表格。
+- CN tables 3–7 and the JP appendices print no CAS numbers, so they match by name only. CN rows are named by the English-name column (`2-Phenoxyethanol`); the INCI column (`Phenoxyethanol`) is kept in `Conditions`. CN and EU colorants are named by Colour Index number (`CI 12085`).
+- EU multi-name rows (`BENZOIC ACID; SODIUM BENZOATE`, paraben groups) match by CAS only, so include CAS numbers in ingredient lists.
+- In ACD 2026-1 the Homosalate (Annex VII) limit is 7.34 %; Annex III Part 2 (provisionally allowed substances) has no table in that PDF.
 
 ## 資料模型 Data Model
 
@@ -138,18 +174,21 @@ Updates are driven by uploading a new official document, not by scheduled scrapi
 
 ```json
 {
-  "INCI_Name": "Salicylic acid",
+  "INCI_Name": "SALICYLIC ACID",
   "CAS_No": "69-72-7",
-  "CN_Name": "水杨酸",
+  "CN_Name": "",
   "Status": "RESTRICTED",
   "Table_Type": "restricted",
   "Max_Conc_Percent": 3.0,
-  "Conditions": "Rinse-off hair products 3 %; other products 2 %",
-  "Legal_Basis": "Annex III"
+  "Min_Conc_Percent": 0.5,
+  "Conditions": "Maximum concentration: (a) 3.0% (b) 2.0% (c) 0.5% | Other: ...",
+  "Legal_Basis": "Annex III - Restricted Substances"
 }
 ```
 
-`table` ∈ `prohibited | restricted | preservatives | uv_filters | colorants`。
+`table` ∈ `prohibited | restricted | preservatives | uv_filters | colorants`。`Max_Conc_Percent` 為上限（最寬鬆情況）；只有限量依產品類型而異時才有 `Min_Conc_Percent`（最嚴格情況）。
+
+`Max_Conc_Percent` is the ceiling (most permissive case); `Min_Conc_Percent` (strictest case) is present only when the limit differs by product type.
 
 ### 舊版條款 Legacy clause（`data/rules/<J>/latest.json`）
 

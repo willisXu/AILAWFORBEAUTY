@@ -7,8 +7,18 @@ interface MarketRegulation {
   Status: string
   Table_Type: string
   Max_Conc_Percent?: number
+  // strictest product-type case when the source lists several (see Conditions)
+  Min_Conc_Percent?: number
   Product_Type?: string
   Conditions?: string
+}
+
+function formatLimit(market: MarketRegulation): string | null {
+  if (market.Max_Conc_Percent === undefined || market.Max_Conc_Percent === null) return null
+  if (market.Min_Conc_Percent !== undefined && market.Min_Conc_Percent !== null && market.Min_Conc_Percent < market.Max_Conc_Percent) {
+    return `${market.Min_Conc_Percent}–${market.Max_Conc_Percent}% (依產品類型 by product type)`
+  }
+  return `≤ ${market.Max_Conc_Percent}%`
 }
 
 interface IngredientComparison {
@@ -130,6 +140,7 @@ export default function CrossMarketComparison() {
               Status: record.Status,
               Table_Type: tableType,
               Max_Conc_Percent: record.Max_Conc_Percent,
+              Min_Conc_Percent: record.Min_Conc_Percent,
               Product_Type: record.Product_Type,
               Conditions: record.Conditions
             }
@@ -185,7 +196,8 @@ export default function CrossMarketComparison() {
           const market = item.markets[j.code]
           if (!market) return '未规定'
           const status = STATUS_LABELS[market.Status] || market.Status
-          const conc = market.Max_Conc_Percent ? ` (${market.Max_Conc_Percent}%)` : ''
+          const limit = formatLimit(market)
+          const conc = limit ? ` (${limit})` : ''
           return `${status}${conc}`
         })
       ]
@@ -373,9 +385,9 @@ export default function CrossMarketComparison() {
                         >
                           <div className={`px-2 py-1 rounded text-xs border ${statusClass}`}>
                             <div className="font-medium">{statusText}</div>
-                            {market.Max_Conc_Percent !== undefined && market.Max_Conc_Percent !== null && (
+                            {formatLimit(market) && (
                               <div className="text-xs mt-1 font-semibold text-orange-700 dark:text-orange-300">
-                                ≤ {market.Max_Conc_Percent}%
+                                {formatLimit(market)}
                               </div>
                             )}
                             {market.Conditions && market.Conditions.trim() !== '' && market.Conditions !== '-' && (

@@ -3,15 +3,15 @@
   "version": "2026-1",
   "published_at": "2026-06-22",
   "effective_date": "2026-06-22",
-  "fetched_at": "2026-12-07T05:27:13.795394Z",
+  "fetched_at": "2026-12-07T06:14:03.722331Z",
   "source": "ASEAN Cosmetic Committee - Annexes of the ASEAN Cosmetic Directive (PDF)",
   "source_url": "https://file.go.gov.sg/annexes-of-the-asean-cosmetic-directive.pdf",
   "regulation": "ASEAN Cosmetic Directive (ACD)",
-  "data_hash": "53155e848a420bd32616f264c2bcb3cd2175e4016091009471740a3c2b658946",
+  "data_hash": "85f0b21eb39d1191755190ffb0333b28a85cc110cc414e98e9ca8811fd7c2eb6",
   "statistics": {
-    "total_ingredients": 1723,
-    "total_clauses": 1723,
-    "banned": 1723,
+    "total_ingredients": 1721,
+    "total_clauses": 1722,
+    "banned": 1722,
     "restricted": 0,
     "allowed": 0
   },
@@ -7936,20 +7936,6 @@
     {
       "id": "Reaction product of acetophenone, formaldehyde, cyclohexylamine, methanol and acetic acid",
       "inci": "Reaction product of acetophenone, formaldehyde, cyclohexylamine, methanol and acetic acid",
-      "cas": null,
-      "synonyms": [],
-      "family": {}
-    },
-    {
-      "id": "Moved or Deleted (See Ref. No. 1067)",
-      "inci": "Moved or Deleted (See Ref. No. 1067)",
-      "cas": null,
-      "synonyms": [],
-      "family": {}
-    },
-    {
-      "id": "Moved or Deleted (See Ref. No. 195)",
-      "inci": "Moved or Deleted (See Ref. No. 195)",
       "cas": null,
       "synonyms": [],
       "family": {}
@@ -26806,32 +26792,6 @@
       "source_ref": "ASEAN CD Annex II, Entry 1128"
     },
     {
-      "id": "ASEAN-AII-1129",
-      "jurisdiction": "ASEAN",
-      "annex": "II",
-      "category": "banned",
-      "ingredient_ref": "Moved or Deleted (See Ref. No. 1067)",
-      "inci": "Moved or Deleted (See Ref. No. 1067)",
-      "cas": null,
-      "substance_name": "Moved or Deleted (See Ref. No. 1067)",
-      "conditions": "",
-      "notes": "Listed in ASEAN Cosmetic Directive Annex II",
-      "source_ref": "ASEAN CD Annex II, Entry 1129"
-    },
-    {
-      "id": "ASEAN-AII-1130",
-      "jurisdiction": "ASEAN",
-      "annex": "II",
-      "category": "banned",
-      "ingredient_ref": "Moved or Deleted (See Ref. No. 195)",
-      "inci": "Moved or Deleted (See Ref. No. 195)",
-      "cas": null,
-      "substance_name": "Moved or Deleted (See Ref. No. 195)",
-      "conditions": "",
-      "notes": "Listed in ASEAN Cosmetic Directive Annex II",
-      "source_ref": "ASEAN CD Annex II, Entry 1130"
-    },
-    {
       "id": "ASEAN-AII-1131",
       "jurisdiction": "ASEAN",
       "annex": "II",
@@ -27337,6 +27297,19 @@
       "conditions": "",
       "notes": "Listed in ASEAN Cosmetic Directive Annex II",
       "source_ref": "ASEAN CD Annex II, Entry 1169"
+    },
+    {
+      "id": "ASEAN-AII-1170",
+      "jurisdiction": "ASEAN",
+      "annex": "II",
+      "category": "banned",
+      "ingredient_ref": "Pentachloroethane",
+      "inci": "Pentachloroethane",
+      "cas": "76-01-7",
+      "substance_name": "Pentachloroethane",
+      "conditions": "",
+      "notes": "Listed in ASEAN Cosmetic Directive Annex II",
+      "source_ref": "ASEAN CD Annex II, Entry 1170"
     },
     {
       "id": "ASEAN-AII-1171",

@@ -5,7 +5,7 @@
   "pdf_path": "data/raw/CN/cosmetics_safety_technical_standards_2015.pdf",
   "metadata": {
     "jurisdiction": "CN",
-    "extracted_at": "2026-12-07T05:22:12.340428Z",
+    "extracted_at": "2026-12-07T06:13:24.947966Z",
     "total_ingredients": 1748,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
@@ -11143,7 +11143,8 @@
           "inci_name_listed": "Alkyl(C12-C22) trimonium chloride",
           "scope": "(a) 驻留类产品(b) 淋洗类产品",
           "max_concentration": "(a) 0.25% (b)1. 十六、十八烷基三甲基氯化铵： 2.5%(以单一或其合计) 2. 二十二烷基三甲基氯化铵：5.0%(以单一或与十六烷基三甲基氯化铵和十八烷基三甲基氯化铵的合计);且十六、十八烷基三甲基氯化铵烷基三甲基氯化铵个体浓度之和不超过2.5%",
-          "max_conc_percent": 0.25,
+          "max_conc_percent": 5.0,
+          "min_conc_percent": 0.25,
           "conditions": "使用范围: (a) 驻留类产品(b) 淋洗类产品 | 最大允许浓度: (a) 0.25% (b)1. 十六、十八烷基三甲基氯化铵： 2.5%(以单一或其合计) 2. 二十二烷基三甲基氯化铵：5.0%(以单一或与十六烷基三甲基氯化铵和十八烷基三甲基氯化铵的合计);且十六、十八烷基三甲基氯化铵烷基三甲基氯化铵个体浓度之和不超过2.5% | INCI名称: Alkyl(C12-C22) trimonium chloride",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11157,6 +11158,7 @@
           "scope": "(a) 淋洗类发用产品(b) 其他产品",
           "max_concentration": "(a) 总量3%（以苯扎氯铵计）(b) 总量 0.1%（以苯扎氯铵计）",
           "max_conc_percent": 3.0,
+          "min_conc_percent": 0.1,
           "other_restrictions": "(a) 如果成品中使用的苯扎氯铵、苯扎溴铵、苯扎糖精铵的烷基链等于或小于C14, 则其用量不得大于 0.5%（以苯扎氯铵计）",
           "label_requirements": "(a) 避免接触眼睛(b) 避免接触眼睛",
           "conditions": "使用范围: (a) 淋洗类发用产品(b) 其他产品 | 最大允许浓度: (a) 总量3%（以苯扎氯铵计）(b) 总量 0.1%（以苯扎氯铵计） | 其他限制和要求: (a) 如果成品中使用的苯扎氯铵、苯扎溴铵、苯扎糖精铵的烷基链等于或小于C14, 则其用量不得大于 0.5%（以苯扎氯铵计） | 标签: (a) 避免接触眼睛(b) 避免接触眼睛",
@@ -11171,6 +11173,7 @@
           "scope": "(a) 爽身粉(b) 其他产品（沐浴和烫发产品除外）",
           "max_concentration": "(a) 总量5%（以硼酸计）(b) 总量3%（以硼酸计）",
           "max_conc_percent": 5.0,
+          "min_conc_percent": 3.0,
           "other_restrictions": "(a) 不得用于三岁以下儿童使用的产品;产品中游离可溶性硼酸盐浓度超过1.5%（以硼酸计）时,不得用于剥脱的或受刺激的皮肤(b) 不得用于三岁以下儿童使用的产品；产品中游离可溶性硼酸盐浓度超过1.5%（以硼酸计）时,不得用于剥脱的或受刺激的皮肤",
           "label_requirements": "(a) 三岁以下儿童勿用; 皮肤剥脱或受刺激时勿用(b) 三岁以下儿童勿用; 皮肤剥脱或受刺激时勿用",
           "conditions": "使用范围: (a) 爽身粉(b) 其他产品（沐浴和烫发产品除外） | 最大允许浓度: (a) 总量5%（以硼酸计）(b) 总量3%（以硼酸计） | 其他限制和要求: (a) 不得用于三岁以下儿童使用的产品;产品中游离可溶性硼酸盐浓度超过1.5%（以硼酸计）时,不得用于剥脱的或受刺激的皮肤(b) 不得用于三岁以下儿童使用的产品；产品中游离可溶性硼酸盐浓度超过1.5%（以硼酸计）时,不得用于剥脱的或受刺激的皮肤 | 标签: (a) 三岁以下儿童勿用; 皮肤剥脱或受刺激时勿用(b) 三岁以下儿童勿用; 皮肤剥脱或受刺激时勿用",
@@ -11185,6 +11188,7 @@
           "scope": "(a) 沐浴产品(b) 烫发产品",
           "max_concentration": "(a) 总量18%（以硼酸计）(b) 总量8%（以硼酸计）",
           "max_conc_percent": 18.0,
+          "min_conc_percent": 8.0,
           "other_restrictions": "(a) 不得用于三岁以下儿童使用的产品",
           "label_requirements": "(a) 三岁以下儿童勿用(b) 充分冲洗",
           "conditions": "使用范围: (a) 沐浴产品(b) 烫发产品 | 最大允许浓度: (a) 总量18%（以硼酸计）(b) 总量8%（以硼酸计） | 其他限制和要求: (a) 不得用于三岁以下儿童使用的产品 | 标签: (a) 三岁以下儿童勿用(b) 充分冲洗",
@@ -11213,6 +11217,7 @@
           "scope": "(a) 在淋洗类发用产品中，用作过氧化氢的稳定剂(b) 在驻留类发用产品中，用作过氧化氢的稳定剂",
           "max_concentration": "(a) 总量0.3%（以碱基计）(b) 总量0.03%（以碱基计）",
           "max_conc_percent": 0.3,
+          "min_conc_percent": 0.03,
           "conditions": "使用范围: (a) 在淋洗类发用产品中，用作过氧化氢的稳定剂(b) 在驻留类发用产品中，用作过氧化氢的稳定剂 | 最大允许浓度: (a) 总量0.3%（以碱基计）(b) 总量0.03%（以碱基计） | INCI名称: Oxyquinoline, oxyquinoline sulfate",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11249,7 +11254,8 @@
           "inci_name_listed": "Salicylic acid",
           "scope": "(a) 驻留类产品和淋洗类肤用产品(b) 淋洗类发用产品",
           "max_concentration": "(a) 2.0% (b) 3.0%",
-          "max_conc_percent": 2.0,
+          "max_conc_percent": 3.0,
+          "min_conc_percent": 2.0,
           "other_restrictions": "除香波外，不得用于三岁以下儿童使用的产品中",
           "label_requirements": "含水杨酸；三岁以下儿童勿用(2)",
           "conditions": "使用范围: (a) 驻留类产品和淋洗类肤用产品(b) 淋洗类发用产品 | 最大允许浓度: (a) 2.0% (b) 3.0% | 其他限制和要求: 除香波外，不得用于三岁以下儿童使用的产品中 | 标签: 含水杨酸；三岁以下儿童勿用(2)",
@@ -11279,7 +11285,8 @@
           "inci_name_listed": "Laureth-9 (CAS No.3055-99-0)",
           "scope": "(a) 驻留类产品(b) 淋洗类产品",
           "max_concentration": "(a) 3.0 % (b) 4.0 %",
-          "max_conc_percent": 3.0,
+          "max_conc_percent": 4.0,
+          "min_conc_percent": 3.0,
           "conditions": "使用范围: (a) 驻留类产品(b) 淋洗类产品 | 最大允许浓度: (a) 3.0 % (b) 4.0 % | INCI名称: Laureth-9 (CAS No.3055-99-0)",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11305,6 +11312,7 @@
           "scope": "(a) 淋洗类发用产品(b) 驻留类发用产品",
           "max_concentration": "(a) 总量0.5%（以奎宁计）(b) 总量0.2%（以奎宁计）",
           "max_conc_percent": 0.5,
+          "min_conc_percent": 0.2,
           "conditions": "使用范围: (a) 淋洗类发用产品(b) 驻留类发用产品 | 最大允许浓度: (a) 总量0.5%（以奎宁计）(b) 总量0.2%（以奎宁计）",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11387,6 +11395,7 @@
           "scope": "(a) 发用产品(b) 香皂",
           "max_concentration": "(a) 总量1.5%（以羟乙二磷酸计）(b) 总量 0.2%（以羟乙二磷酸计）",
           "max_conc_percent": 1.5,
+          "min_conc_percent": 0.2,
           "conditions": "使用范围: (a) 发用产品(b) 香皂 | 最大允许浓度: (a) 总量1.5%（以羟乙二磷酸计）(b) 总量 0.2%（以羟乙二磷酸计）",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11399,6 +11408,7 @@
           "scope": "(a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品",
           "max_concentration": "(a) 总量12%（以存在或释放的HO 计）2 2 (b) 总量 4%（以存在或释放的HO 计）2 2 (c) 总量 2%（以存在或释放的HO 计）2 2",
           "max_conc_percent": 12.0,
+          "min_conc_percent": 2.0,
           "label_requirements": "(a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
           "conditions": "使用范围: (a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品 | 最大允许浓度: (a) 总量12%（以存在或释放的HO 计）2 2 (b) 总量 4%（以存在或释放的HO 计）2 2 (c) 总量 2%（以存在或释放的HO 计）2 2 | 标签: (a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
           "source_table": "表3 化妝品限用組分"
@@ -11426,6 +11436,7 @@
           "scope": "去头屑淋洗类发用产品驻留类发用产品",
           "max_concentration": "1.5% 0.1%",
           "max_conc_percent": 1.5,
+          "min_conc_percent": 0.1,
           "conditions": "使用范围: 去头屑淋洗类发用产品驻留类发用产品 | 最大允许浓度: 1.5% 0.1% | INCI名称: Zinc pyrithione",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11452,7 +11463,8 @@
           "table": "restricted",
           "scope": "(a) 氧化型染发产品(b) 烫发产品（含拉直产品）(c) 面部用自动晒黑产品(d) 体用自动晒黑产品(e) 其他产品",
           "max_concentration": "(a) 总量0.67%（以游离SO2计）(b) 总量6.7 %（以游离SO2计）(c) 总量0.45%（以游离SO2计）(d) 总量0.40%（以游离SO2计）(3) 总量 0.2%（以游离 SO2计）",
-          "max_conc_percent": 0.67,
+          "max_conc_percent": 6.7,
+          "min_conc_percent": 0.2,
           "conditions": "使用范围: (a) 氧化型染发产品(b) 烫发产品（含拉直产品）(c) 面部用自动晒黑产品(d) 体用自动晒黑产品(e) 其他产品 | 最大允许浓度: (a) 总量0.67%（以游离SO2计）(b) 总量6.7 %（以游离SO2计）(c) 总量0.45%（以游离SO2计）(d) 总量0.40%（以游离SO2计）(3) 总量 0.2%（以游离 SO2计）",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11479,7 +11491,8 @@
           "table": "restricted",
           "scope": "(a) 烫发产品1. 一般用2. 专业用(b) 脱毛产品(c) 其他淋洗类发用产品",
           "max_concentration": "(a) 1. 总量8%（以巯基乙酸计），pH7-9.5 2. 总量 11%（以巯基乙酸计），pH7-9.5 (b) 总量 5%（以巯基乙酸计），pH7-12.7 (c) 总量 2%（以巯基乙酸计），pH7-9.5",
-          "max_conc_percent": 8.0,
+          "max_conc_percent": 11.0,
+          "min_conc_percent": 2.0,
           "label_requirements": "(a) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；仅供专业使用；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治(b) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治(c) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治",
           "conditions": "使用范围: (a) 烫发产品1. 一般用2. 专业用(b) 脱毛产品(c) 其他淋洗类发用产品 | 最大允许浓度: (a) 1. 总量8%（以巯基乙酸计），pH7-9.5 2. 总量 11%（以巯基乙酸计），pH7-9.5 (b) 总量 5%（以巯基乙酸计），pH7-12.7 (c) 总量 2%（以巯基乙酸计），pH7-9.5 | 标签: (a) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；仅供专业使用；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治(b) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治(c) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治",
           "source_table": "表3 化妝品限用組分"
@@ -11492,7 +11505,8 @@
           "table": "restricted",
           "scope": "烫发产品1. 一般用2. 专业用",
           "max_concentration": "1. 总量8%（以巯基乙酸计），pH6-9.5 2. 总量 11%（以巯基乙酸计），pH6-9.5",
-          "max_conc_percent": 8.0,
+          "max_conc_percent": 11.0,
+          "min_conc_percent": 8.0,
           "label_requirements": "含巯基乙酸酯；按用法说明使用；防止儿童抓拿；仅供专业使用；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治",
           "conditions": "使用范围: 烫发产品1. 一般用2. 专业用 | 最大允许浓度: 1. 总量8%（以巯基乙酸计），pH6-9.5 2. 总量 11%（以巯基乙酸计），pH6-9.5 | 标签: 含巯基乙酸酯；按用法说明使用；防止儿童抓拿；仅供专业使用；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治",
           "source_table": "表3 化妝品限用組分"
@@ -11563,6 +11577,7 @@
           "scope": "抑汗产品",
           "max_concentration": "总量 20%（以无水氯化羟锆铝计）总量5.4%（以锆计）",
           "max_conc_percent": 20.0,
+          "min_conc_percent": 5.4,
           "other_restrictions": "铝原子数与锆原子数之比应在 2 和 10之间; （Al+Zr）的原子数与氯原子数之比应在 0.9 和 2.1 之间; 禁用于喷雾产品",
           "label_requirements": "不得用于受刺激的或受损伤的皮肤",
           "conditions": "使用范围: 抑汗产品 | 最大允许浓度: 总量 20%（以无水氯化羟锆铝计）总量5.4%（以锆计） | 其他限制和要求: 铝原子数与锆原子数之比应在 2 和 10之间; （Al+Zr）的原子数与氯原子数之比应在 0.9 和 2.1 之间; 禁用于喷雾产品 | 标签: 不得用于受刺激的或受损伤的皮肤",
@@ -11607,6 +11622,7 @@
           "scope": "(a) 指（趾）甲护膜溶剂(b) 头发烫直产品1. 一般用2. 专业用(c) 脱毛产品用pH调节剂(d) 其他用途，如pH调节剂",
           "max_concentration": "(a) 5%（以重量计）(4) (b) 1. 2%（以重量计）(4) 2. 4.5%（以重量计）(4)",
           "max_conc_percent": 5.0,
+          "min_conc_percent": 2.0,
           "other_restrictions": "(c) pH≤12.7 (d) pH≤11",
           "label_requirements": "(a) 含强碱；避免接触眼睛；可能引起失明；防止儿童抓拿(b) 1. 含强碱; 避免接触眼睛; 可能引起失明;防止儿童抓拿2. 仅供专业使用；避免接触眼睛；可能引起失明(c) 避免接触眼睛；防止儿童抓拿",
           "conditions": "使用范围: (a) 指（趾）甲护膜溶剂(b) 头发烫直产品1. 一般用2. 专业用(c) 脱毛产品用pH调节剂(d) 其他用途，如pH调节剂 | 最大允许浓度: (a) 5%（以重量计）(4) (b) 1. 2%（以重量计）(4) 2. 4.5%（以重量计）(4) | 其他限制和要求: (c) pH≤12.7 (d) pH≤11 | 标签: (a) 含强碱；避免接触眼睛；可能引起失明；防止儿童抓拿(b) 1. 含强碱; 避免接触眼睛; 可能引起失明;防止儿童抓拿2. 仅供专业使用；避免接触眼睛；可能引起失明(c) 避免接触眼睛；防止儿童抓拿 | INCI名称: Potassium hydroxide, sodium hydroxide",
@@ -11766,6 +11782,7 @@
           "inci_name_listed": "Musk ketone",
           "max_concentration": "(a) 香水1.4% (b) 淡香水0.56% (c) 其他产品0.042%",
           "max_conc_percent": 1.4,
+          "min_conc_percent": 0.042,
           "conditions": "最大允许浓度: (a) 香水1.4% (b) 淡香水0.56% (c) 其他产品0.042%",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11778,6 +11795,7 @@
           "inci_name_listed": "Musk xylene",
           "max_concentration": "(a) 香水1.0% (b) 淡香水0.4% (c) 其他产品0.03%",
           "max_conc_percent": 1.0,
+          "min_conc_percent": 0.03,
           "conditions": "最大允许浓度: (a) 香水1.0% (b) 淡香水0.4% (c) 其他产品0.03%",
           "source_table": "表3 化妝品限用組分"
         },
@@ -12164,6 +12182,7 @@
           "scope": "(a) 淋洗类产品，不得用于三岁以下儿童使用的产品中（沐浴产品和香波除外）;禁止用于唇部产品(b) 驻留类产品，不得用于三岁以下儿童使用的产品中；禁用于唇部用产品；禁用于体霜和体乳(c) 除臭产品和抑汗产品，不得用于三岁以下儿童使用的产品中；禁用于唇部用产品",
           "max_concentration": "(a) 0.02% (b) 0.01 % (c) 0.0075%",
           "max_conc_percent": 0.02,
+          "min_conc_percent": 0.0075,
           "label_requirements": "三岁以下儿童勿用(4)",
           "conditions": "使用范围: (a) 淋洗类产品，不得用于三岁以下儿童使用的产品中（沐浴产品和香波除外）;禁止用于唇部产品(b) 驻留类产品，不得用于三岁以下儿童使用的产品中；禁用于唇部用产品；禁用于体霜和体乳(c) 除臭产品和抑汗产品，不得用于三岁以下儿童使用的产品中；禁用于唇部用产品 | 最大允许浓度: (a) 0.02% (b) 0.01 % (c) 0.0075% | 标签: 三岁以下儿童勿用(4) | INCI名称: Iodopropynyl butylcarbamate",
           "source_table": "表4 化妝品準用防腐劑"
@@ -12223,7 +12242,8 @@
           "cas_no": null,
           "table": "preservatives",
           "max_concentration": "单一酯 0.4%（以酸计）；混合酯总量 0.8%（以酸计）；且其丙酯及其盐类、丁酯及其盐类之和分别不得超过0.14%（以酸计）",
-          "max_conc_percent": 0.4,
+          "max_conc_percent": 0.8,
+          "min_conc_percent": 0.14,
           "conditions": "最大允许浓度: 单一酯 0.4%（以酸计）；混合酯总量 0.8%（以酸计）；且其丙酯及其盐类、丁酯及其盐类之和分别不得超过0.14%（以酸计）",
           "source_table": "表4 化妝品準用防腐劑"
         },
@@ -12274,6 +12294,7 @@
           "scope": "(a) 淋洗类产品(b) 其他产品",
           "max_concentration": "(a) 总量1.0% (b) 总量 0.5%",
           "max_conc_percent": 1.0,
+          "min_conc_percent": 0.5,
           "conditions": "使用范围: (a) 淋洗类产品(b) 其他产品 | 最大允许浓度: (a) 总量1.0% (b) 总量 0.5%",
           "source_table": "表4 化妝品準用防腐劑"
         },
@@ -14824,7 +14845,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "1,3-Bis-(2,4-diaminophenoxy) propane HCl",
           "max_concentration": "氧化型染发产品: 1.0%(以游离基计); 非氧化型染发产品: 1.2%(以游离基计)",
-          "max_conc_percent": 1.0,
+          "max_conc_percent": 1.2,
+          "min_conc_percent": 1.0,
           "conditions": "最大允许浓度: 氧化型染发产品: 1.0%(以游离基计); 非氧化型染发产品: 1.2%(以游离基计)",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -14836,7 +14858,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "1,3-Bis-(2,4-diaminophenoxy) propane",
           "max_concentration": "氧化型染发产品: 1.0%; 非氧化型染发产品: 1.2%",
-          "max_conc_percent": 1.0,
+          "max_conc_percent": 1.2,
+          "min_conc_percent": 1.0,
           "conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 1.2%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -14848,7 +14871,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "1,5-Naphthalenediol",
           "max_concentration": "氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
-          "max_conc_percent": 0.5,
+          "max_conc_percent": 1.0,
+          "min_conc_percent": 0.5,
           "conditions": "最大允许浓度: 氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -14958,7 +14982,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "2,7-Naphthale nediol",
           "max_concentration": "氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
-          "max_conc_percent": 0.5,
+          "max_conc_percent": 1.0,
+          "min_conc_percent": 0.5,
           "conditions": "最大允许浓度: 氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15008,7 +15033,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "2-Amino-6-chloro-4-nitrophenol",
           "max_concentration": "氧化型染发产品: 1.0%; 非氧化型染发产品: 2.0%",
-          "max_conc_percent": 1.0,
+          "max_conc_percent": 2.0,
+          "min_conc_percent": 1.0,
           "conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 2.0%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15020,7 +15046,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "2-Amino-6-chloro-4-nitrophenol HCl",
           "max_concentration": "氧化型染发产品: 1.0%(以游离基计); 非氧化型染发产品: 2.0%(以游离基计)",
-          "max_conc_percent": 1.0,
+          "max_conc_percent": 2.0,
+          "min_conc_percent": 1.0,
           "conditions": "最大允许浓度: 氧化型染发产品: 1.0%(以游离基计); 非氧化型染发产品: 2.0%(以游离基计)",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15032,7 +15059,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "2-Chloro-p-phenylenediamine",
           "max_concentration": "氧化型染发产品: 0.05%; 非氧化型染发产品: 0.1%",
-          "max_conc_percent": 0.05,
+          "max_conc_percent": 0.1,
+          "min_conc_percent": 0.05,
           "conditions": "最大允许浓度: 氧化型染发产品: 0.05%; 非氧化型染发产品: 0.1%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15044,7 +15072,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "2-Chloro-p-phenylenediamine sulfate",
           "max_concentration": "氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
-          "max_conc_percent": 0.5,
+          "max_conc_percent": 1.0,
+          "min_conc_percent": 0.5,
           "conditions": "最大允许浓度: 氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15056,7 +15085,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "2-Hydroxyethyl picramic acid",
           "max_concentration": "氧化型染发产品: 1.5%; 非氧化型染发产品: 2.0%",
-          "max_conc_percent": 1.5,
+          "max_conc_percent": 2.0,
+          "min_conc_percent": 1.5,
           "other_restrictions": "不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
           "conditions": "最大允许浓度: 氧化型染发产品: 1.5%; 非氧化型染发产品: 2.0% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
           "source_table": "表7 化妝品準用染髮劑"
@@ -15082,7 +15112,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "2-Methylresorcinol",
           "max_concentration": "氧化型染发产品: 1.0%; 非氧化型染发产品: 1.8%",
-          "max_conc_percent": 1.0,
+          "max_conc_percent": 1.8,
+          "min_conc_percent": 1.0,
           "label_requirements": "含2-甲基间苯二酚",
           "conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 1.8% | 标签: 含2-甲基间苯二酚",
           "source_table": "表7 化妝品準用染髮劑"
@@ -15096,6 +15127,7 @@
           "inci_name_listed": "3-Nitro-p-hydroxyethylaminophenol",
           "max_concentration": "氧化型染发产品: 3.0%; 非氧化型染发产品: 1.85%",
           "max_conc_percent": 3.0,
+          "min_conc_percent": 1.85,
           "other_restrictions": "不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
           "conditions": "最大允许浓度: 氧化型染发产品: 3.0%; 非氧化型染发产品: 1.85% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
           "source_table": "表7 化妝品準用染髮劑"
@@ -15121,6 +15153,7 @@
           "inci_name_listed": "4-Amino-3-nitrophenol",
           "max_concentration": "氧化型染发产品: 1.5%; 非氧化型染发产品: 1.0%",
           "max_conc_percent": 1.5,
+          "min_conc_percent": 1.0,
           "conditions": "最大允许浓度: 氧化型染发产品: 1.5%; 非氧化型染发产品: 1.0%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15218,6 +15251,7 @@
           "inci_name_listed": "5-Amino-6-chloro-o-cresol",
           "max_concentration": "氧化型染发产品: 1.0%; 非氧化型染发产品: 0.5%",
           "max_conc_percent": 1.0,
+          "min_conc_percent": 0.5,
           "conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 0.5%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15229,7 +15263,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "6-Amino-m-cresol",
           "max_concentration": "氧化型染发产品: 1.2%; 非氧化型染发产品: 2.4%",
-          "max_conc_percent": 1.2,
+          "max_conc_percent": 2.4,
+          "min_conc_percent": 1.2,
           "conditions": "最大允许浓度: 氧化型染发产品: 1.2%; 非氧化型染发产品: 2.4%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15279,7 +15314,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "Basic orange 31",
           "max_concentration": "氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
-          "max_conc_percent": 0.1,
+          "max_conc_percent": 0.2,
+          "min_conc_percent": 0.1,
           "conditions": "最大允许浓度: 氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15291,7 +15327,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "Basic red 51",
           "max_concentration": "氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
-          "max_conc_percent": 0.1,
+          "max_conc_percent": 0.2,
+          "min_conc_percent": 0.1,
           "conditions": "最大允许浓度: 氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15315,7 +15352,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "Basic yellow 87",
           "max_concentration": "氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
-          "max_conc_percent": 0.1,
+          "max_conc_percent": 0.2,
+          "min_conc_percent": 0.1,
           "conditions": "最大允许浓度: 氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15389,7 +15427,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "HC Yellow No.2",
           "max_concentration": "氧化型染发产品: 0.75%; 非氧化型染发产品: 1.0%",
-          "max_conc_percent": 0.75,
+          "max_conc_percent": 1.0,
+          "min_conc_percent": 0.75,
           "other_restrictions": "不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
           "conditions": "最大允许浓度: 氧化型染发产品: 0.75%; 非氧化型染发产品: 1.0% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
           "source_table": "表7 化妝品準用染髮劑"
@@ -15693,7 +15732,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "Sodium picramate",
           "max_concentration": "氧化型染发产品: 0.05%; 非氧化型染发产品: 0.1%",
-          "max_conc_percent": 0.05,
+          "max_conc_percent": 0.1,
+          "min_conc_percent": 0.05,
           "conditions": "最大允许浓度: 氧化型染发产品: 0.05%; 非氧化型染发产品: 0.1%",
           "source_table": "表7 化妝品準用染髮劑"
         },
@@ -15705,7 +15745,8 @@
           "table": "hair_dyes",
           "inci_name_listed": "Tetraaminopyrimidine sulfate",
           "max_concentration": "氧化型染发产品: 2.5%; 非氧化型染发产品: 3.4%",
-          "max_conc_percent": 2.5,
+          "max_conc_percent": 3.4,
+          "min_conc_percent": 2.5,
           "conditions": "最大允许浓度: 氧化型染发产品: 2.5%; 非氧化型染发产品: 3.4%",
           "source_table": "表7 化妝品準用染髮劑"
         },

@@ -282,8 +282,9 @@ class EUExtractor(BasePDFExtractor):
             "ec_number": joined.get("ec_number", ""),
             "product_type": joined.get("product_type", ""),
             "max_concentration": max_conc_text,
-            # First percentage of the limit column (the general/first case)
-            "max_conc_percent": self.first_percentage(max_conc_text),
+            # Ceiling (and floor when the cell lists several product types),
+            # see BasePDFExtractor.limit_fields
+            **self.limit_fields(max_conc_text),
             "other_restrictions": joined.get("other", ""),
             "warnings": joined.get("wording", ""),
             "update_date": joined.get("update_date", ""),

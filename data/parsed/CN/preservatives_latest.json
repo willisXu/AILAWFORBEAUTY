@@ -2,7 +2,7 @@
   "jurisdiction": "CN",
   "table_type": "preservatives",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:22:22.290897+00:00",
+  "generated_at": "2026-12-07T06:14:05.923841+00:00",
   "total_records": 51,
   "records": [
     {
@@ -418,6 +418,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.02,
+      "Min_Conc_Percent": 0.0075,
       "Conditions": "使用范围: (a) 淋洗类产品，不得用于三岁以下儿童使用的产品中（沐浴产品和香波除外）;禁止用于唇部产品(b) 驻留类产品，不得用于三岁以下儿童使用的产品中；禁用于唇部用产品；禁用于体霜和体乳(c) 除臭产品和抑汗产品，不得用于三岁以下儿童使用的产品中；禁用于唇部用产品 | 最大允许浓度: (a) 0.02% (b) 0.01 % (c) 0.0075% | 标签: 三岁以下儿童勿用(4) | INCI名称: Iodopropynyl butylcarbamate",
       "Legal_Basis": "表4 化妝品準用防腐劑",
       "_original": {
@@ -487,7 +488,8 @@
       "CN_Name": "4-羟基苯甲酸及其盐类和酯类",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.4,
+      "Max_Conc_Percent": 0.8,
+      "Min_Conc_Percent": 0.14,
       "Conditions": "最大允许浓度: 单一酯 0.4%（以酸计）；混合酯总量 0.8%（以酸计）；且其丙酯及其盐类、丁酯及其盐类之和分别不得超过0.14%（以酸计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
       "_original": {
@@ -544,6 +546,7 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.5,
       "Conditions": "使用范围: (a) 淋洗类产品(b) 其他产品 | 最大允许浓度: (a) 总量1.0% (b) 总量 0.5%",
       "Legal_Basis": "表4 化妝品準用防腐劑",
       "_original": {

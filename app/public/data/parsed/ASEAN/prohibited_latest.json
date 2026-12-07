@@ -2,8 +2,8 @@
   "jurisdiction": "ASEAN",
   "table_type": "prohibited",
   "version": "20261207",
-  "generated_at": "2026-12-07T05:27:16.795059+00:00",
-  "total_records": 1723,
+  "generated_at": "2026-12-07T06:14:05.965428+00:00",
+  "total_records": 1722,
   "records": [
     {
       "INCI_Name": "Aminophylline",
@@ -13625,30 +13625,6 @@
       }
     },
     {
-      "INCI_Name": "Moved or Deleted (See Ref. No. 1067)",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "Annex II",
-      "_original": {
-        "reference_number": "1129",
-        "jurisdiction": "ASEAN"
-      }
-    },
-    {
-      "INCI_Name": "Moved or Deleted (See Ref. No. 195)",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "Annex II",
-      "_original": {
-        "reference_number": "1130",
-        "jurisdiction": "ASEAN"
-      }
-    },
-    {
       "INCI_Name": "Trisodium bis(7-acetamido-2-(4-nitro-2-oxidophenylazo)-3-sulfonato-1-naphtholato)chromate(1-)",
       "CAS_No": "",
       "CN_Name": "",
@@ -14117,6 +14093,18 @@
       "Legal_Basis": "Annex II",
       "_original": {
         "reference_number": "1169",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Pentachloroethane",
+      "CAS_No": "76-01-7",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "Legal_Basis": "Annex II",
+      "_original": {
+        "reference_number": "1170",
         "jurisdiction": "ASEAN"
       }
     },
