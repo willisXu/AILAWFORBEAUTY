@@ -76,6 +76,10 @@ NOTE_PATTERN = re.compile(
     re.IGNORECASE,
 )
 
+# A line that starts a new name: digit locants, a hyphen, then a capitalised word
+# ('2-Chloro-6-ethylamino-4-nitrophenol', '4-Chlororesorcinol', '2,5-Diaminotoluene')
+NEW_NAME_PATTERN = re.compile(r"^\d+(?:,\d+)*-[A-Z][a-z]")
+
 # Chemical locant prefixes that legitimately start a new name with a lower-case letter
 LOCANT_PREFIX_PATTERN = re.compile(
     r"^(?:[nopmdl]|dl|tert|sec|iso|cis|trans|alpha|beta|gamma|omega|alfa|bis|tris|poly|mono|di|tri|"
@@ -201,6 +205,24 @@ def _page_grid(page) -> Optional[Dict[str, Any]]:
     return {"xs": xs, "ys": ys, "row_rules": row_rules}
 
 
+# Glyphs of the Symbol font come out of the PDF as private-use code points
+# (U+F000 + the Symbol encoding byte); map the ones the annexes use.
+SYMBOL_FONT_GLYPHS = {
+    "": "α", "": "β", "": "γ", "": "δ", "": "ε",
+    "": "λ", "": "μ", "": "π", "": "σ", "": "ω",
+    "": "≤", "": "≥", "": "±", "": "°", "": "×",
+    "": "•", "": "→", "": "Δ", "": "Ω",
+}
+
+
+def _char_text(char: Dict[str, Any]) -> str:
+    """A character's text with Symbol-font private-use glyphs mapped to Unicode."""
+    text = char["text"]
+    if text in SYMBOL_FONT_GLYPHS and "symbol" in str(char.get("fontname", "symbol")).lower():
+        return SYMBOL_FONT_GLYPHS[text]
+    return text
+
+
 def _line_text(chars: List[Dict[str, Any]], size: float) -> str:
     """Join one baseline's characters, inserting spaces at word gaps."""
     chars = sorted(chars, key=lambda c: c["x0"])
@@ -210,7 +232,7 @@ def _line_text(chars: List[Dict[str, Any]], size: float) -> str:
     for char in chars:
         if previous is not None and char["x0"] - previous["x1"] > gap_threshold:
             parts.append(" ")
-        parts.append(char["text"])
+        parts.append(_char_text(char))
         previous = char
     return re.sub(r"\s+", " ", "".join(parts)).strip()
 
@@ -434,7 +456,11 @@ def _segment_lines(text: str) -> List[str]:
         previous = segments[-1]
         words = previous.split()
         last_word = words[-1].lower() if words else ""
-        hyphen_break = previous.endswith("-") and bool(re.match(r"[a-z0-9\(\[]", line))
+        # A CAS-index style name ends in a hyphen on its own line ('Phenol, 2-Chloro-6-
+        # (ethylamino)-4-nitro-'); the glossary name that follows starts with a locant
+        # and a capital ('2-Chloro-6-ethylamino-4-nitrophenol') and is not a continuation.
+        new_name = bool(NEW_NAME_PATTERN.match(line))
+        hyphen_break = previous.endswith("-") and bool(re.match(r"[a-z0-9\(\[]", line)) and not new_name
         bullet = bool(BULLET_PATTERN.match(line)) and line != line.lstrip("-•▪·–— ")
         continues = not bullet and (
             hyphen_break

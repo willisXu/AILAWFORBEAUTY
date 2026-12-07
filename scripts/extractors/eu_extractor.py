@@ -263,7 +263,9 @@ class EUExtractor(BasePDFExtractor):
             if not text:
                 continue
             fields[role] = (fields[role] + "\n" + text) if role in fields else text
-        joined = {role: self.join_lines(text) for role, text in fields.items()}
+        # wrap_hints: the cells keep their trailing space glyphs (TEXT_SETTINGS_WRAP_HINTS),
+        # so 'BUTYLPARABEN/PROPYLPARABE' + 'N/SODIUM' is re-joined as one word
+        joined = {role: self.join_lines(text, wrap_hints=True) for role, text in fields.items()}
 
         chemical_name = joined.get("chemical_name", "")
         inci_name = joined.get("inci_name", "")
@@ -343,7 +345,7 @@ class EUExtractor(BasePDFExtractor):
                     # 從找到的起始頁開始掃描
                     for page_num in range(start_page, len(pdf.pages)):
                         page = pdf.pages[page_num]
-                        tables = page.extract_tables()
+                        tables = page.extract_tables(self.TEXT_SETTINGS_WRAP_HINTS)
 
                         for table in tables:
                             if not table or len(table) < 2:

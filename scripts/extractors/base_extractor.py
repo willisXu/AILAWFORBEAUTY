@@ -199,8 +199,50 @@ class BasePDFExtractor(ABC):
             return ""
         return str(cell).replace("\r", "").strip()
 
-    @staticmethod
-    def join_lines(text: str, join_fragments: bool = False) -> str:
+    # pdfplumber table settings that keep the information join_lines(wrap_hints=True)
+    # relies on: the space glyph a word processor prints at the end of a line that
+    # wraps between words (a line without one wrapped inside a word), and a vertical
+    # tolerance wide enough to put sub/superscript digits back on their baseline.
+    TEXT_SETTINGS_WRAP_HINTS = {"text_keep_blank_chars": True}
+    TEXT_SETTINGS_SUBSCRIPTS = {"text_keep_blank_chars": True, "text_y_tolerance": 5}
+
+    # Words that start a line after an ordinary between-word wrap; never the
+    # continuation of a broken chemical name.
+    WRAP_STOPWORDS = frozenset("""
+        a an and or if its their except with of in the for as by to from when used not on at
+        is are be may must which that this than including only other also all any but into
+        under over per no salts salt acid acids ester esters derivatives product products
+        extract extracts oil oils containing content contain contains compounds mixture
+    """.split())
+
+    @classmethod
+    def is_mid_word_wrap(cls, previous: str, line: str) -> bool:
+        """
+        True when `line` continues the last word of `previous` (the layout
+        engine broke a word that was wider than the column).
+
+        Only called for a line break without a trailing space glyph. Justified
+        paragraphs drop that glyph too, so the fragments must also read as one
+        chemical token: the head carries a digit or bracket and ends in a letter,
+        the tail starts with a lower-case letter that is not an ordinary word
+        ('3-aminopyri' + 'dine HCl', 'bis(8-hydroxyquinoli' + 'nium) sulfate');
+        or an all-caps glossary name broken before a 1-2 letter fragment closed
+        by a slash ('BUTYLPARABEN/PROPYLPARABE' + 'N/SODIUM'). The joined token
+        must be long: short words are never broken.
+        """
+        head = previous.rsplit(None, 1)[-1] if previous.strip() else ""
+        tail = line.split(None, 1)[0] if line.strip() else ""
+        if not head or not tail or len(head) + len(tail) < 10:
+            return False
+        if re.search(r"[A-Za-z]$", head) and re.search(r"[0-9()\[\]]", head) and re.match(r"[a-z]", tail):
+            word = re.match(r"[a-z]+", tail).group(0)
+            return word not in cls.WRAP_STOPWORDS
+        if re.search(r"[A-Z]$", head) and re.match(r"[A-Z]{1,2}/", tail):
+            return True
+        return False
+
+    @classmethod
+    def join_lines(cls, text: str, join_fragments: bool = False, wrap_hints: bool = False) -> str:
         """
         Join the wrapped lines of a table cell into one line.
 
@@ -209,20 +251,32 @@ class BasePDFExtractor(ABC):
         otherwise a space is inserted. With join_fragments (for name cells) a
         line that is only a 1-3 letter lower-case fragment ('dioxan' + 'e',
         'di' + 'ol') is also joined without a space. Whitespace is collapsed.
+
+        With wrap_hints the cell text must come from pdfplumber with
+        text_keep_blank_chars=True (TEXT_SETTINGS_WRAP_HINTS): a line that wraps
+        between words then ends with the space glyph the document printed there,
+        so a line *without* a trailing space followed by a word fragment (see
+        is_mid_word_wrap) is a word broken by the layout engine and is re-joined
+        without a space ('bis(8-hydroxyquinoli' + 'nium) sulfate').
         """
         if not text:
             return ""
-        lines = [ln.strip() for ln in str(text).split("\n") if ln.strip()]
+        raw_lines = [ln for ln in str(text).split("\n") if ln.strip()]
         out = ""
-        for ln in lines:
+        word_boundary = True
+        for raw in raw_lines:
+            ln = raw.strip()
             if not out:
                 out = ln
             elif out.endswith(("-", "/")) or ln.startswith("/") or _is_cjk(out[-1]) or _is_cjk(ln[0]):
                 out += ln
             elif join_fragments and re.fullmatch(r"[a-z]{1,3}", ln) and out[-1].isalpha():
                 out += ln
+            elif wrap_hints and not word_boundary and cls.is_mid_word_wrap(out, ln):
+                out += ln
             else:
                 out += " " + ln
+            word_boundary = raw != raw.rstrip()
         return re.sub(r"\s+", " ", out).strip()
 
     @staticmethod

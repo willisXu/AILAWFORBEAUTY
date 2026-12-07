@@ -304,13 +304,37 @@ class CNExtractor(BasePDFExtractor):
             return False
         return strong > 0
 
+    def is_numbering_row(self, row: List[Any]) -> bool:
+        """The sub-column numbering row (1 2 3 4) under a spanning header such as 表6 使用范围."""
+        texts = [self.join_lines(self.cell_text(cell)) for cell in row]
+        texts = [text for text in texts if text]
+        return bool(texts) and all(re.fullmatch(r"\d", text) for text in texts)
+
+    def is_sublabel_row(self, row: List[Any]) -> bool:
+        """
+        A row made only of product-category labels (各种化妆品 / 除眼部化妆品之外的
+        其他化妆品 ...): the third header row of 表6, which names the numbered
+        使用范围 sub-columns. Only trusted directly below a numbering row, since a
+        continuation row of a data entry can carry the same vocabulary.
+        """
+        texts = [self.join_lines(self.cell_text(cell)) for cell in row]
+        texts = [text for text in texts if text]
+        return bool(texts) and all(
+            re.search(r"化妆品|产品", text) and len(text) <= 16 and re.fullmatch(r"[一-鿿，、]+", text)
+            for text in texts
+        )
+
     def header_row_count(self, table: List[List[Any]]) -> int:
         """Leading header rows (one to three) before the first data row."""
         count = 0
+        after_numbering = False
         for row in table:
-            if str(row[0] or "").strip().isdigit() or not self.is_header_like_row(row):
+            if str(row[0] or "").strip().isdigit():
+                break
+            if not self.is_header_like_row(row) and not (after_numbering and self.is_sublabel_row(row)):
                 break
             count += 1
+            after_numbering = self.is_numbering_row(row)
         return count
 
     def detect_columns(self, table: List[List[Any]], width: int) -> Dict[int, Dict[str, str]]:
@@ -344,12 +368,32 @@ class CNExtractor(BasePDFExtractor):
             columns[0] = {"role": "serial_number", "label": "序号"}
         return columns
 
+    # Cell text comes from extract_tables(TEXT_SETTINGS_SUBSCRIPTS): subscript digits
+    # sit on their baseline ('C10-13', 'Na2O') and a line that wrapped between words
+    # keeps its trailing space, so join_lines can tell 'and ' + 'salts' from
+    # 'hydroxyquinoli' + 'nium)' (wrap_hints).
     def clean_name(self, text: str) -> str:
-        return self.strip_footnote_marker(
-            self.clean_text(self.join_lines(self.merge_subscript_lines(text), join_fragments=True)))
+        return self.strip_footnote_marker(self.clean_text(
+            self.join_lines(self.merge_subscript_lines(text), join_fragments=True, wrap_hints=True)))
 
     def clean_field(self, text: str) -> str:
-        return self.clean_text(self.join_lines(self.merge_subscript_lines(text)))
+        return self.clean_text(self.join_lines(self.merge_subscript_lines(text), wrap_hints=True))
+
+    TICK_CHARS = "＋+√✓"
+
+    def scope_value(self, cleaned: str, label: str) -> str:
+        """
+        The value of one 使用范围 sub-column cell.
+
+        A tick (＋ / + / √ / ✓, possibly with stray whitespace) means "allowed in
+        <sub-column label>" and becomes that label as it is. A cell that only
+        repeats a column label (a header row read as data) carries no value.
+        """
+        if not cleaned.strip(self.TICK_CHARS + " "):
+            return label
+        if cleaned in (label, "使用范围", "适用及(或)使用范围", "适用及（或）使用范围"):
+            return ""
+        return cleaned
 
     def finalise_row(self, raw: Dict[str, Any], columns: Dict[int, Dict[str, str]]) -> Dict[str, Any]:
         """Collapse the raw cells of one entry (plus its continuation rows) into a record."""
@@ -360,9 +404,16 @@ class CNExtractor(BasePDFExtractor):
                 continue
             role, label = info["role"], info["label"]
             cleaned = self.clean_name(text) if role in NAME_ROLES else self.clean_field(text)
-            if role == "scope" and cleaned in ("＋", "+", "√", "✓"):
-                cleaned = label  # a tick in a 使用范围 sub-column means "allowed in <label>"
-            elif role in SPANNING_ROLES and label and sum(1 for c in columns.values() if c["role"] == role) > 1:
+            multi_column = sum(1 for c in columns.values() if c["role"] == role) > 1
+            if role == "scope":
+                value = self.scope_value(cleaned, label)
+                if not value:
+                    continue
+                if value == label or not (multi_column and label):
+                    cleaned = value  # a tick already names its sub-column; never re-prefix it
+                else:
+                    cleaned = f"{label}: {value}"
+            elif role in SPANNING_ROLES and label and multi_column:
                 cleaned = f"{label}: {cleaned}"
             by_role.setdefault(role, []).append(cleaned)
 
@@ -474,7 +525,8 @@ class CNExtractor(BasePDFExtractor):
                 # 每張表的序號重新從 1 起算，之後由 split_merged_tables() 拆分
                 for page_num in range(11, min(250, len(pdf.pages))):
                     page = pdf.pages[page_num]
-                    tables = page.extract_tables()
+                    # subscripts back on their baseline, trailing space glyphs kept (see clean_name)
+                    tables = page.extract_tables(self.TEXT_SETTINGS_SUBSCRIPTS)
 
                     for table in tables:
                         if not table or len(table) < 2:
