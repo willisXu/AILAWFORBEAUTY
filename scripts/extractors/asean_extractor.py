@@ -592,16 +592,16 @@ def _choose_inci(names: List[str]) -> Tuple[str, List[str]]:
 
 
 def _percent_bounds(text: str) -> Optional[Tuple[float, float]]:
-    """(lowest, highest) distinct percentage in a limit cell, or None."""
-    values = set()
-    for match in PERCENT_PATTERN.finditer(text or ""):
-        try:
-            values.add(float(match.group(1).replace(",", ".")))
-        except ValueError:
-            continue
+    """
+    (strictest, most permissive) case limit of a maximum-concentration cell,
+    or None. Shares BasePDFExtractor.case_limits with the other extractors:
+    one percentage per lettered / product-type case, restatements on another
+    basis ('5.4% as zirconium') or for mixtures do not count as cases.
+    """
+    values = sorted(set(BasePDFExtractor.case_limits(text or "")))
     if not values:
         return None
-    return min(values), max(values)
+    return values[0], values[-1]
 
 
 def _set_limit(record: Dict[str, Any], bounds: Optional[Tuple[float, float]]) -> None:
@@ -1049,10 +1049,16 @@ class ASEANExtractor(BasePDFExtractor):
             synonyms += [item for item in list_items if item not in synonyms]
             bounds = _percent_bounds(max_conc)
             if bounds is None:
-                fallback = re.search(r"must\s+not\s+exceed\s*(\d+(?:[.,]\d+)?)\s*%", other_limits or "", re.IGNORECASE)
-                if fallback:
-                    value = float(fallback.group(1).replace(",", "."))
-                    bounds = (value, value)
+                # Column D empty: every 'must not exceed X %' in the other-limitations text
+                # is a case (free base / sulfate, or an 'Indonesia only' stricter value)
+                found = []
+                for match in re.finditer(r"must\s+not\s+exceed\s*(\d+(?:[.,]\d+)?)\s*%", other_limits or "", re.IGNORECASE):
+                    try:
+                        found.append(float(match.group(1).replace(",", ".")))
+                    except ValueError:
+                        continue
+                if found:
+                    bounds = (min(found), max(found))
             conditions = _conditions([
                 ("Chemical name", "; ".join(synonyms)),
                 ("Field of application", field),

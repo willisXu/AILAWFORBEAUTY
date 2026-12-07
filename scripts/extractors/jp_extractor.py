@@ -403,11 +403,13 @@ class JPExtractor(BasePDFExtractor):
             item = merged[key]
             max_conc = max(item["values"]) if item["values"] and not item["unlimited"] else None
             distinct = sorted(set(item["values"]))
-            # Floor = strictest type; between floor and ceiling the verdict depends on the product type
+            # Floor = strictest type; between floor and ceiling the verdict depends on the
+            # product type. A type in which the substance is prohibited is the strictest
+            # case of all, so the floor is zero.
             min_conc = distinct[0] if max_conc is not None and len(distinct) > 1 else None
+            if max_conc is not None and max_conc > 0 and any(scope.endswith(": prohibited") for scope in item["scopes"]):
+                min_conc = 0.0
             conditions = "; ".join(dict.fromkeys(item["scopes"]))
-            if min_conc is not None:
-                conditions += " (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)"
             record = {
                 "ingredient_name": item["name"],
                 "cas_no": self.extract_cas_number(item["name"]),

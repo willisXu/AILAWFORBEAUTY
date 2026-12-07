@@ -127,7 +127,9 @@ class CAExtractor(BasePDFExtractor):
             # Ceiling and, for multi-case cells ('a) 0.1% b) 3%'), the strictest
             # floor; impurity / trace limits and ranges stay text only
             # (see BasePDFExtractor.limit_fields with strict=True)
-            record.update(self.limit_fields(text["max_concentration"], strict=True))
+            # A lettered case that is 'Not permitted in ...' lowers the floor to zero
+            record.update(self.floor_to_zero(
+                self.limit_fields(text["max_concentration"], strict=True), text["conditions_of_use"]))
             record["warnings"] = text["warnings"]
             parts = []
             if text["conditions_of_use"]:

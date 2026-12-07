@@ -316,11 +316,101 @@ class BasePDFExtractor(ABC):
 
     IMPURITY_WORDS = ("between", "impurit", "w/w of", "µg", "ug/g", "ppm", "trace")
 
+    # Where a limit cell starts a new case: lettered / roman / numbered markers
+    # ("(a)", "b)", "(ii)", "1.", "①", "（一）") and product-type words. The text
+    # between two markers is one case.
+    CASE_MARKER = re.compile(
+        r"\(\s*[a-z]\s*\)"                      # (a)
+        r"|(?<![A-Za-z0-9])[a-z]\)"             # a)  (not the 'd)' of '(as acid)')
+        r"|\(\s*[ivx]{1,4}\s*\)"                # (ii)
+        r"|(?<![A-Za-z0-9])[ivx]{1,4}\)"        # ii)
+        r"|(?<![\d.])[1-9]\.\s"                 # 1.  (CN / ASEAN sub-cases)
+        r"|[①-⑩]|[（(][一二三四五六七八九十][)）]"
+        r"|(?i:rinse[- ]off|leave[- ]on|oral|mouth|tooth|hair|nail|eye|face|body|lip|"
+        r"children|spray|aerosol|professional|general consumer|fine fragrance|eau de toilette|"
+        r"other products|deodorant|antiperspirant)"
+        r"|沖洗|淋洗|驻留|口腔|儿童|喷雾|专业|香水|淡香水|其他产品|氧化型|非氧化型|沐浴|爽身粉|眼部|染发",
+    )
+
+    PERCENT_TOKEN = re.compile(r"(?<![\d.,])(\d+(?:[.,]\d+)?)\s*%")
+    # Text that restates the previous limit instead of opening a new case
+    RESTATEMENT_CUE = re.compile(
+        r"(?i)\bas\b|corresponding|mixture|sum of|the sum|combined|of which|calculated|expressed"
+        r"|以[^%]{0,12}计|混合|合计",
+    )
+
+    @classmethod
+    def case_limits(cls, text: str) -> List[float]:
+        """
+        One limit per case of a maximum-concentration cell.
+
+        Cells list one limit per product type ('(a) 3.0% (b) 2.0% (c) 0.5%'),
+        and a case often restates its limit on another basis or for a mixture
+        ('20% (as anhydrous ...) 5.4% (as zirconium)', '0.2% corresponding to
+        0.0024% of silver', '0.14% ... 0.8% for mixtures'). Those restatements
+        are not product types, so only the FIRST percentage of each case counts;
+        a cell without case markers is a single limit.
+        """
+        if not text:
+            return []
+        flat = re.sub(r"\s+", " ", str(text))
+        starts = [m.start() for m in cls.CASE_MARKER.finditer(flat)]
+        if not starts:
+            # No case markers: the case labels may sit in another column ('0.035% 3.5%'),
+            # so every percentage is a case unless the text before it restates the
+            # previous one on another basis or for a mixture.
+            limits: List[float] = []
+            previous_end = None
+            for match in cls.PERCENT_TOKEN.finditer(flat):
+                if previous_end is not None and match.start() < previous_end:
+                    continue  # the upper bound of a range already taken
+                try:
+                    value = float(match.group(1).replace(",", "."))
+                except ValueError:
+                    continue
+                between = flat[previous_end:match.start()] if previous_end is not None else ""
+                limit, end = cls._limit_at(flat, match, value)
+                if previous_end is None or not cls.RESTATEMENT_CUE.search(between):
+                    limits.append(limit)
+                previous_end = end
+            return limits
+        bounds = [0] + starts + [len(flat)]
+        limits: List[float] = []
+        for begin, end in zip(bounds, bounds[1:]):
+            segment = flat[begin:end]
+            match = cls.PERCENT_TOKEN.search(segment)
+            if not match:
+                continue
+            try:
+                value = float(match.group(1).replace(",", "."))
+            except ValueError:
+                continue
+            limits.append(cls._limit_at(segment, match, value)[0])
+        return limits
+
+    # '> 10% - 20%', '>6% to 35%', 'between 3% and 18%': the case's limit is the upper bound
+    RANGE_AFTER = re.compile(r"^\s*(?:to|-|–|~|and)\s*(?:<|≤|up to)?\s*(\d+(?:[.,]\d+)?)\s*%", re.IGNORECASE)
+
+    @classmethod
+    def _limit_at(cls, text: str, match, value: float) -> "Tuple[float, int]":
+        """
+        (limit, end) for a percentage token: the upper bound and the end of the
+        range when the token opens one, else the token's own value and end.
+        """
+        tail = cls.RANGE_AFTER.match(text[match.end():])
+        if tail:
+            try:
+                return float(tail.group(1).replace(",", ".")), match.end() + tail.end()
+            except ValueError:
+                pass
+        return value, match.end()
+
     def percentage_bounds(self, text: str, strict: bool = False) -> "Optional[Tuple[float, float]]":
         """
-        (lowest, highest) distinct percentage in a limit cell, or None when it
-        carries no percentage. With strict=True (Hotlist-style cells) impurity /
-        trace limits and 'between' ranges yield None as well.
+        (strictest, most permissive) case limit of a maximum-concentration
+        cell, or None when it carries no percentage. With strict=True
+        (Hotlist-style cells) impurity / trace limits and 'between' ranges
+        yield None as well. See case_limits for what counts as a case.
         """
         if not text:
             return None
@@ -330,7 +420,7 @@ class BasePDFExtractor(ABC):
                 return None
             if re.search(r"%\s*(?:w/w\s*)?of\s", lowered):
                 return None
-        values = sorted(set(self.extract_percentages(text)))
+        values = sorted(set(self.case_limits(text)))
         if not values:
             return None
         return values[0], values[-1]
@@ -352,6 +442,21 @@ class BasePDFExtractor(ABC):
         fields: "Dict[str, Optional[float]]" = {"max_conc_percent": highest}
         if lowest < highest:
             fields["min_conc_percent"] = lowest
+        return fields
+
+    PROHIBITED_CASE = re.compile(r"\b(?:not\s+permitted|not\s+allowed|prohibited|not\s+to\s+be\s+used)\b|禁用|不得使用", re.IGNORECASE)
+
+    @classmethod
+    def floor_to_zero(cls, fields: "Dict[str, Optional[float]]", conditions_text: str) -> "Dict[str, Optional[float]]":
+        """
+        When the conditions list a product type in which the substance is not
+        permitted at all, the strictest case is zero: any concentration up to
+        the ceiling then depends on the product type and the checker asks for
+        verification instead of passing it.
+        """
+        if fields.get("max_conc_percent") is not None and conditions_text and cls.PROHIBITED_CASE.search(str(conditions_text)):
+            if fields["max_conc_percent"] > 0:
+                fields["min_conc_percent"] = 0.0
         return fields
 
     def save_json(self, data: Dict[str, Any], filename: str):
