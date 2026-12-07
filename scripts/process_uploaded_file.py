@@ -166,6 +166,15 @@ def process_uploaded_file(
     finally:
         perf.end("parsing")
 
+    statistics = parser.get_statistics()
+    if statistics.get("total_records", 0) == 0:
+        # save_tables() would overwrite every <table>_latest.json with an empty
+        # table; a PDF upload only yields a metadata JSON, which parses to nothing.
+        raise ValueError(
+            f"No records parsed from {file_path.name} ({file_type}); nothing saved. "
+            "PDF uploads are extracted by scripts/extract_regulations_from_pdfs.py, not by the V2 parsers."
+        )
+
     perf.start("saving")
     try:
         saved_paths = parser.save_tables(version)
@@ -175,8 +184,6 @@ def process_uploaded_file(
         raise ValueError(f"Save failed: {e}") from e
     finally:
         perf.end("saving")
-
-    statistics = parser.get_statistics()
 
     perf.end("total")
     perf.log_summary()
