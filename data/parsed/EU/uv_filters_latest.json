@@ -2,7 +2,7 @@
   "jurisdiction": "EU",
   "table_type": "uv_filters",
   "version": "20261207",
-  "generated_at": "2026-12-07T07:45:53.735631+00:00",
+  "generated_at": "2026-12-07T09:04:52.064821+00:00",
   "total_records": 28,
   "records": [
     {
@@ -143,7 +143,7 @@
       "Conditions": "Maximum concentration: 6%",
       "Legal_Basis": "Annex VI - UV Filters",
       "Aliases": [
-        "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl}acrylamid e"
+        "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl}acrylamide"
       ],
       "_original": {
         "reference_number": "11",

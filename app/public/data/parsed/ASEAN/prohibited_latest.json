@@ -2,7 +2,7 @@
   "jurisdiction": "ASEAN",
   "table_type": "prohibited",
   "version": "20261207",
-  "generated_at": "2026-12-07T07:45:54.172817+00:00",
+  "generated_at": "2026-12-07T09:04:52.549094+00:00",
   "total_records": 1722,
   "records": [
     {
@@ -2999,7 +2999,7 @@
       }
     },
     {
-      "INCI_Name": "-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
+      "INCI_Name": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
       "CAS_No": "481-06-1",
       "CN_Name": "",
       "Status": "PROHIBITED",

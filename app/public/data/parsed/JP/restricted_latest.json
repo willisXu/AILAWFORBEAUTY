@@ -2,7 +2,7 @@
   "jurisdiction": "JP",
   "table_type": "restricted",
   "version": "20261207",
-  "generated_at": "2026-12-07T07:45:54.156785+00:00",
+  "generated_at": "2026-12-07T09:04:52.524973+00:00",
   "total_records": 18,
   "records": [
     {
@@ -24,6 +24,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.01,
+      "Min_Conc_Percent": 0.0,
       "Conditions": "Cosmetics not used for mucosa, rinse-off: 0.01 g/100 g; Cosmetics not used for mucosa, leave-on: 0.01 g/100 g; Cosmetics that may be used for mucosa: prohibited",
       "_original": {
         "reference_number": null,
@@ -37,6 +38,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.03,
+      "Min_Conc_Percent": 0.0,
       "Conditions": "Cosmetics not used for mucosa, rinse-off: 0.03 g/100 g; Cosmetics not used for mucosa, leave-on: 0.03 g/100 g; Cosmetics that may be used for mucosa: prohibited",
       "_original": {
         "reference_number": null,
@@ -115,7 +117,7 @@
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.5,
       "Min_Conc_Percent": 0.3,
-      "Conditions": "Cosmetics to be washed away immediately after use such as soap or shampoo: 0.50 g/100 g; Cosmetics other than those washed away immediately after use such as soap or shampoo: 0.30 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+      "Conditions": "Cosmetics to be washed away immediately after use such as soap or shampoo: 0.50 g/100 g; Cosmetics other than those washed away immediately after use such as soap or shampoo: 0.30 g/100 g",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -166,6 +168,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.5,
+      "Min_Conc_Percent": 0.0,
       "Conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: prohibited; Toothpaste: 0.50 g/100 g",
       "_original": {
         "reference_number": null,
@@ -179,6 +182,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 8.63,
+      "Min_Conc_Percent": 0.0,
       "Conditions": "Hair setting agent to be washed away used in only hair.: 8.63 g/100 g; Cosmetics other than hair setting agent to be washed away used in only hair.: prohibited",
       "_original": {
         "reference_number": null,
@@ -204,6 +208,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.01,
+      "Min_Conc_Percent": 0.0,
       "Conditions": "Cosmetics used in only cephalic part: 0.010 g/100 g; Cosmetics other than those used only in cephalic part: prohibited",
       "_original": {
         "reference_number": null,
@@ -229,6 +234,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.76,
+      "Min_Conc_Percent": 0.0,
       "Conditions": "Compounds to be used with the purpose of emulsifying beewax or white beewax: 0.76 g/100 g ( limited not to greater than 1/2 amount of beewax and white beewax); Compounds to be used for purposes other than emulsifying beewax or white beewax: prohibited",
       "_original": {
         "reference_number": null,

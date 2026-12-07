@@ -2,7 +2,7 @@
   "jurisdiction": "EU",
   "table_type": "preservatives",
   "version": "20261207",
-  "generated_at": "2026-12-07T07:45:53.735631+00:00",
+  "generated_at": "2026-12-07T09:04:52.064821+00:00",
   "total_records": 50,
   "records": [
     {
@@ -174,18 +174,17 @@
       }
     },
     {
-      "INCI_Name": "BUTYLPARABEN/PROPYLPARABE N/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
+      "INCI_Name": "BUTYLPARABEN/PROPYLPARABEN/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
       "CAS_No": "94-26-8",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.8,
-      "Min_Conc_Percent": 0.14,
+      "Max_Conc_Percent": 0.14,
       "Conditions": "Maximum concentration: - 0,14% (as acid) for the sum of the individual concentrations - 0,8% (as acid) for mixtures of substances mentioned in entry 12 and 12a, here the sum of the individual concentrations of butyl and propylparaben and their salts does not exceed 0,14% | Other: Not to be used in leave-on products designed for application on the nappy area of children under three years of age. | Conditions of use/warnings: For leave-on products designed for children under three years of age: \"Do not use on the nappy area\"",
       "Legal_Basis": "Annex V - Preservatives",
       "Aliases": [
         "BUTYLPARABEN",
-        "PROPYLPARABE N",
+        "PROPYLPARABEN",
         "SODIUM PROPOYLPARABEN",
         "SODIUM BUTYLPARABEN",
         "POTASSIUM BUTYLPARABEN",
@@ -204,8 +203,7 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.8,
-      "Min_Conc_Percent": 0.4,
+      "Max_Conc_Percent": 0.4,
       "Conditions": "Maximum concentration: 0,4% (as acid) for single ester 0,8% (as acid) for mixtures of esters",
       "Legal_Basis": "Annex V - Preservatives",
       "Aliases": [
@@ -256,8 +254,8 @@
       "Conditions": "Maximum concentration: 0.1%",
       "Legal_Basis": "Annex V - Preservatives",
       "Aliases": [
-        "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidi ne and its salts (including isethionate)",
-        "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidi ne"
+        "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidine and its salts (including isethionate)",
+        "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidine"
       ],
       "_original": {
         "reference_number": "15",
@@ -902,7 +900,6 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.2,
-      "Min_Conc_Percent": 0.0024,
       "Conditions": "Maximum concentration: 0,2% corresponding to 0,0024% of silver | Other: Not to be used in oral producrs and eye products",
       "Legal_Basis": "Annex V - Preservatives",
       "Aliases": [

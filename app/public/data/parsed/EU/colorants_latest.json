@@ -2,7 +2,7 @@
   "jurisdiction": "EU",
   "table_type": "colorants",
   "version": "20261207",
-  "generated_at": "2026-12-07T07:45:53.735631+00:00",
+  "generated_at": "2026-12-07T09:04:52.064821+00:00",
   "total_records": 143,
   "records": [
     {
@@ -256,7 +256,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI13015",
-        "Disodium 2-amino-5-[(4-sulphonatophenyl)azo]benzenesu lphonate"
+        "Disodium 2-amino-5-[(4-sulphonatophenyl)azo]benzenesulphonate"
       ],
       "_original": {
         "reference_number": "16",
@@ -273,7 +273,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI14270",
-        "Sodium 4-(2,4-dihydroxyphenylazo)benzenesulp honate"
+        "Sodium 4-(2,4-dihydroxyphenylazo)benzenesulphonate"
       ],
       "_original": {
         "reference_number": "17",
@@ -306,7 +306,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI14720",
-        "Disodium 4-hydroxy-3-[(4-sulphonatonaphthyl)azo]naphtha lenesulphonate"
+        "Disodium 4-hydroxy-3-[(4-sulphonatonaphthyl)azo]naphthalenesulphonate"
       ],
       "_original": {
         "reference_number": "19",
@@ -392,7 +392,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI15620",
-        "Sodium 4-[(2-Hydroxy-1-naphthyl)azo]naphthalenesulpho nate"
+        "Sodium 4-[(2-Hydroxy-1-naphthyl)azo]naphthalenesulphonate"
       ],
       "_original": {
         "reference_number": "24",
@@ -410,8 +410,8 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI15630",
-        "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalen esulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
-        "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalen esulphonate"
+        "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+        "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalenesulphonate"
       ],
       "_original": {
         "reference_number": "25",
@@ -480,7 +480,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI15980",
-        "Disodium 6-hydroxy-5-[(3-sulphonatophenyl)azo]naphthale ne-2-sulphonate"
+        "Disodium 6-hydroxy-5-[(3-sulphonatophenyl)azo]naphthalene-2-sulphonate"
       ],
       "_original": {
         "reference_number": "30",
@@ -497,8 +497,8 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI15985",
-        "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthale ne-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
-        "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthale ne-2-sulphonate"
+        "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthalene-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+        "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthalene-2-sulphonate"
       ],
       "_original": {
         "reference_number": "31",
@@ -532,7 +532,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI16185",
-        "Trisodium 3-hydroxy-4-(4'-sulphonatonaphthylazo)naphthal ene-2,7-disulphonate"
+        "Trisodium 3-hydroxy-4-(4'-sulphonatonaphthylazo)naphthalene-2,7-disulphonate"
       ],
       "_original": {
         "reference_number": "33",
@@ -809,7 +809,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI24790",
-        "Disodium 4,6-dihydroxy-3-[[4-[1-[4-[[1-hydroxy-7-[(phenylsulphonyl)oxy]-3-sulphonato-2-naphthyl]azo]phenyl]cyclohexyl]p henyl]azo]naphthalene-2-sulphonate"
+        "Disodium 4,6-dihydroxy-3-[[4-[1-[4-[[1-hydroxy-7-[(phenylsulphonyl)oxy]-3-sulphonato-2-naphthyl]azo]phenyl]cyclohexyl]phenyl]azo]naphthalene-2-sulphonate"
       ],
       "_original": {
         "reference_number": "50",
@@ -862,7 +862,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI40215",
-        "Benzenesulfonic acid, 2,2'-(1,2-ethenediyl)bis-5-nitro-, disodium salt, reaction products with 4-[(4-aminophenyl)azo]benzenesulfoni c acid, sodium salts"
+        "Benzenesulfonic acid, 2,2'-(1,2-ethenediyl)bis-5-nitro-, disodium salt, reaction products with 4-[(4-aminophenyl)azo]benzenesulfonic acid, sodium salts"
       ],
       "_original": {
         "reference_number": "54",
@@ -987,7 +987,7 @@
         "CI 42053",
         "CI42053",
         "FAST GREEN FCF",
-        "Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)pheny l)(4-hydroxy-2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium"
+        "Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)phenyl)(4-hydroxy-2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium"
       ],
       "_original": {
         "reference_number": "61",
@@ -1008,7 +1008,7 @@
         "ACID BLUE 9",
         "ACID BLUE 9 AMMONIUM SALT",
         "ACID BLUE 9 ALUMINUM LAKE",
-        "Benzenemethanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)pheny l)(2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt"
+        "Benzenemethanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)phenyl)(2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt"
       ],
       "_original": {
         "reference_number": "63",
@@ -1111,7 +1111,7 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI44045",
-        "[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylen e]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride"
+        "[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride"
       ],
       "_original": {
         "reference_number": "69",

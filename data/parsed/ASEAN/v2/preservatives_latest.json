@@ -2,7 +2,7 @@
   "jurisdiction": "ASEAN",
   "table_type": "preservatives",
   "version": "20261207",
-  "generated_at": "2026-12-07T07:45:54.172817+00:00",
+  "generated_at": "2026-12-07T09:04:52.549094+00:00",
   "total_records": 53,
   "records": [
     {
@@ -181,8 +181,7 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.8,
-      "Min_Conc_Percent": 0.4,
+      "Max_Conc_Percent": 0.4,
       "Conditions": "Chemical name: 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts; Methylparaben potassium ethylparaben potassium paraben sodium methylparaben sodium ethylparaben; ethylparaben sodium paraben potassium methylparaben; calcium paraben; Maximum concentration: 0.4% (as acid) for single ester 0.8% (as acid) for mixtures of esters",
       "Legal_Basis": "Annex VI",
       "Aliases": [
@@ -202,8 +201,7 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
-      "Max_Conc_Percent": 0.8,
-      "Min_Conc_Percent": 0.14,
+      "Max_Conc_Percent": 0.14,
       "Conditions": "Chemical name: Butyl 4-hydroxybenzoate and its salts; Propyl 4- hydroxybenzoate and its salts Butylparaben; sodium butylparaben potassium butylparaben potassium propylparaben; Maximum concentration: 0.14 % (as acid) for the sum of the individual concentrations 0.8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0.14 %; Limitations: Not to be used in leave-on products designed for application on the nappy area of children under three years of age.; Label: For leave-on products designed for children under three years of age: “Do not use on the nappy area”’",
       "Legal_Basis": "Annex VI",
       "Aliases": [
@@ -851,7 +849,6 @@
       "Status": "ALLOWED",
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.2,
-      "Min_Conc_Percent": 0.0024,
       "Conditions": "Chemical name: 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate; Maximum concentration: 0.2 %, corresponding to 0.0024 % of silver; Limitations: Not to be used in oral products and eye products",
       "Legal_Basis": "Annex VI",
       "Aliases": [
