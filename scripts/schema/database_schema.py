@@ -102,8 +102,9 @@ class ProhibitedRecord(BaseRegulationRecord):
     """
 
     def __post_init__(self):
-        # 禁用物质的状态必须是 Prohibited
-        self.Status = Status.PROHIBITED
+        # 禁用物质的状态必须是 Prohibited（create_not_specified_record 的"未规定"回填记录除外）
+        if self.Status != Status.NOT_SPECIFIED:
+            self.Status = Status.PROHIBITED
 
 
 @dataclass
@@ -119,8 +120,9 @@ class RestrictedRecord(BaseRegulationRecord):
     """
 
     def __post_init__(self):
-        # 限用物质的状态必须是 Restricted
-        self.Status = Status.RESTRICTED
+        # 限用物质的状态必须是 Restricted（"未规定"回填记录除外）
+        if self.Status != Status.NOT_SPECIFIED:
+            self.Status = Status.RESTRICTED
 
 
 @dataclass
@@ -137,8 +139,9 @@ class AllowedPreservativeRecord(BaseRegulationRecord):
     Label_Warnings: Optional[str] = None  # 特殊标示语要求
 
     def __post_init__(self):
-        # 防腐剂的状态必须是 Allowed
-        self.Status = Status.ALLOWED
+        # 防腐剂的状态必须是 Allowed（"未规定"回填记录除外）
+        if self.Status != Status.NOT_SPECIFIED:
+            self.Status = Status.ALLOWED
 
 
 @dataclass
@@ -155,8 +158,9 @@ class AllowedUVFilterRecord(BaseRegulationRecord):
     Label_Warnings: Optional[str] = None  # 特殊标示语要求
 
     def __post_init__(self):
-        # UV过滤剂的状态必须是 Allowed
-        self.Status = Status.ALLOWED
+        # UV过滤剂的状态必须是 Allowed（"未规定"回填记录除外）
+        if self.Status != Status.NOT_SPECIFIED:
+            self.Status = Status.ALLOWED
 
 
 @dataclass
@@ -173,8 +177,9 @@ class AllowedColorantRecord(BaseRegulationRecord):
     Body_Area: Optional[str] = None     # 可用部位（如：face, eye, lip, hair等）
 
     def __post_init__(self):
-        # 色料的状态必须是 Allowed
-        self.Status = Status.ALLOWED
+        # 色料的状态必须是 Allowed（"未规定"回填记录除外）
+        if self.Status != Status.NOT_SPECIFIED:
+            self.Status = Status.ALLOWED
 
 
 @dataclass

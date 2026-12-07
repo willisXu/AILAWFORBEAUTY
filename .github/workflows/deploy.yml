@@ -18,7 +18,13 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # Quality gate (type check, unit tests, build, audit, Python tests) must pass
+  # before anything is published.
+  test:
+    uses: ./.github/workflows/ci.yml
+
   deploy:
+    needs: test
     runs-on: ubuntu-latest
 
     steps:

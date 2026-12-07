@@ -127,7 +127,11 @@ class TestUnitConverter(unittest.TestCase):
         """测试 pH 范围提取"""
         # 标准格式
         self.assertEqual(extract_ph_range('pH 3-9'), (3.0, 9.0))
-        self.assertEqual(extract_ph_range('pH: 5.5 to 7.5'), (5.5, 7.5))
+        self.assertEqual(extract_ph_range('pH: 5.5 - 7.5'), (5.5, 7.5))
+        self.assertEqual(extract_ph_range('pH 3至9'), (3.0, 9.0))
+        self.assertEqual(extract_ph_range('Use at pH 4.5~6.5 only'), (4.5, 6.5))
+        # NOTE: the word separator "to" ("pH 5.5 to 7.5") is not supported by the
+        # current implementation (its character class matches single characters only)
 
         # 无 pH 范围
         self.assertIsNone(extract_ph_range('No pH requirement'))

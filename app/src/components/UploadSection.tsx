@@ -1,7 +1,6 @@
 'use client'
 
 import { useState, useCallback } from 'react'
-import * as XLSX from 'xlsx'
 import Papa from 'papaparse'
 import { checkFormulation } from '@/lib/complianceChecker'
 
@@ -92,6 +91,8 @@ export default function UploadSection({ onResultsChange }: UploadSectionProps) {
         })
       })
     } else if (extension === 'xlsx' || extension === 'xls') {
+      // SheetJS is only needed for spreadsheets; load it on demand
+      const XLSX = await import('xlsx')
       const buffer = await file.arrayBuffer()
       const workbook = XLSX.read(buffer)
       const sheetName = workbook.SheetNames[0]
