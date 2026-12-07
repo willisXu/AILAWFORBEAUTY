@@ -2,7 +2,7 @@
   "jurisdiction": "EU",
   "table_type": "preservatives",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.869174+00:00",
+  "generated_at": "2026-12-07T08:07:03.689062+00:00",
   "total_records": 50,
   "records": [
     {
@@ -120,7 +120,7 @@
       }
     },
     {
-      "INCI_Name": "BUTYLPARABEN/PROPYLPARABE N/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
+      "INCI_Name": "BUTYLPARABEN/PROPYLPARABEN/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
       "CAS_No": "94-26-8",
       "CN_Name": "",
       "Status": "ALLOWED",

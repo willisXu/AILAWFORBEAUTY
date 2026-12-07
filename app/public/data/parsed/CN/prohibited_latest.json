@@ -2,7 +2,7 @@
   "jurisdiction": "CN",
   "table_type": "prohibited",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.923841+00:00",
+  "generated_at": "2026-12-07T08:07:03.659357+00:00",
   "total_records": 1388,
   "records": [
     {
@@ -642,7 +642,7 @@
       }
     },
     {
-      "INCI_Name": "(1R,4S,5R,8S)-1,2,3,4,10,10-Hexachloro-6,7-epoxy-1,4,4a,5,6,7,8,8a-octahydro-1,4:5,8-dimethano-naph thalene (endrin-ISO) (CAS No. 72-20-8)",
+      "INCI_Name": "(1R,4S,5R,8S)-1,2,3,4,10,10-Hexachloro-6,7-epoxy-1,4,4a,5,6,7,8,8a-octahydro-1,4:5,8-dimethano-naphthalene (endrin-ISO) (CAS No. 72-20-8)",
       "CAS_No": "72-20-8",
       "CN_Name": "异狄氏剂",
       "Status": "PROHIBITED",
@@ -1626,7 +1626,7 @@
       }
     },
     {
-      "INCI_Name": "3-((4-(Acetylamino)phenyl)azo)-4-hydroxy-7-((((5-hydroxy-6-(phenylazo)-7-sulfo-2-naphthalenyl)amin o)carbonyl)amino)-2-naphthalenesulfonic acid (CAS No. 3441-14-3)and its salts",
+      "INCI_Name": "3-((4-(Acetylamino)phenyl)azo)-4-hydroxy-7-((((5-hydroxy-6-(phenylazo)-7-sulfo-2-naphthalenyl)amino)carbonyl)amino)-2-naphthalenesulfonic acid (CAS No. 3441-14-3)and its salts",
       "CAS_No": "3441-14-3",
       "CN_Name": "3-((4-(乙酰氨基)苯基)偶氮)-4-羟基-7-((((5-羟基-6-(苯偶氮基)-7-硫代-2-萘基)氨基)羰基)氨基)-2-萘磺酸及其盐类",
       "Status": "PROHIBITED",
@@ -2910,7 +2910,7 @@
       }
     },
     {
-      "INCI_Name": "6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-(4-(phenylazo)phenylazo)-1,2-dihydro-3-pyridine carbo-nitrile (CAS No. 85136-74-9)",
+      "INCI_Name": "6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-(4-(phenylazo)phenylazo)-1,2-dihydro-3-pyridinecarbo-nitrile (CAS No. 85136-74-9)",
       "CAS_No": "85136-74-9",
       "CN_Name": "6-羟基-1-(3-异丙氧基丙基)-4-甲基-2-氧-5-(4-(苯偶氮基)苯偶氮基)-1,2-二氢-3-吡啶腈",
       "Status": "PROHIBITED",
@@ -3150,7 +3150,7 @@
       }
     },
     {
-      "INCI_Name": "A mixture of: 4-allyl-2,6-bis (2,3-epoxypropyl)phenol, 4-allyl-6-(3-(6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epo xypropyl)phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-2-(2,3-ep oxypropyl)phenol, 4-allyl-6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl)-2-(2,3-epoxypropyl)phenoxy) phenol and 4-allyl-6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypro pyl)phenoxy)2-hydroxypropyl)-2-(2,3-epoxypropyl)phenol (EC No. 417-470-1)",
+      "INCI_Name": "A mixture of: 4-allyl-2,6-bis (2,3-epoxypropyl)phenol, 4-allyl-6-(3-(6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-2-(2,3-epoxypropyl)phenol, 4-allyl-6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl)-2-(2,3-epoxypropyl)phenoxy) phenol and 4-allyl-6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)phenoxy)2-hydroxypropyl)-2-(2,3-epoxypropyl)phenol (EC No. 417-470-1)",
       "CAS_No": "",
       "CN_Name": "下列化合物的混合物：4-烯丙基-2,6-双(2,3-环氧丙基)苯酚,4-烯丙基-6-(3-(6-(3-(6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)-苯氧基)2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)-苯氧基-2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)-苯氧基-2-羟基丙基-2-(2,3-环氧丙基)苯酚,4-烯丙基-6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)- 苯氧基-2-羟基丙基)-2-(2,3-环氧丙基)苯氧基)苯酚和4-烯丙基-6-(3-(6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)-苯氧基)-2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)苯氧基)2-羟基丙基)-2-(2,3-环氧丙基)苯酚",
       "Status": "PROHIBITED",
@@ -3380,7 +3380,7 @@
     {
       "INCI_Name": "Alkanes, C12-26-branched and linear (CAS No 90622-53-0), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "90622-53-0",
-      "CN_Name": "C12-26支链和直链烷烃, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
+      "CN_Name": "C12-26 支链和直链烷烃, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3390,7 +3390,7 @@
       }
     },
     {
-      "INCI_Name": "Alkanes, C , C-rich (CAS No. 90622-55-2), if they contain > 0.1%(w/w) butadiene 1-4 3",
+      "INCI_Name": "Alkanes, C1-4, C3-rich (CAS No. 90622-55-2), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "90622-55-2",
       "CN_Name": "丁二烯含量大于0.1%(w/w)的富C3的C1-4烷烃",
       "Status": "PROHIBITED",
@@ -3438,7 +3438,7 @@
       }
     },
     {
-      "INCI_Name": "Alkanes,C monochloro (CAS No. 85535-84-8) 10-13",
+      "INCI_Name": "Alkanes,C10-13 monochloro (CAS No. 85535-84-8)",
       "CAS_No": "85535-84-8",
       "CN_Name": "氯代C10-13烷烃",
       "Status": "PROHIBITED",
@@ -7208,7 +7208,7 @@
     {
       "INCI_Name": "Ergocalciferol (INN) and cholecalciferol (vitamins D2 and D3) (CAS No. 50-14-6 / CAS No. 67-97-0)",
       "CAS_No": "50-14-6",
-      "CN_Name": "骨化醇和胆骨化醇(维生素D 和D) 2 3",
+      "CN_Name": "骨化醇和胆骨化醇(维生素D2和D3)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8490,7 +8490,7 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C olefinic-paraffinic alkylation feed (CAS No. 68477-83-8), if they contain > 3-5 0.1%(w/w) butadiene",
+      "INCI_Name": "Gases (petroleum), C3-5 olefinic-paraffinic alkylation feed (CAS No. 68477-83-8), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-83-8",
       "CN_Name": "丁二烯含量大于0.1%(w/w)的烯烃-烷烃烷基化进料的C3-5汽油(石油)",
       "Status": "PROHIBITED",
@@ -8514,7 +8514,7 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C catalytic reformer (CAS No. 68477-81-6), if they contain > 0.1%(w/w) 6-8 butadiene",
+      "INCI_Name": "Gases (petroleum), C6-8 catalytic reformer (CAS No. 68477-81-6), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-81-6",
       "CN_Name": "丁二烯含量大于0.1%(w/w)的C6-8催化重整的汽油(石油)",
       "Status": "PROHIBITED",
@@ -8526,7 +8526,7 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C catalytic reformer recycle (CAS No. 68477-80-5), if they contain > 0.1%(w/w) 6-8 butadiene",
+      "INCI_Name": "Gases (petroleum), C6-8 catalytic reformer recycle (CAS No. 68477-80-5), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-80-5",
       "CN_Name": "丁二烯含量大于0.1%(w/w)的C6-8催化重整循环的汽油(石油)",
       "Status": "PROHIBITED",
@@ -8538,7 +8538,7 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C catalytic reformer recycle, hydrogen-rich (CAS No. 68477-82-7), if they 6-8 contain > 0.1%(w/w)butadiene",
+      "INCI_Name": "Gases (petroleum), C6-8 catalytic reformer recycle, hydrogen-rich (CAS No. 68477-82-7), if they contain > 0.1%(w/w)butadiene",
       "CAS_No": "68477-82-7",
       "CN_Name": "丁二烯含量大于0.1%(w/w)的催化重整循环的富氢C6-8汽油(石油)",
       "Status": "PROHIBITED",
@@ -11010,7 +11010,7 @@
       }
     },
     {
-      "INCI_Name": "(Methylenebis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyr idine-5,3-diyl)))-1,1’-dipyridinium dichloride dihydrochloride (EC No. 401-500-5)",
+      "INCI_Name": "(Methylenebis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyridine-5,3-diyl)))-1,1’-dipyridinium dichloride dihydrochloride (EC No. 401-500-5)",
       "CAS_No": "",
       "CN_Name": "(亚甲基双(4,1-亚苯基偶氮(1-(3-(二甲基氨基)丙基)-1,2-二氢化-6-羟基-4-甲基-2-氧代嘧啶-5,3-二基)))-1,1’-二吡啶盐的二氯化物二盐酸化物",
       "Status": "PROHIBITED",
@@ -11106,9 +11106,9 @@
       }
     },
     {
-      "INCI_Name": "Mineral wool,with the exception of those specified elsewhere in this Standard; (Man-made vitreous (silicate) fibres with random orientation with alkaline oxide and alkali earth oxide (NaO+KO+CaO+MgO+BaO) content greater than 18% by weight) 2 2",
+      "INCI_Name": "Mineral wool,with the exception of those specified elsewhere in this Standard; (Man-made vitreous (silicate) fibres with random orientation with alkaline oxide and alkali earth oxide (Na2O+K2O+CaO+MgO+BaO) content greater than 18% by weight)",
       "CAS_No": "",
-      "CN_Name": "矿石棉, (不规则晶体排列, 且碱金属氧化物和碱土金属氧化物(NaO2 + KO + CaO + MgO + BaO)含量大于18%(以重量计)的人造玻璃质2 (硅酸盐)纤维), 在本规范中别处详细说明的那些除外",
+      "CN_Name": "矿石棉, (不规则晶体排列, 且碱金属氧化物和碱土金属氧化物(Na2O + K2O + CaO + MgO + BaO)含量大于18%(以重量计)的人造玻璃质(硅酸盐)纤维), 在本规范中别处详细说明的那些除外",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12606,7 +12606,7 @@
       }
     },
     {
-      "INCI_Name": "Petroleum gases, liquefied, sweetened, C fraction (CAS No. 92045-80-2), if they contain > 0.1%(w/w) 4 butadiene",
+      "INCI_Name": "Petroleum gases, liquefied, sweetened, C4 fraction (CAS No. 92045-80-2), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "92045-80-2",
       "CN_Name": "丁二烯含量大于0.1%(w/w)的脱硫C4馏分液化石油气",
       "Status": "PROHIBITED",
@@ -13278,7 +13278,7 @@
       }
     },
     {
-      "INCI_Name": "Raffinates (petroleum), steam-cracked C fraction cuprous ammonium acetate extn, C and C unsatd, 4 3-5 3-5 if they contain > 0.1%(w/w) butadiene (CAS No. 97722-19-5)",
+      "INCI_Name": "Raffinates (petroleum), steam-cracked C4 fraction cuprous ammonium acetate extn, C3-5 and C3-5 unsatd, if they contain > 0.1%(w/w) butadiene (CAS No. 97722-19-5)",
       "CAS_No": "97722-19-5",
       "CN_Name": "丁二烯含量大于0.1%(w/w)的含饱和及不饱和C3-5的残油（石油）, 来自蒸汽裂解C4馏分的乙酸亚铜铵萃取物",
       "Status": "PROHIBITED",
@@ -14118,7 +14118,7 @@
       }
     },
     {
-      "INCI_Name": "Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH groups) and their salts 2",
+      "INCI_Name": "Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH2 groups) and their salts",
       "CAS_No": "",
       "CN_Name": "磺胺类药物(磺胺和其氨基的一个或多个氢原子被取代的衍生物)及其盐类",
       "Status": "PROHIBITED",
@@ -15246,7 +15246,7 @@
       }
     },
     {
-      "INCI_Name": "Trisodium(4’-(8-acetylamino-3,6-disulfonato-2-naphthylazo)-4’’-(6-benzoylamino-3-sulfonato-2-naphth ylazo)-biphenyl-1,3’,3’’,1’’’-tetraolato-O,O’,O’’,O’’’)copper(II) (EC No. 413-590-3)",
+      "INCI_Name": "Trisodium(4’-(8-acetylamino-3,6-disulfonato-2-naphthylazo)-4’’-(6-benzoylamino-3-sulfonato-2-naphthylazo)-biphenyl-1,3’,3’’,1’’’-tetraolato-O,O’,O’’,O’’’)copper(II) (EC No. 413-590-3)",
       "CAS_No": "",
       "CN_Name": "三钠(4’-(8-乙酰氨基-3,6-二磺基-2-萘偶氮基)-4’’-(6-苯甲酰氨基-3-磺基-2-萘偶氮基)-联苯-1,3’,3’’,1’’’-四羟连-O,O’,O’’,O’’’)铜(II) (EC No 413-590-3)",
       "Status": "PROHIBITED",
@@ -15294,7 +15294,7 @@
       }
     },
     {
-      "INCI_Name": "UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C tallow alkylamine (CAS No. 166242-53-1) 16-18",
+      "INCI_Name": "UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C16-18 tallow alkylamine (CAS No. 166242-53-1)",
       "CAS_No": "166242-53-1",
       "CN_Name": "以下化合物的 UVCB 缩合产物：四倍-氯化羟基甲基膦, 尿素和蒸馏的氢化C16-18牛油烷基胺",
       "Status": "PROHIBITED",

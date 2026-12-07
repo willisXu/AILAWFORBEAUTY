@@ -5,7 +5,7 @@
   "regulation": "Regulation (EC) No 1223/2009",
   "metadata": {
     "jurisdiction": "EU",
-    "extracted_at": "2026-12-07T06:23:14.482312Z",
+    "extracted_at": "2026-12-07T08:06:31.983309Z",
     "total_ingredients": 2152,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
@@ -35731,7 +35731,7 @@
         },
         {
           "reference_number": "299",
-          "chemical_name": "Di[2-[4-[(E)-2- [2,4,5-trimethoxyphenyl]vinyl]pyridinin-1-ium]butanoyl]aminoethyl]disulfa nyl dichloride",
+          "chemical_name": "Di[2-[4-[(E)-2- [2,4,5-trimethoxyphenyl]vinyl]pyridinin-1-ium]butanoyl]aminoethyl]disulfanyl dichloride",
           "inci_name": "HC YELLOW NO 17",
           "cas_no": "1450801-55-4",
           "cas_numbers": [
@@ -37306,7 +37306,7 @@
         },
         {
           "reference_number": "16",
-          "chemical_name": "Disodium 2-amino-5-[(4-sulphonatophenyl)azo]benzenesu lphonate",
+          "chemical_name": "Disodium 2-amino-5-[(4-sulphonatophenyl)azo]benzenesulphonate",
           "inci_name": "CI 13015",
           "cas_no": "2706-28-7",
           "cas_numbers": [
@@ -37326,7 +37326,7 @@
         },
         {
           "reference_number": "17",
-          "chemical_name": "Sodium 4-(2,4-dihydroxyphenylazo)benzenesulp honate",
+          "chemical_name": "Sodium 4-(2,4-dihydroxyphenylazo)benzenesulphonate",
           "inci_name": "CI 14270",
           "cas_no": "547-57-9",
           "cas_numbers": [
@@ -37366,7 +37366,7 @@
         },
         {
           "reference_number": "19",
-          "chemical_name": "Disodium 4-hydroxy-3-[(4-sulphonatonaphthyl)azo]naphtha lenesulphonate",
+          "chemical_name": "Disodium 4-hydroxy-3-[(4-sulphonatonaphthyl)azo]naphthalenesulphonate",
           "inci_name": "CI 14720",
           "cas_no": "3567-69-9",
           "cas_numbers": [
@@ -37466,7 +37466,7 @@
         },
         {
           "reference_number": "24",
-          "chemical_name": "Sodium 4-[(2-Hydroxy-1-naphthyl)azo]naphthalenesulpho nate",
+          "chemical_name": "Sodium 4-[(2-Hydroxy-1-naphthyl)azo]naphthalenesulphonate",
           "inci_name": "CI 15620",
           "cas_no": "1658-56-6",
           "cas_numbers": [
@@ -37486,7 +37486,7 @@
         },
         {
           "reference_number": "25",
-          "chemical_name": "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalen esulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+          "chemical_name": "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
           "inci_name": "CI 15630",
           "cas_no": "1248-18-6",
           "cas_numbers": [
@@ -37567,7 +37567,7 @@
         },
         {
           "reference_number": "30",
-          "chemical_name": "Disodium 6-hydroxy-5-[(3-sulphonatophenyl)azo]naphthale ne-2-sulphonate",
+          "chemical_name": "Disodium 6-hydroxy-5-[(3-sulphonatophenyl)azo]naphthalene-2-sulphonate",
           "inci_name": "CI 15980",
           "cas_no": "2347-72-0",
           "cas_numbers": [
@@ -37587,7 +37587,7 @@
         },
         {
           "reference_number": "31",
-          "chemical_name": "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthale ne-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+          "chemical_name": "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthalene-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
           "inci_name": "CI 15985",
           "cas_no": "2783-94-0",
           "cas_numbers": [
@@ -37627,7 +37627,7 @@
         },
         {
           "reference_number": "33",
-          "chemical_name": "Trisodium 3-hydroxy-4-(4'-sulphonatonaphthylazo)naphthal ene-2,7-disulphonate",
+          "chemical_name": "Trisodium 3-hydroxy-4-(4'-sulphonatonaphthylazo)naphthalene-2,7-disulphonate",
           "inci_name": "CI 16185",
           "cas_no": "642-59-1",
           "cas_numbers": [
@@ -37949,7 +37949,7 @@
         },
         {
           "reference_number": "50",
-          "chemical_name": "Disodium 4,6-dihydroxy-3-[[4-[1-[4-[[1-hydroxy-7-[(phenylsulphonyl)oxy]-3-sulphonato-2-naphthyl]azo]phenyl]cyclohexyl]p henyl]azo]naphthalene-2-sulphonate",
+          "chemical_name": "Disodium 4,6-dihydroxy-3-[[4-[1-[4-[[1-hydroxy-7-[(phenylsulphonyl)oxy]-3-sulphonato-2-naphthyl]azo]phenyl]cyclohexyl]phenyl]azo]naphthalene-2-sulphonate",
           "inci_name": "CI 24790",
           "cas_no": "13421-53-9",
           "cas_numbers": [
@@ -38009,7 +38009,7 @@
         },
         {
           "reference_number": "54",
-          "chemical_name": "Benzenesulfonic acid, 2,2'-(1,2-ethenediyl)bis-5-nitro-, disodium salt, reaction products with 4-[(4-aminophenyl)azo]benzenesulfoni c acid, sodium salts",
+          "chemical_name": "Benzenesulfonic acid, 2,2'-(1,2-ethenediyl)bis-5-nitro-, disodium salt, reaction products with 4-[(4-aminophenyl)azo]benzenesulfonic acid, sodium salts",
           "inci_name": "CI 40215",
           "cas_no": "1325-54-8",
           "cas_numbers": [
@@ -38151,7 +38151,7 @@
         },
         {
           "reference_number": "61",
-          "chemical_name": "Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)pheny l)(4-hydroxy-2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium",
+          "chemical_name": "Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)phenyl)(4-hydroxy-2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium",
           "inci_name": "CI 42053/ FAST GREEN FCF",
           "cas_no": "2353-45-9",
           "cas_numbers": [
@@ -38171,7 +38171,7 @@
         },
         {
           "reference_number": "63",
-          "chemical_name": "Benzenemethanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)pheny l)(2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt",
+          "chemical_name": "Benzenemethanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)phenyl)(2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt",
           "inci_name": "CI 42090/ ACID BLUE 9; ACID BLUE 9 AMMONIUM SALT; ACID BLUE 9 ALUMINUM LAKE",
           "cas_no": "2650-18-2",
           "cas_numbers": [
@@ -38293,7 +38293,7 @@
         },
         {
           "reference_number": "69",
-          "chemical_name": "[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylen e]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride",
+          "chemical_name": "[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride",
           "inci_name": "CI 44045",
           "cas_no": "2580-56-5",
           "cas_numbers": [
@@ -40137,7 +40137,7 @@
         {
           "reference_number": "12 a",
           "chemical_name": "Butyl 4-hydroxy benzoate and its salts Propyl 4-hydroxy benzoate and its salts",
-          "inci_name": "BUTYLPARABEN/PROPYLPARABE N/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
+          "inci_name": "BUTYLPARABEN/PROPYLPARABEN/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
           "cas_no": "94-26-8",
           "cas_numbers": [
             "94-26-8",
@@ -40210,7 +40210,7 @@
         },
         {
           "reference_number": "15",
-          "chemical_name": "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidi ne and its salts (including isethionate)",
+          "chemical_name": "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidine and its salts (including isethionate)",
           "inci_name": "Dibromohexamidine isethionate",
           "cas_no": "93856-83-8",
           "cas_numbers": [
@@ -41147,7 +41147,7 @@
         },
         {
           "reference_number": "11",
-          "chemical_name": "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl}acrylamid e",
+          "chemical_name": "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl}acrylamide",
           "inci_name": "POLYACRYLAMIDOMETHYL BENZYLIDENE CAMPHOR",
           "cas_no": "113783-61-2",
           "cas_numbers": [
@@ -41261,7 +41261,7 @@
         },
         {
           "reference_number": "17",
-          "chemical_name": "Benzoic acid, 4,4-{[6-[[[(1,1-dimethylethyl)amino]carbonyl]ph enyl]amino]-1,3-5-triazine-2,4-diyl]diimino}bis-, bis(2-ethylhexyl)ester / Iscotrizinol",
+          "chemical_name": "Benzoic acid, 4,4-{[6-[[[(1,1-dimethylethyl)amino]carbonyl]phenyl]amino]-1,3-5-triazine-2,4-diyl]diimino}bis-, bis(2-ethylhexyl)ester / Iscotrizinol",
           "inci_name": "DIETHYLHEXYL BUTAMIDO TRIAZONE",
           "cas_no": "154702-15-5",
           "cas_numbers": [

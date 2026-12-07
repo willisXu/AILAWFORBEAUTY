@@ -3,11 +3,11 @@
   "version": "2026-1",
   "published_at": "2026-06-22",
   "effective_date": "2026-06-22",
-  "fetched_at": "2026-12-07T06:14:03.722331Z",
+  "fetched_at": "2026-12-07T08:02:11.514299Z",
   "source": "ASEAN Cosmetic Committee - Annexes of the ASEAN Cosmetic Directive (PDF)",
   "source_url": "https://file.go.gov.sg/annexes-of-the-asean-cosmetic-directive.pdf",
   "regulation": "ASEAN Cosmetic Directive (ACD)",
-  "data_hash": "85f0b21eb39d1191755190ffb0333b28a85cc110cc414e98e9ca8811fd7c2eb6",
+  "data_hash": "fa3c55da49825c6e18bc17ee88b1ddd041cba6ad11e3af69a939ab255931ad5a",
   "statistics": {
     "total_ingredients": 1721,
     "total_clauses": 1722,
@@ -1592,8 +1592,8 @@
       "family": {}
     },
     {
-      "id": "-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
-      "inci": "-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
+      "id": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
+      "inci": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
       "cas": "481-06-1",
       "synonyms": [],
       "family": {}
@@ -15005,10 +15005,10 @@
       "jurisdiction": "ASEAN",
       "annex": "II",
       "category": "banned",
-      "ingredient_ref": "-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
-      "inci": "-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
+      "ingredient_ref": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
+      "inci": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
       "cas": "481-06-1",
-      "substance_name": "-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
+      "substance_name": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
       "conditions": "",
       "notes": "Listed in ASEAN Cosmetic Directive Annex II",
       "source_ref": "ASEAN CD Annex II, Entry 217"

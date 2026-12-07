@@ -2,7 +2,7 @@
   "jurisdiction": "CN",
   "table_type": "uv_filters",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.923841+00:00",
+  "generated_at": "2026-12-07T08:07:03.659357+00:00",
   "total_records": 27,
   "records": [
     {
@@ -76,7 +76,7 @@
       }
     },
     {
-      "INCI_Name": "2,2’-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-di yl)bis(5-((2-ethylhexyl)oxy)phenol)",
+      "INCI_Name": "2,2’-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5-((2-ethylhexyl)oxy)phenol)",
       "CAS_No": "",
       "CN_Name": "双-乙基己氧苯酚甲氧苯基三嗪",
       "Status": "ALLOWED",
@@ -160,7 +160,7 @@
       }
     },
     {
-      "INCI_Name": "Phenol, 2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsily l)oxy)-disiloxanyl)propyl",
+      "INCI_Name": "Phenol, 2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl",
       "CAS_No": "",
       "CN_Name": "甲酚曲唑三硅氧烷",
       "Status": "ALLOWED",
@@ -342,7 +342,7 @@
       }
     },
     {
-      "INCI_Name": "3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethy l-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts",
+      "INCI_Name": "3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts",
       "CAS_No": "",
       "CN_Name": "对苯二亚甲基二樟脑磺酸及其盐类",
       "Status": "ALLOWED",
@@ -376,7 +376,7 @@
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 25.0,
-      "Conditions": "最大允许浓度: 25% | 其他限制和要求: 各种化妆品 | 标签: 除眼部化妆品之外的其他化妆品",
+      "Conditions": "最大允许浓度: 25%",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "27",
