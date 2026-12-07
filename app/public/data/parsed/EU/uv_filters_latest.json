@@ -2,7 +2,7 @@
   "jurisdiction": "EU",
   "table_type": "uv_filters",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.869174+00:00",
+  "generated_at": "2026-12-07T07:45:53.735631+00:00",
   "total_records": 28,
   "records": [
     {
@@ -14,6 +14,9 @@
       "Max_Conc_Percent": 6.0,
       "Conditions": "Maximum concentration: 6%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "N,N,N-Trimethyl-4-(2-oxoborn-3-ylidenemethyl) anilinium methyl sulphate"
+      ],
       "_original": {
         "reference_number": "2",
         "jurisdiction": "EU"
@@ -28,6 +31,9 @@
       "Max_Conc_Percent": 7.34,
       "Conditions": "Maximum concentration: 7,34 % | Other: From 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 July 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "Benzoic acid, 2-hydroxy-, 3,3,5-trimethylcyclohexyl ester"
+      ],
       "_original": {
         "reference_number": "3",
         "jurisdiction": "EU"
@@ -43,6 +49,10 @@
       "Min_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: a) 6% b) 2,2% c) 0,5% Footnote 1: However, cosmetic products containing '2-Hydroxy-4-methoxy-benzophenone/Oxybenzone' and complying with the restrictions set out in Regulation (EC) No 1223/2009 as applicable on 27 July 2022 may be placed on the Union market until 28 January 2023 and be made available on the Union market until 28 July 2023. | Other: a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %. b) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 1,7 %. | Conditions of use/warnings: For a) and b): Contains Benzophenone-3 (*) Footnote (*): Not required if concentration is 0,5 % or less and when it is used only for product protection purposes.",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2-Hydroxy-4-methoxybenzophenone",
+        "Oxybenzone"
+      ],
       "_original": {
         "reference_number": "4",
         "jurisdiction": "EU"
@@ -57,6 +67,11 @@
       "Max_Conc_Percent": 8.0,
       "Conditions": "Maximum concentration: 8%(as acid)",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2-Phenylbenzimidazole-5-sulphonic acid and its potassium, sodium and triethanolamine salts",
+        "2-Phenylbenzimidazole-5-sulphonic acid",
+        "Ensulizole"
+      ],
       "_original": {
         "reference_number": "6",
         "jurisdiction": "EU"
@@ -71,6 +86,11 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%(as acid)",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "3,3'-(1,4-Phenylenedimethylene) bis (7,7-dimethyl-2-oxobicyclo-[2.2.1] hept-1-ylmethanesulfonic acid) and its salts",
+        "3,3'-(1,4-Phenylenedimethylene) bis (7,7-dimethyl-2-oxobicyclo-[2.2.1] hept-1-ylmethanesulfonic acid)",
+        "Ecamsule"
+      ],
       "_original": {
         "reference_number": "7",
         "jurisdiction": "EU"
@@ -85,6 +105,10 @@
       "Max_Conc_Percent": 5.0,
       "Conditions": "Maximum concentration: 5%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "1-(4-tert-Butylphenyl)-3-(4-methoxyphenyl) propane-1,3-dione",
+        "Avobenzone"
+      ],
       "_original": {
         "reference_number": "8",
         "jurisdiction": "EU"
@@ -100,6 +124,10 @@
       "Min_Conc_Percent": 9.0,
       "Conditions": "Maximum concentration: a) 9% b) 10% Footnote (*3): Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2-Cyano-3,3-diphenyl acrylic acid 2-ethylhexyl ester",
+        "Octocrilene"
+      ],
       "_original": {
         "reference_number": "10",
         "jurisdiction": "EU"
@@ -114,6 +142,9 @@
       "Max_Conc_Percent": 6.0,
       "Conditions": "Maximum concentration: 6%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl}acrylamid e"
+      ],
       "_original": {
         "reference_number": "11",
         "jurisdiction": "EU"
@@ -128,6 +159,10 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2-Ethylhexyl 4-methoxycinnamate",
+        "Octinoxate"
+      ],
       "_original": {
         "reference_number": "12",
         "jurisdiction": "EU"
@@ -142,6 +177,9 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "Ethoxylated Ethyl-4-Aminobenzoate"
+      ],
       "_original": {
         "reference_number": "13",
         "jurisdiction": "EU"
@@ -156,6 +194,10 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "Isopentyl-4-methoxycinnamate",
+        "Amiloxate"
+      ],
       "_original": {
         "reference_number": "14",
         "jurisdiction": "EU"
@@ -170,6 +212,9 @@
       "Max_Conc_Percent": 5.0,
       "Conditions": "Maximum concentration: 5%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2,4,6-Trianilino-(p-carbo-2'-ethylhexyl-1'-oxy)-1,3,5-triazine"
+      ],
       "_original": {
         "reference_number": "15",
         "jurisdiction": "EU"
@@ -184,6 +229,9 @@
       "Max_Conc_Percent": 15.0,
       "Conditions": "Maximum concentration: 15%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "Phenol, 2-(2H-Benzotriazol-2-yl)-4-Methyl-6-(2-Methyl-3-(1,3,3,3-Tetramethyl-1-(Trimethylsilyl)Oxy)-Disiloxanyl)Propyl"
+      ],
       "_original": {
         "reference_number": "16",
         "jurisdiction": "EU"
@@ -198,6 +246,9 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "Iscotrizinol"
+      ],
       "_original": {
         "reference_number": "17",
         "jurisdiction": "EU"
@@ -212,6 +263,9 @@
       "Max_Conc_Percent": 5.0,
       "Conditions": "Maximum concentration: 5%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2-Ethylhexyl salicylate"
+      ],
       "_original": {
         "reference_number": "20",
         "jurisdiction": "EU"
@@ -226,6 +280,10 @@
       "Max_Conc_Percent": 8.0,
       "Conditions": "Maximum concentration: 8%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2-Ethylhexyl 4-(dimethylamino)benzoate",
+        "Padimate O"
+      ],
       "_original": {
         "reference_number": "21",
         "jurisdiction": "EU"
@@ -240,6 +298,9 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10 %(*) (*) In case of combined use of Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano), the sum shall not exceed the limit given in column g.’. | Other: Not to be used in applications that may lead to exposure of the end user's lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — Purity ≥ 98,5 %, with 2,2′-methylene-bis- (6(2H-benzotriazol-2-yl)-4-(isooctyl)phenol) isomer fraction not exceeding 1,5 %; — Solubility < 5 ng/L in water at 25 °C; — Partition coefficient (Log Pow): 12,7 at 25 °C; — Uncoated; — Median particle size D50 (50 % of the number below this diameter): ≥ 120 nm of mass distribution and/or ≥ 60 nm of number size distribution.",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL [NANO]"
+      ],
       "_original": {
         "reference_number": "23a",
         "jurisdiction": "EU"
@@ -254,6 +315,10 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2,2'-Methylene bis(6-(2H-benzotriazol-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol)",
+        "Bisoctrizole"
+      ],
       "_original": {
         "reference_number": "23",
         "jurisdiction": "EU"
@@ -268,6 +333,10 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%(as acid)",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "Sodium salt of 2,2'-bis(1,4-phenylene)-1H-benzimidazole-4,6-disulfonic acid",
+        "Bisdisulizole disodium"
+      ],
       "_original": {
         "reference_number": "24",
         "jurisdiction": "EU"
@@ -282,6 +351,10 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "2,2'-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5-((2-ethylhexyl)oxy)phenol)",
+        "Bemotrizinol"
+      ],
       "_original": {
         "reference_number": "25",
         "jurisdiction": "EU"
@@ -296,6 +369,9 @@
       "Max_Conc_Percent": 25.0,
       "Conditions": "Maximum concentration: 25% - In case of combined use of Titanium Dioxide and Titanium Dioxide (nano), the sum shall not exceed the limit of 25%. | Conditions of use/warnings: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation Only nanomaterials having the following characteristics are allowed: — purity ≥ 99 %, — rutile form, or rutile with up to 5 % anatase, with crystalline structure and physical appearance as clusters of spherical, needle, or lanceolate shapes, — median particle size based on number size distribution ≥ 30 nm, — aspect ratio from 1 to 4,5, and volume specific surface area ≤ 460 m2/cm3, — coated with Silica, Hydrated Silica, Alumina, Aluminium Hydroxide, Aluminium Stearate, Stearic Acid, Trimethoxycaprylylsilane, Glycerin, Dimethicone, Hydrogen Dimethicone, Simethicone; or coated with one of the follow ing combinations: —Silica at a maximum",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "TITANIUM DIOXIDE [NANO]"
+      ],
       "_original": {
         "reference_number": "27a",
         "jurisdiction": "EU"
@@ -324,6 +400,9 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10%",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "Benzoic acid, 2-[4-(diethylamino)-2-hydroxybenzoyl]-, hexylester"
+      ],
       "_original": {
         "reference_number": "28",
         "jurisdiction": "EU"
@@ -338,6 +417,9 @@
       "Max_Conc_Percent": 25.0,
       "Conditions": "Maximum concentration: 25% - In case of combined use of zinc oxide and zinc oxide (nano), the sum shall not exceed the limit of 25% | Conditions of use/warnings: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — purity ≥ 96 %, with wurtzite crystalline structure and physical appearance as clusters that are rod-like, star-like and/or isometric shapes, with impurities consisting only of carbon dioxide and water, whilst any other impurities are less than 1 % in total, — median diameter of the particle number size distribution D50 (50 % of the number below this diameter) > 30 nm and D1 (1 % below this size) > 20 nm, — water solubility < 50 mg/L —uncoated, or coated with triethoxycaprylylsilane, dimethicone, dimethoxydiphenylsilanetriethox ycaprylylsilane cross- polymer, or octyl triethoxy silane.",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "ZINC OXIDE [NANO]"
+      ],
       "_original": {
         "reference_number": "30a",
         "jurisdiction": "EU"
@@ -366,6 +448,9 @@
       "Max_Conc_Percent": 5.0,
       "Conditions": "Maximum concentration: 5% | Other: Not to be used in applications that may lead to exposure of the end user's lungs by inhalation.",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "3,3′-(1,4-Phenylene)bis(5,6-diphenyl-1,2,4-triazine)"
+      ],
       "_original": {
         "reference_number": "31",
         "jurisdiction": "EU"
@@ -394,6 +479,9 @@
       "Max_Conc_Percent": 10.0,
       "Conditions": "Maximum concentration: 10 % (In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %). | Other: Only nanomaterials having the following characteristics are allowed: — Purity ≥ 97 % —Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution. Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation.",
       "Legal_Basis": "Annex VI - UV Filters",
+      "Aliases": [
+        "BIS-(DIETHYLAMINOHYDROXYBENZO YL BENZOYL) PIPERAZINE [NANO]"
+      ],
       "_original": {
         "reference_number": "34",
         "jurisdiction": "EU"

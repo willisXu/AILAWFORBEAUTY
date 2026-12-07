@@ -2,7 +2,7 @@
   "jurisdiction": "ASEAN",
   "table_type": "prohibited",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.965428+00:00",
+  "generated_at": "2026-12-07T07:45:54.172817+00:00",
   "total_records": 1722,
   "records": [
     {
@@ -24,6 +24,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Theophylline",
+        "1,3-dimethyl-3,7-dihydro-1H-purine-2,6-dione"
+      ],
       "_original": {
         "reference_number": "A1137",
         "jurisdiction": "ASEAN"
@@ -109,6 +113,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 134-62-3 / 26545-51-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N,N-diethyl-m-toluamide/Diethyltoluamide",
+        "DEET"
+      ],
       "_original": {
         "reference_number": "A1144",
         "jurisdiction": "ASEAN"
@@ -134,6 +142,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 51-84-3 / 2260-50-6 / 927-86-6 / 66-23-9 / 60-31-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Acetoxyethyltrimethylammonium hydroxide (acetylcholine)"
+      ],
       "_original": {
         "reference_number": "2",
         "jurisdiction": "ASEAN"
@@ -170,6 +181,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "[4-(4-Hydroxy-3-iodophenoxy)-3,5-diiodophenyl] acetic acid"
+      ],
       "_original": {
         "reference_number": "5",
         "jurisdiction": "ASEAN"
@@ -194,6 +208,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Aminocaproic acid"
+      ],
       "_original": {
         "reference_number": "7",
         "jurisdiction": "ASEAN"
@@ -218,6 +235,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Thyropropic acid"
+      ],
       "_original": {
         "reference_number": "9",
         "jurisdiction": "ASEAN"
@@ -254,6 +274,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Aconitine (principal alkaloid of Aconitum napellus L.)"
+      ],
       "_original": {
         "reference_number": "12",
         "jurisdiction": "ASEAN"
@@ -266,6 +289,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Adonis vernalis L."
+      ],
       "_original": {
         "reference_number": "13",
         "jurisdiction": "ASEAN"
@@ -290,6 +316,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Rauwolfia serpentina alkaloids"
+      ],
       "_original": {
         "reference_number": "15",
         "jurisdiction": "ASEAN"
@@ -339,6 +368,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Alloclamide"
+      ],
       "_original": {
         "reference_number": "19",
         "jurisdiction": "ASEAN"
@@ -375,6 +407,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Aniline, its salts"
+      ],
       "_original": {
         "reference_number": "22",
         "jurisdiction": "ASEAN"
@@ -387,6 +422,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Betoxycaine"
+      ],
       "_original": {
         "reference_number": "23",
         "jurisdiction": "ASEAN"
@@ -447,6 +485,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Octodrine"
+      ],
       "_original": {
         "reference_number": "28",
         "jurisdiction": "ASEAN"
@@ -459,6 +500,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Amino-1,2-bis(4-methoxyphenyl)ethanol"
+      ],
       "_original": {
         "reference_number": "29",
         "jurisdiction": "ASEAN"
@@ -471,6 +515,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,3-dimethylpentylamine"
+      ],
       "_original": {
         "reference_number": "30",
         "jurisdiction": "ASEAN"
@@ -483,6 +530,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Aminosalicylic acid"
+      ],
       "_original": {
         "reference_number": "31",
         "jurisdiction": "ASEAN"
@@ -532,6 +582,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ammi majus"
+      ],
       "_original": {
         "reference_number": "35",
         "jurisdiction": "ASEAN"
@@ -592,6 +645,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Antimony"
+      ],
       "_original": {
         "reference_number": "40",
         "jurisdiction": "ASEAN"
@@ -604,6 +660,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Apocynum cannabinum L."
+      ],
       "_original": {
         "reference_number": "41",
         "jurisdiction": "ASEAN"
@@ -617,6 +676,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 58-00-4 / 314-19-2 / 41372-20-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Apomorphine ((R)-5,6,6a,7-tetrahydro-6-methyl-4H-dibenzo [de,g]-quinoline-10,11-diol)"
+      ],
       "_original": {
         "reference_number": "42",
         "jurisdiction": "ASEAN"
@@ -629,6 +691,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Arsenic"
+      ],
       "_original": {
         "reference_number": "43",
         "jurisdiction": "ASEAN"
@@ -641,6 +706,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Atropa belladonna L."
+      ],
       "_original": {
         "reference_number": "44",
         "jurisdiction": "ASEAN"
@@ -713,6 +781,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1–Dimethylaminomethyl- 1–methylpropyl benzoate (amylocaine)"
+      ],
       "_original": {
         "reference_number": "50",
         "jurisdiction": "ASEAN"
@@ -725,6 +796,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,2,6-Trimethyl-4-piperidyl benzoate (benzamine)"
+      ],
       "_original": {
         "reference_number": "51",
         "jurisdiction": "ASEAN"
@@ -749,6 +823,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Bendroflumethiazide"
+      ],
       "_original": {
         "reference_number": "53",
         "jurisdiction": "ASEAN"
@@ -761,6 +838,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Beryllium"
+      ],
       "_original": {
         "reference_number": "54",
         "jurisdiction": "ASEAN"
@@ -821,6 +901,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Brompheniramine"
+      ],
       "_original": {
         "reference_number": "59",
         "jurisdiction": "ASEAN"
@@ -869,6 +952,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tetracaine"
+      ],
       "_original": {
         "reference_number": "63",
         "jurisdiction": "ASEAN"
@@ -929,6 +1015,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cadmium"
+      ],
       "_original": {
         "reference_number": "68",
         "jurisdiction": "ASEAN"
@@ -953,6 +1042,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1R,2S)-Hexahydro-1,2-dimethyl-3,6-epoxyphthalic anhydride (cantharidin"
+      ],
       "_original": {
         "reference_number": "70",
         "jurisdiction": "ASEAN"
@@ -1013,6 +1105,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cephaeline"
+      ],
       "_original": {
         "reference_number": "75",
         "jurisdiction": "ASEAN"
@@ -1109,6 +1204,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Chloro-6-methylpyrimidin-4-yldimethylamine",
+        "crimidine-ISO"
+      ],
       "_original": {
         "reference_number": "83",
         "jurisdiction": "ASEAN"
@@ -1121,6 +1220,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Chlorprothixene"
+      ],
       "_original": {
         "reference_number": "84",
         "jurisdiction": "ASEAN"
@@ -1145,6 +1247,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N,N-bis (2-Chloroethyl)methylamine N-oxide"
+      ],
       "_original": {
         "reference_number": "86",
         "jurisdiction": "ASEAN"
@@ -1157,6 +1262,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Chlormethine"
+      ],
       "_original": {
         "reference_number": "87",
         "jurisdiction": "ASEAN"
@@ -1169,6 +1277,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cyclophosphamide"
+      ],
       "_original": {
         "reference_number": "88",
         "jurisdiction": "ASEAN"
@@ -1181,6 +1292,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Mannomustine"
+      ],
       "_original": {
         "reference_number": "89",
         "jurisdiction": "ASEAN"
@@ -1193,6 +1307,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Butanilicaine"
+      ],
       "_original": {
         "reference_number": "90",
         "jurisdiction": "ASEAN"
@@ -1277,6 +1394,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Chromium",
+        "chromic acid and its salts",
+        "chromic acid"
+      ],
       "_original": {
         "reference_number": "97",
         "jurisdiction": "ASEAN"
@@ -1349,6 +1471,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Colchicoside"
+      ],
       "_original": {
         "reference_number": "103",
         "jurisdiction": "ASEAN"
@@ -1361,6 +1486,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Colchicum autumnale L."
+      ],
       "_original": {
         "reference_number": "104",
         "jurisdiction": "ASEAN"
@@ -1446,6 +1574,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydrogen cyanide"
+      ],
       "_original": {
         "reference_number": "111",
         "jurisdiction": "ASEAN"
@@ -1470,6 +1601,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cyclomenol"
+      ],
       "_original": {
         "reference_number": "113",
         "jurisdiction": "ASEAN"
@@ -1518,6 +1652,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "O,O’-Diacetyl-N-allyl-N-normorphine",
+        "Diacetylnalorphine"
+      ],
       "_original": {
         "reference_number": "117",
         "jurisdiction": "ASEAN"
@@ -1530,6 +1668,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pipazetate"
+      ],
       "_original": {
         "reference_number": "118",
         "jurisdiction": "ASEAN"
@@ -1590,6 +1731,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Clofenotane",
+        "DDT"
+      ],
       "_original": {
         "reference_number": "123",
         "jurisdiction": "ASEAN"
@@ -1638,6 +1783,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Lysergide"
+      ],
       "_original": {
         "reference_number": "127",
         "jurisdiction": "ASEAN"
@@ -1650,6 +1798,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Diethylaminoethyl 3-hydroxy-4-phenylbenzoate"
+      ],
       "_original": {
         "reference_number": "128",
         "jurisdiction": "ASEAN"
@@ -1662,6 +1813,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cinchocaine"
+      ],
       "_original": {
         "reference_number": "129",
         "jurisdiction": "ASEAN"
@@ -1710,6 +1864,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Methyprylon"
+      ],
       "_original": {
         "reference_number": "133",
         "jurisdiction": "ASEAN"
@@ -1734,6 +1891,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "7-[2-Hydroxy-3-(N-(2-hydroxyethyl)-N-methylamino)propyl] theophylline",
+        "xanthinol"
+      ],
       "_original": {
         "reference_number": "135",
         "jurisdiction": "ASEAN"
@@ -1746,6 +1907,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dioxethedrin"
+      ],
       "_original": {
         "reference_number": "136",
         "jurisdiction": "ASEAN"
@@ -1782,6 +1946,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tetrabenazine"
+      ],
       "_original": {
         "reference_number": "139",
         "jurisdiction": "ASEAN"
@@ -1806,6 +1973,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Mefeclorazine"
+      ],
       "_original": {
         "reference_number": "141",
         "jurisdiction": "ASEAN"
@@ -1830,6 +2000,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,1-Bis (dimethylaminomethyl)propyl benzoate (amydricaine, alypine)"
+      ],
       "_original": {
         "reference_number": "143",
         "jurisdiction": "ASEAN"
@@ -1842,6 +2015,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Methapyrilene"
+      ],
       "_original": {
         "reference_number": "144",
         "jurisdiction": "ASEAN"
@@ -1854,6 +2030,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metamfepramone"
+      ],
       "_original": {
         "reference_number": "145",
         "jurisdiction": "ASEAN"
@@ -1866,6 +2045,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Amitriptyline"
+      ],
       "_original": {
         "reference_number": "146",
         "jurisdiction": "ASEAN"
@@ -1878,6 +2060,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metformin"
+      ],
       "_original": {
         "reference_number": "147",
         "jurisdiction": "ASEAN"
@@ -1951,6 +2136,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dimevamide"
+      ],
       "_original": {
         "reference_number": "153",
         "jurisdiction": "ASEAN"
@@ -1963,6 +2151,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Diphenylpyraline"
+      ],
       "_original": {
         "reference_number": "154",
         "jurisdiction": "ASEAN"
@@ -2011,6 +2202,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzatropine"
+      ],
       "_original": {
         "reference_number": "158",
         "jurisdiction": "ASEAN"
@@ -2023,6 +2217,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cyclizine"
+      ],
       "_original": {
         "reference_number": "159",
         "jurisdiction": "ASEAN"
@@ -2060,6 +2257,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 97-77-8 / 137-26-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Disulfiram",
+        "thiram"
+      ],
       "_original": {
         "reference_number": "162",
         "jurisdiction": "ASEAN"
@@ -2084,6 +2285,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ephedrine"
+      ],
       "_original": {
         "reference_number": "164",
         "jurisdiction": "ASEAN"
@@ -2096,6 +2300,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Oxanamide"
+      ],
       "_original": {
         "reference_number": "165",
         "jurisdiction": "ASEAN"
@@ -2108,6 +2315,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Eserine or physostigmine"
+      ],
       "_original": {
         "reference_number": "166",
         "jurisdiction": "ASEAN"
@@ -2121,6 +2331,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 94-09-7 / 619-45-4 / 59-46-1 / 136-44-7 / 150-13-0 / 149-15-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Aminobenzoic acid"
+      ],
       "_original": {
         "reference_number": "167",
         "jurisdiction": "ASEAN"
@@ -2133,6 +2346,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Choline salts"
+      ],
       "_original": {
         "reference_number": "168",
         "jurisdiction": "ASEAN"
@@ -2145,6 +2361,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Caramiphen"
+      ],
       "_original": {
         "reference_number": "169",
         "jurisdiction": "ASEAN"
@@ -2169,6 +2388,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metethoheptazine"
+      ],
       "_original": {
         "reference_number": "171",
         "jurisdiction": "ASEAN"
@@ -2181,6 +2403,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Oxpheneridine"
+      ],
       "_original": {
         "reference_number": "172",
         "jurisdiction": "ASEAN"
@@ -2193,6 +2418,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ethoheptazine"
+      ],
       "_original": {
         "reference_number": "173",
         "jurisdiction": "ASEAN"
@@ -2205,6 +2433,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metheptazine"
+      ],
       "_original": {
         "reference_number": "174",
         "jurisdiction": "ASEAN"
@@ -2217,6 +2448,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Methylphenidate"
+      ],
       "_original": {
         "reference_number": "175",
         "jurisdiction": "ASEAN"
@@ -2229,6 +2463,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Doxylamine"
+      ],
       "_original": {
         "reference_number": "176",
         "jurisdiction": "ASEAN"
@@ -2266,6 +2503,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Parethoxycaine"
+      ],
       "_original": {
         "reference_number": "179",
         "jurisdiction": "ASEAN"
@@ -2290,6 +2530,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Glutethimide"
+      ],
       "_original": {
         "reference_number": "181",
         "jurisdiction": "ASEAN"
@@ -2314,6 +2557,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Bemegride"
+      ],
       "_original": {
         "reference_number": "183",
         "jurisdiction": "ASEAN"
@@ -2458,6 +2704,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,2,3,4,5,6-Hexachlorocyclohexane",
+        "BHC-ISO"
+      ],
       "_original": {
         "reference_number": "195",
         "jurisdiction": "ASEAN"
@@ -2470,6 +2720,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1R,4S,5R,8S)-1,2,3,4,10,10-Hexachloro-6,7-epoxy-1,4,4a,5,6,7,8,8a-octahydro-1,4:5,8-dimethanonaphthalene (endrin-ISO"
+      ],
       "_original": {
         "reference_number": "196",
         "jurisdiction": "ASEAN"
@@ -2494,6 +2747,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1R,4S,5R,8S)-1,2,3,4,10,10-Hexachloro-1,4,4a,5,8,8a-hexahydro-1,4:5,8-dimethanonaphthalene (Isodrin-ISO"
+      ],
       "_original": {
         "reference_number": "198",
         "jurisdiction": "ASEAN"
@@ -2507,6 +2763,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 118-08-1 / 6592-85-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydrastine, hydrastinine"
+      ],
       "_original": {
         "reference_number": "199",
         "jurisdiction": "ASEAN"
@@ -2520,6 +2779,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 54-85-3 / 1071-93-8 / 123-33-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydrazides"
+      ],
       "_original": {
         "reference_number": "200",
         "jurisdiction": "ASEAN"
@@ -2532,6 +2794,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydrazine, its derivatives"
+      ],
       "_original": {
         "reference_number": "201",
         "jurisdiction": "ASEAN"
@@ -2544,6 +2809,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Octamoxin"
+      ],
       "_original": {
         "reference_number": "202",
         "jurisdiction": "ASEAN"
@@ -2556,6 +2824,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Warfarin"
+      ],
       "_original": {
         "reference_number": "203",
         "jurisdiction": "ASEAN"
@@ -2628,6 +2899,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nitroxoline"
+      ],
       "_original": {
         "reference_number": "209",
         "jurisdiction": "ASEAN"
@@ -2664,6 +2938,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pemoline"
+      ],
       "_original": {
         "reference_number": "212",
         "jurisdiction": "ASEAN"
@@ -2713,6 +2990,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Isopropylpent-4-enoyl)urea (apronalide"
+      ],
       "_original": {
         "reference_number": "216",
         "jurisdiction": "ASEAN"
@@ -2737,6 +3017,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Lobelia inflata L."
+      ],
       "_original": {
         "reference_number": "218",
         "jurisdiction": "ASEAN"
@@ -2749,6 +3032,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Lobeline"
+      ],
       "_original": {
         "reference_number": "219",
         "jurisdiction": "ASEAN"
@@ -2774,6 +3060,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 7439-97-6 / 54-64-8 / 62-38-4 / 94-43-9 / 102-98-7 / 1192-89-8 / 100-56-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Mercury"
+      ],
       "_original": {
         "reference_number": "221",
         "jurisdiction": "ASEAN"
@@ -2786,6 +3075,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3,4,5-Trimethoxyphenethylamine"
+      ],
       "_original": {
         "reference_number": "222",
         "jurisdiction": "ASEAN"
@@ -2810,6 +3102,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-(4-Allyl-2-methoxyphenoxy)-N,N-diethylacetamide"
+      ],
       "_original": {
         "reference_number": "224",
         "jurisdiction": "ASEAN"
@@ -2834,6 +3129,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dextromethorphan"
+      ],
       "_original": {
         "reference_number": "226",
         "jurisdiction": "ASEAN"
@@ -2846,6 +3144,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Methylheptylamine (2-(N-methyl)heptylamine)"
+      ],
       "_original": {
         "reference_number": "227",
         "jurisdiction": "ASEAN"
@@ -2858,6 +3159,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Isometheptene"
+      ],
       "_original": {
         "reference_number": "228",
         "jurisdiction": "ASEAN"
@@ -2966,6 +3270,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tefazoline"
+      ],
       "_original": {
         "reference_number": "237",
         "jurisdiction": "ASEAN"
@@ -3027,6 +3334,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 91-59-8 / 134-32-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1-and 2-Naphthylamines"
+      ],
       "_original": {
         "reference_number": "242",
         "jurisdiction": "ASEAN"
@@ -3051,6 +3361,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Naphazoline"
+      ],
       "_original": {
         "reference_number": "244",
         "jurisdiction": "ASEAN"
@@ -3063,6 +3376,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Neostigmine"
+      ],
       "_original": {
         "reference_number": "245",
         "jurisdiction": "ASEAN"
@@ -3075,6 +3391,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nicotine"
+      ],
       "_original": {
         "reference_number": "246",
         "jurisdiction": "ASEAN"
@@ -3123,6 +3442,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nitrocresols"
+      ],
       "_original": {
         "reference_number": "250",
         "jurisdiction": "ASEAN"
@@ -3196,6 +3518,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nitrostilbenes, their homologues"
+      ],
       "_original": {
         "reference_number": "256",
         "jurisdiction": "ASEAN"
@@ -3208,6 +3533,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Noradrenaline"
+      ],
       "_original": {
         "reference_number": "257",
         "jurisdiction": "ASEAN"
@@ -3220,6 +3548,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Noscapine"
+      ],
       "_original": {
         "reference_number": "258",
         "jurisdiction": "ASEAN"
@@ -3232,6 +3563,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Guanethidine"
+      ],
       "_original": {
         "reference_number": "259",
         "jurisdiction": "ASEAN"
@@ -3280,6 +3614,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pelletierine"
+      ],
       "_original": {
         "reference_number": "263",
         "jurisdiction": "ASEAN"
@@ -3328,6 +3665,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Octamylamine"
+      ],
       "_original": {
         "reference_number": "267",
         "jurisdiction": "ASEAN"
@@ -3424,6 +3764,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Triamterene"
+      ],
       "_original": {
         "reference_number": "275",
         "jurisdiction": "ASEAN"
@@ -3436,6 +3779,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tetraethyl pyrophosphate",
+        "TEPP-"
+      ],
       "_original": {
         "reference_number": "276",
         "jurisdiction": "ASEAN"
@@ -3484,6 +3831,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Thalidomide"
+      ],
       "_original": {
         "reference_number": "280",
         "jurisdiction": "ASEAN"
@@ -3520,6 +3870,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pilocarpine"
+      ],
       "_original": {
         "reference_number": "283",
         "jurisdiction": "ASEAN"
@@ -3532,6 +3885,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "alpha-Piperidin-2-ylbenzyl acetate laevorotatory threoform (Levophacetoperane)"
+      ],
       "_original": {
         "reference_number": "284",
         "jurisdiction": "ASEAN"
@@ -3544,6 +3900,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pipradrol"
+      ],
       "_original": {
         "reference_number": "285",
         "jurisdiction": "ASEAN"
@@ -3556,6 +3915,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Azacyclonol"
+      ],
       "_original": {
         "reference_number": "286",
         "jurisdiction": "ASEAN"
@@ -3580,6 +3942,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Butopiprine"
+      ],
       "_original": {
         "reference_number": "288",
         "jurisdiction": "ASEAN"
@@ -3592,6 +3957,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Lead"
+      ],
       "_original": {
         "reference_number": "289",
         "jurisdiction": "ASEAN"
@@ -3688,6 +4056,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Selenium"
+      ],
       "_original": {
         "reference_number": "297",
         "jurisdiction": "ASEAN"
@@ -3700,6 +4071,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Solanum nigrum L."
+      ],
       "_original": {
         "reference_number": "298",
         "jurisdiction": "ASEAN"
@@ -3712,6 +4086,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Sparteine"
+      ],
       "_original": {
         "reference_number": "299",
         "jurisdiction": "ASEAN"
@@ -3736,6 +4113,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Datura stramonium L."
+      ],
       "_original": {
         "reference_number": "301",
         "jurisdiction": "ASEAN"
@@ -3748,6 +4128,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Strophantines, their aglucones"
+      ],
       "_original": {
         "reference_number": "302",
         "jurisdiction": "ASEAN"
@@ -3760,6 +4143,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Strophantus species"
+      ],
       "_original": {
         "reference_number": "303",
         "jurisdiction": "ASEAN"
@@ -3772,6 +4158,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Strychnine"
+      ],
       "_original": {
         "reference_number": "304",
         "jurisdiction": "ASEAN"
@@ -3784,6 +4173,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Strychnos species"
+      ],
       "_original": {
         "reference_number": "305",
         "jurisdiction": "ASEAN"
@@ -3808,6 +4200,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Sulphanilamide"
+      ],
       "_original": {
         "reference_number": "307",
         "jurisdiction": "ASEAN"
@@ -3832,6 +4227,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Neodymium"
+      ],
       "_original": {
         "reference_number": "309",
         "jurisdiction": "ASEAN"
@@ -3856,6 +4254,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pilocarpus jaborandi Holmes"
+      ],
       "_original": {
         "reference_number": "311",
         "jurisdiction": "ASEAN"
@@ -3868,6 +4269,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tellurium"
+      ],
       "_original": {
         "reference_number": "312",
         "jurisdiction": "ASEAN"
@@ -3880,6 +4284,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Xylometazoline"
+      ],
       "_original": {
         "reference_number": "313",
         "jurisdiction": "ASEAN"
@@ -3928,6 +4335,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Thallium"
+      ],
       "_original": {
         "reference_number": "317",
         "jurisdiction": "ASEAN"
@@ -3964,6 +4374,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phenothiazine"
+      ],
       "_original": {
         "reference_number": "320",
         "jurisdiction": "ASEAN"
@@ -3976,6 +4389,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Thiourea"
+      ],
       "_original": {
         "reference_number": "321",
         "jurisdiction": "ASEAN"
@@ -3988,6 +4404,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Mephenesin"
+      ],
       "_original": {
         "reference_number": "322",
         "jurisdiction": "ASEAN"
@@ -4012,6 +4431,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tranylcypromine"
+      ],
       "_original": {
         "reference_number": "324",
         "jurisdiction": "ASEAN"
@@ -4049,6 +4471,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 555-77-1 / 817-09-4 / 6138-32-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Trichlormethine"
+      ],
       "_original": {
         "reference_number": "327",
         "jurisdiction": "ASEAN"
@@ -4085,6 +4510,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Urginea scilla Stern."
+      ],
       "_original": {
         "reference_number": "330",
         "jurisdiction": "ASEAN"
@@ -4121,6 +4549,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Veratrum Spp."
+      ],
       "_original": {
         "reference_number": "333",
         "jurisdiction": "ASEAN"
@@ -4171,6 +4602,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Yohimbine"
+      ],
       "_original": {
         "reference_number": "337",
         "jurisdiction": "ASEAN"
@@ -4196,6 +4630,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 58-73-1 / 147-24-0 / 88637-37-0",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Diphenhydramine"
+      ],
       "_original": {
         "reference_number": "339",
         "jurisdiction": "ASEAN"
@@ -4256,6 +4693,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Morpholine"
+      ],
       "_original": {
         "reference_number": "344",
         "jurisdiction": "ASEAN"
@@ -4268,6 +4708,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pyrethrum album L."
+      ],
       "_original": {
         "reference_number": "345",
         "jurisdiction": "ASEAN"
@@ -4485,6 +4928,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "o-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "363",
         "jurisdiction": "ASEAN"
@@ -4497,6 +4943,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Methyl-m-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "364",
         "jurisdiction": "ASEAN"
@@ -4509,6 +4958,12 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Aristolochic acid and its salts",
+        "Aristolochic acid",
+        "Aristolochia spp. and their preparations",
+        "Aristolochia spp."
+      ],
       "_original": {
         "reference_number": "365",
         "jurisdiction": "ASEAN"
@@ -4557,6 +5012,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pyrithione sodium"
+      ],
       "_original": {
         "reference_number": "369",
         "jurisdiction": "ASEAN"
@@ -4594,6 +5052,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 38304-91-5 / 16317-69-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide (minoxidil)"
+      ],
       "_original": {
         "reference_number": "372",
         "jurisdiction": "ASEAN"
@@ -4619,6 +5080,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 65497-07-6 / 60820-94-2 / 84961-56-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phytolacca Spp."
+      ],
       "_original": {
         "reference_number": "374",
         "jurisdiction": "ASEAN"
@@ -4643,6 +5107,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1–Methoxy-2,4-diaminobenzene (2,4- Diaminoanisole - Cl 76050)"
+      ],
       "_original": {
         "reference_number": "376",
         "jurisdiction": "ASEAN"
@@ -4655,6 +5122,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1–Methoxy-2,5-diaminobenzene (2,5-Diaminoanisole)"
+      ],
       "_original": {
         "reference_number": "377",
         "jurisdiction": "ASEAN"
@@ -4740,6 +5210,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 80-75-1 / 41238-98-6",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "11alpha-hydroxypregn-4-ene-3,20-dione"
+      ],
       "_original": {
         "reference_number": "385",
         "jurisdiction": "ASEAN"
@@ -4812,6 +5285,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Zirconium"
+      ],
       "_original": {
         "reference_number": "391",
         "jurisdiction": "ASEAN"
@@ -4836,6 +5312,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tetrahydrozoline (Tetryzoline)"
+      ],
       "_original": {
         "reference_number": "394",
         "jurisdiction": "ASEAN"
@@ -4848,6 +5327,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydroxy-8-quinoline"
+      ],
       "_original": {
         "reference_number": "395",
         "jurisdiction": "ASEAN"
@@ -4872,6 +5354,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Colouring agent CI 12075"
+      ],
       "_original": {
         "reference_number": "397",
         "jurisdiction": "ASEAN"
@@ -4980,6 +5465,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Ethoxy-m-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "406",
         "jurisdiction": "ASEAN"
@@ -4992,6 +5480,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,4-Diaminophenylethanol"
+      ],
       "_original": {
         "reference_number": "407",
         "jurisdiction": "ASEAN"
@@ -5041,6 +5532,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Secondary alkyl- and alkanolamines"
+      ],
       "_original": {
         "reference_number": "411",
         "jurisdiction": "ASEAN"
@@ -5113,6 +5607,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-Imidazol-4-ylacrylic acid"
+      ],
       "_original": {
         "reference_number": "418",
         "jurisdiction": "ASEAN"
@@ -7445,6 +7942,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzo[def]chrysene",
+        "=benzo[a]pyrene"
+      ],
       "_original": {
         "reference_number": "612",
         "jurisdiction": "ASEAN"
@@ -8034,6 +8535,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "epoxiconazole"
+      ],
       "_original": {
         "reference_number": "663",
         "jurisdiction": "ASEAN"
@@ -8082,6 +8586,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Oxybis[chloromethane]",
+        "bis (Chloromethyl) ether"
+      ],
       "_original": {
         "reference_number": "667",
         "jurisdiction": "ASEAN"
@@ -8793,6 +9301,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 92-67-1 / 2113-61-3",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Biphenyl-4-ylamine"
+      ],
       "_original": {
         "reference_number": "726",
         "jurisdiction": "ASEAN"
@@ -9177,6 +9688,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Trisodium [4'-(8-acetylamino-3,6-disulfonato-2-naphthylazo)-4“-(6-benzoylamino-3-Sulfonato-2-naphthylazo)-biphenyl-1,3',3”,1'''-tetraolato-O,O',O”,O''']copper"
+      ],
       "_original": {
         "reference_number": "758",
         "jurisdiction": "ASEAN"
@@ -12311,6 +12825,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-(4-Chlorophenyl)-1,1-dimethyluronium trichloroacetate",
+        "monuron-TCA"
+      ],
       "_original": {
         "reference_number": "1019",
         "jurisdiction": "ASEAN"
@@ -12371,6 +12889,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Ethylhexanoic acid"
+      ],
       "_original": {
         "reference_number": "1024",
         "jurisdiction": "ASEAN"
@@ -12887,6 +13408,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,4'-Carbonimidoylbis[N,N-dimethylaniline]"
+      ],
       "_original": {
         "reference_number": "1067",
         "jurisdiction": "ASEAN"
@@ -13451,6 +13975,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Myclobutanil",
+        "2-(4-chlorophenyl)-2-(1H-1,2,4-triazol-1-ylmethyl)hexanenitrile"
+      ],
       "_original": {
         "reference_number": "1114",
         "jurisdiction": "ASEAN"
@@ -13607,6 +14135,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "[Man-made vitreous (silicate) fibres with random orientation with alkaline oxide and alkali earth oxide (Na O + K O + CaO + MgO + BaO) content greater than 18 % by weight] ."
+      ],
       "_original": {
         "reference_number": "1127",
         "jurisdiction": "ASEAN"
@@ -13643,6 +14174,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "A mixture of: 4-allyl-2,6-bis(2,3-epoxypropyl)phenol",
+        "4-allyl-6-[3-(4-allyl-2,6-bis(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl]-2-(2,3-epoxypropyl)phenol",
+        "4-allyl-6-[3-[6-[3-(4-allyl-2,6-bis(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl]-4-allyl-2-(2,3-epoxypropyl)phenoxy]-2-hydroxypropyl]-2-(2,3-epoxypropyl)phenol"
+      ],
       "_original": {
         "reference_number": "1132",
         "jurisdiction": "ASEAN"
@@ -13715,6 +14251,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Isoprene (stabilised)",
+        "2-Methyl-1,3-butadiene"
+      ],
       "_original": {
         "reference_number": "1138",
         "jurisdiction": "ASEAN"
@@ -13727,6 +14267,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1-Bromopropane",
+        "n-Propyl bromide"
+      ],
       "_original": {
         "reference_number": "1139",
         "jurisdiction": "ASEAN"
@@ -13739,6 +14283,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Chloroprene (stabilised)",
+        "2-Chlorobuta-1,3-diene"
+      ],
       "_original": {
         "reference_number": "1140",
         "jurisdiction": "ASEAN"
@@ -13763,6 +14311,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ethylene glycol dimethyl ether",
+        "EGDME"
+      ],
       "_original": {
         "reference_number": "1142",
         "jurisdiction": "ASEAN"
@@ -13812,6 +14364,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Diphenylether",
+        "Octabromo derivate"
+      ],
       "_original": {
         "reference_number": "1146",
         "jurisdiction": "ASEAN"
@@ -13824,6 +14380,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,2-bis(2-methoxyethoxy)ethane",
+        "Triethylene glycol dimethyl ether",
+        "TEGDME"
+      ],
       "_original": {
         "reference_number": "1147",
         "jurisdiction": "ASEAN"
@@ -13848,6 +14409,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,4'-Bis(dimethylamino)benzophenone",
+        "Michler's ketone"
+      ],
       "_original": {
         "reference_number": "1149",
         "jurisdiction": "ASEAN"
@@ -13873,6 +14438,12 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 84777-06-0 / 131-18-0 / 605-50-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,2-Benzenedicarboxylic acid, dipentylester, branched and linear",
+        "n-Pentyl-isopentylphthalate",
+        "di-n-Pentyl phthalate",
+        "Diisopentylphthalate"
+      ],
       "_original": {
         "reference_number": "1151",
         "jurisdiction": "ASEAN"
@@ -13885,6 +14456,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzyl butyl phthalate",
+        "BBP"
+      ],
       "_original": {
         "reference_number": "1152",
         "jurisdiction": "ASEAN"
@@ -13958,6 +14533,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 137-17-7 / 21436-97-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,4,5-Trimethylaniline",
+        "2,4,5-trimethylaniline hydrochloride"
+      ],
       "_original": {
         "reference_number": "1158",
         "jurisdiction": "ASEAN"
@@ -13970,6 +14549,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,4'-Thiodianiline"
+      ],
       "_original": {
         "reference_number": "1159",
         "jurisdiction": "ASEAN"
@@ -13982,6 +14564,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,4'-Oxydianiline (p-aminophenyl ether)"
+      ],
       "_original": {
         "reference_number": "1160",
         "jurisdiction": "ASEAN"
@@ -14006,6 +14591,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "6-Methoxy-m-toluidine",
+        "p-Cresidine"
+      ],
       "_original": {
         "reference_number": "1162",
         "jurisdiction": "ASEAN"
@@ -14079,6 +14668,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 25154-52-3 / 84852-15-3",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nonylphenol",
+        "4-Nonylphenol, branched"
+      ],
       "_original": {
         "reference_number": "1168",
         "jurisdiction": "ASEAN"
@@ -14308,6 +14901,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 569-64-2 / 18015-76-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Malachite green hydrochloride [1] Malachite green oxalate"
+      ],
       "_original": {
         "reference_number": "1188",
         "jurisdiction": "ASEAN"
@@ -14393,6 +14989,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 99-55-8 / 51085-52-0",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "5-Nitro-o-toluidine [1] 5-Nitro-o-toluidine hydrochloride"
+      ],
       "_original": {
         "reference_number": "1195",
         "jurisdiction": "ASEAN"
@@ -14453,6 +15052,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Chlorotoluron",
+        "3-(3-Chloro-p-tolyl)-1,1-dimethylurea"
+      ],
       "_original": {
         "reference_number": "1200",
         "jurisdiction": "ASEAN"
@@ -14489,6 +15092,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "p-Phenetidine",
+        "4-Ethoxyaniline"
+      ],
       "_original": {
         "reference_number": "1203",
         "jurisdiction": "ASEAN"
@@ -14501,6 +15108,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "m-Phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1204",
         "jurisdiction": "ASEAN"
@@ -14597,6 +15207,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "6-Methoxy-2,3-pyridinediamine"
+      ],
       "_original": {
         "reference_number": "1212",
         "jurisdiction": "ASEAN"
@@ -14633,6 +15246,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,6-Bis(2-hydroxyethoxy)-3,5-pyridinediamine"
+      ],
       "_original": {
         "reference_number": "1215",
         "jurisdiction": "ASEAN"
@@ -14646,6 +15262,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 135043-65-1 / 29785-47-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Methoxymethyl-p-aminophenol"
+      ],
       "_original": {
         "reference_number": "1216",
         "jurisdiction": "ASEAN"
@@ -14659,6 +15278,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 20055-01-0 / 21616-59-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,5-Diamino-1-methylpyrazole"
+      ],
       "_original": {
         "reference_number": "1217",
         "jurisdiction": "ASEAN"
@@ -14707,6 +15329,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Methoxytoluene-2,5-diamine"
+      ],
       "_original": {
         "reference_number": "1221",
         "jurisdiction": "ASEAN"
@@ -14744,6 +15369,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N,N-Dimethyl-2,6-pyridinediamine"
+      ],
       "_original": {
         "reference_number": "1224",
         "jurisdiction": "ASEAN"
@@ -14769,6 +15397,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 72584-59-9 / 6566-48-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-(2-Methoxyethyl)-p-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1226",
         "jurisdiction": "ASEAN"
@@ -14781,6 +15412,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,4-Diamino-5-methylphenetol"
+      ],
       "_original": {
         "reference_number": "1227",
         "jurisdiction": "ASEAN"
@@ -14817,6 +15451,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Aminomethyl-p-aminophenol"
+      ],
       "_original": {
         "reference_number": "1230",
         "jurisdiction": "ASEAN"
@@ -14926,6 +15563,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 97404-14-3 / 13556-29-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "HC Red No 8"
+      ],
       "_original": {
         "reference_number": "1239",
         "jurisdiction": "ASEAN"
@@ -14939,6 +15579,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 158006-54-3 / 41959-35-7 / 73855-45-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tetrahydro-6-nitroquinoxaline"
+      ],
       "_original": {
         "reference_number": "1240",
         "jurisdiction": "ASEAN"
@@ -14975,6 +15618,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N,N'-Dihexadecyl-N,N'-bis(2-hydroxyethyl)propanediamide",
+        "Bishydroxyethyl Biscetyl Malonamide"
+      ],
       "_original": {
         "reference_number": "1243",
         "jurisdiction": "ASEAN"
@@ -14987,6 +15634,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1-Methyl-2,4,5-trihydroxybenzene"
+      ],
       "_original": {
         "reference_number": "1244",
         "jurisdiction": "ASEAN"
@@ -14999,6 +15649,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,6-Dihydroxy-4-methylpyridine"
+      ],
       "_original": {
         "reference_number": "1245",
         "jurisdiction": "ASEAN"
@@ -15011,6 +15664,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "5-Hydroxy-1,4-benzodioxane"
+      ],
       "_original": {
         "reference_number": "1246",
         "jurisdiction": "ASEAN"
@@ -15023,6 +15679,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3,4-Methylenedioxyphenol"
+      ],
       "_original": {
         "reference_number": "1247",
         "jurisdiction": "ASEAN"
@@ -15035,6 +15694,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3,4-Methylenedioxyaniline"
+      ],
       "_original": {
         "reference_number": "1248",
         "jurisdiction": "ASEAN"
@@ -15047,6 +15709,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydroxypyridinone"
+      ],
       "_original": {
         "reference_number": "1249",
         "jurisdiction": "ASEAN"
@@ -15059,6 +15724,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-Nitro-4-aminophenoxyethanol"
+      ],
       "_original": {
         "reference_number": "1250",
         "jurisdiction": "ASEAN"
@@ -15071,6 +15739,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Methoxy-4-nitrophenol (4-Nitroguaiacol)"
+      ],
       "_original": {
         "reference_number": "1251",
         "jurisdiction": "ASEAN"
@@ -15083,6 +15754,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "CI Acid Black 131"
+      ],
       "_original": {
         "reference_number": "1252",
         "jurisdiction": "ASEAN"
@@ -15095,6 +15769,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,3,5-Trihydroxybenzene (Phloroglucinol)"
+      ],
       "_original": {
         "reference_number": "1253",
         "jurisdiction": "ASEAN"
@@ -15107,6 +15784,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,2,4-Benzenetriacetate"
+      ],
       "_original": {
         "reference_number": "1254",
         "jurisdiction": "ASEAN"
@@ -15120,6 +15800,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 68478-64-8 / 158571-58-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ethanol, 2,2’-iminobis-, reaction products with epichlorohydrin and 2-nitro-1,4-benzenediamine (HC Blue No. 5)"
+      ],
       "_original": {
         "reference_number": "1255",
         "jurisdiction": "ASEAN"
@@ -15132,6 +15815,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine (HC Blue No. 4)"
+      ],
       "_original": {
         "reference_number": "1256",
         "jurisdiction": "ASEAN"
@@ -15144,6 +15830,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Aminobenzenesulfonic acid"
+      ],
       "_original": {
         "reference_number": "1257",
         "jurisdiction": "ASEAN"
@@ -15156,6 +15845,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3,3’-(Sulfonylbis(2-nitro-4,1-phenylene)imino)bis(6-(phenylamino)) benzenesulfonic acid"
+      ],
       "_original": {
         "reference_number": "1258",
         "jurisdiction": "ASEAN"
@@ -15169,6 +15861,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 89959-98-8 / 12221-69-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3(or 5)-((4-(Benzylmethylamino)phenyl)azo)-1,2-(or 1,4)-dimethyl-1H-1,2,4-triazolium"
+      ],
       "_original": {
         "reference_number": "1259",
         "jurisdiction": "ASEAN"
@@ -15181,6 +15876,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,2’-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl)azo)phenyl)imino)bisethanol(Disperse Brown 1)"
+      ],
       "_original": {
         "reference_number": "1260",
         "jurisdiction": "ASEAN"
@@ -15193,6 +15891,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzothiazolium, 2-[[4-[ethyl(2-hydroxyethyl)amino]phenyl]azo]-6-methoxy-3-methyl-"
+      ],
       "_original": {
         "reference_number": "1261",
         "jurisdiction": "ASEAN"
@@ -15205,6 +15906,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-[(4-Chloro-2-nitrophenyl)azo]-N-(2-methoxyphenyl)-3-oxobutanamide (Pigment Yellow 73)"
+      ],
       "_original": {
         "reference_number": "1262",
         "jurisdiction": "ASEAN"
@@ -15217,6 +15921,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,2’-[(3,3’-dichloro[1,1’biphenyl]-4,4’-diyl)bis(azo)]bis[3-oxo-N-phenylbutanamide] (Pigment Yellow 12)"
+      ],
       "_original": {
         "reference_number": "1263",
         "jurisdiction": "ASEAN"
@@ -15229,6 +15936,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,2’(1,2-Ethenediyl)bis[5-((4-ethoxyphenyl)azo]benzenesulfonic acid)"
+      ],
       "_original": {
         "reference_number": "1264",
         "jurisdiction": "ASEAN"
@@ -15241,6 +15951,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,3-Dihydro-2,2-dimethyl-6-[(4-(phenylazo)-1-naphthelenyl)azo]-1H-pyrimidine (Solvent Black 3)"
+      ],
       "_original": {
         "reference_number": "1265",
         "jurisdiction": "ASEAN"
@@ -15254,6 +15967,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 3442-21-5 / 34977-63-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3(or5)-[[4-[(7-amino-1-hydroxy-3-sulphonato-2-naphthyl)azo]-1-naphthyl]azo]salicylic acid"
+      ],
       "_original": {
         "reference_number": "1266",
         "jurisdiction": "ASEAN"
@@ -15266,6 +15982,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Naphthalenesulfonic acid, 7-(benzoylamino)-4-hydroxy-3-[[4-[(4-sulfophenyl)azo]phenyl]azo]-"
+      ],
       "_original": {
         "reference_number": "1267",
         "jurisdiction": "ASEAN"
@@ -15278,6 +15997,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "(micro-((7,7'-Iminobis(4-hydroxy-3-((2-hydroxy-5-(N-methylsulphamoyl)phenyl)azo)naphthalene-2-sulphonato))(6-)))dicuprate"
+      ],
       "_original": {
         "reference_number": "1268",
         "jurisdiction": "ASEAN"
@@ -15290,6 +16012,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-[(4-(Acetylamino)phenyl)azo]-4-hydroxy-7-[[[[5-hydroxy-6-(phenylazo)-7-sulfo-2-naphthalenyl] amino]carbonyl]amino]-2-naphthalenesulfonic acid"
+      ],
       "_original": {
         "reference_number": "1269",
         "jurisdiction": "ASEAN"
@@ -15315,6 +16040,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ethanaminium, N-(4-[bis[4-(diethylamino)phenyl]methylene]-2,5-cyclohexadien-1-ylidene)-N-ethyl-"
+      ],
       "_original": {
         "reference_number": "1271",
         "jurisdiction": "ASEAN"
@@ -15327,6 +16055,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3H-Indolium, 2-[[(4-methoxyphenyl)methylhydrazono]methyl]-1,3,3-trimethyl-"
+      ],
       "_original": {
         "reference_number": "1272",
         "jurisdiction": "ASEAN"
@@ -15339,6 +16070,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3H-Indolium, 2-(2-((2,4-dimethoxyphenyl)amino)ethenyl)-1,3,3-trimethyl-"
+      ],
       "_original": {
         "reference_number": "1273",
         "jurisdiction": "ASEAN"
@@ -15363,6 +16097,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phenoxazin-5-ium, 3,7-bis(diethylamino)-"
+      ],
       "_original": {
         "reference_number": "1275",
         "jurisdiction": "ASEAN"
@@ -15376,6 +16113,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 7057-57-0 / 966-62-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzo[a]phenoxazin-7-ium, 9-(dimethylamino)-"
+      ],
       "_original": {
         "reference_number": "1276",
         "jurisdiction": "ASEAN"
@@ -15388,6 +16128,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "6-Amino-2-(2,4-dimethylphenyl)-1H-benz[de]isoquinoline-1,3(2H)-dione (Solvent Yellow 44)"
+      ],
       "_original": {
         "reference_number": "1277",
         "jurisdiction": "ASEAN"
@@ -15401,6 +16144,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 67905-56-0 / 12217-43-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1-Amino-4-[[4-[(dimethylamino)methyl]phenyl]amino]anthraquinone"
+      ],
       "_original": {
         "reference_number": "1278",
         "jurisdiction": "ASEAN"
@@ -15413,6 +16159,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Laccaic Acid (CI Natural Red 25)"
+      ],
       "_original": {
         "reference_number": "1279",
         "jurisdiction": "ASEAN"
@@ -15426,6 +16175,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 6373-74-6 / 15347-52-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzenesulfonic acid, 5-[(2,4-dinitrophenyl)amino]-2-(phenylamino)-"
+      ],
       "_original": {
         "reference_number": "1280",
         "jurisdiction": "ASEAN"
@@ -15439,6 +16191,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 730-40-5 / 70170-61-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-[(4-Nitrophenyl)azo]aniline (Disperse Orange 3)"
+      ],
       "_original": {
         "reference_number": "1281",
         "jurisdiction": "ASEAN"
@@ -15451,6 +16206,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Nitro-m-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1282",
         "jurisdiction": "ASEAN"
@@ -15463,6 +16221,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1-Amino-4-(methylamino)-9,10-anthracenedione (Disperse Violet 4)"
+      ],
       "_original": {
         "reference_number": "1283",
         "jurisdiction": "ASEAN"
@@ -15475,6 +16236,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-Methyl-3-nitro-p-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1284",
         "jurisdiction": "ASEAN"
@@ -15487,6 +16251,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N1-(2-Hydroxyethyl)-4-nitro-o-phenylenediamine (HC Yellow No 5)"
+      ],
       "_original": {
         "reference_number": "1285",
         "jurisdiction": "ASEAN"
@@ -15499,6 +16266,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N1-(Tris(hydroxymethyl))methyl-4-nitro-1,2-phenylenediamine (HC Yellow No 3)"
+      ],
       "_original": {
         "reference_number": "1286",
         "jurisdiction": "ASEAN"
@@ -15511,6 +16281,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Nitro-N-hydroxyethyl-p-anisidine"
+      ],
       "_original": {
         "reference_number": "1287",
         "jurisdiction": "ASEAN"
@@ -15523,6 +16296,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N,N'-Dimethyl-N-Hydroxyethyl-3-nitro-p-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1288",
         "jurisdiction": "ASEAN"
@@ -15535,6 +16311,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-(N-Methyl-N-(4-methylamino-3-nitrophenyl)amino)propane-1,2-diol"
+      ],
       "_original": {
         "reference_number": "1289",
         "jurisdiction": "ASEAN"
@@ -15547,6 +16326,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Ethylamino-3-nitrobenzoic acid (N-Ethyl-3-Nitro PABA)"
+      ],
       "_original": {
         "reference_number": "1290",
         "jurisdiction": "ASEAN"
@@ -15559,6 +16341,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "(8-[(4-Amino-2-nitrophenyl)azo]-7-hydroxy-2 naphthyl)trimethylammonium"
+      ],
       "_original": {
         "reference_number": "1291",
         "jurisdiction": "ASEAN"
@@ -15571,6 +16356,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "5-((4-(Dimethylamino)phenyl)azo)-1,4-dimethyl-1H-1,2,4-triazolium"
+      ],
       "_original": {
         "reference_number": "1292",
         "jurisdiction": "ASEAN"
@@ -15583,6 +16371,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "m-Phenylenediamine, 4-(phenylazo)-"
+      ],
       "_original": {
         "reference_number": "1293",
         "jurisdiction": "ASEAN"
@@ -15595,6 +16386,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,3-Benzenediamine, 4-methyl-6-(phenylazo)-"
+      ],
       "_original": {
         "reference_number": "1294",
         "jurisdiction": "ASEAN"
@@ -15607,6 +16401,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,7-Naphthalenedisulfonic acid, 5-(acetylamino)-4-hydroxy-3-((2-methylphenyl)azo)-"
+      ],
       "_original": {
         "reference_number": "1295",
         "jurisdiction": "ASEAN"
@@ -15619,6 +16416,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,4'-[(4-Methyl-1,3-phenylene)bis(azo)]bis[6-methyl-1,3-benzenediamine] (Basic Brown 4)"
+      ],
       "_original": {
         "reference_number": "1296",
         "jurisdiction": "ASEAN"
@@ -15631,6 +16431,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzenaminium, 3-[[4-[[diamino(phenylazo)phenyl]azo]-2-methylphenyl]azo]-N,N,N-trimethyl-"
+      ],
       "_original": {
         "reference_number": "1297",
         "jurisdiction": "ASEAN"
@@ -15644,6 +16447,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 83803-98-9 / 2475-46-9 / 86722-66-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzenaminium, 3-[[4-[[diamino(phenylazo)phenyl]azo]-1-naphthalenyl]azo]-N,N,N-trimethyl"
+      ],
       "_original": {
         "reference_number": "1298",
         "jurisdiction": "ASEAN"
@@ -15656,6 +16462,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ethanaminium, N-(4-[(4-(diethylamino)phenyl)phenylmethylene]-2,5-cyclohexadien-1-ylidene)-N-ethyl-"
+      ],
       "_original": {
         "reference_number": "1299",
         "jurisdiction": "ASEAN"
@@ -15669,6 +16478,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 2475-46-9 / 86722-66-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "9,10-Anthracenedione, 1-[(2-hydroxyethyl)amino]-4-(methylamino)-"
+      ],
       "_original": {
         "reference_number": "1300",
         "jurisdiction": "ASEAN"
@@ -15681,6 +16493,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,4-Diamino-2-methoxy-9,10-anthracenedione (Disperse Red 11)"
+      ],
       "_original": {
         "reference_number": "1301",
         "jurisdiction": "ASEAN"
@@ -15693,6 +16508,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,4-Dihydroxy-5,8-bis[(2-hydroxyethyl)amino]anthraquinone (Disperse Blue 7)"
+      ],
       "_original": {
         "reference_number": "1302",
         "jurisdiction": "ASEAN"
@@ -15705,6 +16523,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1-[(3-Aminopropyl)amino]-4-(methylamino)anthraquinone"
+      ],
       "_original": {
         "reference_number": "1303",
         "jurisdiction": "ASEAN"
@@ -15717,6 +16538,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-[6-[(2-Chloro-4-hydroxyphenyl)imino]-4-methoxy-3-oxo-1,4-cyclohexadien-1-yl]acetamide (HC Yellow No 8)"
+      ],
       "_original": {
         "reference_number": "1304",
         "jurisdiction": "ASEAN"
@@ -15729,6 +16553,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "[6-[[3-Chloro-4-(methylamino)phenyl]imino]-4-methyl-3-oxocyclohexa-1,4-dien-1-yl]urea (HC Red No 9)"
+      ],
       "_original": {
         "reference_number": "1305",
         "jurisdiction": "ASEAN"
@@ -15741,6 +16568,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phenothiazin-5-ium, 3,7-bis(dimethylamino)-"
+      ],
       "_original": {
         "reference_number": "1306",
         "jurisdiction": "ASEAN"
@@ -15753,6 +16583,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,6-Bis(2-hydroxyethoxy)-m-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1307",
         "jurisdiction": "ASEAN"
@@ -15765,6 +16598,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "5-Amino-2,6-dimethoxy-3-hydroxypyridine"
+      ],
       "_original": {
         "reference_number": "1308",
         "jurisdiction": "ASEAN"
@@ -15777,6 +16613,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,4'-Diaminodiphenylamine"
+      ],
       "_original": {
         "reference_number": "1309",
         "jurisdiction": "ASEAN"
@@ -15790,6 +16629,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 148-71-0 / 24828-38-4 / 2051-79-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Diethylamino-o-toluidine"
+      ],
       "_original": {
         "reference_number": "1310",
         "jurisdiction": "ASEAN"
@@ -15803,6 +16645,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 93-05-0 / 6065-27-6 / 6283-63-2",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N,N-Diethyl-p-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1311",
         "jurisdiction": "ASEAN"
@@ -15816,6 +16661,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 99-98-9 / 6219-73-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N,N-Dimethyl-p-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1312",
         "jurisdiction": "ASEAN"
@@ -15828,6 +16676,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Toluene-3,4-diamine"
+      ],
       "_original": {
         "reference_number": "1313",
         "jurisdiction": "ASEAN"
@@ -15841,6 +16692,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 141614-05-3 / 113715-27-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,4-Diamino-5-methylphenoxyethanol"
+      ],
       "_original": {
         "reference_number": "1314",
         "jurisdiction": "ASEAN"
@@ -15853,6 +16707,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "6-Amino-o-cresol"
+      ],
       "_original": {
         "reference_number": "1315",
         "jurisdiction": "ASEAN"
@@ -15866,6 +16723,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 110952-46-0 / 135043-63-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydroxyethylaminomethyl-p-aminophenol"
+      ],
       "_original": {
         "reference_number": "1316",
         "jurisdiction": "ASEAN"
@@ -15878,6 +16738,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Amino-3-nitrophenol"
+      ],
       "_original": {
         "reference_number": "1317",
         "jurisdiction": "ASEAN"
@@ -15890,6 +16753,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Chloro-5-nitro-N-hydroxyethyl-p-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1318",
         "jurisdiction": "ASEAN"
@@ -15903,6 +16769,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 5307-14-2 / 18266-25-9 / 68239-83-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Nitro-p-phenylenediamine"
+      ],
       "_original": {
         "reference_number": "1319",
         "jurisdiction": "ASEAN"
@@ -15915,6 +16784,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydroxyethyl-2,6-dinitro-p-anisidine"
+      ],
       "_original": {
         "reference_number": "1320",
         "jurisdiction": "ASEAN"
@@ -15927,6 +16799,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "6-Nitro-2,5-pyridinediamine"
+      ],
       "_original": {
         "reference_number": "1321",
         "jurisdiction": "ASEAN"
@@ -15939,6 +16814,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phenazinium, 3,7-diamino-2,8-dimethyl-5-phenyl-"
+      ],
       "_original": {
         "reference_number": "1322",
         "jurisdiction": "ASEAN"
@@ -15952,6 +16830,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 16279-54-2 / 5610-64-0",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-Hydroxy-4-[(2-hydroxynaphthyl)azo]-7-nitronaphthalene-1-sulphonic acid"
+      ],
       "_original": {
         "reference_number": "1323",
         "jurisdiction": "ASEAN"
@@ -15964,6 +16845,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-[(2-nitro-4-(trifluoromethyl)phenyl)amino]propane-1,2-diol (HC Yellow No 6)"
+      ],
       "_original": {
         "reference_number": "1324",
         "jurisdiction": "ASEAN"
@@ -15976,6 +16860,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-[(4-chloro-2-nitrophenyl)amino]ethanol (HC Yellow No 12)"
+      ],
       "_original": {
         "reference_number": "1325",
         "jurisdiction": "ASEAN"
@@ -15989,6 +16876,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 173994-75-7 / 102767-27-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-[[4-[(2-Hydroxyethyl)Methylamino]-2-Nitrophenyl]amino]-1,2-propanediol"
+      ],
       "_original": {
         "reference_number": "1326",
         "jurisdiction": "ASEAN"
@@ -16002,6 +16892,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 114087-41-1 / 114087-42-2",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-[[4-[(2-Hydroxyethyl)amino]-2-nitrophenyl]amino]-1,2-propanediol"
+      ],
       "_original": {
         "reference_number": "1327",
         "jurisdiction": "ASEAN"
@@ -16027,6 +16920,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 3248-93-9 / 632-99-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-[(4-Aminophenyl)(4-iminocyclohexa-2,5-dien-1-ylidene)methyl]-o-toluidine"
+      ],
       "_original": {
         "reference_number": "1329",
         "jurisdiction": "ASEAN"
@@ -16040,6 +16936,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 2050-34-2 / 547-57-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-(2,4-Dihydroxyphenylazo)benzenesulphonic acid"
+      ],
       "_original": {
         "reference_number": "1330",
         "jurisdiction": "ASEAN"
@@ -16053,6 +16952,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 27757-79-5 / 6371-76-2",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-Hydroxy-4-(phenylazo)-2-naphthoic acid"
+      ],
       "_original": {
         "reference_number": "1331",
         "jurisdiction": "ASEAN"
@@ -16066,6 +16968,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 2321-07-5 / 518-47-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-(6-Hydroxy-3-oxo-(3H)-xanthen-9-yl)benzoic acid",
+        "Fluorescein"
+      ],
       "_original": {
         "reference_number": "1332",
         "jurisdiction": "ASEAN"
@@ -16079,6 +16985,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 596-03-2 / 4372-02-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4',5'-Dibromo-3',6'-dihydroxyspiro[isobenzofuran-1(3H),9'-[9H]xanthene]-3-one",
+        "4',5'-Dibromofluorescein",
+        "(Solvent Red 72)"
+      ],
       "_original": {
         "reference_number": "1333",
         "jurisdiction": "ASEAN"
@@ -16092,6 +17003,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 15086-94-9 / 17372-87-1 / 15876-39-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-(3,6-Dihydroxy-2,4,5,7-tetrabromoxanthen-9-yl)benzoic acid",
+        "Fluorescein, 2',4',5',7'-tetrabromo-",
+        "(Solvent Red 43)"
+      ],
       "_original": {
         "reference_number": "1334",
         "jurisdiction": "ASEAN"
@@ -16105,6 +17021,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 10213-95-3 / 6252-76-2",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Xanthylium, 9-(2-carboxyphenyl)-3-((2-methylphenyl)amino)-6-((2-methyl-4-sulfophenyl)amino)-, inner salt"
+      ],
       "_original": {
         "reference_number": "1335",
         "jurisdiction": "ASEAN"
@@ -16118,6 +17037,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 38577-97-8 / 33239-19-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3',6'-Dihydroxy-4',5'-diiodospiro(isobenzofuran-1(3H),9'-[9H]xanthene)-3-one",
+        "(Solvent Red 73)"
+      ],
       "_original": {
         "reference_number": "1336",
         "jurisdiction": "ASEAN"
@@ -16131,6 +17054,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 15905-32-5 / 16423-68-0 / 12227-78-0",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2',4',5',7'-Tetraiodofluorescein, its disodium salt (Acid Red 51; CI 45430)"
+      ],
       "_original": {
         "reference_number": "1337",
         "jurisdiction": "ASEAN"
@@ -16144,6 +17070,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 95-86-3 / 137-09-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1-Hydroxy-2,4-diaminobenzene (2,4-Diaminophenol)"
+      ],
       "_original": {
         "reference_number": "1338",
         "jurisdiction": "ASEAN"
@@ -16192,6 +17121,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Trisodium tris[5,6-dihydro-5-(hydroxyimino)-6-oxonaphthalene-2-sulphonate(2-)-N5,O6]ferrate(3-)"
+      ],
       "_original": {
         "reference_number": "1342",
         "jurisdiction": "ASEAN"
@@ -16204,6 +17136,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-(Phenylazo)resorcinol (Solvent Orange 1; CI 11920)"
+      ],
       "_original": {
         "reference_number": "1343",
         "jurisdiction": "ASEAN"
@@ -16216,6 +17151,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-[(4-Ethoxyphenyl)azo]naphthol (Solvent Red 3; CI 12010)"
+      ],
       "_original": {
         "reference_number": "1344",
         "jurisdiction": "ASEAN"
@@ -16228,6 +17166,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1-[(2-Chloro-4-nitrophenyl)azo]-2-naphthol (Pigment Red 4; CI 12085)"
+      ],
       "_original": {
         "reference_number": "1345",
         "jurisdiction": "ASEAN"
@@ -16240,6 +17181,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-Hydroxy-N-(o-tolyl)-4-[(2,4,5-trichlorophenyl)azo]naphthalene-2-carboxamide (Pigment Red 112; CI12370)"
+      ],
       "_original": {
         "reference_number": "1346",
         "jurisdiction": "ASEAN"
@@ -16252,6 +17196,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-(5-Chloro-2,4-dimethoxyphenyl)-4-[[5-[(diethylamino)sulphonyl]-2-methoxyphenyl]azo]-3-hydroxynaphthalene-2-carboxamide (Pigment Red 5; CI 12490)"
+      ],
       "_original": {
         "reference_number": "1347",
         "jurisdiction": "ASEAN"
@@ -16276,6 +17223,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Calcium 3-hydroxy-4-[(1-sulphonato-2-naphthyl)azo]-2-naphthoate Pigment Red 63:1"
+      ],
       "_original": {
         "reference_number": "1349",
         "jurisdiction": "ASEAN"
@@ -16541,6 +17491,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-Aminophenol (o-Aminophenol; CI 76520)"
+      ],
       "_original": {
         "reference_number": "1372",
         "jurisdiction": "ASEAN"
@@ -16553,6 +17506,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-(2-Nitro-4-aminophenyl)-allylamine (HC Red No 16)"
+      ],
       "_original": {
         "reference_number": "1373",
         "jurisdiction": "ASEAN"
@@ -16566,6 +17522,9 @@
       "Table_Type": "prohibited",
       "Conditions": "Note: Exception for Indonesia: include under Annex VI",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Isopropylparaben"
+      ],
       "_original": {
         "reference_number": "1374",
         "jurisdiction": "ASEAN"
@@ -16579,6 +17538,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 4247-02-3 / 84930-15-4; Note: Exception for Indonesia: include under Annex VI",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Isobutylparaben"
+      ],
       "_original": {
         "reference_number": "1375",
         "jurisdiction": "ASEAN"
@@ -16591,6 +17553,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phenylparaben"
+      ],
       "_original": {
         "reference_number": "1376",
         "jurisdiction": "ASEAN"
@@ -16604,6 +17569,9 @@
       "Table_Type": "prohibited",
       "Conditions": "Note: Exception for Indonesia: include under Annex VI",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benzylparaben"
+      ],
       "_original": {
         "reference_number": "1377",
         "jurisdiction": "ASEAN"
@@ -16616,6 +17584,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pentylparaben"
+      ],
       "_original": {
         "reference_number": "1378",
         "jurisdiction": "ASEAN"
@@ -16641,6 +17612,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 51414-25-6 / 31906-04-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3- and 4-(4-Hydroxy-4-methylpentyl) cyclohex-3-ene-1-carbaldehyde",
+        "HICC"
+      ],
       "_original": {
         "reference_number": "1380",
         "jurisdiction": "ASEAN"
@@ -16727,6 +17702,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 556-67-2 / 293-51-6",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Octamethylcyclotetrasiloxane"
+      ],
       "_original": {
         "reference_number": "1388",
         "jurisdiction": "ASEAN"
@@ -16751,6 +17729,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Acetaldehyde",
+        "ethanal"
+      ],
       "_original": {
         "reference_number": "1391",
         "jurisdiction": "ASEAN"
@@ -16775,6 +17757,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-Methyl-2-pyrrolidone",
+        "1-methyl-2-pyrrolidone"
+      ],
       "_original": {
         "reference_number": "1393",
         "jurisdiction": "ASEAN"
@@ -16787,6 +17773,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Diboron trioxide",
+        "boric oxide"
+      ],
       "_original": {
         "reference_number": "1394",
         "jurisdiction": "ASEAN"
@@ -16800,6 +17790,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 15120-21-5 / 7632-04-4 / 10332-33-9 / 10486-00-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Sodium perborate",
+        "Sodium peroxometaborate",
+        "sodium peroxoborate"
+      ],
       "_original": {
         "reference_number": "1397",
         "jurisdiction": "ASEAN"
@@ -16813,6 +17808,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 13517-20-9 / 37244-98-7 / 10486-00-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Perboric acid (H3BO2(O2)), monosodium salt trihydrate",
+        "Perboric acid, sodium salt, tetrahydrate",
+        "Perboric acid (HBO(O2)), sodium salt, tetrahydrate sodium peroxoborate hexahydrate"
+      ],
       "_original": {
         "reference_number": "1398",
         "jurisdiction": "ASEAN"
@@ -16826,6 +17826,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 11138-47-9 / 12040-72-1 / 10332-33-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Perboric acid, sodium salt",
+        "Perboric acid, sodium salt, monohydrate",
+        "Perboric acid (HBO(O2)), sodium salt, monohydrate"
+      ],
       "_original": {
         "reference_number": "1399",
         "jurisdiction": "ASEAN"
@@ -16862,6 +17867,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Mancozeb",
+        "manganese ethylenebis(dithiocarbamate) (polymeric) complex with zinc salt"
+      ],
       "_original": {
         "reference_number": "1402",
         "jurisdiction": "ASEAN"
@@ -16874,6 +17883,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Maneb",
+        "manganese ethylenebis(dithiocarbamate) (polymeric)"
+      ],
       "_original": {
         "reference_number": "1403",
         "jurisdiction": "ASEAN"
@@ -16886,6 +17899,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Benfuracarb",
+        "ethyl N-[2,3-dihydro-2,2-dimethylbenzofuran-7-yloxycarbonyl(methyl)aminothio]-N-isopropyl- ß-alaninate"
+      ],
       "_original": {
         "reference_number": "1404",
         "jurisdiction": "ASEAN"
@@ -16910,6 +17927,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Chlorpropham",
+        "isopropyl 3-chlorocarbanilate"
+      ],
       "_original": {
         "reference_number": "1406",
         "jurisdiction": "ASEAN"
@@ -16958,6 +17979,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phoxim",
+        "a-(diethoxy-phosphinothioylimino) phenylacetonitrile"
+      ],
       "_original": {
         "reference_number": "1410",
         "jurisdiction": "ASEAN"
@@ -16970,6 +17995,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Glufosinate ammonium",
+        "ammonium 2-amino-4-(hydroxymethylphosphinyl)butyrate"
+      ],
       "_original": {
         "reference_number": "1411",
         "jurisdiction": "ASEAN"
@@ -16982,6 +18011,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "\"Reaction mass of: dimethyl (2-(hydroxymethylcarbamoyl)ethyl)phosphonate",
+        "diethyl (2-(hydroxymethylcarbamoyl)ethyl)phosphonate",
+        "methyl ethyl (2-(hydroxymethylcarbamoyl)ethyl)phosphonate\""
+      ],
       "_original": {
         "reference_number": "1412",
         "jurisdiction": "ASEAN"
@@ -17006,6 +18040,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "\"Reaction mass of: 4,7-bis(mercaptomethyl)-3,6,9-trithia-1,11-undecanedithiol",
+        "4,8-bis(mercaptomethyl)-3,6,9-trithia-1,11-undecanedithiol",
+        "5,7-bis(mercaptomethyl)-3,6,9-trithia-1,11-undecanedithiol\""
+      ],
       "_original": {
         "reference_number": "1414",
         "jurisdiction": "ASEAN"
@@ -17079,6 +18118,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 13138-45-9 / 14216-75-2",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel dinitrate",
+        "Nitric acid, nickel salt"
+      ],
       "_original": {
         "reference_number": "1420",
         "jurisdiction": "ASEAN"
@@ -17127,6 +18170,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel diperchlorate",
+        "perchloric acid, nickel(II) salt"
+      ],
       "_original": {
         "reference_number": "1424",
         "jurisdiction": "ASEAN"
@@ -17140,6 +18187,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 13842-46-1 / 15699-18-0",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel dipotassium bis(sulfate)",
+        "Diammonium nickel bis(sulfate) [2] 13842-46"
+      ],
       "_original": {
         "reference_number": "1425",
         "jurisdiction": "ASEAN"
@@ -17152,6 +18203,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel bis(sulfamidate)",
+        "nickel sulfamate"
+      ],
       "_original": {
         "reference_number": "1426",
         "jurisdiction": "ASEAN"
@@ -17165,6 +18220,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 3349-06-2 / 15843-02-4 / 68134-59-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel diformate",
+        "Formic acid, nickel salt",
+        "Formic acid, copper nickel salt"
+      ],
       "_original": {
         "reference_number": "1428",
         "jurisdiction": "ASEAN"
@@ -17178,6 +18238,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 373-02-4 / 14998-37-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel di(acetate)",
+        "Nickel acetate [2] 373-02"
+      ],
       "_original": {
         "reference_number": "1429",
         "jurisdiction": "ASEAN"
@@ -17214,6 +18278,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel(II) stearate",
+        "nickel(II) octadecanoate"
+      ],
       "_original": {
         "reference_number": "1432",
         "jurisdiction": "ASEAN"
@@ -17251,6 +18319,12 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 10028-18-9 / 13462-88-9 / 13462-90-3 / 11132-10-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel difluoride",
+        "Nickel dibromide",
+        "Nickel diiodide",
+        "Nickel potassium fluoride"
+      ],
       "_original": {
         "reference_number": "1435",
         "jurisdiction": "ASEAN"
@@ -17288,6 +18362,16 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 14332-34-4 / 18718-11-1 / 10381-36-9 / 14448-18-1 / 14507-36-9 / 36026-88-7 / 17169-61-8 / 19372-20-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "\"Nickel hydrogen phosphate",
+        "Nickel bis(dihydrogen phosphate)",
+        "Trinickel bis(orthophosphate)",
+        "Dinickel diphosphate",
+        "Nickel bis(phosphinate)",
+        "Nickel phosphinate",
+        "Phosphoric acid, calcium nickel salt",
+        "Diphosphoric acid, nickel(II) salt [8]\""
+      ],
       "_original": {
         "reference_number": "1438",
         "jurisdiction": "ASEAN"
@@ -17337,6 +18421,13 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 21784-78-1 / 13775-54-7 / 31748-25-1 / 37321-15-6 / 12519-85-6",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel(II) silicate",
+        "Dinickel orthosilicate",
+        "Nickel silicate (3:4)",
+        "Silicic acid, nickel salt",
+        "Trihydrogen hydroxybis[orthosilicato(4-)]trinickelate(3-)"
+      ],
       "_original": {
         "reference_number": "1442",
         "jurisdiction": "ASEAN"
@@ -17361,6 +18452,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Trinickel bis(arsenate)",
+        "nickel(II) arsenate"
+      ],
       "_original": {
         "reference_number": "1444",
         "jurisdiction": "ASEAN"
@@ -17374,6 +18469,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 547-67-1 / 20543-06-0",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel oxalate",
+        "Oxalic acid, nickel salt"
+      ],
       "_original": {
         "reference_number": "1445",
         "jurisdiction": "ASEAN"
@@ -17423,6 +18522,14 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 68186-89-0 / 58591-45-0 / 12737-30-3 / 27016-75-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cobalt nickel gray periclase",
+        "C.I. Pigment Black 25",
+        "C.I. 77332",
+        "Cobalt nickel dioxide",
+        "Cobalt nickel oxide",
+        "Nickel arsenide"
+      ],
       "_original": {
         "reference_number": "1449",
         "jurisdiction": "ASEAN"
@@ -17435,6 +18542,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel tin trioxide",
+        "nickel stannate"
+      ],
       "_original": {
         "reference_number": "1450",
         "jurisdiction": "ASEAN"
@@ -17520,6 +18631,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 12068-61-0 / 27016-75-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel diarsenide [1] Nickel arsenide"
+      ],
       "_original": {
         "reference_number": "1457",
         "jurisdiction": "ASEAN"
@@ -17532,6 +18646,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel barium titanium primrose priderite",
+        "C.I. Pigment Yellow 157",
+        "C.I. 77900"
+      ],
       "_original": {
         "reference_number": "1458",
         "jurisdiction": "ASEAN"
@@ -17545,6 +18664,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 67952-43-6 / 14550-87-9 / 71720-48-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel dichlorate",
+        "Nickel dibromate",
+        "Ethyl hydrogen sulfate, nickel(II) salt"
+      ],
       "_original": {
         "reference_number": "1459",
         "jurisdiction": "ASEAN"
@@ -17584,6 +18708,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 7757-95-1 / 15851-52-2 / 15852-21-8 / 68130-36-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel(II) sulfite [1] Nickel tellurium trioxide [2] Nickel tellurium tetraoxide [3] Molybdenum nickel hydroxide oxide phosphate"
+      ],
       "_original": {
         "reference_number": "1461",
         "jurisdiction": "ASEAN"
@@ -17597,6 +18724,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 12007-00-0 / 12007-01-1 / 12007-02-2",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nickel boride (NiB) [1] Dinickel boride [2] Trinickel boride [3] Nickel boride"
+      ],
       "_original": {
         "reference_number": "1462",
         "jurisdiction": "ASEAN"
@@ -17610,6 +18740,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 12619-90-8 / 12059-14-2 / 12201-89-7 / 12035-64-2 / 65229-23-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dinickel silicide [5] Nickel disilicide [6] Dinickel phosphide [7] Nickel boron phosphide"
+      ],
       "_original": {
         "reference_number": "1462",
         "jurisdiction": "ASEAN"
@@ -17659,6 +18792,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dibutyltin dichloride",
+        "(DBTC) 683-18"
+      ],
       "_original": {
         "reference_number": "1466",
         "jurisdiction": "ASEAN"
@@ -17695,6 +18832,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,2-Epoxy-4-epoxyethylcyclohexane",
+        "4-vinylcyclohexene diepoxide"
+      ],
       "_original": {
         "reference_number": "1469",
         "jurisdiction": "ASEAN"
@@ -17719,6 +18860,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-(2-Aminoethylamino)ethanol",
+        "AEEA"
+      ],
       "_original": {
         "reference_number": "1471",
         "jurisdiction": "ASEAN"
@@ -17743,6 +18888,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,3-Epoxypropyltrimethylammonium chloride",
+        "glycidyl trimethylammonium chloride"
+      ],
       "_original": {
         "reference_number": "1473",
         "jurisdiction": "ASEAN"
@@ -17827,6 +18976,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Profoxydim",
+        "2-{(EZ)-1-[(2RS)-2-(4-chlorophenoxy)propoxyimino]butyl}-3-hydroxy-5-(thian-3-yl)cyclohex-2-en-1-one"
+      ],
       "_original": {
         "reference_number": "1480",
         "jurisdiction": "ASEAN"
@@ -17839,6 +18992,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tepraloxydim",
+        "(RS)-(EZ)-2-{1-[(2E)-3-chloroallyloxyimino]propyl}-3-hydroxy-5-perhydropyran-4-ylcyclohex-2-en-1-one"
+      ],
       "_original": {
         "reference_number": "1481",
         "jurisdiction": "ASEAN"
@@ -17875,6 +19032,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Reaction mass of: Ca salicylates (branched C10-14 and C18-30 alkylated)",
+        "Ca phenates (branched C10-14 and C18-30 alkylated)",
+        "Ca sulfurised phenates (branched C10-14 and C18-30 alkylated)"
+      ],
       "_original": {
         "reference_number": "1484",
         "jurisdiction": "ASEAN"
@@ -17887,6 +19049,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,2-Benzenedicarboxylic acid",
+        "di-C6-8-branched alkylesters, C7-rich"
+      ],
       "_original": {
         "reference_number": "1485",
         "jurisdiction": "ASEAN"
@@ -17899,6 +19065,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Reaction mass of: diester of 4,4'-methylenebis[2-(2-hydroxy-5-methylbenzyl)-3,6-dimethylphenol] and 6-diazo-5,6-dihydro-5-oxonaphthalene-1-sulfonic acid (1:2)",
+        "triester of 4,4'-methylenebis[2-(2-hydroxy-5-methylbenzyl)-3,6-dimethylphenol] and 6-diazo-5,6-dihydro-5-oxonaphthalene-1-sulfonic acid (1:3)"
+      ],
       "_original": {
         "reference_number": "1486",
         "jurisdiction": "ASEAN"
@@ -17984,6 +19154,17 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 1763-23-1 / 2795-39-3 / 70225-14-8 / 29081-56-9 / 29457-72-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Perfluorooctane sulfonic acid",
+        "heptadecafluorooctane-1-sulfonic acid",
+        "Potassium perfluorooctanesulfonate",
+        "potassium heptadecafluorooctane-1-sulfonate",
+        "Diethanolamine perfluorooctane sulfonate",
+        "Ammonium perfluorooctane sulfonate",
+        "ammonium heptadecafluorooctanesulfonate",
+        "Lithium perfluorooctane sulfonate",
+        "lithium heptadecafluorooctanesulfonate"
+      ],
       "_original": {
         "reference_number": "1493",
         "jurisdiction": "ASEAN"
@@ -18044,6 +19225,12 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Trifluralin",
+        "a,a,a-trifluoro-2,6-dinitro-N,N-dipropyl-p-toluidine",
+        "2,6-dinitro-N,N-dipropyl-4-trifluoromethylaniline",
+        "N,N-dipropyl-2,6-dinitro-4-trifluoromethylaniline"
+      ],
       "_original": {
         "reference_number": "1498",
         "jurisdiction": "ASEAN"
@@ -18080,6 +19267,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Reaction mass of: triammonium 6-amino-3-((2,5-diethoxy-4-(3-phosphonophenyl)azo)phenyl)azo-4-hydroxy-2-naphthalenesulfonate",
+        "diammonium 3-((4-((7-amino-1-hydroxy-3-sulfo-naphthalen-2-yl)azo)-2,5-diethoxyphenyl)azo)benzoate"
+      ],
       "_original": {
         "reference_number": "1501",
         "jurisdiction": "ASEAN"
@@ -18141,6 +19332,12 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 5470-11-1 / 10039-54-0",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydroxylammonium chloride",
+        "hydroxylamine hydrochloride",
+        "Bis(hydroxylammonium) sulfate",
+        "hydroxylamine sulfate (2:1)"
+      ],
       "_original": {
         "reference_number": "1506",
         "jurisdiction": "ASEAN"
@@ -18153,6 +19350,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "\"Diaminotoluene, methyl-phenylenediamine, technical product-reaction mass of [4-methyl-m-phenylenediamine and 2-methyl-m-phenylenediamine] Methyl-phenylene diamine",
+        "diaminotoluene\""
+      ],
       "_original": {
         "reference_number": "1507",
         "jurisdiction": "ASEAN"
@@ -18165,6 +19366,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Mepanipyrim",
+        "4-methyl-N-phenyl-6-(1-propynyl)-2-pyrimidinamine"
+      ],
       "_original": {
         "reference_number": "1508",
         "jurisdiction": "ASEAN"
@@ -18178,6 +19383,13 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 10046-00-1 / 20845-01-6 / 19098-16-9 / 53933-48-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hydroxylammonium hydrogensulfate",
+        "hydroxylamine sulfate(1:1)",
+        "Hydroxylamine phosphate",
+        "Hydroxylamine dihydrogenphosphate",
+        "Hydroxylamine 4-methylbenzenesulfonate"
+      ],
       "_original": {
         "reference_number": "1509",
         "jurisdiction": "ASEAN"
@@ -18202,6 +19414,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Biphenyl-3,3',4,4'-tetrayltetraamine",
+        "diaminobenzidine"
+      ],
       "_original": {
         "reference_number": "1511",
         "jurisdiction": "ASEAN"
@@ -18215,6 +19431,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 6094-40-2 / 142-64-3 / 1951-97-9",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Piperazine hydrochloride",
+        "Piperazine dihydrochloride",
+        "Piperazine phosphate"
+      ],
       "_original": {
         "reference_number": "1512",
         "jurisdiction": "ASEAN"
@@ -18323,6 +19544,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ethidium bromide",
+        "3,8-diamino-1-ethyl-6-phenylphenantridinium bromide"
+      ],
       "_original": {
         "reference_number": "1521",
         "jurisdiction": "ASEAN"
@@ -18347,6 +19572,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-Amino-9-ethyl carbazole",
+        "9-ethylcarbazol-3-ylamine"
+      ],
       "_original": {
         "reference_number": "1523",
         "jurisdiction": "ASEAN"
@@ -18371,6 +19600,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Forchlorfenuron",
+        "1-(2-chloro-4-pyridyl)-3-phenylurea"
+      ],
       "_original": {
         "reference_number": "1525",
         "jurisdiction": "ASEAN"
@@ -18383,6 +19616,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tetrahydro-1,3-dimethyl-1H-pyrimidin-2-one",
+        "dimethyl propyleneurea"
+      ],
       "_original": {
         "reference_number": "1526",
         "jurisdiction": "ASEAN"
@@ -18407,6 +19644,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ketoconazole",
+        "1-[4-[4-[[(2SR,4RS)-2-(2,4-dichlorophenyl)-2-(imidazol-1-ylmethyl)-1,3-dioxolan-4-yl]methoxy]phenyl]piperazin-1-yl]ethanone"
+      ],
       "_original": {
         "reference_number": "1528",
         "jurisdiction": "ASEAN"
@@ -18419,6 +19660,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metconazole",
+        "(1RS,5RS;1RS,5SR)-5-(4-chlorobenzyl)-2,2-dimethyl-1-(1H-1,2,4-triazol-1-ylmethyl)cyclopentanol"
+      ],
       "_original": {
         "reference_number": "1529",
         "jurisdiction": "ASEAN"
@@ -18455,6 +19700,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Trimethylopropane tri(3-aziridinylpropanoate)",
+        "TAZ"
+      ],
       "_original": {
         "reference_number": "1532",
         "jurisdiction": "ASEAN"
@@ -18468,6 +19717,15 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 101-68-8 / 2536-05-2 / 5873-54-1 / 26447-40-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,4'-Methylenediphenyl diisocyanate",
+        "diphenylmethane-4,4'-diisocyanate",
+        "2,2'-Methylenediphenyl diisocyanate",
+        "diphenylmethane-2,2'-diisocyanate",
+        "o-(p- Isocyanatobenzyl)phenyl isocyanate",
+        "diphenylmethane-2,4'-diisocyanate",
+        "Methylenediphenyl diisocyanate"
+      ],
       "_original": {
         "reference_number": "1533",
         "jurisdiction": "ASEAN"
@@ -18480,6 +19738,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cinidon ethyl",
+        "ethyl (Z)-2-chloro-3-[2-chloro-5-(cyclohex-1-ene-1,2-dicarboximido)phenyl]acrylate"
+      ],
       "_original": {
         "reference_number": "1534",
         "jurisdiction": "ASEAN"
@@ -18504,6 +19766,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dimoxystrobin",
+        "(E)-2-(methoxyimino)-N-methyl-2-[a-(2,5-xylyloxy)-o-tolyl]acetamide"
+      ],
       "_original": {
         "reference_number": "1536",
         "jurisdiction": "ASEAN"
@@ -18528,6 +19794,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Reaction mass of: 2,2'-[(3,3'-dichloro[1,1'-biphenyl]-4,4'-diyl)bis(azo)]bis[N-(2,4-dimethylphenyl)]-3-oxo-butanamide",
+        "2-[[3,3'-dichloro-4'-[[1[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo][1,1'-biphenyl]-4-yl]azo]-N-(2-methylphenyl)-3-oxo-butanamide",
+        "2-[[3,3'-dichloro-4'-[[1[[(2,4-dimethylphenyl)amino]carbonyl]-2-oxopropyl]azo][1,1'-biphenyl]-4-yl]azo]-N-(2-carboxylphenyl)-3- oxo-butanamide"
+      ],
       "_original": {
         "reference_number": "1538",
         "jurisdiction": "ASEAN"
@@ -18541,6 +19812,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 85536-20-5 / 85536-19-2 / 90641-12-6 / 90989-38-1 / 91995-20-9 / 92062-36-7 / 91995-61-8 / 101316-63-6 / 93821-38-6 / 90641-02-4 / 101316-62-5 / 90641-03-5 / 65996-79-4 / 101794-90-5 / 90640-87-2 / 84650-03-3 / 65996-82-9 / 90641-01-3 / 65996-87-4 / 90640-99-6 / 68391-11-7 / 92062-33-4 / 91082-52-9 / 68937-63-3 / 92062-28-7 / 92062-27-6 / 91082-53-0 / 91995-31-2 / 91995-35-6 / 91995-66-3 / 122070-79-5 / 122070-80-8 / 65996-78-3 / 94114-52-0 / 94114-53-1 / 94114-54-2 / 94114-56-4 / 94114-57-5 / 90641-11-5 / 8006-61-9 / 8030-30-6 / 8032-32-4 / 64741-41-9 / 64741-42-0 / 64741-46-4 / 64742-89-8 / 68410-05-9 / 68514-15-8 / 68606-11-1 / 68783-12-0 / 68921-08-4 / 101631-20-3 / 64741-64-6 / 64741-65-7 / 64741-66-8 / 64741-70-4 / 64741-84-0 / 64741-92-0 / 68410-71-9 / 68425-35-4 / 68527-27-5 / 91995-53-8 / 92045-49-3 / 92045-55-1 / 92045-58-4 / 92045-64-2 / 101316-67-0 / 64741-54-4 / 64741-55-5 / 68476-46-0 / 68783-09-5 / 91995-50-5 / 92045-50-6 / 92045-59-5 / 92128-94-4 / 101794-97-2 / 101896-28-0 / 64741-63-5 / 64741-68-0 / 68475-79-6 / 68476-47-1 / 68478-15-9 / 68513-03-1 / 68513-63-3 / 68514-79-4 / 68919-37-9 / 68955-35-1 / 85116-58-1 / 91995-18-5 / 93571-75-6 / 93572-29-3 / 93572-35-1 / 93572-36-2 / 64741-74-8 / 64741-83-9 / 67891-79-6 / 67891-80-9 / 68425-29-6 / 68475-70-7 / 68603-00-9 / 68603-01-0 / 68603-03-2 / 68955-29-3 / 92045-65-3 / 64742-48-9 / 64742-49-0 / 64742-73-0 / 68410-96-8 / 68410-97-9 / 68410-98-0 / 68512-78-7 / 85116-60-5 / 85116-61-6 / 92045-51-7 / 92045-52-8 / 92045-57-3 / 92045-61-9 / 92062-15-2 / 93165-55-0 / 93763-33-8 / 93763-34-9 / 64741-47-5 / 64741-48-6 / 64741-69-1 / 64741-78-2 / 64741-87-3 / 64742-15-0 / 64742-22-9 / 64742-23-0 / 64742-66-1 / 64742-83-2 / 64742-95-6 / 68131-49-7 / 68477-34-9 / 68477-50-9 / 68477-53-2 / 68477-55-4 / 68477-61-2 / 68477-89-4 / 68478-12-6 / 68478-16-0 / 68513-02-0 / 68516-20-1 / 68527-21-9 / 68527-22-0 / 68527-23-1 / 68527-26-4 / 68603-08-7 / 68606-10-0 / 68783-66-4 / 68919-39-1 / 68921-09-5 / 85116-59-2 / 86290-81-5 / 90989-42-7 / 91995-38-9 / 91995-41-4 / 91995-68-5 / 92045-53-9 / 92045-60-8 / 92045-62-0 / 92045-63-1 / 92201-97-3 / 93165-19-6 / 94114-03-1 / 95009-23-7 / 97926-43-7 / 98219-46-6 / 98219-47-7 / 101316-56-7 / 101316-66-9 / 101316-76-1 / 101795-01-1 / 102110-14-5 / 68476-50-6 / 68476-55-1 / 90989-39-2",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Petroleum, coal, tar and natural gas"
+      ],
       "_original": {
         "reference_number": "1539",
         "jurisdiction": "ASEAN"
@@ -18554,6 +19828,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 90640-85-0 / 92061-93-3 / 90640-84-9 / 61789-28-4 / 70321-79-8 / 122384-77-4 / 70321-80-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Petroleum, coal, tar and natural gas"
+      ],
       "_original": {
         "reference_number": "1540",
         "jurisdiction": "ASEAN"
@@ -18567,6 +19844,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 85029-51-2 / 84650-04-4 / 84989-09-3 / 91995-49-2 / 121620-47-1 / 121620-48-2 / 90640-90-7 / 90641-04-6 / 101896-27-9 / 101794-91-6 / 91995-48-1 / 90641-05-7 / 84989-12-8 / 121620-46-0 / 90640-81-6 / 90640-82-7 / 92061-92-2 / 91995-15-2 / 91995-16-3 / 91995-17-4 / 101316-87-4 / 122384-78-5 / 84988-93-2 / 90640-88-3 / 65996-83-0 / 90640-89-4 / 90641-06-8 / 65996-85-2 / 101316-86-3 / 92062-22-1 / 96690-55-0 / 84989-04-8 / 84989-05-9 / 84989-06-0 / 84989-03-7 / 84989-07-1 / 68477-23-6 / 68555-24-8 / 91079-47-9 / 92062-26-5 / 94114-29-1 / 90641-00-2 / 68513-87-1 / 70321-67-4 / 92062-29-8 / 100801-63-6 / 100801-65-8 / 100801-66-9 / 73665-18-6 / 68815-21-4 / 65996-86-3 / 65996-84-1",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Petroleum, coal, tar and natural gas"
+      ],
       "_original": {
         "reference_number": "1541",
         "jurisdiction": "ASEAN"
@@ -18580,6 +19860,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 68607-11-4 / 68783-06-2 / 68814-67-5 / 68814-90-4 / 68911-58-0 / 68911-59-1 / 68919-01-7 / 68919-02-8 / 68919-03-9 / 68919-04-0 / 68919-07-3 / 68919-08-4 / 68919-11-9 / 68919-12-0 / 68952-79-4 / 68952-80-7 / 68955-33-9 / 68989-88-8 / 92045-15-3 / 92045-16-4 / 92045-17-5 / 92045-18-6 / 92045-19-7 / 92045-20-0 / 68131-75-9 / 68307-98-2 / 68307-99-3 / 68308-00-9 / 68308-01-0 / 68308-10-1 / 68308-03-2 / 68308-04-3 / 68308-05-4 / 68308-06-5 / 68308-07-6 / 68308-09-8 / 68308-11-2 / 68308-12-3 / 68409-99-4 / 68475-57-0 / 68475-58-1 / 68475-59-2 / 68475-60-5 / 68476-26-6 / 68476-29-9 / 68476-40-4 / 68476-42-6 / 68476-49-3 / 68476-85-7 / 68476-86-8 / 68477-33-8 / 68477-35-0 / 68477-69-0 / 68477-70-3 / 68477-71-4 / 68477-72-5 / 68308-08-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Petroleum, coal, tar and natural gas"
+      ],
       "_original": {
         "reference_number": "1542",
         "jurisdiction": "ASEAN"
@@ -18629,6 +19912,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 25637-99-4 / 3194-55-6",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hexabromocyclododecane",
+        "1,2,5,6,9,10- Hexabromocyclododecane"
+      ],
       "_original": {
         "reference_number": "1546",
         "jurisdiction": "ASEAN"
@@ -18654,6 +19941,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 71751-41-2 / 65195-55-3",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Abamectin (combination of avermectin B1a and avermectin B1b)",
+        "Avermectin B1a"
+      ],
       "_original": {
         "reference_number": "1548",
         "jurisdiction": "ASEAN"
@@ -18678,6 +19969,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Leucomalachite green",
+        "N,N,N',N'-tetramethyl-4,4'-benzylidenedianiline"
+      ],
       "_original": {
         "reference_number": "1550",
         "jurisdiction": "ASEAN"
@@ -18690,6 +19985,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Fuberidazole",
+        "2-(2-furyl)-1H-benzimidazole"
+      ],
       "_original": {
         "reference_number": "1551",
         "jurisdiction": "ASEAN"
@@ -18702,6 +20001,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metazachlor",
+        "2-chloro-N-(2,6-dimethylphenyl)-N-(1H-pyrazol-1-ylmethyl)acetamide 67129-08"
+      ],
       "_original": {
         "reference_number": "1552",
         "jurisdiction": "ASEAN"
@@ -18762,6 +20065,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Sulcotrione",
+        "2-[2-chloro-4-(methylsulfonyl)benzoyl]cyclohexane-1,3-dione"
+      ],
       "_original": {
         "reference_number": "1557",
         "jurisdiction": "ASEAN"
@@ -18774,6 +20081,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Bifenthrin",
+        "(2-methylbiphenyl-3-yl)methyl rel-(1R,3R)-3-[(1Z)-2-chloro-3,3,3-trifluoroprop-1-en-1-yl]-2,2-dimethylcyclopropanecarboxylate"
+      ],
       "_original": {
         "reference_number": "1558",
         "jurisdiction": "ASEAN"
@@ -18822,6 +20133,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-Ethyl-2-pyrrolidone",
+        "1-ethylpyrrolidin-2-one"
+      ],
       "_original": {
         "reference_number": "1562",
         "jurisdiction": "ASEAN"
@@ -18834,6 +20149,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Proquinazid",
+        "6-iodo-2-propoxy-3-propylquinazolin-4(3H)-one"
+      ],
       "_original": {
         "reference_number": "1563",
         "jurisdiction": "ASEAN"
@@ -18870,6 +20189,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Aclonifen",
+        "2-chloro-6-nitro-3-phenoxyaniline"
+      ],
       "_original": {
         "reference_number": "1566",
         "jurisdiction": "ASEAN"
@@ -18918,6 +20241,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tralkoxydim",
+        "2-(N-ethoxypropanimidoyl)-3-hydroxy-5-mesitylcyclohex-2-en-1-one"
+      ],
       "_original": {
         "reference_number": "1570",
         "jurisdiction": "ASEAN"
@@ -18930,6 +20257,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cycloxydim",
+        "2-(N-ethoxybutanimidoyl)-3-hydroxy-5-(tetrahydro-2H-thiopyran-3-yl)cyclohex-2-en-1-one"
+      ],
       "_original": {
         "reference_number": "1571",
         "jurisdiction": "ASEAN"
@@ -18942,6 +20273,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Fluazinam",
+        "3-chloro-N-[3-chloro-2,6-dinitro-4-(trifluoromethyl)phenyl]-5-(trifluoromethyl)pyridin-2-amine"
+      ],
       "_original": {
         "reference_number": "1572",
         "jurisdiction": "ASEAN"
@@ -18954,6 +20289,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Penconazole",
+        "1-[2-(2,4-dichlorophenyl)pentyl]-1H-1,2,4-triazole"
+      ],
       "_original": {
         "reference_number": "1573",
         "jurisdiction": "ASEAN"
@@ -18966,6 +20305,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Fenoxycarb",
+        "ethyl [2-(4-phenoxyphenoxy)ethyl]carbamate"
+      ],
       "_original": {
         "reference_number": "1574",
         "jurisdiction": "ASEAN"
@@ -18990,6 +20333,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tetrahydro-2-furylmethanol",
+        "tetrahydrofurfuryl alcohol"
+      ],
       "_original": {
         "reference_number": "1576",
         "jurisdiction": "ASEAN"
@@ -19039,6 +20386,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cymoxanil",
+        "2-cyano-N-[(ethylamino)carbonyl]-2-(methoxyimino)acetamide"
+      ],
       "_original": {
         "reference_number": "1580",
         "jurisdiction": "ASEAN"
@@ -19063,6 +20414,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tembotrione",
+        "2-{2-chloro-4-(methylsulfonyl)-3-[(2,2,2-trifluoroethoxy)methyl]benzoyl}cyclohexane-1,3-dione"
+      ],
       "_original": {
         "reference_number": "1582",
         "jurisdiction": "ASEAN"
@@ -19087,6 +20442,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Spirotetramat",
+        "(5s,8s)-3-(2,5-dimethylphenyl)-8-methoxy-2-oxo-1-azaspiro[4,5]dec-3-en-4-yl ethyl carbonate"
+      ],
       "_original": {
         "reference_number": "1584",
         "jurisdiction": "ASEAN"
@@ -19099,6 +20458,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dodemorph acetate",
+        "4-cyclododecyl-2,6-dimethylmorpholin-4-ium acetate"
+      ],
       "_original": {
         "reference_number": "1585",
         "jurisdiction": "ASEAN"
@@ -19111,6 +20474,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Triflusulfuron-methyl",
+        "methyl 2-({[4-(dimethylamino)-6-(2,2,2-trifluoroethoxy)-1,3,5-triazin-2- yl]carbamoyl}sulfamoyl)-3-methylbenzoate"
+      ],
       "_original": {
         "reference_number": "1586",
         "jurisdiction": "ASEAN"
@@ -19123,6 +20490,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Imazalil",
+        "1-[2-(allyloxy)-2-(2,4-dichlorophenyl)ethyl]-1H-imidazole"
+      ],
       "_original": {
         "reference_number": "1587",
         "jurisdiction": "ASEAN"
@@ -19135,6 +20506,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dodemorph",
+        "4-cyclododecyl-2,6-dimethylmorpholine"
+      ],
       "_original": {
         "reference_number": "1588",
         "jurisdiction": "ASEAN"
@@ -19159,6 +20534,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Lenacil",
+        "3-cyclohexyl-6,7-dihydro-1H-cyclopenta[d]pyrimidine-2,4(3H,5H)-dione"
+      ],
       "_original": {
         "reference_number": "1590",
         "jurisdiction": "ASEAN"
@@ -19171,6 +20550,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metosulam",
+        "N-(2,6-dichloro-3-methylphenyl)-5,7-dimethoxy[1,2,4]triazolo[1,5-a]pyrimidine-2-sulfonamide"
+      ],
       "_original": {
         "reference_number": "1591",
         "jurisdiction": "ASEAN"
@@ -19195,6 +20578,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,3-Epoxypropyl methacrylate",
+        "glycidyl methacrylate"
+      ],
       "_original": {
         "reference_number": "1593",
         "jurisdiction": "ASEAN"
@@ -19207,6 +20594,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Spiroxamine",
+        "8-tert-butyl-1,4-dioxaspirol[4.5]decan-2-ylmethyl(ethyl)(propyl)amine"
+      ],
       "_original": {
         "reference_number": "1594",
         "jurisdiction": "ASEAN"
@@ -19219,6 +20610,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cyanamide",
+        "carbanonitril"
+      ],
       "_original": {
         "reference_number": "1595",
         "jurisdiction": "ASEAN"
@@ -19231,6 +20626,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cyproconazole",
+        "(2RS,3RS;2RS,3SR)-2-(4-chlorophenyl)-3-cyclopropyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol"
+      ],
       "_original": {
         "reference_number": "1596",
         "jurisdiction": "ASEAN"
@@ -19255,6 +20654,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cadmium hydroxide",
+        "cadmium dihydroxide"
+      ],
       "_original": {
         "reference_number": "1599",
         "jurisdiction": "ASEAN"
@@ -19267,6 +20670,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cadmium nitrate",
+        "cadmium dinitrate"
+      ],
       "_original": {
         "reference_number": "1600",
         "jurisdiction": "ASEAN"
@@ -19279,6 +20686,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dibutyltin dilaurate",
+        "dibutyl[bis(dodecanoyloxy)] stannane"
+      ],
       "_original": {
         "reference_number": "1601",
         "jurisdiction": "ASEAN"
@@ -19291,6 +20702,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Clorofene",
+        "chlorophene",
+        "2-benzyl-4-chlorophenol"
+      ],
       "_original": {
         "reference_number": "1602",
         "jurisdiction": "ASEAN"
@@ -19316,6 +20732,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 335-76-2 / 3108-42-7 / 3830-45-3",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Nonadecafluorodecanoic acid",
+        "Ammonium nonadecafluorodecanoate",
+        "Sodium nonadecafluorodecanoate"
+      ],
       "_original": {
         "reference_number": "1604",
         "jurisdiction": "ASEAN"
@@ -19328,6 +20749,12 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N,N'-Methylenedimorpholine",
+        "N,N'-methylenebismorpholine",
+        "[formaldehyde released from N,N'-Methylenebismorpholine]",
+        "[MBM] if the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is > 0.1 % w/w"
+      ],
       "_original": {
         "reference_number": "1605",
         "jurisdiction": "ASEAN"
@@ -19340,6 +20767,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Reaction products of paraformaldehyde with 2-hydroxypropylamine (3:2)"
+      ],
       "_original": {
         "reference_number": "1606",
         "jurisdiction": "ASEAN"
@@ -19352,6 +20782,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "[formaldehyde released from a,a,a-trimethyl-1,3,5-triazine-1,3,5(2H,4H,6H)-triethanol]",
+        "[HPT] if the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is > 0.1 % w/w"
+      ],
       "_original": {
         "reference_number": "1607",
         "jurisdiction": "ASEAN"
@@ -19376,6 +20810,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Triadimenol",
+        "(1RS,2RS;1RS,2SR)-1-(4-chlorophenoxy)-3,3-dimethyl-1-(1H-1,2,4-triazol-1-yl)butan-2-ol",
+        "a-tert-butyl-ß-(4-chlorophenoxy)-1H-1,2,4-triazole-1-ethanol"
+      ],
       "_original": {
         "reference_number": "1609",
         "jurisdiction": "ASEAN"
@@ -19388,6 +20827,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Thiacloprid",
+        "(Z)-3-(6-chloro-3-pyridyl-methyl)-1-3-thiazolidin-2-ylidenecyanamide",
+        "{(2Z)-3-[(6-chloropyridin-3-yl)methyl]-1,3-thiazolidin-2-ylidene}cyanamide"
+      ],
       "_original": {
         "reference_number": "1610",
         "jurisdiction": "ASEAN"
@@ -19400,6 +20844,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Carbetamide",
+        "(R)-1-(ethylcarbamoyl) ethyl-carbanilate",
+        "(2R)-1-(ethylamino) -1-oxopro-pan-2-yl-phenylcarbamate"
+      ],
       "_original": {
         "reference_number": "1611",
         "jurisdiction": "ASEAN"
@@ -19412,6 +20861,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phosmet",
+        "S-[(1,3-dioxo-1,3-dihydro-2H- isoindol-2-yl)methyl]-O,O-dimethyl phosphorodithioate",
+        "O,O-dimethyl-S-phthalimidomethyl phosphorodithioate"
+      ],
       "_original": {
         "reference_number": "1612",
         "jurisdiction": "ASEAN"
@@ -19448,6 +20902,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Quizalofop-p-tefuryl",
+        "(+/–) tetrahydrofurfuryl (R)-2-[4-(6-chloroquinoxalin-2-yloxy)phenyloxy]propionate"
+      ],
       "_original": {
         "reference_number": "1615",
         "jurisdiction": "ASEAN"
@@ -19460,6 +20918,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Propiconazole",
+        "(2RS,4RS;2RS,4SR)-1-{[2-(2,4-dichlorophenyl)-4-propyl-1,3- dioxolan-2-yl]methyl}-1H- 1,2,4-triazole"
+      ],
       "_original": {
         "reference_number": "1616",
         "jurisdiction": "ASEAN"
@@ -19472,6 +20934,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pinoxaden",
+        "8-(2,6-diethyl-4-methylphenyl)-7-oxo-1,2,4,5-tetrahydro-7H-pyrazolo[1,2-d][1,4,5]oxadiazepin-9-yl 2,2-dimethylpropanoate"
+      ],
       "_original": {
         "reference_number": "1617",
         "jurisdiction": "ASEAN"
@@ -19484,6 +20950,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tetramethrin",
+        "(1-Cyclohexene-1,2-Dicarboximido)Methyl Chrysanthemate",
+        "2,2-Dimethyl-3-(2-Methyl-1- Propenyl)Cyclopropanecarboxylic Acid (1,3,4,5,6,7-Hexahydro-1,3-Dioxo-2H-Isoindol-2-yl)Methyl Ester"
+      ],
       "_original": {
         "reference_number": "1618",
         "jurisdiction": "ASEAN"
@@ -19508,6 +20979,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Spirodiclofen",
+        "3-(2,4-dichlorophenyl)-2-oxo- 1-oxaspiro[4.5]dec-3-en-4-yl 2,2-dimethylbutyrate"
+      ],
       "_original": {
         "reference_number": "1620",
         "jurisdiction": "ASEAN"
@@ -19556,6 +21031,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pirimicarb",
+        "2-(dimethylamino)-5,6-dimethylpyrimidin-4-yl dimethylcarbamate"
+      ],
       "_original": {
         "reference_number": "1624",
         "jurisdiction": "ASEAN"
@@ -19568,6 +21047,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,2-Dichloropropane",
+        "propylene dichloride"
+      ],
       "_original": {
         "reference_number": "1625",
         "jurisdiction": "ASEAN"
@@ -19581,6 +21064,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 121158-58-5 / 1801269-80-6",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phenol, dodecyl-, branched [1] Phenol, 2-dodecyl-, branched [2] Phenol, 3-dodecyl-, branched"
+      ],
       "_original": {
         "reference_number": "1626",
         "jurisdiction": "ASEAN"
@@ -19594,6 +21080,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 1801269-77-1 / 210555-94-5 / 74499-35-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Phenol, 4-dodecyl-, branched [4] Phenol, (tetrapropenyl) derivatives"
+      ],
       "_original": {
         "reference_number": "1626",
         "jurisdiction": "ASEAN"
@@ -19606,6 +21095,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Coumatetralyl",
+        "4- hydroxy-3-(1,2,3,4-tetrahydro-1-naphthyl) coumarin"
+      ],
       "_original": {
         "reference_number": "1627",
         "jurisdiction": "ASEAN"
@@ -19618,6 +21111,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Difenacoum",
+        "3-(3- biphenyl-4-yl-1,2,3,4- tetrahydro- 1-naphthyl)- 4-hydroxycoumarin"
+      ],
       "_original": {
         "reference_number": "1628",
         "jurisdiction": "ASEAN"
@@ -19630,6 +21127,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Brodifacoum",
+        "4-hydroxy-3-(3-(4 -bromo-4-biphenylyl)-1,2,3,4-tetrahydro-1-naphthyl)coumarin"
+      ],
       "_original": {
         "reference_number": "1629",
         "jurisdiction": "ASEAN"
@@ -19642,6 +21143,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Flocoumafen"
+      ],
       "_original": {
         "reference_number": "1630",
         "jurisdiction": "ASEAN"
@@ -19654,6 +21158,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Acetochlor",
+        "2- chloro-N-(ethoxymethyl)-N-(2-ethyl-6-methylphenyl)acetamide"
+      ],
       "_original": {
         "reference_number": "1631",
         "jurisdiction": "ASEAN"
@@ -19690,6 +21198,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Bromadiolone",
+        "3- [3-(4 -bromobiphenyl- 4-yl)-3-hydroxy-1-phenylpropyl]-4-hydroxy- 2H-chromen-2-one"
+      ],
       "_original": {
         "reference_number": "1634",
         "jurisdiction": "ASEAN"
@@ -19702,6 +21214,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Difethialone",
+        "3-[3-(4 -bromobiphenyl-4-yl)-1,2,3,4-tetrahydronaphthalen-1-yl]- 4-hydroxy-2H-1-benzothiopyran-2-one"
+      ],
       "_original": {
         "reference_number": "1635",
         "jurisdiction": "ASEAN"
@@ -19715,6 +21231,9 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 375-95-1 / 21049-39-8 / 4149-60-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Perfluorononan-1-oic acid [1]"
+      ],
       "_original": {
         "reference_number": "1636",
         "jurisdiction": "ASEAN"
@@ -19751,6 +21270,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Bupirimate",
+        "5-butyl-2-ethylamino-6- methylpyrimidin-4-yl dimethylsulfamate"
+      ],
       "_original": {
         "reference_number": "1639",
         "jurisdiction": "ASEAN"
@@ -19763,6 +21286,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Triflumizole",
+        "(1E)-N-[4-chloro-2-(trifluoromethyl) phenyl]-1- (1H-imidazol-1-yl)-2- propoxyethanimine"
+      ],
       "_original": {
         "reference_number": "1640",
         "jurisdiction": "ASEAN"
@@ -19835,6 +21362,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metaldehyde",
+        "2,4,6,8-tetramethyl- 1,3,5,7-tetraoxacyclooctane"
+      ],
       "_original": {
         "reference_number": "1646",
         "jurisdiction": "ASEAN"
@@ -19871,6 +21402,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dibenzo[b,def]chrysene",
+        "dibenzo[a,h]pyrene"
+      ],
       "_original": {
         "reference_number": "1649",
         "jurisdiction": "ASEAN"
@@ -19895,6 +21430,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Cyflumetofen",
+        "2-methoxyethyl (RS)-2- (4-tert-butylphenyl)-2-cyano-3-oxo-3-(α,α,α-trifluoro- o-tolyl)propionate"
+      ],
       "_original": {
         "reference_number": "1651",
         "jurisdiction": "ASEAN"
@@ -19919,6 +21458,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "halosulfuron-methyl",
+        "methyl 3-chloro-5-{[(4,6-dimethoxypyrimidin-2-yl) carbamoyl] sulfamoyl}-1- methyl-1H-pyrazole-4- carboxylate"
+      ],
       "_original": {
         "reference_number": "1653",
         "jurisdiction": "ASEAN"
@@ -19944,6 +21487,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 139968-49-3 / 852403-68-0",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Metaflumizone",
+        "(EZ)-2'-[2-(4-cyanophenyl)-1-(α,α,α -trifluoro-m- tolyl)ethylidene]-[4-(trifluoromethoxy)phenyl] carbanilohydrazide [E-isomer ≥ 90 %, Z-isomer ≤ 10 % relative content]",
+        "(E)-2'-[2-(4-cyanophenyl)- 1-(α,α,α -trifluoro-m-tolyl) ethylidene]-[4-(trifluoromethoxy)phenyl] carbanilohydrazide"
+      ],
       "_original": {
         "reference_number": "1655",
         "jurisdiction": "ASEAN"
@@ -19993,6 +21541,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Tris(2-methoxyethoxy) vinylsilane",
+        "6-(2-methoxyethoxy)- 6-vinyl-2,5,7,10-tetraoxa-6-silaundecane"
+      ],
       "_original": {
         "reference_number": "1659",
         "jurisdiction": "ASEAN"
@@ -20006,6 +21558,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 3648-18-8 / 91648-39-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dioctyltin dilaurate",
+        "stannane, dioctyl-, bis (coco acyloxy) derivs."
+      ],
       "_original": {
         "reference_number": "1660",
         "jurisdiction": "ASEAN"
@@ -20018,6 +21574,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dibenzo[def,p]chrysene",
+        "dibenzo[a,l]pyrene"
+      ],
       "_original": {
         "reference_number": "1661",
         "jurisdiction": "ASEAN"
@@ -20031,6 +21591,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 125225-28-7 / 115850-69-6 / 115937-89-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Ipconazole",
+        "(1RS,2SR,5RS;1RS,2SR,5SR)-2-(4-chlorobenzyl)-5-isopropyl-1- (1H-1,2,4-triazol-1-ylmethyl)cyclopentanol"
+      ],
       "_original": {
         "reference_number": "1662",
         "jurisdiction": "ASEAN"
@@ -20043,6 +21607,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Bis(2-(2-methoxyethoxy)ethyl)ether",
+        "tetraglyme"
+      ],
       "_original": {
         "reference_number": "1663",
         "jurisdiction": "ASEAN"
@@ -20055,6 +21623,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Paclobutrazol",
+        "(2RS,3RS)-1-(4-chlorophenyl)-4,4-dimethyl- 2-(1H-1,2,4-triazol-1- yl)pentan-3-ol"
+      ],
       "_original": {
         "reference_number": "1664",
         "jurisdiction": "ASEAN"
@@ -20115,6 +21687,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Flurochloridone",
+        "3-chloro-4-(chloromethyl)-1-[3-(trifluoromethyl)phenyl]pyrrolidin-2-one"
+      ],
       "_original": {
         "reference_number": "1671",
         "jurisdiction": "ASEAN"
@@ -20127,6 +21703,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "3-(difluoromethyl)-1- methyl-N-(3',4',5'-trifluorobiphenyl-2-yl) pyrazole-4-carboxamide",
+        "fluxapyroxad"
+      ],
       "_original": {
         "reference_number": "1672",
         "jurisdiction": "ASEAN"
@@ -20139,6 +21719,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-(hydroxymethyl)acrylamide",
+        "methylolacrylamide",
+        "[NMA]"
+      ],
       "_original": {
         "reference_number": "1673",
         "jurisdiction": "ASEAN"
@@ -20151,6 +21736,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "5-fluoro-1,3-dimethyl-N-[2-(4- methylpentan-2-yl) phenyl]-1H-pyrazole- 4-carboxamide",
+        "2'- [(RS)-1,3-dimethylbutyl]-5-fluoro-1,3-dimethylpyrazole-4-carboxanilide",
+        "penflufen"
+      ],
       "_original": {
         "reference_number": "1674",
         "jurisdiction": "ASEAN"
@@ -20163,6 +21753,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Iprovalicarb",
+        "isopropyl [(2S)-3- methyl-1-{[1-(4-methylphenyl)ethyl] amino}-1-oxobutan-2- yl]carbamate"
+      ],
       "_original": {
         "reference_number": "1675",
         "jurisdiction": "ASEAN"
@@ -20187,6 +21781,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Mesotrione",
+        "2-[4-(methylsulfonyl)- 2-nitrobenzoyl]-1,3-cyclohexanedione"
+      ],
       "_original": {
         "reference_number": "1677",
         "jurisdiction": "ASEAN"
@@ -20199,6 +21797,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Hymexazol",
+        "3-hydroxy-5-methylisoxazole"
+      ],
       "_original": {
         "reference_number": "1678",
         "jurisdiction": "ASEAN"
@@ -20211,6 +21813,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Imiprothrin",
+        "reaction mass of: [2,4- dioxo-(2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)-cis-chrysanthemate",
+        "[2,4-dioxo-(2-propyn-1-yl) imidazolidin-3-yl] methyl(1R)-trans-chrysanthemate"
+      ],
       "_original": {
         "reference_number": "1679",
         "jurisdiction": "ASEAN"
@@ -20247,6 +21854,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "6,6'-di-tert-butyl-2,2'-methylenedi-p-cresol",
+        "[DBMC]"
+      ],
       "_original": {
         "reference_number": "1682",
         "jurisdiction": "ASEAN"
@@ -20259,6 +21870,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "(5-chloro-2-methoxy-4-methyl-3-pyridyl)(4,5,6-trimethoxy-o-tolyl)methanone",
+        "pyriofenone"
+      ],
       "_original": {
         "reference_number": "1683",
         "jurisdiction": "ASEAN"
@@ -20271,6 +21886,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "(RS)-1-{1-ethyl-4-[4-mesyl-3-(2-methoxyethoxy)-o-toluoyl]pyrazol-5-yloxy}ethyl methyl carbonate",
+        "tolpyralate"
+      ],
       "_original": {
         "reference_number": "1684",
         "jurisdiction": "ASEAN"
@@ -20283,6 +21902,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Azamethiphos",
+        "S-[(6-chloro-2-oxooxazolo[4,5-b]pyridin-3(2H)-yl)methyl] O,O-dimethyl thiophosphate"
+      ],
       "_original": {
         "reference_number": "1685",
         "jurisdiction": "ASEAN"
@@ -20307,6 +21930,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-methoxy-N-[1-methyl-2-(2,4,6-trichlorophenyl)-ethyl]-3-(difluoromethyl)-1-methylpyrazole-4-carboxamide",
+        "pydiflumetofen"
+      ],
       "_original": {
         "reference_number": "1687",
         "jurisdiction": "ASEAN"
@@ -20319,6 +21946,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-{2-[[1,1'-bi(cyclopropyl)]-2-yl]phenyl}-3-(difluoromethyl)-1-methyl-1H-pyrazole-4-carboxamide",
+        "sedaxane"
+      ],
       "_original": {
         "reference_number": "1688",
         "jurisdiction": "ASEAN"
@@ -20331,6 +21962,12 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-methylpentan-2-one",
+        "isobutyl methyl ketone (MIBK)",
+        "isobutyl methyl ketone",
+        "MIBK"
+      ],
       "_original": {
         "reference_number": "1689",
         "jurisdiction": "ASEAN"
@@ -20343,6 +21980,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Dimethomorph",
+        "(E,Z)-4-(3-(4-chlorophenyl)-3-(3,4-dimethoxyphenyl)acryloyl)morpholine"
+      ],
       "_original": {
         "reference_number": "1690",
         "jurisdiction": "ASEAN"
@@ -20355,6 +21996,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Imazamox",
+        "(RS)-2-(4-isopropyl-4-methyl-5-oxo-2-imidazolin-2-yl)-5-methoxymethylnicotinic acid"
+      ],
       "_original": {
         "reference_number": "1691",
         "jurisdiction": "ASEAN"
@@ -20367,6 +22012,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Thiamethoxam",
+        "3-(2-chloro-thiazol-5-ylmethyl)-5-methyl[1,3,5]oxadiazinan-4-ylidene-N-nitroamine"
+      ],
       "_original": {
         "reference_number": "1692",
         "jurisdiction": "ASEAN"
@@ -20379,6 +22028,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Triticonazole",
+        "(RS)-(E)-5-(4-chlorobenzylidene)-2,2-dimethyl-1-(1H-1,2,4-triazol-1-methyl)cyclopentanol"
+      ],
       "_original": {
         "reference_number": "1693",
         "jurisdiction": "ASEAN"
@@ -20391,6 +22044,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Desmedipham",
+        "ethyl 3-phenylcarbamoyloxyphenylcarbamate"
+      ],
       "_original": {
         "reference_number": "1694",
         "jurisdiction": "ASEAN"
@@ -20464,6 +22121,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 36483-57-5 / 1522-92-5",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2,2-dimethylpropan-1-ol,tribromo derivative",
+        "3-bromo-2,2-bis(bromomethyl)propan-1-ol"
+      ],
       "_original": {
         "reference_number": "1700",
         "jurisdiction": "ASEAN"
@@ -20488,6 +22149,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4,4’-sulphonyldiphenol",
+        "bisphenol S"
+      ],
       "_original": {
         "reference_number": "1702",
         "jurisdiction": "ASEAN"
@@ -20512,6 +22177,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Quinoclamine",
+        "2-amino- 3-chloro-1,4-naphthoquinone"
+      ],
       "_original": {
         "reference_number": "1704",
         "jurisdiction": "ASEAN"
@@ -20524,6 +22193,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Perfluoroheptanoic acid",
+        "tridecafluoroheptanoic acid"
+      ],
       "_original": {
         "reference_number": "1705",
         "jurisdiction": "ASEAN"
@@ -20536,6 +22209,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "methyl N-(isopropoxycarbonyl)-L-valyl-(3RS)- 3-(4-chlorophenyl)-β-alaninate",
+        "valifenalate"
+      ],
       "_original": {
         "reference_number": "1706",
         "jurisdiction": "ASEAN"
@@ -20584,6 +22261,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "1,3,5-triazine-2,4,6-triamine",
+        "melamine"
+      ],
       "_original": {
         "reference_number": "1710",
         "jurisdiction": "ASEAN"
@@ -20596,6 +22277,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Fluopicolide",
+        "2,6-dichloro-N-[3-chloro- 5-(trifluoromethyl)-2-pyridylmethyl]benzamide"
+      ],
       "_original": {
         "reference_number": "1711",
         "jurisdiction": "ASEAN"
@@ -20620,6 +22305,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "N-(5-chloro-2-isopropylbenzyl)-N-cyclopropyl- 3-(difluoromethyl)-5-fluoro-1-methyl-1H-pyrazole- 4-carboxamide",
+        "isoflucypram"
+      ],
       "_original": {
         "reference_number": "1713",
         "jurisdiction": "ASEAN"
@@ -20632,6 +22321,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "isopyrazam"
+      ],
       "_original": {
         "reference_number": "1714",
         "jurisdiction": "ASEAN"
@@ -20669,6 +22361,11 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 135410-20-7 / 160430-64-8",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Acetamiprid",
+        "(1E)-N-[(6-chloropyridin-3-yl) methyl]-N’-cyano-N-methylethanimidamide",
+        "(E)-N1-[(6-chloro-3-pyridyl) methyl]-N2-cyano-N1-methylacetamidine"
+      ],
       "_original": {
         "reference_number": "1718",
         "jurisdiction": "ASEAN"
@@ -20681,6 +22378,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Pendimethalin",
+        "N-(1-ethylpropyl)-2,6-dinitro-3,4-xylidene"
+      ],
       "_original": {
         "reference_number": "1719",
         "jurisdiction": "ASEAN"
@@ -20693,6 +22394,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Bentazone",
+        "3-isopropyl-2,1,3-benzothiadiazine- 4-one-2,2-dioxide"
+      ],
       "_original": {
         "reference_number": "1720",
         "jurisdiction": "ASEAN"
@@ -20705,6 +22410,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "2-ethyl-2-[[(1-oxoallyl)oxy]methyl]-1,3-propanediyl diacrylate",
+        "2,2-bis(acryloyloxymethyl)butyl acrylate",
+        "trimethylolpropane triacrylate"
+      ],
       "_original": {
         "reference_number": "1721",
         "jurisdiction": "ASEAN"
@@ -20731,6 +22441,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 36861-47-9 / 38102-62-4",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "4-Methylbenzylidene Camphor",
+        "3-(4'-methylbenzylidene)-camphor"
+      ],
       "_original": {
         "reference_number": "1723",
         "jurisdiction": "ASEAN"
@@ -20744,6 +22458,10 @@
       "Table_Type": "prohibited",
       "Conditions": "CAS: 22916-47-8 / 22832-87-7",
       "Legal_Basis": "Annex II",
+      "Aliases": [
+        "Miconazole",
+        "Miconazole Nitrate"
+      ],
       "_original": {
         "reference_number": "1724",
         "jurisdiction": "ASEAN"

@@ -2,7 +2,7 @@
   "jurisdiction": "CN",
   "table_type": "preservatives",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.923841+00:00",
+  "generated_at": "2026-12-07T07:45:54.039849+00:00",
   "total_records": 51,
   "records": [
     {
@@ -14,6 +14,11 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "使用范围: 避免形成亚硝胺 | 最大允许浓度: 0.1% | INCI名称: 2-Bromo-2-nitropropane-1, 3-diol",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Bronopol",
+        "2-Bromo-2-nitropropane-1, 3-diol",
+        "2-Bromo-2-nitropropane-1,3-diol"
+      ],
       "_original": {
         "reference_number": "1",
         "jurisdiction": "CN"
@@ -42,6 +47,9 @@
       "Max_Conc_Percent": 0.3,
       "Conditions": "使用范围: 禁用于接触粘膜的产品 | 最大允许浓度: 0.3% | INCI名称: 7-Ethylbicyclooxazolidine",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "7-Ethylbicyclooxazolidine"
+      ],
       "_original": {
         "reference_number": "3",
         "jurisdiction": "CN"
@@ -70,6 +78,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "最大允许浓度: 总量 0.1%（以苯扎氯铵计） | 标签: 避免接触眼睛",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Benzalkonium chloride"
+      ],
       "_original": {
         "reference_number": "5",
         "jurisdiction": "CN"
@@ -140,6 +151,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "最大允许浓度: 0.1% | INCI名称: Bromochlorophene",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Bromochlorophene"
+      ],
       "_original": {
         "reference_number": "10",
         "jurisdiction": "CN"
@@ -154,6 +168,11 @@
       "Max_Conc_Percent": 0.3,
       "Conditions": "最大允许浓度: 总量0.3%（以氯己定计） | INCI名称: Chlorhexidine and its digluconate, diacetate and dihydrochloride",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Chlorhexidine and its digluconate,diacetate and dihydrochloride",
+        "Chlorhexidine",
+        "Chlorhexidine and its digluconate, diacetate and dihydrochloride"
+      ],
       "_original": {
         "reference_number": "11",
         "jurisdiction": "CN"
@@ -168,6 +187,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "使用范围: 禁用于喷雾产品 | 最大允许浓度: 0.5% | 标签: 含三氯叔丁醇 | INCI名称: Chlorobutanol",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Chlorobutanol"
+      ],
       "_original": {
         "reference_number": "12",
         "jurisdiction": "CN"
@@ -182,6 +204,9 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "最大允许浓度: 0.2% | INCI名称: Chlorophene",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Chlorophene"
+      ],
       "_original": {
         "reference_number": "13",
         "jurisdiction": "CN"
@@ -196,6 +221,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "最大允许浓度: 0.5% | INCI名称: Chloroxylenol",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Chloroxylenol"
+      ],
       "_original": {
         "reference_number": "14",
         "jurisdiction": "CN"
@@ -210,6 +238,9 @@
       "Max_Conc_Percent": 0.3,
       "Conditions": "最大允许浓度: 0.3% | INCI名称: Chlorphenesin",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Chlorphenesin"
+      ],
       "_original": {
         "reference_number": "15",
         "jurisdiction": "CN"
@@ -224,6 +255,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "最大允许浓度: 0.5% | INCI名称: Climbazole",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Climbazole"
+      ],
       "_original": {
         "reference_number": "16",
         "jurisdiction": "CN"
@@ -238,6 +272,9 @@
       "Max_Conc_Percent": 0.6,
       "Conditions": "使用范围: 禁用于喷雾产品 | 最大允许浓度: 总量0.6%（以酸计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "3-Acetyl-6-methylpyran-2,4 (3H)-dione"
+      ],
       "_original": {
         "reference_number": "17",
         "jurisdiction": "CN"
@@ -252,6 +289,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "最大允许浓度: 0.5% | INCI名称: Diazolidinyl urea",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Diazolidinyl urea"
+      ],
       "_original": {
         "reference_number": "18",
         "jurisdiction": "CN"
@@ -266,6 +306,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "最大允许浓度: 总量0.1%",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "3,3’-Dibromo-4,4’-hexamethylenedi oxydibenzamidine"
+      ],
       "_original": {
         "reference_number": "19",
         "jurisdiction": "CN"
@@ -280,6 +323,9 @@
       "Max_Conc_Percent": 0.15,
       "Conditions": "最大允许浓度: 0.15% | INCI名称: Dichlorobenzyl alcohol",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Dichlorobenzyl alcohol"
+      ],
       "_original": {
         "reference_number": "20",
         "jurisdiction": "CN"
@@ -294,6 +340,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "使用范围: pH≥6 | 最大允许浓度: 0.1% | INCI名称: Dimethyl oxazolidine",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Dimethyl oxazolidine"
+      ],
       "_original": {
         "reference_number": "21",
         "jurisdiction": "CN"
@@ -308,6 +357,9 @@
       "Max_Conc_Percent": 0.6,
       "Conditions": "最大允许浓度: 0.6% | INCI名称: DMDM hydantoin",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "DMDM hydantoin"
+      ],
       "_original": {
         "reference_number": "22",
         "jurisdiction": "CN"
@@ -322,6 +374,10 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "使用范围: 禁用于喷雾产品 | 最大允许浓度: 总量 0.2%（以游离甲醛计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Formaldehyde",
+        "paraformaldehyde"
+      ],
       "_original": {
         "reference_number": "23",
         "jurisdiction": "CN"
@@ -336,6 +392,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "最大允许浓度: 总量0.5%（以酸计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Formic acid"
+      ],
       "_original": {
         "reference_number": "24",
         "jurisdiction": "CN"
@@ -350,6 +409,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "使用范围: 禁用于喷雾产品 | 最大允许浓度: 0.1% | 标签: 含戊二醛（当成品中戊二醛浓度超过0.05%时） | INCI名称: Glutaral",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Glutaral"
+      ],
       "_original": {
         "reference_number": "25",
         "jurisdiction": "CN"
@@ -364,6 +426,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "最大允许浓度: 总量0.1%",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "1,6-Di(4-amidinophenoxy)-n-hexan e"
+      ],
       "_original": {
         "reference_number": "26",
         "jurisdiction": "CN"
@@ -378,6 +443,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "最大允许浓度: 0.1% | INCI名称: Hexetidine",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Hexetidine"
+      ],
       "_original": {
         "reference_number": "27",
         "jurisdiction": "CN"
@@ -392,6 +460,9 @@
       "Max_Conc_Percent": 0.6,
       "Conditions": "最大允许浓度: 0.6% | INCI名称: Imidazolidinyl urea",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Imidazolidinyl urea"
+      ],
       "_original": {
         "reference_number": "28",
         "jurisdiction": "CN"
@@ -421,6 +492,9 @@
       "Min_Conc_Percent": 0.0075,
       "Conditions": "使用范围: (a) 淋洗类产品，不得用于三岁以下儿童使用的产品中（沐浴产品和香波除外）;禁止用于唇部产品(b) 驻留类产品，不得用于三岁以下儿童使用的产品中；禁用于唇部用产品；禁用于体霜和体乳(c) 除臭产品和抑汗产品，不得用于三岁以下儿童使用的产品中；禁用于唇部用产品 | 最大允许浓度: (a) 0.02% (b) 0.01 % (c) 0.0075% | 标签: 三岁以下儿童勿用(4) | INCI名称: Iodopropynyl butylcarbamate",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Iodopropynyl butylcarbamate"
+      ],
       "_original": {
         "reference_number": "30",
         "jurisdiction": "CN"
@@ -435,6 +509,9 @@
       "Max_Conc_Percent": 0.01,
       "Conditions": "最大允许浓度: 0.01% | INCI名称: Methylisothiazolinone",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Methylisothiazolinone"
+      ],
       "_original": {
         "reference_number": "31",
         "jurisdiction": "CN"
@@ -449,6 +526,9 @@
       "Max_Conc_Percent": 0.0015,
       "Conditions": "使用范围: 淋洗类产品；不能和甲基异噻唑啉酮同时使用。 | 最大允许浓度: 0.0015% | INCI名称: Mixture of methylchloroisothiazolinone and methylisothiazolinone with magnesium chloride and magnesium nitrate",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Mixture of methylchloroisothiazolinone and methylisothiazolinone with magnesium chloride and magnesium nitrate"
+      ],
       "_original": {
         "reference_number": "32",
         "jurisdiction": "CN"
@@ -463,6 +543,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "最大允许浓度: 0.1% | INCI名称: o-Cymen-5-ol",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "o-Cymen-5-ol"
+      ],
       "_original": {
         "reference_number": "33",
         "jurisdiction": "CN"
@@ -477,6 +560,9 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "最大允许浓度: 总量0.2%（以苯酚计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Biphenyl-2-ol"
+      ],
       "_original": {
         "reference_number": "34",
         "jurisdiction": "CN"
@@ -492,6 +578,9 @@
       "Min_Conc_Percent": 0.14,
       "Conditions": "最大允许浓度: 单一酯 0.4%（以酸计）；混合酯总量 0.8%（以酸计）；且其丙酯及其盐类、丁酯及其盐类之和分别不得超过0.14%（以酸计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "4-Hydroxybenzoic acid"
+      ],
       "_original": {
         "reference_number": "35",
         "jurisdiction": "CN"
@@ -506,6 +595,9 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "使用范围: 禁用于接触粘膜的产品 | 最大允许浓度: 0.2% | INCI名称: p-Chloro-m-cresol",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "p-Chloro-m-cresol"
+      ],
       "_original": {
         "reference_number": "36",
         "jurisdiction": "CN"
@@ -520,6 +612,9 @@
       "Max_Conc_Percent": 1.0,
       "Conditions": "最大允许浓度: 1.0% | INCI名称: Phenoxyethanol",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Phenoxyethanol"
+      ],
       "_original": {
         "reference_number": "37",
         "jurisdiction": "CN"
@@ -534,6 +629,9 @@
       "Max_Conc_Percent": 1.0,
       "Conditions": "使用范围: 淋洗类产品 | 最大允许浓度: 1.0% | INCI名称: Phenoxyisopropanol",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Phenoxyisopropanol"
+      ],
       "_original": {
         "reference_number": "38",
         "jurisdiction": "CN"
@@ -549,6 +647,9 @@
       "Min_Conc_Percent": 0.5,
       "Conditions": "使用范围: (a) 淋洗类产品(b) 其他产品 | 最大允许浓度: (a) 总量1.0% (b) 总量 0.5%",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "1-Hydroxy-4-methyl-6(2,4,4-trimet hylpentyl)2-pyridon"
+      ],
       "_original": {
         "reference_number": "39",
         "jurisdiction": "CN"
@@ -563,6 +664,9 @@
       "Max_Conc_Percent": 0.3,
       "Conditions": "最大允许浓度: 0.3% | INCI名称: Polyaminopropyl biguanide",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Polyaminopropyl biguanide"
+      ],
       "_original": {
         "reference_number": "40",
         "jurisdiction": "CN"
@@ -577,6 +681,9 @@
       "Max_Conc_Percent": 2.0,
       "Conditions": "最大允许浓度: 总量2%（以酸计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Propionic acid"
+      ],
       "_original": {
         "reference_number": "41",
         "jurisdiction": "CN"
@@ -591,6 +698,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "使用范围: 除香波外，不得用于三岁以下儿童使用的产品中 | 最大允许浓度: 总量0.5%（以酸计） | 标签: 含水杨酸三岁以下儿童勿用(5)",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Salicylic acid"
+      ],
       "_original": {
         "reference_number": "42",
         "jurisdiction": "CN"
@@ -633,6 +743,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "最大允许浓度: 0.5% | INCI名称: Sodium hydroxymethylglycinate",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Sodium hydroxymethylglycinate"
+      ],
       "_original": {
         "reference_number": "45",
         "jurisdiction": "CN"
@@ -647,6 +760,9 @@
       "Max_Conc_Percent": 0.6,
       "Conditions": "最大允许浓度: 总量0.6%（以酸计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Sorbic acid (hexa-2,4-dienoic acid)"
+      ],
       "_original": {
         "reference_number": "46",
         "jurisdiction": "CN"
@@ -661,6 +777,10 @@
       "Max_Conc_Percent": 0.007,
       "Conditions": "使用范围: 眼部化妆品 | 最大允许浓度: 总量0.007%（以Hg计），如果同本规范中其他汞化合物混合，Hg的最大浓度仍为0.007% | 标签: 含硫柳汞 | INCI名称: Thimerosal",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Thiomersal",
+        "Thimerosal"
+      ],
       "_original": {
         "reference_number": "47",
         "jurisdiction": "CN"
@@ -675,6 +795,9 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "使用范围: 纯度标准: 3,3’,4,4’-四氯偶氮苯少于1mg/kg；3,3’,4,4’-四氯氧化偶氮苯少于1mg/kg | 最大允许浓度: 0.2% | INCI名称: Triclocarban",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Triclocarban"
+      ],
       "_original": {
         "reference_number": "48",
         "jurisdiction": "CN"
@@ -689,6 +812,9 @@
       "Max_Conc_Percent": 0.3,
       "Conditions": "使用范围: 洗手皂、浴皂、沐浴液、除臭剂（非喷雾）、化妆粉及遮瑕剂、指甲清洁剂。（指甲清洁剂的使用频率不得高于2周一次） | 最大允许浓度: 0.3% | INCI名称: Triclosan",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Triclosan"
+      ],
       "_original": {
         "reference_number": "49",
         "jurisdiction": "CN"
@@ -703,6 +829,9 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "最大允许浓度: 总量0.2%（以酸计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Undec-10-enoic acid"
+      ],
       "_original": {
         "reference_number": "50",
         "jurisdiction": "CN"
@@ -717,6 +846,10 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "使用范围: 淋洗类产品 | 最大允许浓度: 0.5% | INCI名称: Zinc pyrithione",
       "Legal_Basis": "表4 化妝品準用防腐劑",
+      "Aliases": [
+        "Pyrithione zinc",
+        "Zinc pyrithione"
+      ],
       "_original": {
         "reference_number": "51",
         "jurisdiction": "CN"

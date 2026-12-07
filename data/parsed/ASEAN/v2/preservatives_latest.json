@@ -2,7 +2,7 @@
   "jurisdiction": "ASEAN",
   "table_type": "preservatives",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.965428+00:00",
+  "generated_at": "2026-12-07T07:45:54.172817+00:00",
   "total_records": 53,
   "records": [
     {
@@ -15,6 +15,10 @@
       "Min_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: Rinse off products, except oral care products; 2.5 % (acid) Oral care products; 1.7 % (acid) Leave-on products; 0.5 % (acid)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Benzoic acid, and its sodium salt",
+        "Benzoic acid"
+      ],
       "_original": {
         "reference_number": "1",
         "jurisdiction": "ASEAN"
@@ -29,6 +33,20 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "Chemical name: Ammonium benzoate; Calcium benzoate / Potassium benzoate / Magnesium benzoate; MEA- benzoate; Methyl benzoate; Ethyl benzoate; Propyl benzoate; Butyl benzoate; Isobutyl benzoate / Isopropyl benzoate / Phenyl benzoate; Maximum concentration: 0.5 % (acid)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Ammonium benzoate",
+        "Calcium benzoate",
+        "Potassium benzoate",
+        "Magnesium benzoate",
+        "MEA- benzoate",
+        "Methyl benzoate",
+        "Ethyl benzoate",
+        "Propyl benzoate",
+        "Butyl benzoate",
+        "Isobutyl benzoate",
+        "Isopropyl benzoate",
+        "Phenyl benzoate"
+      ],
       "_original": {
         "reference_number": "1a",
         "jurisdiction": "ASEAN"
@@ -43,6 +61,14 @@
       "Max_Conc_Percent": 2.0,
       "Conditions": "Chemical name: Ammonium propionate / Calcium propionate / Magnesium propionate / Potassium propionate / Sodium propionate; Maximum concentration: 2% (acid)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Propionic acid",
+        "Ammonium propionate",
+        "Calcium propionate",
+        "Magnesium propionate",
+        "Potassium propionate",
+        "Sodium propionate"
+      ],
       "_original": {
         "reference_number": "2",
         "jurisdiction": "ASEAN"
@@ -57,6 +83,10 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: 0.5% (acid) 0.5% (acid); Limitations: Salicylic acid: Not to be used in products for children under three years of age. Not to be used in oral products. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Salicylic acid salts: Not to be used in preparations for children under three years of age, except for shampoos; Label: Salicylic acid: Not to be used for children under three years of age Salicylic acid salts: Not to be used for children under three years of age",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Salicylic acid and its salts Calcium salicylate, Magnesium salicylate, MEA-salicylate, Sodium salicylate, Potassium salicylate, TEA-salicylate",
+        "Salicylic acid"
+      ],
       "_original": {
         "reference_number": "3",
         "jurisdiction": "ASEAN"
@@ -71,6 +101,10 @@
       "Max_Conc_Percent": 0.6,
       "Conditions": "Chemical name: Sorbic acid , Calcium sorbate , Sodium sorbate , Potassium sorbate; Maximum concentration: 0.6% (acid)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Sorbic acid (hexa-2,4-dienoic acid)",
+        "Sorbic acid, Calcium sorbate, Sodium sorbate, Potassium sorbate"
+      ],
       "_original": {
         "reference_number": "4",
         "jurisdiction": "ASEAN"
@@ -115,6 +149,13 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "Chemical name: Sodium Sulfite , Ammonium bisulfite; Ammonium sulfite , Potassium sulfite; Potassium hydrogen sulfite; Sodium sulfite , sodium Metabisulfite potassium; Metabisulfite; Maximum concentration: 0.2% expressed as free SO",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Sodium Sulfite, Ammonium bisulfite",
+        "Ammonium sulfite, Potassium sulfite",
+        "Potassium hydrogen sulfite",
+        "Sodium sulfite, sodium Metabisulfite potassium",
+        "Metabisulfite"
+      ],
       "_original": {
         "reference_number": "9",
         "jurisdiction": "ASEAN"
@@ -144,6 +185,12 @@
       "Min_Conc_Percent": 0.4,
       "Conditions": "Chemical name: 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts; Methylparaben potassium ethylparaben potassium paraben sodium methylparaben sodium ethylparaben; ethylparaben sodium paraben potassium methylparaben; calcium paraben; Maximum concentration: 0.4% (as acid) for single ester 0.8% (as acid) for mixtures of esters",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts",
+        "Methylparaben potassium ethylparaben potassium paraben sodium methylparaben sodium ethylparaben",
+        "ethylparaben sodium paraben potassium methylparaben",
+        "calcium paraben"
+      ],
       "_original": {
         "reference_number": "12",
         "jurisdiction": "ASEAN"
@@ -159,6 +206,13 @@
       "Min_Conc_Percent": 0.14,
       "Conditions": "Chemical name: Butyl 4-hydroxybenzoate and its salts; Propyl 4- hydroxybenzoate and its salts Butylparaben; sodium butylparaben potassium butylparaben potassium propylparaben; Maximum concentration: 0.14 % (as acid) for the sum of the individual concentrations 0.8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0.14 %; Limitations: Not to be used in leave-on products designed for application on the nappy area of children under three years of age.; Label: For leave-on products designed for children under three years of age: “Do not use on the nappy area”’",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Butyl 4-hydroxybenzoate and its salts",
+        "Butyl 4-hydroxybenzoate",
+        "Propyl 4- hydroxybenzoate and its salts Butylparaben",
+        "Propyl 4- hydroxybenzoate",
+        "sodium butylparaben potassium butylparaben potassium propylparaben"
+      ],
       "_original": {
         "reference_number": "12a",
         "jurisdiction": "ASEAN"
@@ -173,6 +227,11 @@
       "Max_Conc_Percent": 0.6,
       "Conditions": "Chemical name: 3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts; Dehydroacetic acid; Maximum concentration: 0.6% (acid); Limitations: Prohibited in aerosol dispensers (sprays)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts",
+        "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid)",
+        "Dehydroacetic acid"
+      ],
       "_original": {
         "reference_number": "13",
         "jurisdiction": "ASEAN"
@@ -187,6 +246,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "Maximum concentration: 0.5% (expressed as acid)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Formic acid"
+      ],
       "_original": {
         "reference_number": "14",
         "jurisdiction": "ASEAN"
@@ -201,6 +263,10 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "Maximum concentration: 0.1%",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts (including isethionate)",
+        "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine)"
+      ],
       "_original": {
         "reference_number": "15",
         "jurisdiction": "ASEAN"
@@ -215,6 +281,15 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "Chemical name: Undecylenic acid /Potassium undecylenate / Sodium undecylenate /Calcium undecylenate / TEA- undecylenate / MEA- undecylenate; Maximum concentration: 0.2% (acid)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Undec-10-enoic acid",
+        "Undecylenic acid",
+        "Potassium undecylenate",
+        "Sodium undecylenate",
+        "Calcium undecylenate",
+        "TEA- undecylenate",
+        "MEA- undecylenate"
+      ],
       "_original": {
         "reference_number": "18",
         "jurisdiction": "ASEAN"
@@ -314,6 +389,9 @@
       "Min_Conc_Percent": 0.2,
       "Conditions": "Chemical name: 5-Chloro-2- (2,4- dichlorophenoxy) phenol; Maximum concentration: (a) 0.3% (b) 0.2%; Limitations: (a) Toothpastes Hand soaps Body soaps/Shower gels Deodorants (non-spray) Face powders and blemish concealers Nail products for cleaning the fingernails and toenails before the application of artificial nail systems Shampoo Hair conditioner Facial cleanser (b) Mouthwashes",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "5-Chloro-2- (2,4- dichlorophenoxy) phenol"
+      ],
       "_original": {
         "reference_number": "25",
         "jurisdiction": "ASEAN"
@@ -356,6 +434,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "Chemical name: Poly(1-hexamethylenebiguanide hydrochloride); Maximum concentration: 0.1 %; Limitations: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation’",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Poly(1-hexamethylenebiguanide hydrochloride)"
+      ],
       "_original": {
         "reference_number": "28",
         "jurisdiction": "ASEAN"
@@ -442,6 +523,10 @@
       "Min_Conc_Percent": 0.5,
       "Conditions": "Chemical name: 1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon , piroctone Olamine; Maximum concentration: 1% 0.5%; Limitations: Rinse-off products For other products",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon",
+        "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon, piroctone Olamine"
+      ],
       "_original": {
         "reference_number": "35",
         "jurisdiction": "ASEAN"
@@ -484,6 +569,9 @@
       "Max_Conc_Percent": 0.0015,
       "Conditions": "Chemical name: Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one; Maximum concentration: 0,0015 % (of a mixture in the ratio 3:1 of 5-chloro- 2-methylisothiazol 3(2H)-one and 2-methylisothiazol-3 (2H)-one); Limitations: Rinse-off products",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one"
+      ],
       "_original": {
         "reference_number": "39",
         "jurisdiction": "ASEAN"
@@ -498,6 +586,10 @@
       "Max_Conc_Percent": 0.3,
       "Conditions": "Chemical name: Chlorhexidine and its digluconate, diacetate and dihydrochloride; Chlorhexidine diacetate , Chlorhexidine digluconate, Chlorhexidine dihydrochloride; Maximum concentration: 0.3% expressed as chlorhexidine",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Chlorhexidine and its digluconate, diacetate and dihydrochloride",
+        "Chlorhexidine diacetate, Chlorhexidine digluconate, Chlorhexidine dihydrochloride"
+      ],
       "_original": {
         "reference_number": "42",
         "jurisdiction": "ASEAN"
@@ -526,6 +618,9 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "Chemical name: Behentrimonium chloride cetrimonium bromide cetrimonium chloride , laurtrimonium bromide, , laurtrimonium chloride , steartrimonium bromide , steartrimonium chloride; Maximum concentration: 0.1%",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Behentrimonium chloride cetrimonium bromide cetrimonium chloride, laurtrimonium bromide,, laurtrimonium chloride, steartrimonium bromide, steartrimonium chloride"
+      ],
       "_original": {
         "reference_number": "44",
         "jurisdiction": "ASEAN"
@@ -568,6 +663,11 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "Chemical name: 1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine) and its salts (including isethionate and p-hydroxybenzoate; Hexamidine; Maximum concentration: 0.1%",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Hexamidine diisethionate, Hexamidine paraben",
+        "1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine)",
+        "Hexamidine"
+      ],
       "_original": {
         "reference_number": "47",
         "jurisdiction": "ASEAN"
@@ -624,6 +724,9 @@
       "Max_Conc_Percent": 0.5,
       "Conditions": "Chemical name: Sodium N-(hydroxymethyl) glycinate; Maximum concentration: 0.5%; Limitations: Not to be used unless it can be shown that the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, in the mixture as placed on the market is < 0.1 % w/w.",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Sodium N-(hydroxymethyl) glycinate"
+      ],
       "_original": {
         "reference_number": "51",
         "jurisdiction": "ASEAN"
@@ -666,6 +769,10 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "Chemical name: CBeAnSz aNlkoo. n1i2u1m-5 c4h-l0o ride, bromide and saccharinate; Maximum concentration: 0.1% calculated as Benzalkonium chloride; Limitations: than for oral care use. around the eyes and on the lips; Label: - Avoid contact with the eyes",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Benzalkonium chloride,Benzalkonium bromide, Benzalkonium saccharinate",
+        "CBeAnSz aNlkoo. n1i2u1m-5 c4h-l0o ride, bromide and saccharinate"
+      ],
       "_original": {
         "reference_number": "54",
         "jurisdiction": "ASEAN"
@@ -695,6 +802,11 @@
       "Min_Conc_Percent": 0.0075,
       "Conditions": "Chemical name: Iodopropynyl butylcarbamate (IPBC); Maximum concentration: (a) rinse-off products: 0.02 % (b) leave-on products: 0.01 % except in deodorants & antiperspirants: 0.0075 %; Limitations: Not to be used in oral hygiene and lip care products (a) Not to be used in preparations for children under three years of age, except in bath products/shower gels and shampoos. (b) Not to be used in body lotion and body cream (*) Not to be used in preparations for children under three years of age.; Label: (a) Not to be used for children under three years of age (**) (b) Not to be used for children under three years of age (***)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Iodopropynyl butylcarbamate (IPBC)",
+        "Iodopropynyl butylcarbamate",
+        "IPBC"
+      ],
       "_original": {
         "reference_number": "56",
         "jurisdiction": "ASEAN"
@@ -709,6 +821,9 @@
       "Max_Conc_Percent": 0.0015,
       "Conditions": "Chemical name: 2-Methyl-2H-isothiazol- 3-one; Maximum concentration: 0.0015%; Limitations: Rinse-off products only",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "2-Methyl-2H-isothiazol- 3-one"
+      ],
       "_original": {
         "reference_number": "57",
         "jurisdiction": "ASEAN"
@@ -739,6 +854,9 @@
       "Min_Conc_Percent": 0.0024,
       "Conditions": "Chemical name: 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate; Maximum concentration: 0.2 %, corresponding to 0.0024 % of silver; Limitations: Not to be used in oral products and eye products",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate"
+      ],
       "_original": {
         "reference_number": "59",
         "jurisdiction": "ASEAN"
@@ -753,6 +871,9 @@
       "Max_Conc_Percent": 0.7,
       "Conditions": "Chemical name: 4-(3-ethoxy-4-hydroxyphenyl)butan-2-one; Maximum concentration: 0.7 %",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "4-(3-ethoxy-4-hydroxyphenyl)butan-2-one"
+      ],
       "_original": {
         "reference_number": "60",
         "jurisdiction": "ASEAN"
