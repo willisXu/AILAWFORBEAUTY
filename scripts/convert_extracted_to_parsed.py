@@ -14,6 +14,8 @@ data/parsed/目录下的前端兼容格式。
 - Min_Conc_Percent: 多种产品类型中最严格的限量（可选；仅在与 Max_Conc_Percent 不同时写出）
 - Product_Type: 产品类型（可选）
 - Conditions: 条件/限制（可选）
+- Aliases: 别名数组（可选；官方表格同一单元格里的其他名称、CN 的 INCI名称栏、ASEAN/CA 的 synonyms，
+  前端按名称索引，使名称匹配不再只看 INCI_Name；没有别名的记录不带此键）
 
 用法（在仓库根目录执行）：
     python scripts/convert_extracted_to_parsed.py [--jurisdictions CN EU] [--sync]
@@ -30,7 +32,7 @@ import shutil
 import sys
 from pathlib import Path
 from datetime import datetime, timezone
-from typing import Dict, List, Any
+from typing import Dict, List, Any, Optional, Tuple
 
 sys.path.insert(0, str(Path(__file__).parent))
 
@@ -74,7 +76,262 @@ TABLE_MAPPING = {
 }
 
 
-def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdiction: str) -> Dict[str, Any]:
+# ---------------------------------------------------------------------------
+# Aliases：官方表格常把多个名称写在同一单元格（"BENZOIC ACID; SODIUM BENZOATE"、
+# "Clofenotane (INN); DDT (ISO)"、"BUTYLPARABEN/PROPYLPARABEN/..."），CN 另有 INCI名称栏
+# （INCI_Name 为 "2-Phenoxyethanol" 而 INCI名称为 "Phenoxyethanol"），ASEAN/CA 带 synonyms；
+# 而很多行没有 CAS 号，只按 INCI_Name 匹配会漏掉它们。这里把这些名称整理成 Aliases 数组，
+# 前端把每个别名加入名称索引，别名匹配与 INCI_Name 匹配完全等价。
+#
+# 规则（按来源字符串逐条处理）：
+#   硬分隔符  ';'，以及至少一侧带空格的 '/'（"CI 42053/ FAST GREEN FCF"）；全大写字符串中的裸 '/'
+#            （"BUTYLPARABEN/PROPYLPARABEN"，INCI 词汇表写法）。拆开后整串不保留（整串不是名称）。
+#            混合大小写的裸 '/' 不拆："Cannabis Sativa Flower/Leaf/Stem Extract"、"Directive 96/29/Euratom"。
+#   软分隔符  ','、' and '、': '，只用于 CN 的 INCI名称栏（soft_split=True），整串同时保留，因为整串本身
+#            可能就是收录名（"Benzalkonium chloride, bromide and saccharinate"）。位点逗号（"...-1, 3-diol"）
+#            不算分隔符；含 its/their/mixture/with/except 的描述性短语不拆；拆出的碎片若以 '-' 结尾
+#            （CAS 倒置名 "Benzoic acid, 2-hydroxy-"）则整体放弃拆分；裸盐/阴离子词（"bromide"）丢弃。
+#            ASEAN/CA 的 synonyms 里 CAS 倒置名很常见（"Benzene, methyl-"），所以它们不做软拆分。
+#   命名标记  (INN) (ISO) (INNM) (USAN) (BAN) (JAN) [INCI] 以及 "(CAS No. ...)" 去掉，只保留去掉标记后的
+#            名称：成分表从不带这些标记，而匹配是精确（规范化后）比较，带标记的变体不会多匹配到任何输入。
+#   nano     "(nano)" 不去掉——它是独立的法规条目——另外生成标签写法 "[nano]"（Regulation 1223/2009
+#            第 19(1)(g) 条要求纳米成分在成分表中以 [nano] 标示）。纳米条目不接受不含 nano 的别名，
+#            否则 "Hydroxyapatite (nano)" 的化学名 "Hydroxyapatite" 会把纳米限制套到普通形态上。
+#   变体     "X and its/their ..." 额外给出 X；"X (IPBC)" 额外给出 X 与 IPBC；"CI 12345" 额外给出 "CI12345"；
+#            位点逗号后的空格去掉
+#            （"2-Bromo-2-nitropropane-1, 3-diol" -> "...-1,3-diol"）；OCR 的 "Cl 76050" 改回 "CI 76050"；
+#            色料通用名补上字母与数字间的空格（"DISPERSE YELLOW16"），"PIGMENT RED 101, 102" 展开为两个。
+#   过滤     去重（不分大小写、保持顺序）；去掉 INCI_Name 本身、短于 3 字符或长于 ALIAS_MAX_LENGTH、
+#            纯数字/标点、括号不配对、表头词、含换行的条目，以及带使用条件的整句（"..., if they contain
+#            > 0.1% butadiene"、"... except ..."，没有人会把它填进成分表）；首尾的脚注标记 "[1]" "(2)" 去掉；
+#            每条记录最多 ALIAS_CAP 个，超出部分计数后丢弃。
+#   来源     每个辖区都先处理 INCI_Name 本身（只产生去标记/[nano]/CI 变体，原样的 INCI_Name 不收），再处理
+#            EU inci_name + chemical_name、CN inci_name_listed + ci_number + ci_generic_name、
+#            ASEAN Synonyms + ingredient_name、CA synonyms；JP 没有别名来源。
+# ---------------------------------------------------------------------------
+
+ALIAS_CAP = 20
+# 比最长的 IUPAC 名称还长的"别名"是说明段落而不是名称（CN 禁用表有整段的动物源材料描述）
+ALIAS_MAX_LENGTH = 200
+
+# 与前端 complianceChecker.ts 的 HEADER_LIKE_NAMES 一致，另加 synonyms 栏常见的占位词
+HEADER_LIKE_ALIASES = {
+    'ingredient', 'ingredients', 'substance', 'substances', 'inci', 'inci name', 'name',
+    'chemical name', 'chemical name/inn', 'substance name', 'cas', 'cas no', 'cas number',
+    'synonym', 'synonyms', 'inci名称', 'n/a', 'none', 'other', 'others', 'not applicable',
+}
+
+# 软拆分后不能单独成名的盐/阴离子/剂型碎片
+SALT_FRAGMENT_WORDS = {
+    'acetate', 'bromide', 'carbonate', 'chloride', 'citrate', 'derivatives', 'diacetate',
+    'digluconate', 'dihydrochloride', 'ester', 'esters', 'fluoride', 'gluconate', 'hcl',
+    'hydrochloride', 'hydroxide', 'iodide', 'nitrate', 'nitrite', 'oxide', 'phosphate',
+    'saccharinate', 'salt', 'salts', 'sulfate', 'sulfite', 'sulphate', 'sulphite',
+}
+
+_WHITESPACE_RE = re.compile(r'\s+')
+_NOMENCLATURE_TAG_RE = re.compile(
+    r'\s*[\(\[]\s*(?:INN|INNM|ISO|USAN|BAN|JAN|INCI|IUPAC|9CI|8CI)(?:\s*[:/]\s*(?:INN|INNM|ISO|USAN|BAN|JAN|INCI))*\s*[\)\]]',
+    re.IGNORECASE)
+# 结尾的缩写 "(IPBC)" "(DEGME)"：名称本体与缩写各成一个变体
+_TRAILING_ABBREVIATION_RE = re.compile(r'^(.+?)\s*\(([A-Z][A-Z0-9-]{1,7})\)$')
+_CAS_NOTE_RE = re.compile(r'\s*\(\s*CAS\s*No\.?[^)]*\)', re.IGNORECASE)
+_FOOTNOTE_RE = re.compile(r'^(?:[\(\[]\d{1,2}[\)\]]\s*)+|(?:\s*[\(\[]\d{1,2}[\)\]])+$')
+_NANO_TAG_RE = re.compile(r'\(\s*(nano)\s*\)', re.IGNORECASE)
+_CI_NUMBER_RE = re.compile(r'^C[Il1]\.?\s*(\d{5}(?::\d)?)$', re.IGNORECASE)
+_CI_SPACED_RE = re.compile(r'^CI (\d{5}(?::\d)?)$')
+_AND_ITS_RE = re.compile(r'^(.{3,}?)\s+and\s+(?:its|their)\s+\S', re.IGNORECASE)
+# 化学名位点逗号后的空格（"-1, 3-diol"）；色料序列（"YELLOW 42, 43"）的数字前有空格，不算
+_LOCANT_COMMA_RE = re.compile(r'(?<![\s\d])(\d+),\s+(?=\d)')
+# 带使用条件的整句不是任何人会填进成分表的名称
+_CONDITION_CLAUSE_RE = re.compile(
+    r'\b(?:if (?:it|they) contains?|except|with the exception|when used|other than|not more than)\b', re.IGNORECASE)
+_HARD_SPLIT_RE = re.compile(r';|\s+/\s*|\s*/\s+')
+_SOFT_SPLIT_RE = re.compile(r',|;|:\s+|\s+and\s+', re.IGNORECASE)
+_NO_SOFT_SPLIT_RE = re.compile(r'\b(?:its|their|mixture|with|except|including)\b', re.IGNORECASE)
+_NUMERIC_ONLY_RE = re.compile(r'^[\d\s.,:;/()\[\]-]*$')
+_LETTER_DIGIT_RE = re.compile(r'(?<=[A-Za-z])(?=\d)')
+_COLOUR_INDEX_LIST_RE = re.compile(r'^(.*[A-Za-z])\s+(\d+(?:\s*,\s*\d+)+)$')
+
+
+def _normalize_space(text: str) -> str:
+    return _WHITESPACE_RE.sub(' ', str(text)).strip()
+
+
+def _balanced(text: str) -> bool:
+    return text.count('(') == text.count(')') and text.count('[') == text.count(']')
+
+
+def _strip_notes(text: str) -> str:
+    """去掉 "(CAS No. ...)" 与命名体系标记；在拆分之前做，免得标记里的 ' / ' 被当成分隔符"""
+    text = _CAS_NOTE_RE.sub(' ', _normalize_space(text))
+    text = _NOMENCLATURE_TAG_RE.sub(' ', text)
+    text = re.sub(r'\s+([,;:)\]])', r'\1', text)
+    text = re.sub(r'([(\[])\s+', r'\1', text)
+    return _normalize_space(text)
+
+
+def _hard_parts(text: str) -> List[str]:
+    """按硬分隔符拆分：';'、至少一侧带空格的 '/'，全大写字符串还按裸 '/' 拆；括号内不拆"""
+    bare_slash = not re.search(r'[a-z]', text)
+    parts: List[str] = []
+    current: List[str] = []
+    depth = 0
+    for i, ch in enumerate(text):
+        if ch in '([':
+            depth += 1
+        elif ch in ')]':
+            depth = max(0, depth - 1)
+        if depth == 0:
+            if ch == ';':
+                parts.append(''.join(current))
+                current = []
+                continue
+            if ch == '/':
+                spaced = (i > 0 and text[i - 1].isspace()) or (i + 1 < len(text) and text[i + 1].isspace())
+                if spaced or bare_slash:
+                    parts.append(''.join(current))
+                    current = []
+                    continue
+        current.append(ch)
+    parts.append(''.join(current))
+    return [part for part in (p.strip() for p in parts) if part]
+
+
+def _soft_parts(text: str) -> List[str]:
+    """CN INCI名称栏的 ',' / ' and ' / ': ' 拆分；只在每一段都明显是独立名称时拆"""
+    if _NO_SOFT_SPLIT_RE.search(text):
+        return []
+    protected = re.sub(r'(?<=\d),(\s*)(?=\d)', '\x00\\1', text)
+    parts = [p.replace('\x00', ',').strip() for p in _SOFT_SPLIT_RE.split(protected)]
+    if len(parts) < 2:
+        return []
+    # 任一段太短（"N,N-bis(...)" 的 "N"）、不以字母数字开头或以 '-' 结尾（CAS 倒置名）就整体放弃
+    if any(len(p) < 3 or not p[0].isalnum() or p.endswith('-') or not re.search(r'[A-Za-z]', p) for p in parts):
+        return []
+    return [p for p in parts if p.lower() not in SALT_FRAGMENT_WORDS]
+
+
+def _clean_alias(text: str) -> str:
+    text = _strip_notes(text)
+    text = _FOOTNOTE_RE.sub('', text)
+    text = text.strip(' ,;')
+    # 整个名称被一对括号包住："(p-Cresidine)"
+    if len(text) > 2 and text[0] == '(' and text[-1] == ')' and _balanced(text[1:-1]):
+        text = text[1:-1].strip()
+    match = _CI_NUMBER_RE.match(text)
+    if match:
+        text = f'CI {match.group(1)}'
+    return _normalize_space(text)
+
+
+def _alias_variants(name: str) -> List[str]:
+    variants = [name]
+    match = _AND_ITS_RE.match(name)
+    if match:
+        head = match.group(1).strip(' ,;')
+        if _balanced(head):
+            variants.append(head)
+    match = _TRAILING_ABBREVIATION_RE.match(name)
+    if match and match.group(2).lower() != 'nano' and _balanced(match.group(1)):
+        variants.extend([match.group(1).strip(' ,;'), match.group(2)])
+    if _NANO_TAG_RE.search(name):
+        variants.append(_NANO_TAG_RE.sub(r'[\1]', name))
+    match = _CI_SPACED_RE.match(name)
+    if match:
+        variants.append(f'CI{match.group(1)}')
+    unspaced = _LOCANT_COMMA_RE.sub(r'\1,', name)
+    if unspaced != name:
+        variants.append(unspaced)
+    return variants
+
+
+def _colour_index_names(text: str) -> List[str]:
+    """CN 色料通用名："DISPERSE YELLOW16" -> "DISPERSE YELLOW 16"；"PIGMENT RED 101, 102" 展开"""
+    text = _LETTER_DIGIT_RE.sub(' ', _normalize_space(text))
+    match = _COLOUR_INDEX_LIST_RE.match(text)
+    if match:
+        return [text] + [f'{match.group(1)} {n.strip()}' for n in match.group(2).split(',')]
+    return [text]
+
+
+def build_aliases(inci_name: str, sources: List[Any], cap: int = ALIAS_CAP) -> Tuple[List[str], int]:
+    """
+    从来源字符串整理别名
+
+    Args:
+        inci_name: 记录的 INCI_Name（本身不作为别名）
+        sources: (text, soft_split) 元组；soft_split=True 时还按 ',' / ' and ' / ': ' 拆分
+
+    Returns:
+        (aliases, 因上限丢弃的条数)
+    """
+    inci_key = _normalize_space(inci_name).lower()
+    nano_record = bool(_NANO_TAG_RE.search(inci_name)) or '[nano]' in inci_key
+    seen = {inci_key}
+    aliases: List[str] = []
+
+    def add(candidate: str) -> None:
+        for variant in _alias_variants(candidate):
+            variant = _normalize_space(variant)
+            key = variant.lower()
+            if len(variant) < 3 or len(variant) > ALIAS_MAX_LENGTH or key in seen:
+                continue
+            if key in HEADER_LIKE_ALIASES or key in SALT_FRAGMENT_WORDS:
+                continue
+            if _NUMERIC_ONLY_RE.match(variant) or not _balanced(variant) or _CONDITION_CLAUSE_RE.search(variant):
+                continue
+            if nano_record and 'nano' not in key:
+                continue
+            seen.add(key)
+            aliases.append(variant)
+
+    for text, soft_split in [(inci_name, False)] + list(sources):
+        if not isinstance(text, str) or not text.strip():
+            continue
+        if '\n' in text:
+            # 含换行的单元格是 PDF 换行残片，不可靠
+            continue
+        for part in _hard_parts(_strip_notes(text)):
+            cleaned = _clean_alias(part)
+            if not cleaned:
+                continue
+            add(cleaned)
+            if soft_split:
+                for piece in _soft_parts(cleaned):
+                    add(_clean_alias(piece))
+
+    dropped = max(0, len(aliases) - cap)
+    return aliases[:cap], dropped
+
+
+def alias_sources(ingredient: Dict[str, Any], jurisdiction: str) -> List[Tuple[str, bool]]:
+    """各辖区提取结果中可作为别名来源的字段"""
+    sources: List[Tuple[str, bool]] = []
+    if jurisdiction == 'EU':
+        sources.append((ingredient.get('inci_name') or '', False))
+        sources.append((ingredient.get('chemical_name') or '', False))
+    elif jurisdiction == 'CN':
+        sources.append((ingredient.get('inci_name_listed') or '', True))
+        sources.append((ingredient.get('ci_number') or '', False))
+        for name in _colour_index_names(ingredient.get('ci_generic_name') or ''):
+            sources.append((name, False))
+    elif jurisdiction == 'ASEAN':
+        synonyms = ingredient.get('Synonyms') or ingredient.get('synonyms') or []
+        if isinstance(synonyms, str):
+            synonyms = [synonyms]
+        sources.extend((s, False) for s in synonyms if isinstance(s, str))
+        sources.append((ingredient.get('ingredient_name') or '', False))
+    elif jurisdiction == 'CA':
+        synonyms = ingredient.get('synonyms') or ''
+        if isinstance(synonyms, list):
+            synonyms = '; '.join(s for s in synonyms if isinstance(s, str))
+        sources.append((synonyms, False))
+    return sources
+
+
+def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdiction: str,
+                           alias_stats: Optional[Dict[str, int]] = None) -> Dict[str, Any]:
     """
     将extracted数据格式映射到前端期望的格式
 
@@ -82,6 +339,7 @@ def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdic
         ingredient: 原始成分数据
         table_type: 表格类型 (prohibited, restricted, etc.)
         jurisdiction: 管辖区代码
+        alias_stats: 可选；累计 records_with_aliases / aliases / dropped_by_cap
 
     Returns:
         前端兼容格式的记录
@@ -155,6 +413,15 @@ def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdic
     if legal_basis:
         mapped_record['Legal_Basis'] = legal_basis
 
+    # 别名（见 build_aliases 的规则说明）；没有别名的记录不带此键
+    aliases, dropped_by_cap = build_aliases(inci_name, alias_sources(ingredient, jurisdiction))
+    if aliases:
+        mapped_record['Aliases'] = aliases
+    if alias_stats is not None:
+        alias_stats['records_with_aliases'] += 1 if aliases else 0
+        alias_stats['aliases'] += len(aliases)
+        alias_stats['dropped_by_cap'] += dropped_by_cap
+
     # 添加原始数据作为参考（调试用）
     mapped_record['_original'] = {
         'reference_number': ingredient.get('reference_number') or ingredient.get('serial_number'),
@@ -208,6 +475,11 @@ def convert_jurisdiction(jurisdiction: str, extracted_file: Path) -> Dict[str, i
 
     # 每种表类型可能来自多个来源表（例如 CN 的限用组分 + 准用染发剂），先汇总再写出
     records_by_type: Dict[str, List[Dict[str, Any]]] = {}
+    alias_stats_by_type: Dict[str, Dict[str, int]] = {}
+
+    def alias_stats_for(table_type: str) -> Dict[str, int]:
+        return alias_stats_by_type.setdefault(
+            table_type, {'records_with_aliases': 0, 'aliases': 0, 'dropped_by_cap': 0})
 
     if 'tables' in extracted_data:
         # CN格式
@@ -230,7 +502,8 @@ def convert_jurisdiction(jurisdiction: str, extracted_file: Path) -> Dict[str, i
                 continue
 
             table_type = TABLE_MAPPING.get(table_name, table_name)
-            mapped = [map_to_frontend_format(ing, table_type, jurisdiction) for ing in ingredients]
+            stats = alias_stats_for(table_type)
+            mapped = [map_to_frontend_format(ing, table_type, jurisdiction, stats) for ing in ingredients]
             records_by_type.setdefault(table_type, []).extend(mapped)
             print(f"  {table_name} -> {table_type}: {len(mapped)} 条记录")
 
@@ -253,7 +526,8 @@ def convert_jurisdiction(jurisdiction: str, extracted_file: Path) -> Dict[str, i
             if cat_name == 'positive_list':
                 table_type = 'preservatives'
 
-            mapped = [map_to_frontend_format(ing, table_type, jurisdiction) for ing in ingredients]
+            stats = alias_stats_for(table_type)
+            mapped = [map_to_frontend_format(ing, table_type, jurisdiction, stats) for ing in ingredients]
             records_by_type.setdefault(table_type, []).extend(mapped)
             print(f"  {cat_name} -> {table_type}: {len(mapped)} 条记录")
 
@@ -261,7 +535,10 @@ def convert_jurisdiction(jurisdiction: str, extracted_file: Path) -> Dict[str, i
     for table_type, records in records_by_type.items():
         output_file = write_table(parsed_dir, jurisdiction, table_type, records, version, generated_at)
         stats[table_type] = len(records)
+        alias_stats = alias_stats_by_type.get(table_type, {})
         print(f"✓ {table_type}: {len(records)} 条记录 -> {output_file}")
+        print(f"    Aliases: {alias_stats.get('records_with_aliases', 0)} 条记录带别名，"
+              f"共 {alias_stats.get('aliases', 0)} 个，超出上限 {ALIAS_CAP} 而丢弃 {alias_stats.get('dropped_by_cap', 0)} 个")
 
     return stats
 
