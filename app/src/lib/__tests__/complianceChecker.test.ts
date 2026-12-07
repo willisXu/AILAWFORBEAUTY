@@ -358,13 +358,13 @@ describe('real data files', () => {
     assert.equal(over.status, 'non_compliant')
   })
 
-  test('EU benzoic acid: the legacy clause (0.5 % leave-on) and the Annex V ceiling (2.5 %) agree at the ends', async () => {
-    // Between 0.5 % and 2.5 % the legacy single-limit clause reports non_compliant, which
-    // takes precedence over the parsed row's product-type band (strictest known rule wins).
+  test('EU benzoic acid (Annex V: 2.5 % rinse-off, 1.7 % oral, 0.5 % leave-on): 0.3% ok, 2% verify, 3% over', async () => {
+    // The legacy rules clause and the parsed Annex V row both carry the ceiling and the floor
     const low = await checkIngredient({ name: 'Benzoic Acid', cas_no: '65-85-0', concentration: 0.3 }, 'EU', PRODUCT)
     assert.equal(low.status, 'compliant')
     const between = await checkIngredient({ name: 'Benzoic Acid', cas_no: '65-85-0', concentration: 2 }, 'EU', PRODUCT)
-    assert.equal(between.status, 'non_compliant')
+    assert.equal(between.status, 'insufficient_info')
+    assert.deepEqual(between.required_fields, ['verify_product_type_limit'])
     const over = await checkIngredient({ name: 'Benzoic Acid', cas_no: '65-85-0', concentration: 3 }, 'EU', PRODUCT)
     assert.equal(over.status, 'non_compliant')
   })
