@@ -1,97 +1,17 @@
 {
   "jurisdiction": "JP",
   "table_type": "restricted",
-  "version": "20251113",
-  "generated_at": "2025-11-13T10:07:58.146487Z",
-  "total_records": 26,
+  "version": "20261207",
+  "generated_at": "2026-12-07T05:22:22.319177+00:00",
+  "total_records": 18,
   "records": [
     {
-      "INCI_Name": "Aluminum chlorhydroxy allantoinate Cantharides tincture, ginger tincture or capsicum tincture Phenyl salicylate Polyoxyethylene laurylether (8-10E.O.)",
+      "INCI_Name": "Jujube Extract",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 1.0,
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Aerosol agents Zirconium",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Hair setting agent to be washed away used in only hair. Cysteamine Hydrochloride",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "Max_Conc_Percent": 8.63,
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Toothpaste Diethylene glycol",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.5,
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Sodium lauroyl sarcosinate",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Compounds to be used with the purpose of emulsifying beewax or white beewax Sodium pyroborate",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.76,
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Compounds to be used for purposes other than emulsifying beewax or white beewax Sodium pyroborate",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Jujube Extract (*2)",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: no upper limit; Cosmetics that may be used for mucosa: 5.0 g/100 g",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -104,6 +24,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.01,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 0.01 g/100 g; Cosmetics not used for mucosa, leave-on: 0.01 g/100 g; Cosmetics that may be used for mucosa: prohibited",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
@@ -116,198 +37,198 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.03,
+      "Conditions": "Cosmetics not used for mucosa, rinse-off: 0.03 g/100 g; Cosmetics not used for mucosa, leave-on: 0.03 g/100 g; Cosmetics that may be used for mucosa: prohibited",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Benzoic acid",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.2,
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Benzoate",
+      "INCI_Name": "Aluminum chlorhydroxy allantoinate",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 1.0,
+      "Conditions": "All cosmetics: 1.0 g/100 g",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Alkyldiaminoethylglycine hydrochloride",
+      "INCI_Name": "Cantharides tincture, ginger tincture or capsicum tincture",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.2,
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "All cosmetics: 1.0 g/100 g as total",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Photosensitizing dyes",
+      "INCI_Name": "Phenyl salicylate",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.002,
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "All cosmetics: 1.0 g/100 g",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Chlorcresol",
+      "INCI_Name": "Polyoxyethylene laurylether (8-10E.O.)",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "RESTRICTED",
+      "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "All cosmetics: 2.0 g/100 g",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Zirconium",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "RESTRICTED",
+      "Table_Type": "restricted",
+      "Conditions": "Aerosol agents: prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Thiram",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.5,
+      "Conditions": "Cosmetics to be washed away immediately after use such as soap or shampoo: 0.50 g/100 g; Cosmetics other than those washed away immediately after use such as soap or shampoo: 0.30 g/100 g (Max_Conc_Percent = least restrictive type; check the type-specific limit)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Chlorobutanol",
+      "INCI_Name": "Undecylenic acid monoethanolamide",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.1,
+      "Conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: prohibited",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Salicylic acid",
+      "INCI_Name": "Zinc p-phenolsulfonate",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.2,
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: 2.0 g/100 g",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Salicylate",
+      "INCI_Name": "2-(2-Hydroxy-5-methylphenyl) benzotriazole",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 1.0,
+      "Max_Conc_Percent": 7.0,
+      "Conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: 7.0 g/100 g",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Sorbic acid and sorbate",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.5,
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Dehydroacetic acid and dehydroacetate",
+      "INCI_Name": "Sodium lauroyl sarcosinate",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 0.5,
+      "Conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: prohibited; Toothpaste: 0.50 g/100 g",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Trichlorohydroxydiphenylether (Triclosan)",
+      "INCI_Name": "Cysteamine Hydrochloride",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.1,
+      "Max_Conc_Percent": 8.63,
+      "Conditions": "Hair setting agent to be washed away used in only hair.: 8.63 g/100 g; Cosmetics other than hair setting agent to be washed away used in only hair.: prohibited",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "p-Oxybenzoic acid esters and their sodium salts",
+      "INCI_Name": "Estradiol, estrone and ethinylestradiol",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 1.0,
+      "Conditions": "Cosmetics used in cephalic, mucosa part or the oral cavity, and cosmetics used in other parts, containing lower aliphatic monoalcohols (exclude those containing the said alcohols added to dissolve ingredients in the said cosmetics): 20000 IU as total; Cosmetics other than those used in cephalic, mucosa part or the oral cavity, containing no lower aliphatic monoalcohols (include those containing the said alcohols added to dissolve ingredients in the said cosmetics ): 50000 IU as total",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Phenoxyethanol",
+      "INCI_Name": "Aminoether type antihistamines",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 1.0,
+      "Max_Conc_Percent": 0.01,
+      "Conditions": "Cosmetics used in only cephalic part: 0.010 g/100 g; Cosmetics other than those used only in cephalic part: prohibited",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Phenol",
+      "INCI_Name": "Diethylene glycol",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.1,
+      "Conditions": "Toothpaste: prohibited",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Sodium lauryldiaminoethylglycine",
+      "INCI_Name": "Sodium pyroborate",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.03,
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Resorcin",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "RESTRICTED",
-      "Table_Type": "restricted",
-      "Max_Conc_Percent": 0.1,
+      "Max_Conc_Percent": 0.76,
+      "Conditions": "Compounds to be used with the purpose of emulsifying beewax or white beewax: 0.76 g/100 g ( limited not to greater than 1/2 amount of beewax and white beewax); Compounds to be used for purposes other than emulsifying beewax or white beewax: prohibited",
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"

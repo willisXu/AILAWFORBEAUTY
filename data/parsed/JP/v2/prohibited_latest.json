@@ -1,1162 +1,337 @@
 {
   "jurisdiction": "JP",
   "table_type": "prohibited",
-  "version": "20251113",
-  "generated_at": "2025-11-13T10:07:58.146487Z",
-  "total_records": 105,
+  "version": "20261207",
+  "generated_at": "2026-12-07T05:22:22.319177+00:00",
+  "total_records": 30,
   "records": [
     {
-      "INCI_Name": "Maximum amount of ingredient per 100 g",
+      "INCI_Name": "6-Acetoxy-2,4-dimethyl-m-dioxane",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Ingredient name",
+        "reference_number": "1",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "1.0 g 1.0 g as total 1.0 g 2.0 g",
+      "INCI_Name": "Antihistamines except those of aminoether type (such as diphenhydramine)",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Aluminum chlorhydroxy allantoinate Cantharides tincture, ginger tincture or capsicum tincture Phenyl salicylate Polyoxyethylene laurylether (8-10E.O.)",
+        "reference_number": "2",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Maximum amount of ingredient per 100 g",
+      "INCI_Name": "Hormones and those derivatives except estradiol, estrone and ethinylestradiol",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Ingredient name",
+        "reference_number": "3",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Prohibited",
+      "INCI_Name": "Vinyl chloride monomer",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Aerosol agents Zirconium",
+        "reference_number": "4",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.50 g",
+      "INCI_Name": "Methylene chloride",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Cosmetics to be washed away immediately after use such as soap or shampoo Thiram",
+        "reference_number": "5",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Prohibited 0.30g 2.0 g 7.0 g Prohibited",
+      "INCI_Name": "Bismuth compounds other than bismuth oxychloride",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Cosmetics other than those washed away immediately after use such as soap or shampoo Undecylenic acid monoethanolamide Thiram Zinc p-phenolsulfonate 2-(2-Hydroxy-5-methylphenyl) benzotriazole Sodium lauroyl sarcosinate",
+        "reference_number": "6",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "8.63ｇ",
+      "INCI_Name": "Hydrogen peroxide",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Hair setting agent to be washed away used in only hair. Cysteamine Hydrochloride",
+        "reference_number": "7",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Prohibited",
+      "INCI_Name": "Cadmium compounds",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Cosmetics other than hair setting agent to be washed away used in only hair. Cysteamine Hydrochloride",
+        "reference_number": "8",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "20000 IU as total",
+      "INCI_Name": "Sodium perborate",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Cosmetics used in cephalic, mucosa part or the oral cavity, and cosmetics used in other parts, containing lower aliphatic monoalcohols (exclude those containing the said alcohols added to dissolve ingredients in the said cosmetics) Estradiol, estrone and ethinylestradiol",
+        "reference_number": "9",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "50000 IU as total",
+      "INCI_Name": "Chloroform",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Cosmetics other than those used in cephalic, mucosa part or the oral cavity, containing no lower aliphatic monoalcohols (include those containing the said alcohols added to dissolve ingredients in the said cosmetics ) Estradiol, estrone and ethinylestradiol",
+        "reference_number": "10",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.010 g",
+      "INCI_Name": "Progrenolone acetate",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Cosmetics used in only cephalic part Aminoether type antihistamines",
+        "reference_number": "11",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Prohibited",
+      "INCI_Name": "Dichlorophene",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Cosmetics other than those used only in cephalic part Aminoether type antihistamines",
+        "reference_number": "12",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Prohibited 0.50 g",
+      "INCI_Name": "Mercury and its compounds",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Toothpaste Diethylene glycol",
+        "reference_number": "13",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.76 g ( limited not to greater than 1/2 amount of beewax and white beewax)",
+      "INCI_Name": "Strontium compounds",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Compounds to be used with the purpose of emulsifying beewax or white beewax Sodium pyroborate",
+        "reference_number": "14",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Prohibited",
+      "INCI_Name": "Sulfamide and its derivatives",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Compounds to be used for purposes other than emulsifying beewax or white beewax Sodium pyroborate",
+        "reference_number": "15",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Maximum amount (g) of ingredient per 100 g",
+      "INCI_Name": "Selenium compounds",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Ingredient name",
+        "reference_number": "16",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "○",
+      "INCI_Name": "Nitrofuran type compounds",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Jujube Extract (*2)",
+        "reference_number": "17",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.01",
+      "INCI_Name": "Hydroquinone monobenzylether",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Thioctic acid",
+        "reference_number": "18",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.03",
+      "INCI_Name": "Halogenated salicylanilide",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Ubidecarenone",
+        "reference_number": "19",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "Maximum amount (g) of ingredient per 100 g",
+      "INCI_Name": "Vitamin L1 and Vitamin L2",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Ingredient name",
+        "reference_number": "20",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.2",
+      "INCI_Name": "Bithionol",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Benzoic acid",
+        "reference_number": "21",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "1.0 as total",
+      "INCI_Name": "Pilocalpine",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Benzoate",
+        "reference_number": "22",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.20",
+      "INCI_Name": "Pyrogallol",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Alkyldiaminoethylglycine hydrochloride",
+        "reference_number": "23",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.0020 as total",
+      "INCI_Name": "Inorganic fluorine compounds",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Photosensitizing dyes",
+        "reference_number": "24",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.50",
+      "INCI_Name": "Pregnanediol",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Chlorcresol",
+        "reference_number": "25",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.10",
+      "INCI_Name": "Local anesthetics such as procaine",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Chlorobutanol",
+        "reference_number": "26",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.20",
+      "INCI_Name": "Hexachlorophen",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Salicylic acid",
+        "reference_number": "27",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "1.0 as total",
+      "INCI_Name": "Boric acid",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Salicylate",
+        "reference_number": "28",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.50 as total",
+      "INCI_Name": "Formalin",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Sorbic acid and sorbate",
+        "reference_number": "29",
         "jurisdiction": "JP"
       }
     },
     {
-      "INCI_Name": "0.50 as total",
+      "INCI_Name": "Methyl alcohol",
       "CAS_No": "",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "_original": {
-        "reference_number": "Dehydroacetic acid and dehydroacetate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Trichlorohydroxydiphenylether (Triclosan)",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "1.0 as total",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "p-Oxybenzoic acid esters and their sodium salts",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "1.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Phenoxyethanol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Phenol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.030",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Sodium lauryldiaminoethylglycine",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Resorcin",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Maximum amount (g) of ingredient per 100g",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Ingredient name",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "1.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Zinc, ammonia and silver substituted zeolite(*4)",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Pantothenyl ethylether benzoate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Isopropylmethylphenol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "5.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Cetylpyridinium chloride",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Benzalkonium chloride",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.50",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Benzethonium chloride",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Chlorhexidine hydrochloride",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "o-Phenyl phenol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.15",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Sodium o-phenylphenate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.5",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Silver-Copper Zeolite(*5)",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Chlorhexidine gluconate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.010",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Cresol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.30",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Chloramine T",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.30",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Chlorxylenol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.30",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Chlorphenesin",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Chlorhexidine",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.30",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "1,3-Dimethylol-5, 5-dimethylhydantoin",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Alkylisoquinolinium bromide",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.80",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Thianthol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.050",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Thymol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Trichlorocarbanilide",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.25",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "p-Chlorphenol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Halocarban",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Hinokitiol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Zinc pyrithione",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.05",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Piroctone olamine",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.02",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Iodopropynyl butylcarbamate(*6)",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.1",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Polyaminopropyl biguanide",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.01",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Methyl isothiazolinone",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Methylchloro isothiazolinone and methyl isothiazolinone solution(*3)",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.30",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "N,N”-Methylenebis[N’-(3-hydroxymethyl-2,5-dioxo-4-imidazolidinyl)urea]",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "0.0015",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "p-Dimethylaminostyryl heptyl methyl thiazolium iodide",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Maximum amount (g) of ingredient per 100g",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Ingredient name",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Homomenthyl salicylate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2-Cyano-3,3-diphenyl prop-2-enoic acid 2-ethylhexyl ester (octocrylene)",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Glyceryl mono-2-ethylhexanoate di-p-methoxycinnamate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Tris-Biphenyl Triazine",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "4.0 as total",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "p-Aminobenzoic acid and its esters",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "4-tert-Butyl-4’-methoxy dibenzoylmethane",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "Maximum amount (g) of ingredient per 100g",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Ingredient name",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "5.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "4- (2--glucopyranosiloxy) propoxy-2-hydroxybenzophenone",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Octyl salicylate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Methyl-2, 5-diisopropylcinnamate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2-[4-(diethylamino)-2-hydroxybenzyl] benzoic acid hexylester",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Cinoxate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Dihydroxydimethoxybenzophenone",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Sodium dihydroxydimethoxybenzophenone disulfonate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Dihydroxybenzophenone",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Dimethicodiethyl-benzal malonate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "7.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "1- (3, 4-dimethoxyphenyl)-4, 4-dimethyl-1, 3-pentanedione",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "3.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Dimethoxybenzylidenedioxo-imidazolidine 2-ethylhexyl propionate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Tetrahydroxybenzophenone",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Terephthalylidene dicamphor sulfonic acid",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "5.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2,4,6-Tris [4-(2-ethylhexyloxycarbonyl) anilino] -1,3,5-triazine",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "7.5",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Methylbis(trimethylsiloxy)silyl isopentyl trimethoxycinnamonate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "15.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Drometrizole trisiloxane",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Amyl p-dimethylaminobenzoate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2-Ethylhexyl p-dimethylaminobenzoate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Isopropyl p-methoxycinnamate and diisopropyl cinnamate ester mixture(*2)",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "20",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2-Ethylhexyl p-methoxycinnamate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "3.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2,4-Bis-[{4-(2-ethylhexyloxy)-2-hydroxy}-phenyl]-6-(4-methoxyphenyl)- 1,3,5-triazine",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "○",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2-Hydroxy-4-methoxybenzophenone",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10(*3)",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Hydroxymethoxybenzophenone sulfonate and its trihydrate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Sodium hydroxymethoxybenzophenone sulfonate",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "3.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Phenylbenzimidazole sulfonic acid",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "Ferulic acid",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2,2’-methylenebis(6-(2H-benzotriazole-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol",
-        "jurisdiction": "JP"
-      }
-    },
-    {
-      "INCI_Name": "10.0",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": "2-Methylphenyl 4-methoxycinnamate",
+        "reference_number": "30",
         "jurisdiction": "JP"
       }
     }

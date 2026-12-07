@@ -1,96 +1,16 @@
 {
   "jurisdiction": "CA",
   "table_type": "prohibited",
-  "version": "20251113",
-  "generated_at": "2025-11-13T10:07:58.152103Z",
-  "total_records": 513,
+  "version": "20261207",
+  "generated_at": "2026-12-07T05:22:22.275985+00:00",
+  "total_records": 488,
   "records": [
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "1,2-Epoxybutane",
-      "CAS_No": "106-88-7",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "1,3-Butadiene",
-      "CAS_No": "106-99-0",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "1,3-Dimethylpentylamine and its salts",
-      "CAS_No": "105-41-9",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "11-α-Hydroxypregn-4-ene-3,20-dione and its esters",
-      "CAS_No": "80-75-1",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "1- and 2-Naphthylamines and their salts",
-      "CAS_No": "134-32-7; 91-59-8",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
     {
       "INCI_Name": "1-Butyl-3-(N-crotonoylsulfanilyl) urea",
       "CAS_No": "52964-42-8",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2-Butenamide, N-[4- [[[(butylamino)carbonyl]amino]sulfonyl]phenyl]-; Crotonoylcarbutamide; Crotulin",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -102,7 +22,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2,4-diaminoanisole; Cl 76050",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -114,7 +33,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2,5-diaminoanisole",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -126,7 +44,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Estil",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -160,7 +77,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Amylene dichloride",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -244,24 +160,11 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "2-Methylheptylamine and its salts",
       "CAS_No": "540-43-2",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2-Heptanamine, N-methyl-; Methylaminoheptane; Neosupranol; Oenethyl; Pacamine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -273,7 +176,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Toluene-2,6-diamine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -336,11 +238,10 @@
     },
     {
       "INCI_Name": "3-Imidazol-4-ylacrylic acid and its ethyl ester",
-      "CAS_No": "104-98-3; 27538-35-8",
+      "CAS_No": "104-98-3",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Urocanic acid; ethyl urocanate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -374,7 +275,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Michler's ketone",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -386,7 +286,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Bisphenol A",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -426,24 +325,11 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "4-Benzyloxyphenol",
       "CAS_No": "103-16-2",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Monobenzone",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -451,7 +337,7 @@
     },
     {
       "INCI_Name": "4-Ethoxy-m-phenylenediamine and its salts",
-      "CAS_No": "5862-77-1; 6219-69-8; 68015-98-5; 67801-06-3",
+      "CAS_No": "5862-77-1",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -473,11 +359,10 @@
     },
     {
       "INCI_Name": "4-Methoxy-m-phenylenediamine and its sulfate salts",
-      "CAS_No": "615-05-4; 39156-41-7; 6219-67-6",
+      "CAS_No": "615-05-4",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2,4-diaminoanisole; 2,4-diaminoanisole sulphate; 1,3-Benzenediamine, 4-methoxy-, sulfate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -489,7 +374,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2,4-Diaminoanisole dihydrochloride",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -501,7 +385,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Toluene-2,4-diamine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -535,7 +418,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "5-(1,2-Dibromo-2-phenylethyl)-5-methylimidazolidine-2,4- dione",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -547,7 +429,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Thymol iodide",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -598,18 +479,6 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "7-Methoxycoumarin",
       "CAS_No": "531-59-9",
       "CN_Name": "",
@@ -648,7 +517,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "β-acetoxyethyl trimethyl ammonium hydroxide",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -766,7 +634,7 @@
     },
     {
       "INCI_Name": "Aminocaproic acid and its salts",
-      "CAS_No": "1319-82-0; 60-32-2",
+      "CAS_No": "1319-82-0",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -809,24 +677,11 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Amydricaine and its salts",
       "CAS_No": "963-07-5",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Alypine; 1,1-bis(dimethylaminomethyl) propyl benzoate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -878,11 +733,10 @@
     },
     {
       "INCI_Name": "Androgenic effects, substances with",
-      "CAS_No": "58-22-0; 53-43-0",
+      "CAS_No": "58-22-0",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Testosterone; Prasterone",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1010,18 +864,6 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Arsenic and its compounds",
       "CAS_No": "7440-38-2",
       "CN_Name": "",
@@ -1089,11 +931,10 @@
     },
     {
       "INCI_Name": "Basic Green 4 (malachite green and its salts)",
-      "CAS_No": "569-64-2; 18015-76-4",
+      "CAS_No": "569-64-2",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Malachite green; CI 42000; malachite green hydrochloride; malachite green oxalate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1105,7 +946,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "CI 42535",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1117,7 +957,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "CI 45170; Rhodamine B",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1129,7 +968,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "CI 42555; CI 42555:1; CI 42555:2",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1191,18 +1029,6 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Benzene",
       "CAS_No": "71-43-2",
       "CN_Name": "",
@@ -1241,7 +1067,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2H-Benzimidazol-2-one, 1,3-dihydro-; N,N'-(1,2-Phenyleneurea)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1358,18 +1183,6 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Bovine tissues and ingredients derived from the skull, brain, trigeminal ganglia, eyes, spinal cord, and dorsal root ganglia of cattle aged 30 months or older and the small intestine and tonsils of cattle of all ages. This prohibition does not apply to tallow derivatives, or to gelatin, collagen and hydrolyzed proteins prepared from bovine hides and skins",
       "CAS_No": "",
       "CN_Name": "",
@@ -1393,11 +1206,10 @@
     },
     {
       "INCI_Name": "Bromates",
-      "CAS_No": "7789-38-0; 7758-01-2",
+      "CAS_No": "7789-38-0",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Sodium bromate; Potassium bromate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1471,11 +1283,10 @@
     },
     {
       "INCI_Name": "Cannabis, as defined in subsection 2(1) of the Cannabis Act (see the Cannabis Exemption (Food and Drugs Act) Regulations for details)",
-      "CAS_No": "13956-29-1; 521-35-7; 1972-08-3",
+      "CAS_No": "13956-29-1",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Tetrahydrocannabinol; delta-9-tetrahydrocannabinol; Cannabidiol; Cannabinol; Cannabis Sativa Flower Extract; Cannabis Sativa Flower/Leaf/Stem Extract",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1483,7 +1294,7 @@
     },
     {
       "INCI_Name": "Cantharides, Cantharidin and Cantharis vesicatoria",
-      "CAS_No": "92457-17-5; 56-25-7; 80558-50-5",
+      "CAS_No": "92457-17-5",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -1498,19 +1309,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "N-(trichloromethylthio)-4-cyclohexene-1,2-dicarboximide)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1529,7 +1327,7 @@
     },
     {
       "INCI_Name": "Caramiphen and its salts",
-      "CAS_No": "77-22-5; 125-85-9",
+      "CAS_No": "77-22-5",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -1650,11 +1448,10 @@
     },
     {
       "INCI_Name": "Chloramine T and related compounds",
-      "CAS_No": "127-65-1; 7080-50-4; 144-86-5",
+      "CAS_No": "127-65-1",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Chloramine T trihydrate; N-Chloro-p-toluenesulfonamide",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1677,18 +1474,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1744,7 +1529,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2-[2-(4-chlorophenyl)-2-phenylacetyl]indan-1,3-dione",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1818,7 +1602,7 @@
     },
     {
       "INCI_Name": "Chromic acid and its salts",
-      "CAS_No": "7738-94-5; 13530-68-2",
+      "CAS_No": "7738-94-5",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -1844,7 +1628,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2,4-Diaminoazobenzene hydrochloride citrate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1856,7 +1639,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Pigment red 3",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1890,18 +1672,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1968,7 +1738,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "DDT",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2046,7 +1815,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "4-hydroxy-3-methoxycinnamyl alcohol; Gamma- hydroxyisoeugenol",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2097,24 +1865,11 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Creosote",
-      "CAS_No": "8021-39-4; 8001-58-9",
+      "CAS_No": "8021-39-4",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Coal tar creosote; wood creosote",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2126,7 +1881,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2-chloro-6-methylpyrimidin-4-yldimethylamine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2233,7 +1987,7 @@
     },
     {
       "INCI_Name": "Datura stramonium L. and its galenical preparations",
-      "CAS_No": "84696-08-2; 8063-18-1; 89998-22-1",
+      "CAS_No": "84696-08-2",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -2255,23 +2009,10 @@
     },
     {
       "INCI_Name": "Decamethylenebis (trimethylammonium) salts",
-      "CAS_No": "541-22-0; 3198-38-7; 1420-40-2",
+      "CAS_No": "541-22-0",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Decamethonium bromide; Decamethonium dichloride; Decamethonium iodide",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2301,7 +2042,7 @@
     },
     {
       "INCI_Name": "Dibromosalicylanilides",
-      "CAS_No": "24556-64-7; 87-12-7; 2577-72-2",
+      "CAS_No": "24556-64-7",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -2312,11 +2053,10 @@
     },
     {
       "INCI_Name": "Dichloroethanes",
-      "CAS_No": "1300-21-6; 107-06-2",
+      "CAS_No": "1300-21-6",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Ethylene chlorides",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2324,11 +2064,10 @@
     },
     {
       "INCI_Name": "Dichloroethylenes",
-      "CAS_No": "25323-30-2; 540-59-0; 75-35-4; 156-59-2; 156-60-5",
+      "CAS_No": "25323-30-2",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Acetylene chlorides",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2336,7 +2075,7 @@
     },
     {
       "INCI_Name": "Dichlorosalicylanilides",
-      "CAS_No": "1147-98-4; 4214-48-6",
+      "CAS_No": "1147-98-4",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -2395,7 +2134,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "DEET",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2407,19 +2145,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "DEHP",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2475,7 +2200,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2,6-dimethyl-1,3-dioxan-4-yl acetate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2509,7 +2233,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "DMSO",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2565,7 +2288,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "1,4-dioxane",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2638,18 +2360,6 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Emetine, its salts and derivatives",
       "CAS_No": "483-18-1",
       "CN_Name": "",
@@ -2688,7 +2398,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Oxirane, chloromethyl",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2821,7 +2530,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Benzocaine; 4-Aminobenzoic Acid, Ethyl Ester",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2844,18 +2552,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3039,23 +2735,10 @@
     },
     {
       "INCI_Name": "Gold salts",
-      "CAS_No": "16903-35-8; 105883-47-4",
+      "CAS_No": "16903-35-8",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Gold chloride HCl; Gold acetylmethionate; Gold aspartate/glutamate",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3107,7 +2790,7 @@
     },
     {
       "INCI_Name": "HC Blue No. 5",
-      "CAS_No": "68478-64-8; 158571- 58-5",
+      "CAS_No": "68478-64-8",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -3133,7 +2816,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2,2'-dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3196,7 +2878,7 @@
     },
     {
       "INCI_Name": "Hydrazides and their salts",
-      "CAS_No": "54-85-3; 1071-93-8; 123-33-1",
+      "CAS_No": "54-85-3",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -3218,22 +2900,10 @@
     },
     {
       "INCI_Name": "Hydroabietyl alcohol",
-      "CAS_No": "13393-93-6; 26266-77-3",
+      "CAS_No": "13393-93-6",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3410,7 +3080,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "1,3-butadiene, 2-methyl",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3422,19 +3091,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "N-(3-carbamoyl-3,3-diphenylpropyl)-N,N- diisopropylmethylammonium)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3629,23 +3285,10 @@
     },
     {
       "INCI_Name": "Mercury and its compounds",
-      "CAS_No": "7439-97-6; 21908-53-2;",
+      "CAS_No": "7439-97-6",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Mercuric oxide; Phenyl mercuric acetate;",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3657,7 +3300,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "3,4,5-trimethoxyphenethylamine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3757,7 +3399,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Diethylene glycol monomethyl ether; DEGME",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3802,19 +3443,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Propylene oxide",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3903,7 +3531,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "4-tert-butyl-3-methoxy-2,6-dinitrotoluene",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3915,7 +3542,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "1-tert-butyl-3,4,5-trimethyl-2,6-dinitrobenzene",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3927,7 +3553,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Nitrogen mustard N-oxide",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4012,23 +3637,10 @@
     },
     {
       "INCI_Name": "Nerium oleander, its extracts and its glycosides",
-      "CAS_No": "465-16-7; 84929-39-5",
+      "CAS_No": "465-16-7",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Oleandrin; Digitoxigenin; Neriin; Folinerin; Rosagenin",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4080,11 +3692,10 @@
     },
     {
       "INCI_Name": "Nitrocresols and their alkali metal salts",
-      "CAS_No": "12167-20-3; 119-33-5; 4920-77-8; 2042-14-0; 2581-34-2; 5428-54-6; 700-38-9; 2666-76-4",
+      "CAS_No": "12167-20-3",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "2-Nitro-4-cresol; 2-Nitro-m-cresol; 3-Nitro-p-cresol; 4-Nitro-m-cresol; 4-Nitro-o-cresol; 5-Nitro-o-cresol; 6-Nitro-m-cresol; Sodium 4-nitro-m-cresolate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4114,23 +3725,10 @@
     },
     {
       "INCI_Name": "Nitrosamines",
-      "CAS_No": "64091-91-4; 35576-91-1; 930-55-2; 100-75-4; 10595-95-6; 59-89-2; 621-64-7; 924-16-3; 55-18-5; 1116-54-7;",
+      "CAS_No": "64091-91-4",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "N-nitrosodiethanolamine",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4186,7 +3784,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Diacetylnalorphine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4194,7 +3791,7 @@
     },
     {
       "INCI_Name": "O-Alkyldithiocarbonic acids, salts of",
-      "CAS_No": "140-93-2; 140-92-1; 1000-90-4",
+      "CAS_No": "140-93-2",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -4271,11 +3868,10 @@
     },
     {
       "INCI_Name": "p-Cresol and mixtures thereof",
-      "CAS_No": "106-44-5; 1319-77-3",
+      "CAS_No": "106-44-5",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Mixed cresols",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4287,7 +3883,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "4-aminobenzoic acid",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4305,24 +3900,11 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Parathion",
       "CAS_No": "56-38-2",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "O,O'-diethyl O-4-nitrophenyl phosphorothioate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4400,7 +3982,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Amyl 4-dimethylaminobenzoate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4445,7 +4026,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Feclemine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4523,18 +4103,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4623,7 +4191,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "CI 12075",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4635,7 +4202,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "CI 15585",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4680,7 +4246,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "kava kava",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4753,18 +4318,6 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Progestogens",
       "CAS_No": "",
       "CN_Name": "",
@@ -4799,11 +4352,10 @@
     },
     {
       "INCI_Name": "Prostaglandins, their salts and derivatives and their analogs",
-      "CAS_No": "745-65-3; 155206-00-1; 40665-92-7; 363-24-6; 35121-78-9; 40666-16-8; 130209-82-4; 59122-46-2; 209860-87-7; 157283-68-6; 81846-19-7; 120373-36-6; 130209-76-6; 1005193-64-5; 157283-66-4",
+      "CAS_No": "745-65-3",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Alprostadil; Bimatoprost; Cloprostenol; Dinoprostone; Epoprostenol; Fluprostenol; Latanoprost; Misoprostol; Tafluprost; Travoprost; Treprostinil; Unoprostone; Dehydrolatanoprost; Ethyl Travoprostamide; Trifluoromethyl Dechloro Ethylprostenolamide; Isopropyl Phenylhydroxypentene Dihydroxycyclopentylheptenate; Isopropyl Cloprostenate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4843,18 +4395,6 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
       "INCI_Name": "Pyrethrum album L. and its galenical preparations",
       "CAS_No": "",
       "CN_Name": "",
@@ -4871,7 +4411,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Catechol",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4912,11 +4451,10 @@
     },
     {
       "INCI_Name": "Retinoic Acid and its salts",
-      "CAS_No": "302-79-4; 4759-48-2",
+      "CAS_No": "302-79-4",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Tretinoin; cis-Retinoic Acid; all-trans-retinoic acid",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4946,11 +4484,10 @@
     },
     {
       "INCI_Name": "Secondary alkyl- and alkanolamines and their salts",
-      "CAS_No": "111-42-2; 110-97-4; 69331-39-1; 61693-41- 2; 58855-63-3; 124-20- 9; 334-50-9; 108-18-9",
+      "CAS_No": "111-42-2",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Diethanolamine (DEA); Diisopropanolamine (DIPA); DEA- Cetyl Phosphate; DEA-Oleth-3 Phosphate; DEA-Oleth-10 Phosphate; Spermidine; Spermidine HCl; Diisopropylamine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4962,7 +4499,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Excluding selenium sulfide (7488-56-4)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5007,7 +4543,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "CI 61554",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5019,7 +4554,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "CI 26105",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5031,19 +4565,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "CI 45170:1;",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5172,7 +4693,7 @@
     },
     {
       "INCI_Name": "Sulfonamides and their salts obtained by substitution of one or more H-atoms of the -NH2 groups",
-      "CAS_No": "63-74-1; 10103-15-8; 6101-31-1; 723-46-6",
+      "CAS_No": "63-74-1",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -5209,19 +4730,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Comfrey",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5376,7 +4884,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Yellow oleander; Thevetia peruviana; Thevetia nereifolia; Cascabela thevetia; Cerbera thevetia; Neriifolin; Thevetin A; Thevetin B; Thevetoxin; Peruvoside; Ruvoside",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5399,19 +4906,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "See \"Mercury and its compounds\"",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5419,11 +4913,10 @@
     },
     {
       "INCI_Name": "Thioglycolic acid esters",
-      "CAS_No": "30618-84-9; 25103-09-7",
+      "CAS_No": "30618-84-9",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Glyceryl thioglycolate; Isoocytl thioglycolate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5468,7 +4961,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Tryothricin",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5476,7 +4968,7 @@
     },
     {
       "INCI_Name": "Tiratricol",
-      "CAS_No": "51-24-1; 1477-04-9",
+      "CAS_No": "51-24-1",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -5520,19 +5012,7 @@
     },
     {
       "INCI_Name": "Toluene Diisocyanates",
-      "CAS_No": "584-84-9; 91-08-7; 26471-62-5",
-      "CN_Name": "",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Conditions": "TDIs; 2,4-diisocyanato-1-methyl-benzene (2,4-toluene diisocyanate); 2,6-diisocyanato-1-methyl-benzene (2,6 toluene diisocyanate); 1,3-diisocyanatomethyl-benzene (mixed isomers of toluene diisocyanate)",
-      "_original": {
-        "reference_number": null,
-        "jurisdiction": "CA"
-      }
-    },
-    {
-      "INCI_Name": "Toluidines, their isomers, salts and halogenated and sulfonated derivatives except 4-hydroxy-2-nitro-toluidine and hydroxyethyl-2- nitro-p-toluidine",
-      "CAS_No": "26915-12-8; 95-53-4",
+      "CAS_No": "584-84-9",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
@@ -5542,12 +5022,11 @@
       }
     },
     {
-      "INCI_Name": "Ingredient",
-      "CAS_No": "CAS (including but 1 not limited to)",
+      "INCI_Name": "Toluidines, their isomers, salts and halogenated and sulfonated derivatives except 4-hydroxy-2-nitro-toluidine and hydroxyethyl-2-nitro-p-toluidine",
+      "CAS_No": "26915-12-8",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Synonyms and Related Compounds 2 (including but not limited to)",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5658,7 +5137,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Chloropicrine",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5670,7 +5148,6 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
-      "Conditions": "Tritolyl phosphate",
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5756,6 +5233,138 @@
     {
       "INCI_Name": "Veratrine, its salts and galenical preparations",
       "CAS_No": "62-59-9",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Veratrum spp. and their preparations",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Versalide",
+      "CAS_No": "88-29-9",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Vinyl chloride monomer",
+      "CAS_No": "75-01-4",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Warfarin and its salts",
+      "CAS_No": "81-81-2",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Xanthinol",
+      "CAS_No": "2530-97-4",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Xylidines, their isomers, salts, halogenated and sulfonated derivatives",
+      "CAS_No": "1300-73-8",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Xylometazoline and its salts",
+      "CAS_No": "526-36-3",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Yohimbine and its salts",
+      "CAS_No": "146-48-5",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "Zoxazolamine",
+      "CAS_No": "61-80-3",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "α-Methylanisalacetone",
+      "CAS_No": "104-27-8",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "α-Santonin",
+      "CAS_No": "481-06-1",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": null,
+        "jurisdiction": "CA"
+      }
+    },
+    {
+      "INCI_Name": "β-Eucaine",
+      "CAS_No": "500-34-5",
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",

@@ -1,9 +1,9 @@
 {
   "jurisdiction": "CN",
   "table_type": "uv_filters",
-  "version": "20261028",
-  "generated_at": "2026-10-28T07:55:40.958094+00:00",
-  "total_records": 28,
+  "version": "20261207",
+  "generated_at": "2026-12-07T05:22:22.290897+00:00",
+  "total_records": 27,
   "records": [
     {
       "INCI_Name": "3-Benzylidene camphor",
@@ -11,6 +11,8 @@
       "CN_Name": "3-亚苄基樟脑",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "最大允许浓度: 2%",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "1",
@@ -23,6 +25,8 @@
       "CN_Name": "4-甲基苄亚基樟脑",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 4.0,
+      "Conditions": "最大允许浓度: 4% | INCI名称: 4-Methylbenzylidene camphor",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "2",
@@ -35,6 +39,8 @@
       "CN_Name": "二苯酮-3",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | 标签: 含二苯酮-3 | INCI名称: Benzophenone-3",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "3",
@@ -44,9 +50,11 @@
     {
       "INCI_Name": "2-Hydroxy-4-methoxybenzophenone-5-sulfonic acid and its sodium salt",
       "CAS_No": "",
-      "CN_Name": "二苯酮-4 二苯酮-5",
+      "CN_Name": "二苯酮-4二苯酮-5",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "最大允许浓度: 总量5%（以酸计） | INCI名称: Benzophenone-4 Benzophenone-5",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "4",
@@ -59,6 +67,8 @@
       "CN_Name": "亚苄基樟脑磺酸及其盐类",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "最大允许浓度: 总量6%（以酸计）",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "5",
@@ -68,9 +78,11 @@
     {
       "INCI_Name": "2,2’-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-di yl)bis(5-((2-ethylhexyl)oxy)phenol)",
       "CAS_No": "",
-      "CN_Name": "双-乙基己氧苯酚甲氧苯基 三嗪",
+      "CN_Name": "双-乙基己氧苯酚甲氧苯基三嗪",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: Bis-ethylhexyloxyphenol methoxyphenyl triazine",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "6",
@@ -83,6 +95,8 @@
       "CN_Name": "丁基甲氧基二苯甲酰基甲烷",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "最大允许浓度: 5% | INCI名称: Butyl methoxydibenzoylmethane",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "7",
@@ -95,6 +109,8 @@
       "CN_Name": "樟脑苯扎铵甲基硫酸盐",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "最大允许浓度: 6% | INCI名称: Camphor benzalkonium methosulfate",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "8",
@@ -104,9 +120,11 @@
     {
       "INCI_Name": "Benzoic acid, 2-(4-(diethylamino) -2-hydroxybenzoyl) -,hexyl ester",
       "CAS_No": "",
-      "CN_Name": "二乙氨羟苯甲酰基苯甲酸己 酯",
+      "CN_Name": "二乙氨羟苯甲酰基苯甲酸己酯",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: Diethylamino hydroxybenzoyl hexyl benzoate",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "9",
@@ -114,11 +132,13 @@
       }
     },
     {
-      "INCI_Name": "Benzoic acid, 4,4’-((6-(((((1,1-dimethylethyl) amino) carbonyl)phenyl)amino) 1,3,5-triazine- 2,4-diyl)diimino)bis-, bis-(2-ethylhexyl) ester",
+      "INCI_Name": "Benzoic acid, 4,4’-((6-(((((1,1-dimethylethyl) amino) carbonyl)phenyl)amino) 1,3,5-triazine-2,4-diyl)diimino)bis-, bis-(2-ethylhexyl) ester",
       "CAS_No": "",
       "CN_Name": "二乙基己基丁酰胺基三嗪酮",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: Diethylhexyl butamido triazone",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "10",
@@ -126,11 +146,13 @@
       }
     },
     {
-      "INCI_Name": "Disodium salt of 2,2’-bis-(1,4-phenylene)1H- benzimidazole-4,6-disulfonic acid",
+      "INCI_Name": "Disodium salt of 2,2’-bis-(1,4-phenylene)1H-benzimidazole-4,6-disulfonic acid",
       "CAS_No": "",
-      "CN_Name": "苯基二苯并咪唑四磺酸酯二 钠",
+      "CN_Name": "苯基二苯并咪唑四磺酸酯二钠",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10%（以酸计） | INCI名称: Disodium phenyl dibenzimidazole tetrasulfonate",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "11",
@@ -138,11 +160,13 @@
       }
     },
     {
-      "INCI_Name": "Phenol, 2-(2H-benzotriazol-2-yl)-4-methyl-6- (2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsily l)oxy)-disiloxanyl)propyl",
+      "INCI_Name": "Phenol, 2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsily l)oxy)-disiloxanyl)propyl",
       "CAS_No": "",
       "CN_Name": "甲酚曲唑三硅氧烷",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 15.0,
+      "Conditions": "最大允许浓度: 15% | INCI名称: Drometrizole trisiloxane",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "12",
@@ -155,6 +179,8 @@
       "CN_Name": "二甲基PABA乙基己酯",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 8.0,
+      "Conditions": "最大允许浓度: 8% | INCI名称: Ethylhexyl dimethyl PABA",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "13",
@@ -167,6 +193,8 @@
       "CN_Name": "甲氧基肉桂酸乙基己酯",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: Ethylhexyl methoxycinnamate",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "14",
@@ -179,6 +207,8 @@
       "CN_Name": "水杨酸乙基己酯",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "最大允许浓度: 5% | INCI名称: Ethylhexyl salicylate",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "15",
@@ -186,11 +216,13 @@
       }
     },
     {
-      "INCI_Name": "2,4,6-Trianilino-(p-carbo-2’-ethylhexyl-l’-oxy)- 1,3,5-triazine",
+      "INCI_Name": "2,4,6-Trianilino-(p-carbo-2’-ethylhexyl-l’-oxy)-1,3,5-triazine",
       "CAS_No": "",
       "CN_Name": "乙基己基三嗪酮",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "最大允许浓度: 5% | INCI名称: Ethylhexyl triazone",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "16",
@@ -203,6 +235,8 @@
       "CN_Name": "胡莫柳酯",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: Homosalate",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "17",
@@ -215,6 +249,8 @@
       "CN_Name": "对甲氧基肉桂酸异戊酯",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: Isoamyl p-methoxycinnamate",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "18",
@@ -224,9 +260,11 @@
     {
       "INCI_Name": "2,2’-Methylene-bis(6-(2H-benzotriazol-2-yl)-4-( 1,1,3,3-tetramethyl-butyl)phenol)",
       "CAS_No": "",
-      "CN_Name": "亚甲基双-苯并三唑基四甲 基丁基酚",
+      "CN_Name": "亚甲基双-苯并三唑基四甲基丁基酚",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: Methylene bis-benzotriazolyl tetramethylbutylphenol",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "19",
@@ -239,6 +277,8 @@
       "CN_Name": "奥克立林",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10%（以酸计） | INCI名称: Octocrylene",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "20",
@@ -251,6 +291,8 @@
       "CN_Name": "PEG-25对氨基苯甲酸",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: PEG-25 PABA",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "21",
@@ -260,9 +302,11 @@
     {
       "INCI_Name": "2-Phenylbenzimidazole-5-sulfonic acid and its potassium, sodium, and triethanolamine salts",
       "CAS_No": "",
-      "CN_Name": "苯基苯并咪唑磺酸及其钾、 钠和三乙醇胺盐",
+      "CN_Name": "苯基苯并咪唑磺酸及其钾、钠和三乙醇胺盐",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 8.0,
+      "Conditions": "最大允许浓度: 总量8%（以酸计）",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "22",
@@ -275,6 +319,8 @@
       "CN_Name": "聚丙烯酰胺甲基亚苄基樟脑",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "最大允许浓度: 6% | INCI名称: Polyacrylamidomethyl benzylidene camphor",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "23",
@@ -287,6 +333,8 @@
       "CN_Name": "聚硅氧烷-15",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 10% | INCI名称: Polysilicone-15",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "24",
@@ -294,11 +342,13 @@
       }
     },
     {
-      "INCI_Name": "3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethy",
+      "INCI_Name": "3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethy l-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts",
       "CAS_No": "",
-      "CN_Name": "对苯二亚甲基二樟脑磺酸及",
+      "CN_Name": "对苯二亚甲基二樟脑磺酸及其盐类",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "最大允许浓度: 总量 10%（以酸计）",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "25",
@@ -306,23 +356,13 @@
       }
     },
     {
-      "INCI_Name": "l-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts",
-      "CAS_No": "",
-      "CN_Name": "其盐类",
-      "Status": "ALLOWED",
-      "Table_Type": "uv_filters",
-      "Legal_Basis": "表5 化妝品準用防曬劑",
-      "_original": {
-        "reference_number": "",
-        "jurisdiction": "CN"
-      }
-    },
-    {
       "INCI_Name": "Titanium dioxide",
       "CAS_No": "",
-      "CN_Name": "二氧化钛(2)",
+      "CN_Name": "二氧化钛",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 25.0,
+      "Conditions": "最大允许浓度: 25%",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "26",
@@ -332,9 +372,11 @@
     {
       "INCI_Name": "Zinc oxide",
       "CAS_No": "",
-      "CN_Name": "氧化锌(2)",
+      "CN_Name": "氧化锌",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
+      "Max_Conc_Percent": 25.0,
+      "Conditions": "最大允许浓度: 25% | 其他限制和要求: 各种化妆品 | 标签: 除眼部化妆品之外的其他化妆品",
       "Legal_Basis": "表5 化妝品準用防曬劑",
       "_original": {
         "reference_number": "27",
