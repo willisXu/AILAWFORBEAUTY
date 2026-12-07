@@ -25,10 +25,14 @@ interface IngredientComparison {
   INCI_Name: string
   CAS_No?: string
   CN_Name?: string
+  // other names the source rows list for this ingredient (searchable, shown as "aka")
+  Aliases: string[]
   markets: {
     [jurisdiction: string]: MarketRegulation | null
   }
 }
+
+const MAX_VISIBLE_ALIASES = 2
 
 const JURISDICTIONS = [
   { code: 'EU', name: '欧盟', enName: 'EU' },
@@ -125,11 +129,18 @@ export default function CrossMarketComparison() {
               INCI_Name: record.INCI_Name || '',
               CAS_No: record.CAS_No || '',
               CN_Name: record.CN_Name || '',
+              Aliases: [],
               markets: {}
             })
           }
 
           const ingredient = ingredientsMap.get(key)!
+
+          if (Array.isArray(record.Aliases)) {
+            for (const alias of record.Aliases) {
+              if (typeof alias === 'string' && !ingredient.Aliases.includes(alias)) ingredient.Aliases.push(alias)
+            }
+          }
 
           // 如果该辖区还没有记录，或者当前状态优先级更高，则更新
           if (!ingredient.markets[jurisdiction.code] || shouldUpdateStatus(
@@ -180,7 +191,8 @@ export default function CrossMarketComparison() {
     return (
       item.INCI_Name?.toLowerCase().includes(searchLower) ||
       item.CAS_No?.toLowerCase().includes(searchLower) ||
-      item.CN_Name?.toLowerCase().includes(searchLower)
+      item.CN_Name?.toLowerCase().includes(searchLower) ||
+      item.Aliases.some(alias => alias.toLowerCase().includes(searchLower))
     )
   })
 
@@ -257,7 +269,7 @@ export default function CrossMarketComparison() {
             </label>
             <input
               type="text"
-              placeholder="INCI Name, CAS No, CN Name..."
+              placeholder="INCI Name, CAS No, CN Name, Aliases..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               className="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-primary-500 dark:bg-gray-700 dark:text-white"
@@ -355,6 +367,12 @@ export default function CrossMarketComparison() {
                       <div>{item.INCI_Name}</div>
                       {item.CN_Name && (
                         <div className="text-xs text-gray-600 dark:text-gray-400">{item.CN_Name}</div>
+                      )}
+                      {item.Aliases.length > 0 && (
+                        <div className="text-xs font-normal text-gray-500 dark:text-gray-400" title={item.Aliases.join('; ')}>
+                          aka {item.Aliases.slice(0, MAX_VISIBLE_ALIASES).join('; ')}
+                          {item.Aliases.length > MAX_VISIBLE_ALIASES && ` +${item.Aliases.length - MAX_VISIBLE_ALIASES}`}
+                        </div>
                       )}
                     </td>
                     <td className="border border-gray-300 dark:border-gray-700 px-4 py-3 text-sm text-gray-700 dark:text-gray-300 sticky left-[200px] bg-inherit z-10">
