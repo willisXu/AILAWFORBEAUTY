@@ -6,7 +6,7 @@
   "pdf_path": "data/raw/ASEAN/pdfs/ASEAN_Cosmetic_Directive_Annexes_2026-1.pdf",
   "metadata": {
     "jurisdiction": "ASEAN",
-    "extracted_at": "2026-12-07T06:14:03.748965Z",
+    "extracted_at": "2026-12-07T06:24:04.394526Z",
     "total_ingredients": 2194,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",

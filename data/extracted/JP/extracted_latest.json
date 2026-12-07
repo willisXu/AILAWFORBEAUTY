@@ -6,7 +6,7 @@
   "pdf_path": "data/raw/JP/附件2-1_日本Standards for Cosmetic Products 010401.pdf",
   "metadata": {
     "jurisdiction": "JP",
-    "extracted_at": "2026-12-07T06:13:25.803737Z",
+    "extracted_at": "2026-12-07T06:23:15.673234Z",
     "total_ingredients": 130,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",

@@ -5,7 +5,7 @@
   "pdf_path": "data/raw/CN/cosmetics_safety_technical_standards_2015.pdf",
   "metadata": {
     "jurisdiction": "CN",
-    "extracted_at": "2026-12-07T06:13:24.947966Z",
+    "extracted_at": "2026-12-07T06:22:47.534651Z",
     "total_ingredients": 1748,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",

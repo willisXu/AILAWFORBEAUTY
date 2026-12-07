@@ -6,7 +6,7 @@
   "pdf_path": "data/raw/CA/附件4_加拿大Cosmetic Ingredient Hotlist 250228.pdf",
   "metadata": {
     "jurisdiction": "CA",
-    "extracted_at": "2026-12-07T06:12:57.058329Z",
+    "extracted_at": "2026-12-07T06:23:21.402201Z",
     "total_ingredients": 583,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
