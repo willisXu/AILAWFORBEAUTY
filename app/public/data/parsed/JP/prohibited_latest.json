@@ -2,7 +2,7 @@
   "jurisdiction": "JP",
   "table_type": "prohibited",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.951988+00:00",
+  "generated_at": "2026-12-07T07:45:54.156785+00:00",
   "total_records": 30,
   "records": [
     {
@@ -143,6 +143,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Mercury"
+      ],
       "_original": {
         "reference_number": "13",
         "jurisdiction": "JP"
@@ -165,6 +168,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Sulfamide"
+      ],
       "_original": {
         "reference_number": "15",
         "jurisdiction": "JP"

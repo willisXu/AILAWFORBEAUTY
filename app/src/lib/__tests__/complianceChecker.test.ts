@@ -45,11 +45,12 @@ const repoRoot = findRepoRoot()
 const SYNTH_FILES: Record<string, unknown> = {
   '/data/rules/SYNTH/latest.json': {
     clauses: [
-      // restricted, numeric limit and product type restriction
+      // restricted, numeric limit and product type restriction; a legacy clause may carry aliases too
       {
         id: 'synth-r1', ingredient_ref: 'Limitol', inci: 'Limitol', cas: '1000-00-6',
         category: 'restricted', conditions: { max_pct: 2, product_type: ['rinse-off'] },
         notes: 'Rinse-off products only', warnings: '', source_ref: 'SYNTH Annex III/1',
+        aliases: ['Limitol Trade Name'],
       },
       // banned clause whose CAS has stray whitespace
       {
@@ -80,6 +81,15 @@ const SYNTH_FILES: Record<string, unknown> = {
       {
         INCI_Name: 'Commaol', CAS_No: '', Status: 'RESTRICTED', Table_Type: 'restricted',
         Max_Conc_Percent: '0,5', Legal_Basis: 'SYNTH Annex III/4',
+        // not an array: must be ignored, never indexed
+        Aliases: 'Commaol Stringalias',
+      },
+      // no CAS; the source row lists several names, carried as Aliases. The header word,
+      // the two-letter entry and the non-string entries must be ignored.
+      {
+        INCI_Name: 'Aliasol; Sodium Aliasolate', CAS_No: '', Status: 'RESTRICTED', Table_Type: 'restricted',
+        Max_Conc_Percent: 1, Legal_Basis: 'SYNTH Annex III/6',
+        Aliases: ['Aliasol', 'Sodium Aliasolate', 'Ingredient', 'AL', 42, null, { name: 'Objectol' }],
       },
       // limit differs per product type: ceiling 3 % (rinse-off), floor 0.5 % (leave-on)
       {
@@ -98,6 +108,12 @@ const SYNTH_FILES: Record<string, unknown> = {
       {
         INCI_Name: 'Boundol', CAS_No: '6000-00-8', Status: 'ALLOWED', Table_Type: 'preservatives',
         Max_Conc_Percent: 0.5, Legal_Basis: 'SYNTH Annex V/2',
+      },
+      // the same rule listed twice (same category, name and CAS): deduplicated, but the
+      // alias only the copy carries must still find the kept clause
+      {
+        INCI_Name: 'Boundol', CAS_No: '6000-00-8', Status: 'ALLOWED', Table_Type: 'preservatives',
+        Max_Conc_Percent: 0.5, Legal_Basis: 'SYNTH Annex V/2 (duplicate)', Aliases: ['Boundol Copy Alias'],
       },
       // ceiling 2.5 % (rinse-off) / floor 0.5 % (leave-on)
       {
@@ -318,6 +334,125 @@ describe('synthetic jurisdiction: decision branches', () => {
     assert.equal(ok.status, 'compliant')
     const over = await checkIngredient({ name: 'Flatol', concentration: 1.1 }, 'SYNTH', PRODUCT)
     assert.equal(over.status, 'non_compliant')
+  })
+})
+
+// ---------------------------------------------------------------------------
+describe('aliases', () => {
+  test('a match through an alias is the same match as through the INCI name', async () => {
+    const byName = await checkIngredient({ name: 'Aliasol; Sodium Aliasolate', concentration: 0.5 }, 'SYNTH', PRODUCT)
+    const byAlias = await checkIngredient({ name: 'sodium  aliasolate', concentration: 0.5 }, 'SYNTH', PRODUCT)
+    assert.equal(byName.status, 'restricted_compliant')
+    assert.equal(byAlias.status, 'restricted_compliant')
+    assert.deepEqual(byAlias.matched_clauses, byName.matched_clauses)
+    assert.equal(byAlias.matched_clauses[0].id, byName.matched_clauses[0].id)
+    assert.deepEqual(byAlias.matched_clauses[0].aliases, ['Aliasol', 'Sodium Aliasolate', 'Ingredient', 'AL'])
+
+    const over = await checkIngredient({ name: 'Aliasol', concentration: 1.5 }, 'SYNTH', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+    assert.match(over.rationale, /SYNTH Annex III\/6/)
+  })
+
+  test('an alias equal to a header word is not indexed', async () => {
+    const result = await checkIngredient({ name: 'Ingredient', concentration: 5 }, 'SYNTH', PRODUCT)
+    assert.equal(result.status, 'compliant')
+    assert.equal(result.matched_clauses.length, 0)
+  })
+
+  test('an alias shorter than three characters is not indexed', async () => {
+    const result = await checkIngredient({ name: 'AL', concentration: 5 }, 'SYNTH', PRODUCT)
+    assert.equal(result.status, 'compliant')
+    assert.equal(result.matched_clauses.length, 0)
+  })
+
+  test('an Aliases field that is not an array of strings is ignored', async () => {
+    const result = await checkIngredient({ name: 'Commaol Stringalias', concentration: 5 }, 'SYNTH', PRODUCT)
+    assert.equal(result.status, 'compliant')
+    assert.equal(result.matched_clauses.length, 0)
+    const object = await checkIngredient({ name: 'Objectol', concentration: 5 }, 'SYNTH', PRODUCT)
+    assert.equal(object.matched_clauses.length, 0)
+  })
+
+  test('a duplicate record is dropped but its aliases are merged into the kept clause', async () => {
+    const byName = await checkIngredient({ name: 'Boundol', concentration: 0.5 }, 'SYNTH', PRODUCT)
+    const byCopyAlias = await checkIngredient({ name: 'Boundol Copy Alias', concentration: 0.5 }, 'SYNTH', PRODUCT)
+    assert.equal(byCopyAlias.status, 'compliant')
+    assert.equal(byName.matched_clauses.length, 1, 'the duplicate does not produce a second clause')
+    assert.deepEqual(byCopyAlias.matched_clauses, byName.matched_clauses)
+    assert.equal(byName.matched_clauses[0].source_ref, 'SYNTH Annex V/2', 'the first copy is the one kept')
+    assert.ok(byName.matched_clauses[0].aliases.includes('Boundol Copy Alias'))
+  })
+
+  test('legacy rule clauses may carry aliases as well', async () => {
+    const result = await checkIngredient({ name: 'Limitol Trade Name', concentration: 2.5 }, 'SYNTH', { product_type: 'rinse-off' })
+    assert.equal(result.status, 'non_compliant')
+    assert.equal(result.matched_clauses[0].id, 'synth-r1')
+  })
+
+  test('CN "Phenoxyethanol" (INCI column name, no CAS): 0.5% compliant, 1.5% exceeds the 1.0% limit', async () => {
+    const ok = await checkIngredient({ name: 'Phenoxyethanol', concentration: 0.5 }, 'CN', PRODUCT)
+    assert.equal(ok.status, 'compliant')
+    assert.equal(ok.matched_clauses[0].inci, '2-Phenoxyethanol', 'matched through the alias of the 2-Phenoxyethanol row')
+    assert.ok(ok.matched_clauses[0].aliases.includes('Phenoxyethanol'))
+
+    const over = await checkIngredient({ name: 'Phenoxyethanol', concentration: 1.5 }, 'CN', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+  })
+
+  test('EU "Sodium Benzoate" name-only at 0.3% -> compliant via the "BENZOIC ACID; SODIUM BENZOATE" Annex V row', async () => {
+    const result = await checkIngredient({ name: 'Sodium Benzoate', concentration: 0.3 }, 'EU', PRODUCT)
+    assert.equal(result.status, 'compliant')
+    assert.ok(result.matched_clauses.length > 0, 'the row is found without a CAS number')
+    assert.ok(
+      result.matched_clauses.every(c => normalizeInciName(c.inci) !== 'sodium benzoate'),
+      'no row is named exactly "Sodium Benzoate": every match came through an alias'
+    )
+    assert.ok(result.matched_clauses.some(c => c.inci === 'BENZOIC ACID; SODIUM BENZOATE'))
+  })
+
+  test('ASEAN "Isopropylparaben" name-only -> banned via the Annex II parabens row Synonyms', async () => {
+    const result = await checkIngredient({ name: 'Isopropylparaben' }, 'ASEAN', PRODUCT)
+    assert.equal(result.status, 'banned')
+    assert.notEqual(normalizeInciName(result.matched_clauses[0].inci), 'isopropylparaben')
+    assert.ok(result.matched_clauses[0].aliases.includes('Isopropylparaben'))
+  })
+
+  test('EU "DDT" name-only -> banned via "Clofenotane (INN); DDT (ISO)"', async () => {
+    const result = await checkIngredient({ name: 'DDT' }, 'EU', PRODUCT)
+    assert.equal(result.status, 'banned')
+    assert.ok(result.matched_clauses[0].aliases.includes('DDT'))
+  })
+
+  test('every Aliases array in data/parsed is well formed', () => {
+    const dir = path.join(repoRoot, 'data', 'parsed')
+    const problems: string[] = []
+    let withAliases = 0
+    for (const jurisdiction of REAL_JURISDICTIONS) {
+      for (const table of ['prohibited', 'restricted', 'preservatives', 'uv_filters', 'colorants']) {
+        const file = path.join(dir, jurisdiction, `${table}_latest.json`)
+        if (!fs.existsSync(file)) continue
+        for (const record of JSON.parse(fs.readFileSync(file, 'utf8')).records || []) {
+          if (!('Aliases' in record)) continue
+          const where = `${jurisdiction}/${table} ${record.INCI_Name}`
+          if (!Array.isArray(record.Aliases) || record.Aliases.length === 0) {
+            problems.push(`${where}: Aliases must be a non-empty array`)
+            continue
+          }
+          withAliases++
+          if (record.Aliases.length > 20) problems.push(`${where}: more than 20 aliases`)
+          const seen = new Set<string>([normalizeInciName(record.INCI_Name)])
+          for (const alias of record.Aliases) {
+            const key = normalizeInciName(alias)
+            if (typeof alias !== 'string' || alias !== alias.trim() || /\s{2}|\n/.test(alias)) problems.push(`${where}: bad whitespace in ${JSON.stringify(alias)}`)
+            if (key.length < 3 || /^[\d\s.,:;/()[\]-]*$/.test(key)) problems.push(`${where}: fragment ${JSON.stringify(alias)}`)
+            if (seen.has(key)) problems.push(`${where}: duplicate or INCI_Name ${JSON.stringify(alias)}`)
+            seen.add(key)
+          }
+        }
+      }
+    }
+    assert.deepEqual(problems, [])
+    assert.ok(withAliases > 1000, `expected aliases on many records, found ${withAliases}`)
   })
 })
 

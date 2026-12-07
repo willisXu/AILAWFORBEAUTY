@@ -104,6 +104,10 @@ export default function MultiTableDisplay({
     return colors[color as keyof typeof colors]?.[variant] || colors.gray[variant]
   }
 
+  // Other names the official row lists for the record (see Aliases in the parsed data)
+  const recordAliases = (record: any): string[] =>
+    Array.isArray(record?.Aliases) ? record.Aliases.filter((a: unknown) => typeof a === 'string') : []
+
   const filterRecords = (records: any[]) => {
     if (!searchQuery.trim()) return records
 
@@ -113,7 +117,8 @@ export default function MultiTableDisplay({
         record.INCI_Name?.toLowerCase().includes(query) ||
         record.CAS_No?.toLowerCase().includes(query) ||
         record.CN_Name?.toLowerCase().includes(query) ||
-        record.EU_Name?.toLowerCase().includes(query)
+        record.EU_Name?.toLowerCase().includes(query) ||
+        recordAliases(record).some(alias => alias.toLowerCase().includes(query))
       )
     })
   }
@@ -121,8 +126,23 @@ export default function MultiTableDisplay({
   const renderRecordValue = (value: any): string => {
     if (value === null || value === undefined) return '-'
     if (typeof value === 'boolean') return value ? '✓' : '✗'
+    if (Array.isArray(value)) return value.map(renderRecordValue).join('; ')
     if (typeof value === 'object') return JSON.stringify(value)
     return String(value)
+  }
+
+  // Compact "aka" line under the INCI name: the first few aliases, the rest on hover
+  const MAX_VISIBLE_ALIASES = 3
+  const renderAliases = (record: any) => {
+    const aliases = recordAliases(record)
+    if (aliases.length === 0) return null
+    const hidden = aliases.length - MAX_VISIBLE_ALIASES
+    return (
+      <div className="text-xs text-gray-500 dark:text-gray-400 mt-0.5" title={aliases.join('; ')}>
+        aka {aliases.slice(0, MAX_VISIBLE_ALIASES).join('; ')}
+        {hidden > 0 && ` +${hidden}`}
+      </div>
+    )
   }
 
   const getKeyFields = (tableType: string) => {
@@ -272,7 +292,7 @@ export default function MultiTableDisplay({
       <div className="flex items-center space-x-2">
         <input
           type="text"
-          placeholder="搜索 INCI Name, CAS No, CN Name... Search"
+          placeholder="搜索 INCI Name, CAS No, CN Name, 別名 Aliases... Search"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           className="flex-1 px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-primary-500"
@@ -335,6 +355,7 @@ export default function MultiTableDisplay({
                           className="px-4 py-3 text-sm text-gray-900 dark:text-gray-100"
                         >
                           {renderRecordValue(record[field])}
+                          {field === 'INCI_Name' && renderAliases(record)}
                         </td>
                       ))}
                     </tr>

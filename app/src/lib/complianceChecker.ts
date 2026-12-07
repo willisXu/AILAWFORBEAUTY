@@ -2,9 +2,13 @@
  * Browser-side compliance checking library
  *
  * Rules come from two sources that are merged per jurisdiction and indexed by
- * normalised INCI name and CAS number:
+ * normalised INCI name (plus every alias the record carries) and CAS number:
  *   - data/rules/<J>/latest.json          legacy clause list (carries max_pct / product_type)
  *   - data/parsed/<J>/<table>_latest.json V2 multi-table lists extracted from the official texts
+ *
+ * A record's Aliases array holds the other names the official row prints for the
+ * same substance ("BENZOIC ACID; SODIUM BENZOATE", the CN INCI column, ASEAN/CA
+ * synonyms). A match through an alias is the same match as one through INCI_Name.
  */
 
 import { BASE_PATH } from './basePath'
@@ -32,6 +36,8 @@ export interface Clause {
   id: string
   ingredient_ref: string
   inci: string
+  // other names the source row lists for the same substance; indexed like inci
+  aliases: string[]
   cas: string
   category: ClauseCategory
   // max_pct: ceiling (no listed product type allows more). min_pct: the strictest
@@ -73,11 +79,26 @@ const HEADER_LIKE_NAMES = new Set([
   'chemical name', 'chemical name/inn', 'substance name', 'cas', 'cas no', 'cas number',
 ])
 
+// Aliases shorter than this are abbreviations or fragments, not names
+const MIN_ALIAS_LENGTH = 3
+
 // Index per jurisdiction; the promise is cached so concurrent callers share one load
 const indexCache: Record<string, Promise<JurisdictionIndex>> = {}
 
 export function normalizeInciName(name: string): string {
   return (name || '').toLowerCase().trim().replace(/\s+/g, ' ')
+}
+
+/** The string entries of a record's alias field; anything else is ignored. */
+function readAliases(value: unknown): string[] {
+  if (!Array.isArray(value)) return []
+  const aliases: string[] = []
+  for (const entry of value) {
+    if (typeof entry !== 'string') continue
+    const alias = entry.trim()
+    if (alias) aliases.push(alias)
+  }
+  return aliases
 }
 
 export function normalizeCas(cas: string | null | undefined): string {
@@ -120,6 +141,7 @@ function clauseFromRule(raw: any, jurisdiction: string, position: number): Claus
     id: String(raw.id || `${jurisdiction}-rule-${position}`),
     ingredient_ref: ingredientRef,
     inci: String(raw.inci || ingredientRef),
+    aliases: readAliases(raw.aliases),
     cas: normalizeCas(raw.cas),
     category: raw.category,
     conditions: {
@@ -147,6 +169,7 @@ function clauseFromParsed(record: any, jurisdiction: string, table: string, posi
     id: `${jurisdiction}-${table}-${position}`,
     ingredient_ref: name,
     inci: name,
+    aliases: readAliases(record.Aliases),
     cas: normalizeCas(record.CAS_No),
     category: PARSED_TABLES[table],
     conditions: { max_pct: maxPct, min_pct: minPct, product_type: [] },
@@ -167,19 +190,42 @@ function addToIndex(map: Map<string, Clause[]>, key: string, clause: Clause): vo
 function buildIndex(clauses: Clause[], loadedSources: number): JurisdictionIndex {
   const byName = new Map<string, Clause[]>()
   const byCas = new Map<string, Clause[]>()
-  const seen = new Set<string>()
+  // one clause per (category, name, CAS); the name keys already indexed for it
+  const kept = new Map<string, { clause: Clause; nameKeys: Set<string> }>()
   const unique: Clause[] = []
+
+  const indexAlias = (entry: { clause: Clause; nameKeys: Set<string> }, alias: string) => {
+    const key = normalizeInciName(alias)
+    if (key.length < MIN_ALIAS_LENGTH || HEADER_LIKE_NAMES.has(key) || entry.nameKeys.has(key)) return
+    entry.nameKeys.add(key)
+    addToIndex(byName, key, entry.clause)
+  }
 
   for (const clause of clauses) {
     const nameKey = normalizeInciName(clause.ingredient_ref)
     const inciKey = normalizeInciName(clause.inci)
     const dedupeKey = `${clause.category}|${nameKey}|${clause.cas}`
-    if (seen.has(dedupeKey)) continue
-    seen.add(dedupeKey)
 
+    const existing = kept.get(dedupeKey)
+    if (existing) {
+      // the same rule listed twice: keep one clause, but do not lose aliases only the copy carries
+      for (const alias of clause.aliases) {
+        if (!existing.clause.aliases.includes(alias)) existing.clause.aliases.push(alias)
+        indexAlias(existing, alias)
+      }
+      continue
+    }
+
+    const entry = { clause, nameKeys: new Set<string>() }
+    kept.set(dedupeKey, entry)
     unique.push(clause)
-    addToIndex(byName, nameKey, clause)
-    if (inciKey !== nameKey) addToIndex(byName, inciKey, clause)
+
+    for (const key of [nameKey, inciKey]) {
+      if (!key || entry.nameKeys.has(key)) continue
+      entry.nameKeys.add(key)
+      addToIndex(byName, key, clause)
+    }
+    for (const alias of clause.aliases) indexAlias(entry, alias)
     addToIndex(byCas, clause.cas, clause)
   }
 

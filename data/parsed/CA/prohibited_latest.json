@@ -2,7 +2,7 @@
   "jurisdiction": "CA",
   "table_type": "prohibited",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.906980+00:00",
+  "generated_at": "2026-12-07T07:45:54.007665+00:00",
   "total_records": 493,
   "records": [
     {
@@ -33,6 +33,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "1,3-Dimethylpentylamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -44,6 +47,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "11-α-Hydroxypregn-4-ene-3,20-dione"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -55,6 +61,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "1- and 2-Naphthylamines"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -66,6 +75,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2-Butenamide, N-[4-[[[(butylamino)carbonyl]amino]sulfonyl]phenyl]-",
+        "Crotonoylcarbutamide",
+        "Crotulin"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -77,6 +91,12 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "1-Methoxy-2,4-diaminobenzene",
+        "2,4-diaminoanisole",
+        "CI 76050",
+        "CI76050"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -88,6 +108,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "1-Methoxy-2,5-diaminobenzene",
+        "2,5-diaminoanisole"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -99,6 +123,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2-(4-Allyl-2-methoxyphenoxy)-N,N-diethylacetamide",
+        "Estil"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -132,6 +160,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Amylene dichloride"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -143,6 +174,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2,4-Diaminophenylethanol"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -165,6 +199,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2-Amino-1,2-bis(4-methoxyphenol) ethanol"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -220,6 +257,14 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2-Methylheptylamine",
+        "2-Heptanamine, N-methyl-",
+        "Methylaminoheptane",
+        "Neosupranol",
+        "Oenethyl",
+        "Pacamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -231,6 +276,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Toluene-2,6-diamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -297,6 +345,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "3-Imidazol-4-ylacrylic acid",
+        "Urocanic acid",
+        "ethyl urocanate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -330,6 +383,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Michler's ketone"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -341,6 +397,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Bisphenol A"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -374,6 +433,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "4-Aminosalicylic acid"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -385,6 +447,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Monobenzone"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -396,6 +461,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "4-Ethoxy-m-phenylenediamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -418,6 +486,12 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "4-Methoxy-m-phenylenediamine",
+        "2,4-diaminoanisole",
+        "2,4-diaminoanisole sulphate",
+        "1,3-Benzenediamine, 4-methoxy-, sulfate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -429,6 +503,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2,4-Diaminoanisole dihydrochloride"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -440,6 +517,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "4-Methyl-m-phenylenediamine",
+        "Toluene-2,4-diamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -473,6 +554,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "5-(1,2-Dibromo-2-phenylethyl)-5-methylimidazolidine-2,4-dione"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -484,6 +568,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Thymol iodide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -572,6 +659,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Acetylcholine",
+        "β-acetoxyethyl trimethyl ammonium hydroxide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -594,6 +685,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Aconitine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -627,6 +721,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Adonis vernalis L."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -649,6 +746,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Alkyne alcohols"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -660,6 +760,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Alloclamide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -693,6 +796,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Aminocaproic acid"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -715,6 +821,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Amitriptyline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -726,6 +835,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Ammi majus"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -737,6 +849,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Amydricaine",
+        "Alypine",
+        "1,1-bis(dimethylaminomethyl) propyl benzoate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -748,6 +865,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Amylocaine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -792,6 +912,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Testosterone",
+        "Prasterone"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -858,6 +982,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Antimony"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -869,6 +996,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Apocynum cannabinum L."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -880,6 +1010,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Apomorphine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -913,6 +1046,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Aristolochic acid"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -924,6 +1060,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Arsenic"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -935,6 +1074,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Atropa belladonna L."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -957,6 +1099,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Azacyclonol"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -990,6 +1135,13 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Malachite green",
+        "CI 42000",
+        "CI42000",
+        "malachite green hydrochloride",
+        "malachite green oxalate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1001,6 +1153,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI 42535",
+        "CI42535"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1012,6 +1168,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI 45170",
+        "CI45170",
+        "Rhodamine B"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1023,6 +1184,14 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI 42555",
+        "CI42555",
+        "CI 42555:1",
+        "CI42555:1",
+        "CI 42555:2",
+        "CI42555:2"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1056,6 +1225,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Bendroflumethiazide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1067,6 +1239,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Benzatropine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1122,6 +1297,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2H-Benzimidazol-2-one, 1,3-dihydro-",
+        "N,N'-(1,2-Phenyleneurea)"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1177,6 +1356,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Beryllium"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1188,6 +1370,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Betoxycaine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1210,6 +1395,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Biphenamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1265,6 +1453,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Sodium bromate",
+        "Potassium bromate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1298,6 +1490,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Brompheniramine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1309,6 +1504,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Butanilicaine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1320,6 +1518,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Butopiprine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1331,6 +1532,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Cadmium"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1342,6 +1546,14 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tetrahydrocannabinol",
+        "delta-9-tetrahydrocannabinol",
+        "Cannabidiol",
+        "Cannabinol",
+        "Cannabis Sativa Flower Extract",
+        "Cannabis Sativa Flower/Leaf/Stem Extract"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1386,6 +1598,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Caramiphen"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1463,6 +1678,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Cephaeline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1507,6 +1725,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Chloramine T trihydrate",
+        "N-Chloro-p-toluenesulfonamide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1529,6 +1751,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Chlormethine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1584,6 +1809,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2-[2-(4-chlorophenyl)-2-phenylacetyl]indan-1,3-dione"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1617,6 +1845,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Chlorprothixene"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1650,6 +1881,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Choline salts"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1661,6 +1895,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Chromic acid"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1683,6 +1920,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2,4-Diaminoazobenzene hydrochloride citrate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1694,6 +1934,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI12120",
+        "Pigment red 3"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1705,6 +1949,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI12140"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1716,6 +1963,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI13065"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1727,6 +1977,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI42640"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1738,6 +1991,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Cinchocaine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1793,6 +2049,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "DDT"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1848,6 +2107,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Colchicoside"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1859,6 +2121,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Colchicum autumnale L."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1870,6 +2135,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "4-hydroxy-3-methoxycinnamyl alcohol",
+        "Gamma-hydroxyisoeugenol"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1925,6 +2194,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Coal tar creosote",
+        "wood creosote"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -1936,6 +2209,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2-chloro-6-methylpyrimidin-4-yldimethylamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2002,6 +2278,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Cyclizine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2024,6 +2303,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Cyclomenol"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2035,6 +2317,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Cyclophosphamide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2046,6 +2331,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Datura stramonium L."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2068,6 +2356,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Decamethonium bromide",
+        "Decamethonium dichloride",
+        "Decamethonium iodide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2079,6 +2372,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Dextromethorphan"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2112,6 +2408,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Ethylene chlorides"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2123,6 +2422,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Acetylene chlorides"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2189,6 +2491,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "DEET"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2200,6 +2505,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "DEHP"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2255,6 +2563,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2,6-dimethyl-1,3-dioxan-4-yl acetate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2288,6 +2599,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "DMSO"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2321,6 +2635,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Dimevamide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2343,6 +2660,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "1,4-dioxane"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2354,6 +2674,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Dioxethedrin"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2365,6 +2688,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Diphenhydramine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2398,6 +2724,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Diphenylpyraline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2409,6 +2738,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Doxylamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2442,6 +2774,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Ephedrine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2453,6 +2788,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Oxirane, chloromethyl"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2475,6 +2813,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Eserine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2541,6 +2882,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Ethoheptazine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2585,6 +2929,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Benzocaine",
+        "4-Aminobenzoic Acid, Ethyl Ester"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2761,6 +3109,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Glutarimide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2772,6 +3123,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Glutethimide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2794,6 +3148,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Gold chloride HCl",
+        "Gold acetylmethionate",
+        "Gold aspartate/glutamate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2816,6 +3175,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Guanethidine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2871,6 +3233,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "2,2'-dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2915,6 +3280,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Hydrastine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2926,6 +3294,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Hydrastinine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2937,6 +3308,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Hydrazides"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2948,6 +3322,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Hydrazine, its derivatives"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -2981,6 +3358,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Hydrogen cyanide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3102,6 +3482,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Isometheptene"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3135,6 +3518,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "1,3-butadiene, 2-methyl"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3201,6 +3587,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Lead"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3212,6 +3601,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Levophacetoperane"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3245,6 +3637,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Lobelia inflata L."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3256,6 +3651,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Lobeline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3267,6 +3665,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Lysergide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3289,6 +3690,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Mannomustine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3311,6 +3715,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Mefeclorazine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3322,6 +3729,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Mephenesin"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3344,6 +3754,14 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Mercury",
+        "Mercuric oxide",
+        "Phenyl mercuric acetate",
+        "Phenyl mercuric benzoate",
+        "Phenyl mercuric borate",
+        "Thimerosal"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3355,6 +3773,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Mescaline",
+        "3,4,5-trimethoxyphenethylamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3377,6 +3799,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Metamfepramone"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3388,6 +3813,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Metethoheptazine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3399,6 +3827,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Metformin"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3410,6 +3841,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Methapyrilene"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3421,6 +3855,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Metheptazine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3454,6 +3891,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Diethylene glycol monomethyl ether",
+        "DEGME"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3498,6 +3939,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Propylene oxide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3509,6 +3953,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Methylphenidate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3531,6 +3978,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Methyprylon"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3575,6 +4025,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Morpholine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3586,6 +4039,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "4-tert-butyl-3-methoxy-2,6-dinitrotoluene"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3597,6 +4053,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "1-tert-butyl-3,4,5-trimethyl-2,6-dinitrobenzene"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3608,6 +4067,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "N,N-bis(2-Chloroethyl)methylamine N-oxide",
+        "Nitrogen mustard N-oxide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3619,6 +4082,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "N-5-Chlorobenzoxazol-2-ylacetamide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3641,6 +4107,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Naphazoline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3674,6 +4143,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Neodymium"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3685,6 +4157,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Neostigmine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3696,6 +4171,14 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Nerium oleander, its extracts",
+        "Oleandrin",
+        "Digitoxigenin",
+        "Neriin",
+        "Folinerin",
+        "Rosagenin"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3707,6 +4190,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Nicotine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3751,6 +4237,17 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Nitrocresols",
+        "2-Nitro-4-cresol",
+        "2-Nitro-m-cresol",
+        "3-Nitro-p-cresol",
+        "4-Nitro-m-cresol",
+        "4-Nitro-o-cresol",
+        "5-Nitro-o-cresol",
+        "6-Nitro-m-cresol",
+        "Sodium 4-nitro-m-cresolate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3784,6 +4281,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "N-nitrosodiethanolamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3795,6 +4295,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Nitrostilbenes, their homologues"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3806,6 +4309,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Nitroxoline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3817,6 +4323,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Noradrenaline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3828,6 +4337,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Noscapine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3839,6 +4351,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Diacetylnalorphine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3861,6 +4376,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Octamoxin"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3872,6 +4390,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Octamylamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3883,6 +4404,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Octodrine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3894,6 +4418,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "o-Phenylenediamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3905,6 +4432,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Oxanamide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3916,6 +4446,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Oxpheneridine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3927,6 +4460,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Mixed cresols"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3938,6 +4474,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "PABA, esters of",
+        "with a free amino group",
+        "4-aminobenzoic acid"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3960,6 +4501,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "O,O'-diethyl O-4-nitrophenyl phosphorothioate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3971,6 +4515,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Parethoxycaine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3982,6 +4529,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Pelletierine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -3993,6 +4543,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Pemoline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4037,6 +4590,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Amyl 4-dimethylaminobenzoate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4081,6 +4637,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Feclemine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4136,6 +4695,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Phenothiazine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4213,6 +4775,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Phytolacca spp."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4246,6 +4811,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Pigment Orange 5",
+        "CI 12075",
+        "CI12075"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4257,6 +4827,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI 15585",
+        "CI15585"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4268,6 +4842,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Pilocarpine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4279,6 +4856,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Pilocarpus jaborandi Holmes"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4290,6 +4870,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Pipazetate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4301,6 +4884,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "kava kava"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4312,6 +4898,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Pipradrol"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4411,6 +5000,26 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Prostaglandins, their salts and derivatives",
+        "Alprostadil",
+        "Bimatoprost",
+        "Cloprostenol",
+        "Dinoprostone",
+        "Epoprostenol",
+        "Fluprostenol",
+        "Latanoprost",
+        "Misoprostol",
+        "Tafluprost",
+        "Travoprost",
+        "Treprostinil",
+        "Unoprostone",
+        "Dehydrolatanoprost",
+        "Ethyl Travoprostamide",
+        "Trifluoromethyl Dechloro Ethylprostenolamide",
+        "Isopropyl Phenylhydroxypentene Dihydroxycyclopentylheptenate",
+        "Isopropyl Cloprostenate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4455,6 +5064,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Pyrethrum album L."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4466,6 +5078,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Catechol"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4499,6 +5114,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Rauwolfia serpentina alkaloids"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4510,6 +5128,12 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Retinoic Acid",
+        "Tretinoin",
+        "cis-Retinoic Acid",
+        "all-trans-retinoic acid"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4543,6 +5167,21 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Secondary alkyl- and alkanolamines",
+        "Diethanolamine (DEA)",
+        "Diethanolamine",
+        "DEA",
+        "Diisopropanolamine (DIPA)",
+        "Diisopropanolamine",
+        "DIPA",
+        "DEA-Cetyl Phosphate",
+        "DEA-Oleth-3 Phosphate",
+        "DEA-Oleth-10 Phosphate",
+        "Spermidine",
+        "Spermidine HCl",
+        "Diisopropylamine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4554,6 +5193,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Selenium",
+        "Excluding selenium sulfide (7488-56-4)"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4587,6 +5230,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Solanum nigrum L."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4598,6 +5244,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI 61554",
+        "CI61554"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4609,6 +5259,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI 26105",
+        "CI26105"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4620,6 +5274,11 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "CI 45170:1",
+        "CI45170:1",
+        "Rhodamine B-Stearate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4631,6 +5290,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Sparteine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4697,6 +5359,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Strophantus spp."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4708,6 +5373,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Strychnine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4719,6 +5387,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Strychnos spp."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4752,6 +5423,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Sulfonamides"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4785,6 +5459,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Comfrey"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4796,6 +5473,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tefazoline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4807,6 +5487,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tellurium"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4818,6 +5501,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tetrabenazine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4840,6 +5526,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tetracain"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4884,6 +5573,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tetrahydrozoline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4906,6 +5598,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Thalidomide"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4917,6 +5612,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Thallium"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4939,6 +5637,19 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Yellow oleander",
+        "Thevetia peruviana",
+        "Thevetia nereifolia",
+        "Cascabela thevetia",
+        "Cerbera thevetia",
+        "Neriifolin",
+        "Thevetin A",
+        "Thevetin B",
+        "Thevetoxin",
+        "Peruvoside",
+        "Ruvoside"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4961,6 +5672,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "See \"Mercury and its compounds\"",
+        "See \"Mercury"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4972,6 +5687,10 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Glyceryl thioglycolate",
+        "Isoocytl thioglycolate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -4994,6 +5713,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Thiourea"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5005,6 +5727,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Thyropropic acid"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5016,6 +5741,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tryothricin"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5071,6 +5799,12 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "TDIs",
+        "2,4-diisocyanato-1-methyl-benzene (2,4-toluene diisocyanate)",
+        "2,6-diisocyanato-1-methyl-benzene (2,6 toluene diisocyanate)",
+        "1,3-diisocyanatomethyl-benzene (mixed isomers of toluene diisocyanate)"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5115,6 +5849,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tranylcypromine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5137,6 +5874,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Triamterene"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5170,6 +5910,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Trichlormethine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5192,6 +5935,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Chloropicrine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5203,6 +5949,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Tritolyl phosphate"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5258,6 +6007,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Urginea scilla Stern."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5302,6 +6054,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Veratrum spp."
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5335,6 +6090,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Warfarin"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5368,6 +6126,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Xylometazoline"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5379,6 +6140,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "Yohimbine"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"
@@ -5401,6 +6165,9 @@
       "CN_Name": "",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
+      "Aliases": [
+        "1-(4-methoxyphenyl)-1-pentene-3-one"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "CA"

@@ -2,7 +2,7 @@
   "jurisdiction": "CN",
   "table_type": "restricted",
   "version": "20261207",
-  "generated_at": "2026-12-07T08:07:03.659357+00:00",
+  "generated_at": "2026-12-07T07:45:54.039849+00:00",
   "total_records": 125,
   "records": [
     {
@@ -15,6 +15,9 @@
       "Min_Conc_Percent": 0.25,
       "Conditions": "使用范围: (a) 驻留类产品(b) 淋洗类产品 | 最大允许浓度: (a) 0.25% (b)1. 十六、十八烷基三甲基氯化铵： 2.5%(以单一或其合计) 2. 二十二烷基三甲基氯化铵：5.0%(以单一或与十六烷基三甲基氯化铵和十八烷基三甲基氯化铵的合计);且十六、十八烷基三甲基氯化铵烷基三甲基氯化铵个体浓度之和不超过2.5% | INCI名称: Alkyl(C12-C22) trimonium chloride",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Alkyl(C12-C22) trimonium chloride"
+      ],
       "_original": {
         "reference_number": "1",
         "jurisdiction": "CN"
@@ -30,6 +33,9 @@
       "Min_Conc_Percent": 0.1,
       "Conditions": "使用范围: (a) 淋洗类发用产品(b) 其他产品 | 最大允许浓度: (a) 总量3%（以苯扎氯铵计）(b) 总量 0.1%（以苯扎氯铵计） | 其他限制和要求: (a) 如果成品中使用的苯扎氯铵、苯扎溴铵、苯扎糖精铵的烷基链等于或小于C14, 则其用量不得大于 0.5%（以苯扎氯铵计） | 标签: (a) 避免接触眼睛(b) 避免接触眼睛",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Benzalkonium chloride"
+      ],
       "_original": {
         "reference_number": "2",
         "jurisdiction": "CN"
@@ -60,6 +66,9 @@
       "Min_Conc_Percent": 8.0,
       "Conditions": "使用范围: (a) 沐浴产品(b) 烫发产品 | 最大允许浓度: (a) 总量18%（以硼酸计）(b) 总量8%（以硼酸计） | 其他限制和要求: (a) 不得用于三岁以下儿童使用的产品 | 标签: (a) 三岁以下儿童勿用(b) 充分冲洗",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Tetraborates"
+      ],
       "_original": {
         "reference_number": "",
         "jurisdiction": "CN"
@@ -80,7 +89,7 @@
       }
     },
     {
-      "INCI_Name": "Quinolin-8-ol and bis(8-hydroxyquinolinium) sulfate",
+      "INCI_Name": "Quinolin-8-ol and bis(8-hydroxyquinoli nium) sulfate",
       "CAS_No": "",
       "CN_Name": "8-羟基喹啉, 羟基喹啉硫酸盐",
       "Status": "RESTRICTED",
@@ -89,6 +98,11 @@
       "Min_Conc_Percent": 0.03,
       "Conditions": "使用范围: (a) 在淋洗类发用产品中，用作过氧化氢的稳定剂(b) 在驻留类发用产品中，用作过氧化氢的稳定剂 | 最大允许浓度: (a) 总量0.3%（以碱基计）(b) 总量0.03%（以碱基计） | INCI名称: Oxyquinoline, oxyquinoline sulfate",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Oxyquinoline, oxyquinoline sulfate",
+        "Oxyquinoline",
+        "oxyquinoline sulfate"
+      ],
       "_original": {
         "reference_number": "5",
         "jurisdiction": "CN"
@@ -103,6 +117,9 @@
       "Max_Conc_Percent": 2.0,
       "Conditions": "使用范围: (a) 淋洗类产品 | 最大允许浓度: 2% | INCI名称: Phenoxyisopropanol",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Phenoxyisopropanol"
+      ],
       "_original": {
         "reference_number": "6",
         "jurisdiction": "CN"
@@ -160,6 +177,9 @@
       "Min_Conc_Percent": 3.0,
       "Conditions": "使用范围: (a) 驻留类产品(b) 淋洗类产品 | 最大允许浓度: (a) 3.0 % (b) 4.0 % | INCI名称: Laureth-9 (CAS No.3055-99-0)",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Laureth-9"
+      ],
       "_original": {
         "reference_number": "10",
         "jurisdiction": "CN"
@@ -174,6 +194,9 @@
       "Max_Conc_Percent": 2.5,
       "Conditions": "使用范围: (a) 驻留类产品(b) 淋洗类产品 | 最大允许浓度: (a) 总量2.5% | 其他限制和要求: 不和亚硝基化体系(Nitrosating system)一起使用；避免形成亚硝胺;最低纯度：99%；原料中仲链烷胺最大含量0.5% ；产品中亚硝胺最大含量50g/kg；存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Trialkylamines, trialkanolamines"
+      ],
       "_original": {
         "reference_number": "11",
         "jurisdiction": "CN"
@@ -189,6 +212,9 @@
       "Min_Conc_Percent": 0.2,
       "Conditions": "使用范围: (a) 淋洗类发用产品(b) 驻留类发用产品 | 最大允许浓度: (a) 总量0.5%（以奎宁计）(b) 总量0.2%（以奎宁计）",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Quinine"
+      ],
       "_original": {
         "reference_number": "12",
         "jurisdiction": "CN"
@@ -217,6 +243,9 @@
       "Max_Conc_Percent": 1.0,
       "Conditions": "使用范围: 去头皮屑香波 | 最大允许浓度: 1% | 标签: 含二硫化硒；避免接触眼睛或损伤的皮肤 | INCI名称: Selenium disulfide",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Selenium disulfide"
+      ],
       "_original": {
         "reference_number": "14",
         "jurisdiction": "CN"
@@ -237,7 +266,7 @@
       }
     },
     {
-      "INCI_Name": "2,4-Diamino-pyrimidine-3-oxide",
+      "INCI_Name": "2,4-Diamino-pyrimid ine-3-oxide",
       "CAS_No": "",
       "CN_Name": "二氨基嘧啶氧化物",
       "Status": "RESTRICTED",
@@ -245,13 +274,16 @@
       "Max_Conc_Percent": 1.5,
       "Conditions": "使用范围: 发用产品 | 最大允许浓度: 1.5% | INCI名称: Diaminopyrimidine oxide",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Diaminopyrimidine oxide"
+      ],
       "_original": {
         "reference_number": "16",
         "jurisdiction": "CN"
       }
     },
     {
-      "INCI_Name": "1,3-Bis(hydroxymethyl)imidazolidine-2-thione",
+      "INCI_Name": "1,3-Bis(hydroxymeth yl)imidazolidine-2-th ione",
       "CAS_No": "",
       "CN_Name": "二(羟甲基)亚乙基硫脲",
       "Status": "RESTRICTED",
@@ -259,13 +291,16 @@
       "Max_Conc_Percent": 2.0,
       "Conditions": "使用范围: (a) 发用产品(b) 指（趾）甲用产品 | 最大允许浓度: (a) 2% (b) 2% | 其他限制和要求: (a)禁用于喷雾产品(b) 使用时产品的pH值必须低于4 | 标签: 含二(羟甲基)亚乙基硫脲 | INCI名称: Dimethylol ethylene thiourea",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Dimethylol ethylene thiourea"
+      ],
       "_original": {
         "reference_number": "17",
         "jurisdiction": "CN"
       }
     },
     {
-      "INCI_Name": "Etidronic acid and its salts(1-hydroxyethylidene-di-phosphonic acid and its salts)",
+      "INCI_Name": "Etidronic acid and its salts(1-hydroxyethyli dene-di-phosphonic acid and its salts)",
       "CAS_No": "",
       "CN_Name": "羟乙二磷酸及其盐类",
       "Status": "RESTRICTED",
@@ -274,6 +309,9 @@
       "Min_Conc_Percent": 0.2,
       "Conditions": "使用范围: (a) 发用产品(b) 香皂 | 最大允许浓度: (a) 总量1.5%（以羟乙二磷酸计）(b) 总量 0.2%（以羟乙二磷酸计）",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Etidronic acid"
+      ],
       "_original": {
         "reference_number": "18",
         "jurisdiction": "CN"
@@ -287,7 +325,7 @@
       "Table_Type": "restricted",
       "Max_Conc_Percent": 12.0,
       "Min_Conc_Percent": 2.0,
-      "Conditions": "使用范围: (a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品 | 最大允许浓度: (a) 总量12%（以存在或释放的H2O2计）(b) 总量 4%（以存在或释放的H2O2计）(c) 总量 2%（以存在或释放的H2O2计） | 标签: (a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
+      "Conditions": "使用范围: (a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品 | 最大允许浓度: (a) 总量12%（以存在或释放的HO 计）2 2 (b) 总量 4%（以存在或释放的HO 计）2 2 (c) 总量 2%（以存在或释放的HO 计）2 2 | 标签: (a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "19",
@@ -318,6 +356,10 @@
       "Min_Conc_Percent": 0.1,
       "Conditions": "使用范围: 去头屑淋洗类发用产品驻留类发用产品 | 最大允许浓度: 1.5% 0.1% | INCI名称: Zinc pyrithione",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Pyrithione zinc",
+        "Zinc pyrithione"
+      ],
       "_original": {
         "reference_number": "21",
         "jurisdiction": "CN"
@@ -376,6 +418,10 @@
       "Min_Conc_Percent": 2.0,
       "Conditions": "使用范围: (a) 烫发产品1. 一般用2. 专业用(b) 脱毛产品(c) 其他淋洗类发用产品 | 最大允许浓度: (a) 1. 总量8%（以巯基乙酸计），pH7-9.5 2. 总量 11%（以巯基乙酸计），pH7-9.5 (b) 总量 5%（以巯基乙酸计），pH7-12.7 (c) 总量 2%（以巯基乙酸计），pH7-9.5 | 标签: (a) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；仅供专业使用；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治(b) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治(c) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Thioglycollic acid and its salts",
+        "Thioglycollic acid"
+      ],
       "_original": {
         "reference_number": "25",
         "jurisdiction": "CN"
@@ -391,6 +437,9 @@
       "Min_Conc_Percent": 8.0,
       "Conditions": "使用范围: 烫发产品1. 一般用2. 专业用 | 最大允许浓度: 1. 总量8%（以巯基乙酸计），pH6-9.5 2. 总量 11%（以巯基乙酸计），pH6-9.5 | 标签: 含巯基乙酸酯；按用法说明使用；防止儿童抓拿；仅供专业使用；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Thioglycollic acid esters"
+      ],
       "_original": {
         "reference_number": "",
         "jurisdiction": "CN"
@@ -419,6 +468,9 @@
       "Max_Conc_Percent": 2.0,
       "Conditions": "使用范围: 脱毛产品 | 最大允许浓度: 总量2%（以硫计） | 其他限制和要求: pH≤12.7 | 标签: 防止儿童抓拿; 避免接触眼睛",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Alkali sulfides"
+      ],
       "_original": {
         "reference_number": "27",
         "jurisdiction": "CN"
@@ -433,6 +485,9 @@
       "Max_Conc_Percent": 6.0,
       "Conditions": "使用范围: 脱毛产品 | 最大允许浓度: 总量6%（以硫计） | 其他限制和要求: pH≤12.7 | 标签: 防止儿童抓拿; 避免接触眼睛",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Alkaline earth sulfides"
+      ],
       "_original": {
         "reference_number": "",
         "jurisdiction": "CN"
@@ -453,15 +508,19 @@
       }
     },
     {
-      "INCI_Name": "Aluminium zirconium chloride hydroxide complexes;AlxZr(OH)y Clzand the aluminium zirconium chloride hydroxide glycine complexes",
+      "INCI_Name": "Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cland the aluminiumz zirconium chloride hydroxide glycine complexes",
       "CAS_No": "",
-      "CN_Name": "氯化羟锆铝配合物(AlxZr(OH)yClz)和氯化羟锆铝甘氨酸配合物",
+      "CN_Name": "氯化羟锆铝配合物(Al Zr(OH) Cl)和氯x y z化羟锆铝甘氨酸配合物",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 20.0,
       "Min_Conc_Percent": 5.4,
       "Conditions": "使用范围: 抑汗产品 | 最大允许浓度: 总量 20%（以无水氯化羟锆铝计）总量5.4%（以锆计） | 其他限制和要求: 铝原子数与锆原子数之比应在 2 和 10之间; （Al+Zr）的原子数与氯原子数之比应在 0.9 和 2.1 之间; 禁用于喷雾产品 | 标签: 不得用于受刺激的或受损伤的皮肤",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Aluminium zirconium chloride hydroxide complexes",
+        "Al Zr(OH) x y Cland the aluminiumz zirconium chloride hydroxide glycine complexes"
+      ],
       "_original": {
         "reference_number": "29",
         "jurisdiction": "CN"
@@ -476,6 +535,9 @@
       "Max_Conc_Percent": 6.0,
       "Conditions": "使用范围: 除臭产品、抑汗产品和收敛水 | 最大允许浓度: 6%（以无水物计） | 标签: 避免接触眼睛 | INCI名称: Zinc phenolsulfonate",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Zinc phenolsulfonate"
+      ],
       "_original": {
         "reference_number": "30",
         "jurisdiction": "CN"
@@ -505,6 +567,11 @@
       "Min_Conc_Percent": 2.0,
       "Conditions": "使用范围: (a) 指（趾）甲护膜溶剂(b) 头发烫直产品1. 一般用2. 专业用(c) 脱毛产品用pH调节剂(d) 其他用途，如pH调节剂 | 最大允许浓度: (a) 5%（以重量计）(4) (b) 1. 2%（以重量计）(4) 2. 4.5%（以重量计）(4) | 其他限制和要求: (c) pH≤12.7 (d) pH≤11 | 标签: (a) 含强碱；避免接触眼睛；可能引起失明；防止儿童抓拿(b) 1. 含强碱; 避免接触眼睛; 可能引起失明;防止儿童抓拿2. 仅供专业使用；避免接触眼睛；可能引起失明(c) 避免接触眼睛；防止儿童抓拿 | INCI名称: Potassium hydroxide, sodium hydroxide",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Potassium hydroxide, sodium hydroxide",
+        "Potassium hydroxide",
+        "sodium hydroxide"
+      ],
       "_original": {
         "reference_number": "32",
         "jurisdiction": "CN"
@@ -546,6 +613,10 @@
       "Table_Type": "restricted",
       "Conditions": "使用范围: (a) 3岁以下儿童使用的粉状产品(b) 其他产品 | 标签: (a) 应使粉末远离儿童的鼻和口",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Talc",
+        "hydrated magnesium silicate"
+      ],
       "_original": {
         "reference_number": "35",
         "jurisdiction": "CN"
@@ -573,6 +644,9 @@
       "Max_Conc_Percent": 6.0,
       "Conditions": "最大允许浓度: 总量6%（以酸计） | 其他限制和要求: pH≥3.5（淋洗类发用产品除外） | 标签: 如用于非防晒类护肤化妆品, 且含≥3%的-羟基酸或标签上宣称-羟基酸时, 应注明“与防晒化妆品同时使用”",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "-Hydroxy acids"
+      ],
       "_original": {
         "reference_number": "37",
         "jurisdiction": "CN"
@@ -601,6 +675,9 @@
       "Max_Conc_Percent": 0.2,
       "Conditions": "最大允许浓度: 0.2% | INCI名称: Chloramine T",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Chloramine T"
+      ],
       "_original": {
         "reference_number": "39",
         "jurisdiction": "CN"
@@ -669,6 +746,9 @@
       "Table_Type": "restricted",
       "Conditions": "其他限制和要求: 不和亚硝基化体系(Nitrosating system)一起使用；避免形成亚硝胺；最低纯度：99%；原料中仲链烷胺最大含量 0.5%；产品中亚硝胺最大含量 50g/kg；存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表3 化妝品限用組分",
+      "Aliases": [
+        "Monoalkylamines, monoalkanolamines"
+      ],
       "_original": {
         "reference_number": "44",
         "jurisdiction": "CN"
@@ -705,7 +785,7 @@
       }
     },
     {
-      "INCI_Name": "Water-soluble zinc salts with the exception of zinc 4-hydroxybenzenesulphonate and zinc pyrithione",
+      "INCI_Name": "Water-soluble zinc salts with the exception of zinc 4-hydroxybenzenesul phonate and zinc pyrithione",
       "CAS_No": "",
       "CN_Name": "水溶性锌盐（苯酚磺酸锌和吡硫鎓锌除外）",
       "Status": "RESTRICTED",
@@ -1223,7 +1303,7 @@
       }
     },
     {
-      "INCI_Name": "6-Methoxy-2-methylamino-3-aminopyridine HCl",
+      "INCI_Name": "6-Methoxy-2-methylamino-3-aminopyri dine HCl",
       "CAS_No": "",
       "CN_Name": "6-甲氧基-2-甲氨基-3-氨基吡啶盐酸盐 (HC蓝7号)",
       "Status": "RESTRICTED",
@@ -1242,7 +1322,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 1.0,
-      "Conditions": "最大允许浓度: 非氧化型染发产品: 1.0% | 其他限制和要求: 所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedione) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 1.0% | 其他限制和要求: 所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedio ne) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "37",
@@ -1520,7 +1600,7 @@
       }
     },
     {
-      "INCI_Name": "N,N-bis(2-hydroxyethyl)-p-phenylenediamine sulfate",
+      "INCI_Name": "N,N-bis(2-hydroxyethyl)-p-phenylenedi amine sulfate",
       "CAS_No": "",
       "CN_Name": "N,N-双(2-羟乙基)对苯二胺硫酸盐",
       "Status": "RESTRICTED",
