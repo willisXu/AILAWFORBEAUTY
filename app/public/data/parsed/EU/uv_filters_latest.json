@@ -1,352 +1,397 @@
 {
   "jurisdiction": "EU",
   "table_type": "uv_filters",
-  "version": "20251113",
-  "generated_at": "2025-11-13T10:07:58.119753Z",
-  "total_records": 29,
+  "version": "20261207",
+  "generated_at": "2026-12-07T05:22:22.240133+00:00",
+  "total_records": 28,
   "records": [
     {
-      "INCI_Name": "N,N,N-Trimethyl-4-(2-oxoborn-3- ylidenemethyl) anilinium methyl sulphate",
-      "CAS_No": "",
+      "INCI_Name": "Camphor benzalkonium methosulfate",
+      "CAS_No": "52793-97-2",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "258-190-8",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "Maximum concentration: 6%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "2",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Benzoic acid, 2-hydroxy-, 3,3,5- trimethylcyclohexyl ester / Homosalate",
-      "CAS_No": "",
+      "INCI_Name": "HOMOSALATE",
+      "CAS_No": "118-56-9",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "204-260-8",
+      "Max_Conc_Percent": 7.34,
+      "Conditions": "Maximum concentration: 7,34 % | Other: From 1 January 2025 cosmetic products containing that substance and not complying with the conditions shall not be placed on the Union market. From 1 July 2025 cosmetic products containing that substance and not complying with the conditions shall not be made available on the Union market.",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "3",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "2-Hydroxy-4- methoxybenzophenone / Oxybenzone",
-      "CAS_No": "",
+      "INCI_Name": "BENZOPHENONE-3",
+      "CAS_No": "131-57-7",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "205-031-5",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "Maximum concentration: a) 6% b) 2,2% c) 0,5% Footnote 1: However, cosmetic products containing '2-Hydroxy-4-methoxy-benzophenone/Oxybenzone' and complying with the restrictions set out in Regulation (EC) No 1223/2009 as applicable on 27 July 2022 may be placed on the Union market until 28 January 2023 and be made available on the Union market until 28 July 2023. | Other: a) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 5,5 %. b) If used at 0,5 % to protect product formulation, the levels used as UV filter must not exceed 1,7 %. | Conditions of use/warnings: For a) and b): Contains Benzophenone-3 (*) Footnote (*): Not required if concentration is 0,5 % or less and when it is used only for product protection purposes.",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "4",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Moved or deleted",
-      "CAS_No": "",
+      "INCI_Name": "PHENYLBENZIMIDAZOLE SULFONIC ACID",
+      "CAS_No": "27503-81-7",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "_original": {
-        "reference_number": "5",
-        "jurisdiction": "EU"
-      }
-    },
-    {
-      "INCI_Name": "2-Phenylbenzimidazole-5- sulphonic acid and its potassium, sodium and triethanolamine salts / Ensulizole",
-      "CAS_No": "",
-      "CN_Name": "",
-      "Status": "ALLOWED",
-      "Table_Type": "uv_filters",
-      "Conditions": "248-502-0",
+      "Max_Conc_Percent": 8.0,
+      "Conditions": "Maximum concentration: 8%(as acid)",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "6",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "3,3'-(1,4-Phenylenedimethylene) bis (7,7-dimethyl-2-oxobicyclo- [2.2.1] hept-1-ylmethanesulfonic acid) and its salts / Ecamsule",
-      "CAS_No": "",
+      "INCI_Name": "TEREPHTHALYLIDENE DICAMPHOR SULFONIC ACID",
+      "CAS_No": "92761-26-7",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "410-960-6 / -",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%(as acid)",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "7",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "1-(4-tert-Butylphenyl)-3-(4- methoxyphenyl) propane-1,3- dione / Avobenzone",
-      "CAS_No": "",
+      "INCI_Name": "Butyl Methoxydibenzoylmethane",
+      "CAS_No": "70356-09-1",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "274-581-6",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "Maximum concentration: 5%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "8",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "2-Cyano-3,3-diphenyl acrylic acid 2-ethylhexyl ester / Octocrilene",
-      "CAS_No": "",
+      "INCI_Name": "OCTOCRYLENE",
+      "CAS_No": "6197-30-4",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "228-250-8",
+      "Max_Conc_Percent": 9.0,
+      "Conditions": "Maximum concentration: a) 9% b) 10% Footnote (*3): Benzophenone as an impurity and/or degradation product of Octocrylene shall be kept at trace level.",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "10",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Polymer of N-{(2 and 4)-[(2- oxoborn-3- ylidene)methyl]benzyl}acrylamid e",
-      "CAS_No": "",
+      "INCI_Name": "POLYACRYLAMIDOMETHYL BENZYLIDENE CAMPHOR",
+      "CAS_No": "113783-61-2",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "-",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "Maximum concentration: 6%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "11",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "2-Ethylhexyl 4- methoxycinnamate / Octinoxate",
-      "CAS_No": "",
+      "INCI_Name": "ETHYLHEXYL METHOXYCINNAMATE",
+      "CAS_No": "5466-77-3",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "226-775-7",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "12",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Ethoxylated Ethyl-4- Aminobenzoate",
-      "CAS_No": "",
+      "INCI_Name": "PEG-25 PABA",
+      "CAS_No": "116242-27-4",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "-",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "13",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Isopentyl-4-methoxycinnamate / Amiloxate",
-      "CAS_No": "",
+      "INCI_Name": "Isoamyl p-Methoxycinnamate",
+      "CAS_No": "71617-10-2",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "275-702-5",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "14",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "2,4,6-Trianilino-(p-carbo-2'- ethylhexyl-1'-oxy)-1,3,5-triazine",
-      "CAS_No": "",
+      "INCI_Name": "Ethylhexyl Triazone",
+      "CAS_No": "88122-99-0",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "402-070-1",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "Maximum concentration: 5%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "15",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Phenol, 2-(2H-Benzotriazol-2-yl)-4- Methyl-6-(2-Methyl-3-(1,3,3,3- Tetramethyl-1- (Trimethylsilyl)Oxy)- Disiloxanyl)Propyl",
-      "CAS_No": "",
+      "INCI_Name": "DROMETRIZOLE TRISILOXANE",
+      "CAS_No": "155633-54-8",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "-",
+      "Max_Conc_Percent": 15.0,
+      "Conditions": "Maximum concentration: 15%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "16",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Benzoic acid, 4,4-{[6-[[[(1,1- dimethylethyl)amino]carbonyl]ph enyl]amino]-1,3-5-triazine-2,4- diyl]diimino}bis-, bis(2- ethylhexyl)ester / Iscotrizinol",
-      "CAS_No": "",
+      "INCI_Name": "DIETHYLHEXYL BUTAMIDO TRIAZONE",
+      "CAS_No": "154702-15-5",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "-",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "17",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "2-Ethylhexyl salicylate / Octisalate)",
-      "CAS_No": "",
+      "INCI_Name": "ETHYLHEXYL SALICYLATE",
+      "CAS_No": "118-60-5",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "204-263-4",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "Maximum concentration: 5%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "20",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "2-Ethylhexyl 4- (dimethylamino)benzoate / Padimate O (USAN:BAN)",
-      "CAS_No": "",
+      "INCI_Name": "ETHYLHEXYL DIMETHYL PABA",
+      "CAS_No": "21245-02-3",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "244-289-3",
+      "Max_Conc_Percent": 8.0,
+      "Conditions": "Maximum concentration: 8%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "21",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano)",
-      "CAS_No": "",
+      "INCI_Name": "METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL (NANO)",
+      "CAS_No": "103597-45-1",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "403-800-1",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10 %(*) (*) In case of combined use of Methylene Bis-Benzotriazolyl Tetramethylbutylphenol and Methylene Bis-Benzotriazolyl Tetramethylbutylphenol (nano), the sum shall not exceed the limit given in column g.’. | Other: Not to be used in applications that may lead to exposure of the end user's lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — Purity ≥ 98,5 %, with 2,2′-methylene-bis- (6(2H-benzotriazol-2-yl)-4-(isooctyl)phenol) isomer fraction not exceeding 1,5 %; — Solubility < 5 ng/L in water at 25 °C; — Partition coefficient (Log Pow): 12,7 at 25 °C; — Uncoated; — Median particle size D50 (50 % of the number below this diameter): ≥ 120 nm of mass distribution and/or ≥ 60 nm of number size distribution.",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "23a",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "2,2'-Methylene bis(6-(2H- benzotriazol-2-yl)-4-(1,1,3,3- tetramethylbutyl)phenol) / Bisoctrizole",
-      "CAS_No": "",
+      "INCI_Name": "METHYLENE BIS-BENZOTRIAZOLYL TETRAMETHYLBUTYLPHENOL",
+      "CAS_No": "103597-45-1",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "403-800-1",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "23",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Sodium salt of 2,2'-bis(1,4- phenylene)-1H-benzimidazole-4,6- disulfonic acid / Bisdisulizole disodium (USAN)",
-      "CAS_No": "",
+      "INCI_Name": "DISODIUM PHENYL DIBENZIMIDAZOLE TETRASULFONATE",
+      "CAS_No": "180898-37-7",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "429-750-0",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%(as acid)",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "24",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "2,2'-(6-(4-Methoxyphenyl)-1,3,5- triazine-2,4-diyl)bis(5-((2- ethylhexyl)oxy)phenol) / Bemotrizinol",
-      "CAS_No": "",
+      "INCI_Name": "BIS-ETHYLHEXYLOXYPHENOL METHOXYPHENYL TRIAZINE",
+      "CAS_No": "187393-00-6",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "187393-00-6",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "25",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Titanium dioxide (nano)",
-      "CAS_No": "",
+      "INCI_Name": "TITANIUM DIOXIDE (NANO)",
+      "CAS_No": "13463-67-7",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "236-675-5[1] /215-280- 1[2]/ 215- 282-2[3]",
+      "Max_Conc_Percent": 25.0,
+      "Conditions": "Maximum concentration: 25% - In case of combined use of Titanium Dioxide and Titanium Dioxide (nano), the sum shall not exceed the limit of 25%. | Conditions of use/warnings: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation Only nanomaterials having the following characteristics are allowed: — purity ≥ 99 %, — rutile form, or rutile with up to 5 % anatase, with crystalline structure and physical appearance as clusters of spherical, needle, or lanceolate shapes, — median particle size based on number size distribution ≥ 30 nm, — aspect ratio from 1 to 4,5, and volume specific surface area ≤ 460 m2/cm3, — coated with Silica, Hydrated Silica, Alumina, Aluminium Hydroxide, Aluminium Stearate, Stearic Acid, Trimethoxycaprylylsilane, Glycerin, Dimethicone, Hydrogen Dimethicone, Simethicone; or coated with one of the follow ing combinations: —Silica at a maximum",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "27a",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Titanium Dioxide",
-      "CAS_No": "",
+      "INCI_Name": "TITANIUM DIOXIDE",
+      "CAS_No": "13463-67-7",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "236-675-5[1] /215-280- 1[2]/215- 282-2 [ 3]",
+      "Max_Conc_Percent": 25.0,
+      "Conditions": "Maximum concentration: 25%* *: In case of combined use of Titanium Dioxide and Titanium Dioxide (nano), the sum shall not exceed the limit given in column g (Maximum concen tration in ready for use preparation) | Other: Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 μm, to be used in compliance with Annex III, No 321. For the product types under letter (c) of column (f) in Annex III, No 321, the maximum concentration in ready for use preparation provided in column (g) of this entry applies. (For use as a colourant, see Annex IV, No 143) | Conditions of use/warnings: concen tration of 16 % and Cetyl",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "27",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Benzoic acid, 2-[4-(diethylamino)- 2-hydroxybenzoyl]-, hexylester",
-      "CAS_No": "",
+      "INCI_Name": "DIETHYLAMINO HYDROXYBENZOYL HEXYL BENZOATE",
+      "CAS_No": "302776-68-7",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "443-860-6",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10%",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "28",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Zinc oxide (nano)",
-      "CAS_No": "",
+      "INCI_Name": "ZINC OXIDE (NANO)",
+      "CAS_No": "1314-13-2",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "215-222-5",
+      "Max_Conc_Percent": 25.0,
+      "Conditions": "Maximum concentration: 25% - In case of combined use of zinc oxide and zinc oxide (nano), the sum shall not exceed the limit of 25% | Conditions of use/warnings: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation. Only nanomaterials having the following characteristics are allowed: — purity ≥ 96 %, with wurtzite crystalline structure and physical appearance as clusters that are rod-like, star-like and/or isometric shapes, with impurities consisting only of carbon dioxide and water, whilst any other impurities are less than 1 % in total, — median diameter of the particle number size distribution D50 (50 % of the number below this diameter) > 30 nm and D1 (1 % below this size) > 20 nm, — water solubility < 50 mg/L —uncoated, or coated with triethoxycaprylylsilane, dimethicone, dimethoxydiphenylsilanetriethox ycaprylylsilane cross- polymer, or octyl triethoxy silane.",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "30a",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "Zinc oxide",
-      "CAS_No": "",
+      "INCI_Name": "ZINC OXIDE",
+      "CAS_No": "1314-13-2",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "215-222-5",
+      "Max_Conc_Percent": 25.0,
+      "Conditions": "Maximum concentration: - 25% - In case of combined use of zinc oxide and zinc oxide (nano), the sum shall not exceed the limit of 25% | Conditions of use/warnings: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation.",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "30",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "3,3′-(1,4-Phenylene)bis(5,6- diphenyl-1,2,4-triazine)",
-      "CAS_No": "",
+      "INCI_Name": "PHENYLENE BIS-DIPHENYLTRIAZINE",
+      "CAS_No": "55514-22-2",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "700-823-1;",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "Maximum concentration: 5% | Other: Not to be used in applications that may lead to exposure of the end user's lungs by inhalation.",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "31",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "1,1'-(1,4-piperazinediyl)bis[1-[2- [4-(diethylamino)-2- hydroxybenzoyl]phenyl]- methanone",
-      "CAS_No": "",
+      "INCI_Name": "BIS-(DIETHYLAMINOHYDROXYBENZO YL BENZOYL) PIPERAZINE",
+      "CAS_No": "919803-06-8",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "485-100-6",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10 % (In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %).",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "33",
         "jurisdiction": "EU"
       }
     },
     {
-      "INCI_Name": "1,1'-(1,4-piperazinediyl)bis[1-[2- [4-(diethylamino)-2- hydroxybenzoyl]phenyl]- methanone",
-      "CAS_No": "",
+      "INCI_Name": "BIS-(DIETHYLAMINOHYDROXYBENZO YL BENZOYL) PIPERAZINE (NANO)",
+      "CAS_No": "919803-06-8",
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "uv_filters",
-      "Conditions": "485-100-6",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Maximum concentration: 10 % (In case of combined use of Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine and Bis-(Diethylaminohydroxybenzoyl Benzoyl) Piperazine (nano), the sum shall not exceed 10 %). | Other: Only nanomaterials having the following characteristics are allowed: — Purity ≥ 97 % —Median particle size D50 (50 % of the number below this diameter): ≥ 50 nm of number size distribution. Not to be used in applications that may lead to exposure of the end user’s lungs by inhalation.",
+      "Legal_Basis": "Annex VI - UV Filters",
       "_original": {
         "reference_number": "34",
         "jurisdiction": "EU"

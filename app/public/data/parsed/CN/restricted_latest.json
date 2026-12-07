@@ -1,16 +1,18 @@
 {
   "jurisdiction": "CN",
   "table_type": "restricted",
-  "version": "20261028",
-  "generated_at": "2026-10-28T07:55:40.958094+00:00",
+  "version": "20261207",
+  "generated_at": "2026-12-07T05:22:22.290897+00:00",
   "total_records": 125,
   "records": [
     {
-      "INCI_Name": "Alkyl(C -C ) 12 22 trimethyl ammonium chloride",
+      "INCI_Name": "Alkyl(C12-C22) trimethyl ammonium chloride",
       "CAS_No": "",
-      "CN_Name": "烷基(C -C )三甲基 12 22 铵氯化物(1)",
+      "CN_Name": "烷基(C12-C22)三甲基铵氯化物",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.25,
+      "Conditions": "使用范围: (a) 驻留类产品(b) 淋洗类产品 | 最大允许浓度: (a) 0.25% (b)1. 十六、十八烷基三甲基氯化铵： 2.5%(以单一或其合计) 2. 二十二烷基三甲基氯化铵：5.0%(以单一或与十六烷基三甲基氯化铵和十八烷基三甲基氯化铵的合计);且十六、十八烷基三甲基氯化铵烷基三甲基氯化铵个体浓度之和不超过2.5% | INCI名称: Alkyl(C12-C22) trimonium chloride",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "1",
@@ -20,9 +22,11 @@
     {
       "INCI_Name": "Benzalkonium chloride, bromide and saccharinate",
       "CAS_No": "",
-      "CN_Name": "苯扎氯铵, 苯扎溴 铵, 苯扎糖精铵(1)",
+      "CN_Name": "苯扎氯铵, 苯扎溴铵, 苯扎糖精铵",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "使用范围: (a) 淋洗类发用产品(b) 其他产品 | 最大允许浓度: (a) 总量3%（以苯扎氯铵计）(b) 总量 0.1%（以苯扎氯铵计） | 其他限制和要求: (a) 如果成品中使用的苯扎氯铵、苯扎溴铵、苯扎糖精铵的烷基链等于或小于C14, 则其用量不得大于 0.5%（以苯扎氯铵计） | 标签: (a) 避免接触眼睛(b) 避免接触眼睛",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "2",
@@ -32,9 +36,11 @@
     {
       "INCI_Name": "(1) Boric acid, borates and tetraborates with the exception of substances in table of prohibited substances",
       "CAS_No": "",
-      "CN_Name": "(1) 硼酸, 硼酸盐和 四硼酸盐(禁用物质 表所列成分除外)",
+      "CN_Name": "(1) 硼酸, 硼酸盐和四硼酸盐(禁用物质表所列成分除外)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "使用范围: (a) 爽身粉(b) 其他产品（沐浴和烫发产品除外） | 最大允许浓度: (a) 总量5%（以硼酸计）(b) 总量3%（以硼酸计） | 其他限制和要求: (a) 不得用于三岁以下儿童使用的产品;产品中游离可溶性硼酸盐浓度超过1.5%（以硼酸计）时,不得用于剥脱的或受刺激的皮肤(b) 不得用于三岁以下儿童使用的产品；产品中游离可溶性硼酸盐浓度超过1.5%（以硼酸计）时,不得用于剥脱的或受刺激的皮肤 | 标签: (a) 三岁以下儿童勿用; 皮肤剥脱或受刺激时勿用(b) 三岁以下儿童勿用; 皮肤剥脱或受刺激时勿用",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "3",
@@ -47,6 +53,8 @@
       "CN_Name": "(2) 四硼酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 18.0,
+      "Conditions": "使用范围: (a) 沐浴产品(b) 烫发产品 | 最大允许浓度: (a) 总量18%（以硼酸计）(b) 总量8%（以硼酸计） | 其他限制和要求: (a) 不得用于三岁以下儿童使用的产品 | 标签: (a) 三岁以下儿童勿用(b) 充分冲洗",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "",
@@ -56,9 +64,11 @@
     {
       "INCI_Name": "Benzoic acid Sodium benzoate",
       "CAS_No": "",
-      "CN_Name": "苯甲酸及其钠盐(1)",
+      "CN_Name": "苯甲酸及其钠盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.5,
+      "Conditions": "使用范围: 淋洗类产品 | 最大允许浓度: 总量2.5%（以酸计）",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "4",
@@ -68,9 +78,11 @@
     {
       "INCI_Name": "Quinolin-8-ol and bis(8-hydroxyquinoli nium) sulfate",
       "CAS_No": "",
-      "CN_Name": "8-羟基喹啉, 羟基喹 啉硫酸盐",
+      "CN_Name": "8-羟基喹啉, 羟基喹啉硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.3,
+      "Conditions": "使用范围: (a) 在淋洗类发用产品中，用作过氧化氢的稳定剂(b) 在驻留类发用产品中，用作过氧化氢的稳定剂 | 最大允许浓度: (a) 总量0.3%（以碱基计）(b) 总量0.03%（以碱基计） | INCI名称: Oxyquinoline, oxyquinoline sulfate",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "5",
@@ -80,9 +92,11 @@
     {
       "INCI_Name": "l-Phenoxy-propan-2-ol",
       "CAS_No": "",
-      "CN_Name": "苯氧异丙醇(1)",
+      "CN_Name": "苯氧异丙醇",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "使用范围: (a) 淋洗类产品 | 最大允许浓度: 2% | INCI名称: Phenoxyisopropanol",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "6",
@@ -95,6 +109,7 @@
       "CN_Name": "聚丙烯酰胺类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Conditions": "使用范围: (a) 驻留类体用产品(b) 其他产品 | 其他限制和要求: (a) 产品中丙烯酰胺单体最大残留量0.1mg/kg (b) 产品中丙烯酰胺单体最大残留量0.5mg/kg",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "7",
@@ -104,9 +119,11 @@
     {
       "INCI_Name": "Salicylic acid",
       "CAS_No": "",
-      "CN_Name": "水杨酸(1)",
+      "CN_Name": "水杨酸",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "使用范围: (a) 驻留类产品和淋洗类肤用产品(b) 淋洗类发用产品 | 最大允许浓度: (a) 2.0% (b) 3.0% | 其他限制和要求: 除香波外，不得用于三岁以下儿童使用的产品中 | 标签: 含水杨酸；三岁以下儿童勿用(2)",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "8",
@@ -116,9 +133,11 @@
     {
       "INCI_Name": "Strontium peroxide",
       "CAS_No": "",
-      "CN_Name": "过氧化锶(3)",
+      "CN_Name": "过氧化锶",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 4.5,
+      "Conditions": "使用范围: 淋洗类发用产品 | 最大允许浓度: 4.5%（以锶计） | 其他限制和要求: 所有产品必须符合释放过氧化氢的要求 | 标签: 避免接触眼睛；如果产品不慎入眼，应立即冲洗；仅供专业使用；戴适宜的手套",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "9",
@@ -127,10 +146,12 @@
     },
     {
       "INCI_Name": "Polidocanol",
-      "CAS_No": "",
+      "CAS_No": "3055-99-0",
       "CN_Name": "月桂醇聚醚-9",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "使用范围: (a) 驻留类产品(b) 淋洗类产品 | 最大允许浓度: (a) 3.0 % (b) 4.0 % | INCI名称: Laureth-9 (CAS No.3055-99-0)",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "10",
@@ -140,9 +161,11 @@
     {
       "INCI_Name": "Trialkylamines, trialkanolamines and their salts",
       "CAS_No": "",
-      "CN_Name": "三链烷胺, 三链烷醇 胺及它们的盐类",
+      "CN_Name": "三链烷胺, 三链烷醇胺及它们的盐类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.5,
+      "Conditions": "使用范围: (a) 驻留类产品(b) 淋洗类产品 | 最大允许浓度: (a) 总量2.5% | 其他限制和要求: 不和亚硝基化体系(Nitrosating system)一起使用；避免形成亚硝胺;最低纯度：99%；原料中仲链烷胺最大含量0.5% ；产品中亚硝胺最大含量50g/kg；存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "11",
@@ -155,6 +178,8 @@
       "CN_Name": "奎宁及其盐类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "使用范围: (a) 淋洗类发用产品(b) 驻留类发用产品 | 最大允许浓度: (a) 总量0.5%（以奎宁计）(b) 总量0.2%（以奎宁计）",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "12",
@@ -167,6 +192,8 @@
       "CN_Name": "间苯二酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "使用范围: 发露和香波 | 最大允许浓度: 0.5% | 标签: 含间苯二酚",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "13",
@@ -179,6 +206,8 @@
       "CN_Name": "二硫化硒",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "使用范围: 去头皮屑香波 | 最大允许浓度: 1% | 标签: 含二硫化硒；避免接触眼睛或损伤的皮肤 | INCI名称: Selenium disulfide",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "14",
@@ -188,9 +217,11 @@
     {
       "INCI_Name": "Strontium chloride",
       "CAS_No": "",
-      "CN_Name": "氯化锶 (3)",
+      "CN_Name": "氯化锶",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.1,
+      "Conditions": "使用范围: 香波和面部用产品 | 最大允许浓度: 2.1%（以锶计），当与其他允许的锶产品混合时，总锶含量不得超过2.1% | 标签: 含氯化锶；儿童不宜常用",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "15",
@@ -203,6 +234,8 @@
       "CN_Name": "二氨基嘧啶氧化物",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "使用范围: 发用产品 | 最大允许浓度: 1.5% | INCI名称: Diaminopyrimidine oxide",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "16",
@@ -212,9 +245,11 @@
     {
       "INCI_Name": "1,3-Bis(hydroxymeth yl)imidazolidine-2-th ione",
       "CAS_No": "",
-      "CN_Name": "二(羟甲基)亚乙基硫 脲",
+      "CN_Name": "二(羟甲基)亚乙基硫脲",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "使用范围: (a) 发用产品(b) 指（趾）甲用产品 | 最大允许浓度: (a) 2% (b) 2% | 其他限制和要求: (a)禁用于喷雾产品(b) 使用时产品的pH值必须低于4 | 标签: 含二(羟甲基)亚乙基硫脲 | INCI名称: Dimethylol ethylene thiourea",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "17",
@@ -224,9 +259,11 @@
     {
       "INCI_Name": "Etidronic acid and its salts(1-hydroxyethyli dene-di-phosphonic acid and its salts)",
       "CAS_No": "",
-      "CN_Name": "羟乙二磷酸及其盐 类",
+      "CN_Name": "羟乙二磷酸及其盐类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "使用范围: (a) 发用产品(b) 香皂 | 最大允许浓度: (a) 总量1.5%（以羟乙二磷酸计）(b) 总量 0.2%（以羟乙二磷酸计）",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "18",
@@ -236,9 +273,11 @@
     {
       "INCI_Name": "Hydrogen peroxide, and other compounds or mixtures that release hydrogen peroxide, including carbamide peroxide and zinc peroxide",
       "CAS_No": "",
-      "CN_Name": "过氧化氢和其他释 放过氧化氢的化合 物或混合物, 如过氧 化脲和过氧化锌",
+      "CN_Name": "过氧化氢和其他释放过氧化氢的化合物或混合物, 如过氧化脲和过氧化锌",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 12.0,
+      "Conditions": "使用范围: (a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品 | 最大允许浓度: (a) 总量12%（以存在或释放的HO 计）2 2 (b) 总量 4%（以存在或释放的HO 计）2 2 (c) 总量 2%（以存在或释放的HO 计）2 2 | 标签: (a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "19",
@@ -248,9 +287,11 @@
     {
       "INCI_Name": "Oxalic acid, its esters and alkaline salts",
       "CAS_No": "",
-      "CN_Name": "草酸及其酯类和碱 金属盐类",
+      "CN_Name": "草酸及其酯类和碱金属盐类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "使用范围: 发用产品 | 最大允许浓度: 总量5% | 标签: 仅供专业使用",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "20",
@@ -260,9 +301,11 @@
     {
       "INCI_Name": "Pyrithione zinc (INN)",
       "CAS_No": "",
-      "CN_Name": "吡硫鎓锌(1)",
+      "CN_Name": "吡硫鎓锌",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "使用范围: 去头屑淋洗类发用产品驻留类发用产品 | 最大允许浓度: 1.5% 0.1% | INCI名称: Zinc pyrithione",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "21",
@@ -275,6 +318,8 @@
       "CN_Name": "氢氧化钙",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 7.0,
+      "Conditions": "使用范围: (a) 含有氢氧化钙和胍盐的头发烫直产品(b) 脱毛产品用pH调节剂(c) 其他用途, 如 pH调节剂、加工助剂 | 最大允许浓度: (a) 7% （以氢氧化钙重量计） | 其他限制和要求: (b) pH≤12.7 (c) pH≤11 | 标签: (a) 含强碱; 避免接触眼睛; 可能引起失明;防止儿童抓拿(b) 含强碱; 避免接触眼睛; 防止儿童抓拿",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "22",
@@ -284,9 +329,11 @@
     {
       "INCI_Name": "Inorganic sulfites and hydrogen sulfites",
       "CAS_No": "",
-      "CN_Name": "无机亚硫酸盐类和 亚硫酸氢盐类(1)",
+      "CN_Name": "无机亚硫酸盐类和亚硫酸氢盐类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.67,
+      "Conditions": "使用范围: (a) 氧化型染发产品(b) 烫发产品（含拉直产品）(c) 面部用自动晒黑产品(d) 体用自动晒黑产品(e) 其他产品 | 最大允许浓度: (a) 总量0.67%（以游离SO2计）(b) 总量6.7 %（以游离SO2计）(c) 总量0.45%（以游离SO2计）(d) 总量0.40%（以游离SO2计）(3) 总量 0.2%（以游离 SO2计）",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "23",
@@ -299,6 +346,8 @@
       "CN_Name": "氢氧化锂",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "使用范围: (a) 头发烫直产品1. 一般用2. 专业用(b) 脱毛产品用pH调节剂(c) 其他用途，如pH调节剂（仅用于淋洗类产品） | 最大允许浓度: (a) 1. 2%(以氢氧化钠重量计)(4) 2.4.5%(以氢氧化钠重量计)(4) | 其他限制和要求: (b) pH≤12.7 (c) pH≤11 | 标签: (a) 1. 含强碱；避免接触眼睛；可能引起失明；防止儿童抓拿2. 仅供专业使用；避免接触眼睛；可能引起失明(b) 含强碱; 避免接触眼睛; 防止儿童抓拿",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "24",
@@ -308,9 +357,11 @@
     {
       "INCI_Name": "(1) Thioglycollic acid and its salts",
       "CAS_No": "",
-      "CN_Name": "(1) 巯基乙酸及其盐 类",
+      "CN_Name": "(1) 巯基乙酸及其盐类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 8.0,
+      "Conditions": "使用范围: (a) 烫发产品1. 一般用2. 专业用(b) 脱毛产品(c) 其他淋洗类发用产品 | 最大允许浓度: (a) 1. 总量8%（以巯基乙酸计），pH7-9.5 2. 总量 11%（以巯基乙酸计），pH7-9.5 (b) 总量 5%（以巯基乙酸计），pH7-12.7 (c) 总量 2%（以巯基乙酸计），pH7-9.5 | 标签: (a) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；仅供专业使用；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治(b) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治(c) 含巯基乙酸盐；按用法说明使用；防止儿童抓拿；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "25",
@@ -323,6 +374,8 @@
       "CN_Name": "(2) 巯基乙酸酯类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 8.0,
+      "Conditions": "使用范围: 烫发产品1. 一般用2. 专业用 | 最大允许浓度: 1. 总量8%（以巯基乙酸计），pH6-9.5 2. 总量 11%（以巯基乙酸计），pH6-9.5 | 标签: 含巯基乙酸酯；按用法说明使用；防止儿童抓拿；仅供专业使用；需作如下说明：避免接触眼睛；如果产品不慎入眼，应立即用大量水冲洗，并找医生处治",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "",
@@ -335,6 +388,8 @@
       "CN_Name": "硝酸银",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 4.0,
+      "Conditions": "使用范围: 染睫毛和眉毛的产品 | 最大允许浓度: 4% | 标签: 含硝酸银；如果产品不慎入眼，应立即冲洗",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "26",
@@ -344,9 +399,11 @@
     {
       "INCI_Name": "(1) Alkali sulfides",
       "CAS_No": "",
-      "CN_Name": "(1) 碱金属的硫化物 类",
+      "CN_Name": "(1) 碱金属的硫化物类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "使用范围: 脱毛产品 | 最大允许浓度: 总量2%（以硫计） | 其他限制和要求: pH≤12.7 | 标签: 防止儿童抓拿; 避免接触眼睛",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "27",
@@ -356,9 +413,11 @@
     {
       "INCI_Name": "(2) Alkaline earth sulfides",
       "CAS_No": "",
-      "CN_Name": "(2) 碱土金属的硫化 物类",
+      "CN_Name": "(2) 碱土金属的硫化物类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "使用范围: 脱毛产品 | 最大允许浓度: 总量6%（以硫计） | 其他限制和要求: pH≤12.7 | 标签: 防止儿童抓拿; 避免接触眼睛",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "",
@@ -368,9 +427,11 @@
     {
       "INCI_Name": "Strontium hydroxide",
       "CAS_No": "",
-      "CN_Name": "氢氧化锶(3)",
+      "CN_Name": "氢氧化锶",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 3.5,
+      "Conditions": "使用范围: 脱毛产品用 pH 调节剂 | 最大允许浓度: 3.5%（以锶计） | 其他限制和要求: pH≤12.7 | 标签: 防止儿童抓拿; 避免接触眼睛",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "28",
@@ -378,11 +439,13 @@
       }
     },
     {
-      "INCI_Name": "Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cland the aluminium z zirconium chloride hydroxide glycine complexes",
+      "INCI_Name": "Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cland the aluminiumz zirconium chloride hydroxide glycine complexes",
       "CAS_No": "",
-      "CN_Name": "氯化羟锆铝配合物 (Al Zr(OH) Cl)和氯 x y z 化羟锆铝甘氨酸配 合物",
+      "CN_Name": "氯化羟锆铝配合物(Al Zr(OH) Cl)和氯x y z化羟锆铝甘氨酸配合物",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 20.0,
+      "Conditions": "使用范围: 抑汗产品 | 最大允许浓度: 总量 20%（以无水氯化羟锆铝计）总量5.4%（以锆计） | 其他限制和要求: 铝原子数与锆原子数之比应在 2 和 10之间; （Al+Zr）的原子数与氯原子数之比应在 0.9 和 2.1 之间; 禁用于喷雾产品 | 标签: 不得用于受刺激的或受损伤的皮肤",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "29",
@@ -395,6 +458,8 @@
       "CN_Name": "苯酚磺酸锌",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "使用范围: 除臭产品、抑汗产品和收敛水 | 最大允许浓度: 6%（以无水物计） | 标签: 避免接触眼睛 | INCI名称: Zinc phenolsulfonate",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "30",
@@ -404,9 +469,11 @@
     {
       "INCI_Name": "Formaldehyde",
       "CAS_No": "",
-      "CN_Name": "甲醛(1)",
+      "CN_Name": "甲醛",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "使用范围: 指（趾）甲硬化产品 | 最大允许浓度: 5%（以甲醛计） | 其他限制和要求: 浓度超过 0.05%时需标注含甲醛 | 标签: 含甲醛(5)；用油脂保护表皮",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "31",
@@ -416,9 +483,11 @@
     {
       "INCI_Name": "Potassium or sodium hydroxide",
       "CAS_No": "",
-      "CN_Name": "氢氧化钾（或氢氧化 钠）",
+      "CN_Name": "氢氧化钾（或氢氧化钠）",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 5.0,
+      "Conditions": "使用范围: (a) 指（趾）甲护膜溶剂(b) 头发烫直产品1. 一般用2. 专业用(c) 脱毛产品用pH调节剂(d) 其他用途，如pH调节剂 | 最大允许浓度: (a) 5%（以重量计）(4) (b) 1. 2%（以重量计）(4) 2. 4.5%（以重量计）(4) | 其他限制和要求: (c) pH≤12.7 (d) pH≤11 | 标签: (a) 含强碱；避免接触眼睛；可能引起失明；防止儿童抓拿(b) 1. 含强碱; 避免接触眼睛; 可能引起失明;防止儿童抓拿2. 仅供专业使用；避免接触眼睛；可能引起失明(c) 避免接触眼睛；防止儿童抓拿 | INCI名称: Potassium hydroxide, sodium hydroxide",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "32",
@@ -431,6 +500,8 @@
       "CN_Name": "硝基甲烷",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.3,
+      "Conditions": "使用范围: 防锈剂 | 最大允许浓度: 0.3%",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "33",
@@ -443,6 +514,8 @@
       "CN_Name": "亚硝酸钠",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.2,
+      "Conditions": "使用范围: 防锈剂 | 最大允许浓度: 0.2% | 其他限制和要求: 不可同仲链烷胺和（或）叔链烷胺或其他可形成亚硝胺的物质混用",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "34",
@@ -455,6 +528,7 @@
       "CN_Name": "滑石: 水合硅酸镁",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Conditions": "使用范围: (a) 3岁以下儿童使用的粉状产品(b) 其他产品 | 标签: (a) 应使粉末远离儿童的鼻和口",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "35",
@@ -464,9 +538,10 @@
     {
       "INCI_Name": "Benzyl alcohol",
       "CAS_No": "",
-      "CN_Name": "苯甲醇(1)",
+      "CN_Name": "苯甲醇",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Conditions": "使用范围: 溶剂、香水和香料",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "36",
@@ -476,9 +551,11 @@
     {
       "INCI_Name": "-Hydroxy acids and their salts, esters",
       "CAS_No": "",
-      "CN_Name": "-羟基酸及其盐类 和酯类(6)",
+      "CN_Name": "-羟基酸及其盐类和酯类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "最大允许浓度: 总量6%（以酸计） | 其他限制和要求: pH≥3.5（淋洗类发用产品除外） | 标签: 如用于非防晒类护肤化妆品, 且含≥3%的-羟基酸或标签上宣称-羟基酸时, 应注明“与防晒化妆品同时使用”",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "37",
@@ -491,6 +568,8 @@
       "CN_Name": "氨",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "最大允许浓度: 6%（以NH3计） | 标签: 含 2%以上氨时, 应注明“含氨”",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "38",
@@ -503,6 +582,8 @@
       "CN_Name": "氯胺T",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.2,
+      "Conditions": "最大允许浓度: 0.2% | INCI名称: Chloramine T",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "39",
@@ -515,6 +596,8 @@
       "CN_Name": "碱金属的氯酸盐类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "最大允许浓度: 总量3%",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "40",
@@ -527,6 +610,8 @@
       "CN_Name": "二氯甲烷",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 35.0,
+      "Conditions": "最大允许浓度: 35%（与1,1,1-三氯乙烷混用时总量不得超过35%） | 其他限制和要求: 杂质总量不得超过0.2%",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "41",
@@ -539,6 +624,8 @@
       "CN_Name": "双氯酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 0.5% | 标签: 含双氯酚",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "42",
@@ -548,9 +635,10 @@
     {
       "INCI_Name": "Fatty acid dialkylamides and dialkanolamides",
       "CAS_No": "",
-      "CN_Name": "脂肪酸双链烷酰胺 及脂肪酸双链烷醇 酰胺",
+      "CN_Name": "脂肪酸双链烷酰胺及脂肪酸双链烷醇酰胺",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Conditions": "其他限制和要求: 不和亚硝基化体系(Nitrosating system)一起使用；避免形成亚硝胺；产品中仲链烷 胺 最 大 含 量0.5%、亚硝胺最大含量50g/kg；原料中仲链烷胺最大含量5%；存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "43",
@@ -560,9 +648,10 @@
     {
       "INCI_Name": "Monoalkylamines, monoalkanolamines and their salts",
       "CAS_No": "",
-      "CN_Name": "单链烷胺, 单链烷醇 胺及它们的盐类",
+      "CN_Name": "单链烷胺, 单链烷醇胺及它们的盐类",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Conditions": "其他限制和要求: 不和亚硝基化体系(Nitrosating system)一起使用；避免形成亚硝胺；最低纯度：99%；原料中仲链烷胺最大含量 0.5%；产品中亚硝胺最大含量 50g/kg；存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "44",
@@ -575,6 +664,8 @@
       "CN_Name": "酮麝香",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.4,
+      "Conditions": "最大允许浓度: (a) 香水1.4% (b) 淡香水0.56% (c) 其他产品0.042%",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "45",
@@ -587,6 +678,8 @@
       "CN_Name": "麝香二甲苯",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: (a) 香水1.0% (b) 淡香水0.4% (c) 其他产品0.03%",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "46",
@@ -596,9 +689,11 @@
     {
       "INCI_Name": "Water-soluble zinc salts with the exception of zinc 4-hydroxybenzenesul phonate and zinc pyrithione",
       "CAS_No": "",
-      "CN_Name": "水溶性锌盐（苯酚磺 酸锌和吡硫鎓锌除 外）",
+      "CN_Name": "水溶性锌盐（苯酚磺酸锌和吡硫鎓锌除外）",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 总量1%（以锌计）",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "47",
@@ -608,9 +703,11 @@
     {
       "INCI_Name": "1,3-Bis-(2,4-diaminophenoxy) propane HCl",
       "CAS_No": "",
-      "CN_Name": "1,3-双-(2,4-二氨基苯氧基)丙烷 盐酸盐",
+      "CN_Name": "1,3-双-(2,4-二氨基苯氧基)丙烷盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%(以游离基计); 非氧化型染发产品: 1.2%(以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "1",
@@ -623,6 +720,8 @@
       "CN_Name": "1,3-双-(2,4-二氨基苯氧基)丙烷",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 1.2%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "2",
@@ -635,6 +734,8 @@
       "CN_Name": "1,5-萘二酚(CI 76625)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "3",
@@ -644,9 +745,11 @@
     {
       "INCI_Name": "1-Hydroxyethyl 4,5-diaminopyrazole sulfate",
       "CAS_No": "",
-      "CN_Name": "1-羟乙基- 4,5-二氨基吡唑硫酸 盐",
+      "CN_Name": "1-羟乙基- 4,5-二氨基吡唑硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.125,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.125%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "4",
@@ -659,6 +762,8 @@
       "CN_Name": "1-萘酚(CI 76605)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0% | 标签: 含1-萘酚",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "5",
@@ -671,6 +776,8 @@
       "CN_Name": "2,4-二氨基苯氧基乙醇盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 2.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "6",
@@ -683,6 +790,8 @@
       "CN_Name": "2,4-二氨基苯氧基乙醇硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 2.0%(以盐酸盐计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "7",
@@ -695,6 +804,8 @@
       "CN_Name": "2,6-二氨基吡啶",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.15,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.15%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "8",
@@ -707,6 +818,8 @@
       "CN_Name": "2,6-二氨基吡啶硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.002,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.002%(以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "9",
@@ -719,6 +832,8 @@
       "CN_Name": "2,6-二羟乙基氨甲苯",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "10",
@@ -728,9 +843,11 @@
     {
       "INCI_Name": "2,6-Dimethoxy-3,5-pyridinediamine HCl",
       "CAS_No": "",
-      "CN_Name": "2,6-二甲氧基-3,5-吡啶二胺盐酸 盐",
+      "CN_Name": "2,6-二甲氧基-3,5-吡啶二胺盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.25,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.25%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "11",
@@ -743,6 +860,8 @@
       "CN_Name": "2,7-萘二酚(CI 76645)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "12",
@@ -755,6 +874,8 @@
       "CN_Name": "2-氨基-3-羟基吡啶",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.3,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.3%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "13",
@@ -767,6 +888,8 @@
       "CN_Name": "2-氨基-4-羟乙氨基茴香醚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.5% （以硫酸盐计） | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "14",
@@ -776,9 +899,11 @@
     {
       "INCI_Name": "2-Amino-4-hydroxyethylaminoanisole sulfate",
       "CAS_No": "",
-      "CN_Name": "2-氨基-4-羟乙氨基茴香醚硫酸 盐",
+      "CN_Name": "2-氨基-4-羟乙氨基茴香醚硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.5%(以硫酸盐计) | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "15",
@@ -791,6 +916,8 @@
       "CN_Name": "2-氨基-6-氯-4-硝基苯酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 2.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "16",
@@ -803,6 +930,8 @@
       "CN_Name": "2-氨基-6-氯-4-硝基苯酚盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%(以游离基计); 非氧化型染发产品: 2.0%(以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "17",
@@ -815,6 +944,8 @@
       "CN_Name": "2-氯对苯二胺",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.05,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.05%; 非氧化型染发产品: 0.1%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "18",
@@ -827,6 +958,8 @@
       "CN_Name": "2-氯对苯二胺硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%; 非氧化型染发产品: 1.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "19",
@@ -839,6 +972,8 @@
       "CN_Name": "2-羟乙基苦氨酸",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.5%; 非氧化型染发产品: 2.0% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "20",
@@ -851,6 +986,8 @@
       "CN_Name": "2-甲基-5-羟乙氨基苯酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "21",
@@ -863,6 +1000,8 @@
       "CN_Name": "2-甲基间苯二酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 1.8% | 标签: 含2-甲基间苯二酚",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "22",
@@ -875,6 +1014,8 @@
       "CN_Name": "3-硝基对羟乙氨基酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 3.0%; 非氧化型染发产品: 1.85% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "23",
@@ -887,6 +1028,8 @@
       "CN_Name": "4-氨基-2-羟基甲苯",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "24",
@@ -899,6 +1042,8 @@
       "CN_Name": "4-氨基-3-硝基苯酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.5%; 非氧化型染发产品: 1.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "25",
@@ -911,6 +1056,8 @@
       "CN_Name": "4-氨基间甲酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "26",
@@ -923,6 +1070,8 @@
       "CN_Name": "4-氯间苯二酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "27",
@@ -935,6 +1084,8 @@
       "CN_Name": "4-羟丙氨基-3-硝基苯酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.6,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 2.6%; 非氧化型染发产品: 2.6% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "28",
@@ -947,6 +1098,8 @@
       "CN_Name": "4-硝基邻苯二胺",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "29",
@@ -959,6 +1112,8 @@
       "CN_Name": "4-硝基邻苯二胺硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%(以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "30",
@@ -971,6 +1126,8 @@
       "CN_Name": "5-氨基-4-氯邻甲酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "31",
@@ -983,6 +1140,8 @@
       "CN_Name": "5-氨基-4-氯邻甲酚盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%(以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "32",
@@ -995,6 +1154,8 @@
       "CN_Name": "5-氨基-6-氯-邻甲酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 0.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "33",
@@ -1007,6 +1168,8 @@
       "CN_Name": "6-氨基间甲酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.2,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.2%; 非氧化型染发产品: 2.4%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "34",
@@ -1019,6 +1182,8 @@
       "CN_Name": "6-羟基吲哚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "35",
@@ -1028,9 +1193,10 @@
     {
       "INCI_Name": "6-Methoxy-2-methylamino-3-aminopyri dine HCl",
       "CAS_No": "",
-      "CN_Name": "6-甲氧基-2-甲氨基-3-氨基吡啶 盐酸盐 (HC蓝7号)",
+      "CN_Name": "6-甲氧基-2-甲氨基-3-氨基吡啶盐酸盐 (HC蓝7号)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.68(以游离基计); 非氧化型染发产品: 0.68 (以游离基计) | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "36",
@@ -1043,6 +1209,8 @@
       "CN_Name": "酸性紫43号(CI 60730)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 1.0% | 其他限制和要求: 所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedio ne) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "37",
@@ -1055,6 +1223,8 @@
       "CN_Name": "碱性橙31号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "38",
@@ -1067,6 +1237,8 @@
       "CN_Name": "碱性红51号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "39",
@@ -1079,6 +1251,8 @@
       "CN_Name": "碱性红76号(CI 12245)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 2.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "40",
@@ -1091,6 +1265,8 @@
       "CN_Name": "碱性黄87号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.1%; 非氧化型染发产品: 0.2%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "41",
@@ -1103,6 +1279,8 @@
       "CN_Name": "分散黑9号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.3,
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 0.3%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "42",
@@ -1115,6 +1293,8 @@
       "CN_Name": "分散紫1号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 0.5% | 其他限制和要求: 作为原料杂质分散红15应小于1%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "43",
@@ -1127,6 +1307,8 @@
       "CN_Name": "HC橙1号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 1.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "44",
@@ -1139,6 +1321,8 @@
       "CN_Name": "HC红1号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 0.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "45",
@@ -1151,6 +1335,8 @@
       "CN_Name": "HC红3号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 0.5% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "46",
@@ -1163,6 +1349,8 @@
       "CN_Name": "HC黄2号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.75,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.75%; 非氧化型染发产品: 1.0% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "47",
@@ -1175,6 +1363,8 @@
       "CN_Name": "HC黄4号",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 1.5% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "48",
@@ -1187,6 +1377,8 @@
       "CN_Name": "羟苯并吗啉",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "49",
@@ -1199,6 +1391,8 @@
       "CN_Name": "羟乙基-2-硝基对甲苯胺",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%; 非氧化型染发产品: 1.0% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "50",
@@ -1208,9 +1402,11 @@
     {
       "INCI_Name": "Hydroxyethyl-3,4-methylenedioxyaniline HCl",
       "CAS_No": "",
-      "CN_Name": "羟乙基-3,4-亚甲二氧基苯胺盐 酸盐",
+      "CN_Name": "羟乙基-3,4-亚甲二氧基苯胺盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.5% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "51",
@@ -1223,6 +1419,8 @@
       "CN_Name": "羟乙基对苯二胺硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "52",
@@ -1230,11 +1428,13 @@
       }
     },
     {
-      "INCI_Name": "Hydroxypropyl bis(N-hydroxyethyl-p- phenylenediamine) HCl",
+      "INCI_Name": "Hydroxypropyl bis(N-hydroxyethyl-p-phenylenediamine) HCl",
       "CAS_No": "",
-      "CN_Name": "羟丙基双(N-羟乙基对苯二胺)盐 酸盐",
+      "CN_Name": "羟丙基双(N-羟乙基对苯二胺)盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.4,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.4%(以四盐酸盐计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "53",
@@ -1247,6 +1447,8 @@
       "CN_Name": "间氨基苯酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "54",
@@ -1259,6 +1461,8 @@
       "CN_Name": "间氨基苯酚盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0% (以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "55",
@@ -1271,6 +1475,8 @@
       "CN_Name": "间氨基苯酚硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.0% (以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "56",
@@ -1280,9 +1486,11 @@
     {
       "INCI_Name": "N,N-bis(2-hydroxyethyl)-p-phenylenedi amine sulfate",
       "CAS_No": "",
-      "CN_Name": "N,N-双(2-羟乙基)对苯二胺硫酸 盐(3)",
+      "CN_Name": "N,N-双(2-羟乙基)对苯二胺硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 2.5%（以硫酸盐计） | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内 | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "57",
@@ -1292,9 +1500,11 @@
     {
       "INCI_Name": "N-phenyl-p-phenylenediamine",
       "CAS_No": "",
-      "CN_Name": "N-苯基对苯二胺(CI 76085) (3)",
+      "CN_Name": "N-苯基对苯二胺(CI 76085)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 3.0% | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "58",
@@ -1304,9 +1514,11 @@
     {
       "INCI_Name": "N-phenyl-p-phenylenediamine HCl",
       "CAS_No": "",
-      "CN_Name": "N-苯基对苯二胺盐酸盐(CI 76086) (3)",
+      "CN_Name": "N-苯基对苯二胺盐酸盐(CI 76086)",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 3.0%(以游离基计) | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "59",
@@ -1316,9 +1528,11 @@
     {
       "INCI_Name": "N-phenyl-p-phenylenediamine sulfate",
       "CAS_No": "",
-      "CN_Name": "N-苯基对苯二胺硫酸盐(3)",
+      "CN_Name": "N-苯基对苯二胺硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 3.0%(以游离基计) | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "60",
@@ -1331,6 +1545,8 @@
       "CN_Name": "对氨基苯酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "61",
@@ -1343,6 +1559,8 @@
       "CN_Name": "对氨基苯酚盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%(以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "62",
@@ -1355,6 +1573,8 @@
       "CN_Name": "对氨基苯酚硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.5%(以游离基计)",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "63",
@@ -1367,6 +1587,8 @@
       "CN_Name": "苯基甲基吡唑啉酮",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.25,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.25%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "64",
@@ -1379,6 +1601,8 @@
       "CN_Name": "对甲基氨基苯酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.68,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.68%(以硫酸盐计) | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "65",
@@ -1391,6 +1615,8 @@
       "CN_Name": "对甲基氨基苯酚硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.68,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.68% | 其他限制和要求: 不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "66",
@@ -1400,9 +1626,11 @@
     {
       "INCI_Name": "p-Phenylenediamine",
       "CAS_No": "",
-      "CN_Name": "对苯二胺(3)",
+      "CN_Name": "对苯二胺",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 2.0% | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "67",
@@ -1412,9 +1640,11 @@
     {
       "INCI_Name": "p-Phenylenediamine HCl",
       "CAS_No": "",
-      "CN_Name": "对苯二胺盐酸盐(3)",
+      "CN_Name": "对苯二胺盐酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 2.0%(以游离基计) | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "68",
@@ -1424,9 +1654,11 @@
     {
       "INCI_Name": "p-Phenylenediamine sulfate",
       "CAS_No": "",
-      "CN_Name": "对苯二胺硫酸盐(3)",
+      "CN_Name": "对苯二胺硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 2.0%(以游离基计) | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "69",
@@ -1439,6 +1671,8 @@
       "CN_Name": "间苯二酚",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 1.25,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 1.25% | 标签: 含间苯二酚",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "70",
@@ -1451,6 +1685,8 @@
       "CN_Name": "苦氨酸钠",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 0.05,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 0.05%; 非氧化型染发产品: 0.1%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "71",
@@ -1463,6 +1699,8 @@
       "CN_Name": "四氨基嘧啶硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 2.5,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 2.5%; 非氧化型染发产品: 3.4%",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "72",
@@ -1472,9 +1710,11 @@
     {
       "INCI_Name": "Toluene-2,5-diamine",
       "CAS_No": "",
-      "CN_Name": "甲苯-2,5-二胺(3)",
+      "CN_Name": "甲苯-2,5-二胺",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 4.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 4.0% | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "73",
@@ -1484,9 +1724,11 @@
     {
       "INCI_Name": "Toluene-2,5-diamine sulfate",
       "CAS_No": "",
-      "CN_Name": "甲苯-2,5-二胺硫酸盐(3)",
+      "CN_Name": "甲苯-2,5-二胺硫酸盐",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Max_Conc_Percent": 4.0,
+      "Conditions": "最大允许浓度: 氧化型染发产品: 4.0%(以游离基计) | 标签: 含苯二胺类",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "74",
@@ -1494,11 +1736,12 @@
       }
     },
     {
-      "INCI_Name": "",
+      "INCI_Name": "其他允许用于染发产品的着色剂",
       "CAS_No": "",
-      "CN_Name": "其他允许用于染发产品的着色 剂",
+      "CN_Name": "其他允许用于染发产品的着色剂",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
+      "Conditions": "最大允许浓度: 氧化型染发产品: 应符合表6要求",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "75",

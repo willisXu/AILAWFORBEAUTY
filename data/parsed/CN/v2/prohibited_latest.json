@@ -1,9 +1,9 @@
 {
   "jurisdiction": "CN",
   "table_type": "prohibited",
-  "version": "20261028",
-  "generated_at": "2026-10-28T07:55:40.958094+00:00",
-  "total_records": 1395,
+  "version": "20261207",
+  "generated_at": "2026-12-07T05:22:22.290897+00:00",
+  "total_records": 1388,
   "records": [
     {
       "INCI_Name": "1-(1-Naphthylmethyl) quinolinium (CAS No. 65322-65-8)",
@@ -150,9 +150,9 @@
       }
     },
     {
-      "INCI_Name": "1,2-Benzenedicarboxylic acid di-C , branched and linear alkylesters(CAS No. 68515-42-4) 7-11",
+      "INCI_Name": "1,2-Benzenedicarboxylic acid di-C7-11, branched and linear alkylesters(CAS No. 68515-42-4)",
       "CAS_No": "68515-42-4",
-      "CN_Name": "1,2-苯基二羧酸支链和直链二C 基酯 7-11",
+      "CN_Name": "1,2-苯基二羧酸支链和直链二C7-11基酯",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -164,7 +164,7 @@
     {
       "INCI_Name": "1,2-Benzenedicarboxylic acid, dipentylester, branched and linear(CAS No. 84777-06-0),n-Pentyl-isopentylphthalate,di-n-Pentyl phthalate (CAS No. 131-18-0), Diisopentylphthalate (CAS No. 605-50-5)",
       "CAS_No": "84777-06-0",
-      "CN_Name": "1,2-苯基二羧酸支链和直链二戊基酯, 正戊基异戊基邻苯二甲酸酯, 双正戊基邻苯二甲酸酯, 双异戊基邻苯二甲酸酯",
+      "CN_Name": "1,2-苯基二羧酸支链和直链二戊基酯, 正戊基异戊基邻苯二甲酸酯,双正戊基邻苯二甲酸酯, 双异戊基邻苯二甲酸酯",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -438,7 +438,7 @@
       }
     },
     {
-      "INCI_Name": "1-Amino-4-((4-((dimethylamino)methyl]phenyl]amino]anthraquinone and its salts(CAS No. 67905-56-0 / CAS No. 12217-43-5 )",
+      "INCI_Name": "1-Amino-4-((4-((dimethylamino)methyl]phenyl]amino]anthraquinone and its salts(CAS No. 67905-56-0/ CAS No. 12217-43-5 )",
       "CAS_No": "67905-56-0",
       "CN_Name": "1-氨基-4-((4-((二甲氨基)甲基)苯基)氨基)蒽醌及其盐类",
       "Status": "PROHIBITED",
@@ -680,7 +680,7 @@
     {
       "INCI_Name": "2-((4-Chloro-2-nitrophenyl)azo)-N-(2-methoxyphenyl)-3-oxobutanamide (Pigment Yellow 73) (CAS No. 13515-40-7) and its salts",
       "CAS_No": "13515-40-7",
-      "CN_Name": "颜料黄73 (2-((4-氯-2-硝基苯基)偶氮)-N-(2-甲氧基苯基)-3-氧代丁酰 胺)及其盐类",
+      "CN_Name": "颜料黄73 (2-((4-氯-2-硝基苯基)偶氮)-N-(2-甲氧基苯基)-3-氧代丁酰胺)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -716,7 +716,7 @@
     {
       "INCI_Name": "2-(2-Hydroxy-3-(2-chlorophenyl)carbamoyl-1-naphthylazo)-7-(2-hydroxy-3-(3-methylphenyl)carbamoyl -1-naphthylazo)fluoren-9-one (EC No. 420-580-2)",
       "CAS_No": "",
-      "CN_Name": "2-(2-羟基-3-(2-氯苯基)氨基甲酰-1-萘基偶氮)-7-(2-羟基-3-(3-甲基苯 基) -氨基甲酰-1-萘基偶氮)-芴-9-酮",
+      "CN_Name": "2-(2-羟基-3-(2-氯苯基)氨基甲酰-1-萘基偶氮)-7-(2-羟基-3-(3-甲基苯基) -氨基甲酰-1-萘基偶氮)-芴-9-酮",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -776,7 +776,7 @@
     {
       "INCI_Name": "2,2'-((3,3'-Dichloro(1,1'-biphenyl)-4,4'-diyl)bis(azo))bis(3-oxo-N-phenylbutanamide) (Pigment Yellow 12) (CAS No. 6358-85-6) and its salts",
       "CAS_No": "6358-85-6",
-      "CN_Name": "颜料黄 12 (2,2'-((3,3'-二氯(1,1'-双苯基)-4,4'-二基)双(偶氮))双(3-氧代 -N-苯基丁酰胺))及其盐类",
+      "CN_Name": "颜料黄 12 (2,2'-((3,3'-二氯(1,1'-双苯基)-4,4'-二基)双(偶氮))双(3-氧代-N-苯基丁酰胺))及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -788,7 +788,7 @@
     {
       "INCI_Name": "2,2'-((3-Chloro-4-((2,6-dichloro-4-nitrophenyl)azo)phenyl)imino)bisethanol (Disperse Brown 1) (CAS No. 23355-64-8)and its salts",
       "CAS_No": "23355-64-8",
-      "CN_Name": "分散棕1 (2,2'-((3-氯-4-((2,6-二氯-4-硝基酚)偶氮)苯基)亚氨基)双乙醇) 及其盐类",
+      "CN_Name": "分散棕1 (2,2'-((3-氯-4-((2,6-二氯-4-硝基酚)偶氮)苯基)亚氨基)双乙醇)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -932,7 +932,7 @@
     {
       "INCI_Name": "2,3-Dihydro-2,2-dimethyl-6-((4-(phenylazo)-1-naphthalenyl)azo)-1H-pyrimidine (Solvent Black 3) (CAS No. 4197-25-5)and its salts",
       "CAS_No": "4197-25-5",
-      "CN_Name": "2,3-二氢化-2,2-二甲基-6-((4-(苯偶氮基)-1-萘基)偶氮)-1H-嘧啶 (溶剂 黑 3) 及其盐类",
+      "CN_Name": "2,3-二氢化-2,2-二甲基-6-((4-(苯偶氮基)-1-萘基)偶氮)-1H-嘧啶 (溶剂黑 3) 及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1172,7 +1172,7 @@
     {
       "INCI_Name": "2-{4-(2-Ammoniopropylamino)-6-(4-hydroxy-3-(5-methyl-2-methoxy-4-sulfamoylphenylazo)-2 -sulfonatonaphth-7-ylamino)-1,3,5-triazin-2-ylamino}-2-aminopropyl formate (EC No. 424-260-3)",
       "CAS_No": "",
-      "CN_Name": "2-{4-(2-氨 丙基氨基)-6-(4-羟基-3-(5-甲基-2-甲氧基-4-氨磺酰苯基偶 氮)-2-磺化萘-7-基氨基)-1,3,5-三嗪基氨基}-2-氨基丙基甲酸盐",
+      "CN_Name": "2-{4-(2-氨 丙基氨基)-6-(4-羟基-3-(5-甲基-2-甲氧基-4-氨磺酰苯基偶氮)-2-磺化萘-7-基氨基)-1,3,5-三嗪基氨基}-2-氨基丙基甲酸盐",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1254,7 +1254,7 @@
       }
     },
     {
-      "INCI_Name": "2-Aminophenol (o-Aminophenol; CI 76520) and its salts (CAS No. 95-55-6 / CAS No. 67845-79-8 / CAS No. 51-19-4)",
+      "INCI_Name": "2-Aminophenol (o-Aminophenol; CI 76520) and its salts (CAS No. 95-55-6 / CAS No. 67845-79-8 /CAS No. 51-19-4)",
       "CAS_No": "95-55-6",
       "CN_Name": "邻氨基苯酚及其盐类",
       "Status": "PROHIBITED",
@@ -1472,7 +1472,7 @@
     {
       "INCI_Name": "2-Naphthalenesulfonic acid, 7-(benzoylamino)-4-hydroxy-3-((4-((4-sulfophenyl)azo)phenyl)azo)- (CAS No. 2610-11-9) and its salts",
       "CAS_No": "2610-11-9",
-      "CN_Name": "2-萘磺酸, 7-(苯甲酰氨基)-4-羟基-3-((4-((4-磺酸苯基)偶氮)苯基)偶 氮)- 及其盐",
+      "CN_Name": "2-萘磺酸, 7-(苯甲酰氨基)-4-羟基-3-((4-((4-磺酸苯基)偶氮)苯基)偶氮)- 及其盐",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1484,7 +1484,7 @@
     {
       "INCI_Name": "2-Naphthalenesulfonic acid, 7,7'-(carbonyldiimino)bis(4-hydroxy-3-((2-sulfo-4-((4-sulfophenyl)azo)phenyl)azo)-(CAS No. 2610-10-8 / CAS No. 25188-41-4) and its salts",
       "CAS_No": "2610-10-8",
-      "CN_Name": "2-萘磺酸, 7,7'-(羰二亚氨基)双(4-羟基-3-((2-硫代-4-((4-磺酸苯基)偶 氮)苯基)偶氮)- 及其盐类",
+      "CN_Name": "2-萘磺酸, 7,7'-(羰二亚氨基)双(4-羟基-3-((2-硫代-4-((4-磺酸苯基)偶氮)苯基)偶氮)- 及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1592,7 +1592,7 @@
     {
       "INCI_Name": "(2RS,3RS)-3-(2-Chlorophenyl)-2-(4-fluorophenyl)-(1H-1,2,4-triazol-1-yl)methyl)oxirane (Epoxiconazole) (CAS No. 133855-98-8)",
       "CAS_No": "133855-98-8",
-      "CN_Name": "(2RS,3RS)-3-(2-氯苯基)-2-(4-氟苯基)-((1H-1,2,4-三吡咯-1-基)甲基)环 氧乙烷（氟环唑）",
+      "CN_Name": "(2RS,3RS)-3-(2-氯苯基)-2-(4-氟苯基)-((1H-1,2,4-三吡咯-1-基)甲基)环氧乙烷（氟环唑）",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1604,7 +1604,7 @@
     {
       "INCI_Name": "3-((2-nitro-4-(trifluoromethyl)phenyl)amino)propane-1,2-diol (HC Yellow No. 6) (CAS No. 104333-00-8)and its salts",
       "CAS_No": "104333-00-8",
-      "CN_Name": "3-((2-硝基-4-(三氟甲基)苯基)氨基) 丙烷-1,2-二酮 (HC 黄 No. 6)及 其盐类",
+      "CN_Name": "3-((2-硝基-4-(三氟甲基)苯基)氨基) 丙烷-1,2-二酮 (HC 黄 No. 6)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1628,7 +1628,7 @@
     {
       "INCI_Name": "3-((4-(Acetylamino)phenyl)azo)-4-hydroxy-7-((((5-hydroxy-6-(phenylazo)-7-sulfo-2-naphthalenyl)amin o)carbonyl)amino)-2-naphthalenesulfonic acid (CAS No. 3441-14-3)and its salts",
       "CAS_No": "3441-14-3",
-      "CN_Name": "3-((4-(乙酰氨基)苯基)偶氮)-4-羟基-7-((((5-羟基-6-(苯偶氮基)-7-硫代 -2-萘基)氨基)羰基)氨基)-2-萘磺酸及其盐类",
+      "CN_Name": "3-((4-(乙酰氨基)苯基)偶氮)-4-羟基-7-((((5-羟基-6-(苯偶氮基)-7-硫代-2-萘基)氨基)羰基)氨基)-2-萘磺酸及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1688,7 +1688,7 @@
     {
       "INCI_Name": "3,3'-(Sulfonylbis(2-nitro-4,1-phenylene)imino)bis(6-(phenylamino)) benzenesulfonic acid(CAS No. 6373-79-1) and its salts",
       "CAS_No": "6373-79-1",
-      "CN_Name": "3,3'-(磺酰基双(2-硝基-4,1-亚苯基)亚氨基)双(6-(苯胺基)) 苯磺酸及其 盐类",
+      "CN_Name": "3,3'-(磺酰基双(2-硝基-4,1-亚苯基)亚氨基)双(6-(苯胺基)) 苯磺酸及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1820,7 +1820,7 @@
     {
       "INCI_Name": "3,4-Dihydro-2-methoxy-2-methyl-4-phenyl-2H,5H-pyrano [3,2-c]-[1]benzopyran-5-one (cyclocoumarol)( CAS No.518-20-7)",
       "CAS_No": "518-20-7",
-      "CN_Name": "3,4-二氢-2-甲氧基-2-甲基-4-苯基-2H-5H吡咯[3,2-c]-[1]苯并吡喃-5-酮 （环香豆素）",
+      "CN_Name": "3,4-二氢-2-甲氧基-2-甲基-4-苯基-2H-5H吡咯[3,2-c]-[1]苯并吡喃-5-酮（环香豆素）",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1904,7 +1904,7 @@
     {
       "INCI_Name": "3(or5)-((4-((7-amino-1-hydroxy-3-sulfonato-2-naphthyl)azo)-1-naphthyl)azo)salicylic acid (CAS No .3442-21-5 / CAS No. 34977-63-4)and its salts",
       "CAS_No": "3442-21-5",
-      "CN_Name": "3(或5)-((4-((7-氨基-1-羟基-3-磺基-2-萘基)偶氮)-1-萘基)偶氮)水杨酸 及其盐类",
+      "CN_Name": "3(或5)-((4-((7-氨基-1-羟基-3-磺基-2-萘基)偶氮)-1-萘基)偶氮)水杨酸及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1916,7 +1916,7 @@
     {
       "INCI_Name": "3(or5)-((4-(Benzylmethylamino)phenyl)azo)-1,2-(or1,4)-dimethyl-1H-1,2,4-triazolium (CAS No. 89959-98-8 / CAS No. 12221-69-1)and its salts",
       "CAS_No": "89959-98-8",
-      "CN_Name": "3(或5)-((4-(苯甲基甲氨基) 苯基) 偶氮)-1,2-(或1,4)-二甲基-1H-1,2,4- 三唑鎓及其盐类",
+      "CN_Name": "3(或5)-((4-(苯甲基甲氨基) 苯基) 偶氮)-1,2-(或1,4)-二甲基-1H-1,2,4-三唑鎓及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -1962,9 +1962,9 @@
       }
     },
     {
-      "INCI_Name": "3’-Ethyl-5’,6’,7’,8’-tetrahydro-5’,5’,8’,8’-tetramethyl-2’-acetonaphthone or 7-acetyl-6-ethyl-1,1,4,4- tetramethyl-1,2,3,4- tetrahydronaphtalen (AETT; Versalide) (CAS No. 88-29-9)",
+      "INCI_Name": "3’-Ethyl-5’,6’,7’,8’-tetrahydro-5’,5’,8’,8’-tetramethyl-2’-acetonaphthone or 7-acetyl-6-ethyl-1,1,4,4-tetramethyl-1,2,3,4- tetrahydronaphtalen (AETT; Versalide) (CAS No. 88-29-9)",
       "CAS_No": "88-29-9",
-      "CN_Name": "3’-乙基-5’,6’,7’,8’-四氢-5’,5’,8’,8’-四甲基-2’-乙酰萘 或 7-乙酰基-6- 乙基-1,1,4,4-四甲基-1,2,3,4-四羟萘酚（AETT; Versalide）",
+      "CN_Name": "3’-乙基-5’,6’,7’,8’-四氢-5’,5’,8’,8’-四甲基-2’-乙酰萘 或 7-乙酰基-6-乙基-1,1,4,4-四甲基-1,2,3,4-四羟萘酚（AETT; Versalide）",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2024,7 +2024,7 @@
     {
       "INCI_Name": "3H-Indolium, 2-(((4-methoxyphenyl)methylhydrazono)methyl)-1,3,3-trimethyl- (CAS No .54060-92-3)and its salts",
       "CAS_No": "54060-92-3",
-      "CN_Name": "3H-吲哚鎓, 2-(((4-甲氧基苯基)甲基亚肼基)甲基)-1,3,3-三甲基- 及其 盐类",
+      "CN_Name": "3H-吲哚鎓, 2-(((4-甲氧基苯基)甲基亚肼基)甲基)-1,3,3-三甲基- 及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2036,7 +2036,7 @@
     {
       "INCI_Name": "3H-Indolium, 2-(2-((2,4-dimethoxyphenyl)amino)ethenyl)-1,3,3-trimethyl- (CAS No. 4208-80-4)and its salts",
       "CAS_No": "4208-80-4",
-      "CN_Name": "3H-吲哚鎓, 2-(2-((2,4-二甲氧基苯基)氨基)乙基)-1,3,3-三甲基- 及其 盐类",
+      "CN_Name": "3H-吲哚鎓, 2-(2-((2,4-二甲氧基苯基)氨基)乙基)-1,3,3-三甲基- 及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2120,7 +2120,7 @@
     {
       "INCI_Name": "4,4'-((4-Methyl-1,3-phenylene)bis(azo))bis(6-methyl-1,3-benzenediamine) (Basic Brown 4) (CAS No. 4482-25-1)and its salts",
       "CAS_No": "4482-25-1",
-      "CN_Name": "4,4'-((4-甲基-1,3-亚苯基)双(偶氮))双(6-甲基-1,3-苯二胺) (碱性棕 4) 及其盐类",
+      "CN_Name": "4,4'-((4-甲基-1,3-亚苯基)双(偶氮))双(6-甲基-1,3-苯二胺) (碱性棕 4)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2684,7 +2684,7 @@
     {
       "INCI_Name": "5-(3-Butyryl-2,4,6-trimethylphenyl)-2-(1-(ethoxyimino)propyl)-3-hydroxycyclohex-2-en-1-one (CAS No .138164-12-2)",
       "CAS_No": "138164-12-2",
-      "CN_Name": "5-(3-丁酰基-2,4,6-甲基苯基)-2-(1-(乙氧基亚氨基)丙基)-3-羟基环已-2- 烯-1-酮",
+      "CN_Name": "5-(3-丁酰基-2,4,6-甲基苯基)-2-(1-(乙氧基亚氨基)丙基)-3-羟基环已-2-烯-1-酮",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2720,7 +2720,7 @@
     {
       "INCI_Name": "5,6,12,13-Tetrachloroanthra(2,1,9-def:6,5,10-d’e’f’)diisoquinoline-1,3,8,10(2H,9H)-tetrone (CAS No. 115662-06-1)",
       "CAS_No": "115662-06-1",
-      "CN_Name": "5,6,12,13-四氯蒽(2,1,9-d,e,f,:6,5,10-d’,e’,f’)二异喹啉-1,3,8,10(2H,9H) 四酮",
+      "CN_Name": "5,6,12,13-四氯蒽(2,1,9-d,e,f,:6,5,10-d’,e’,f’)二异喹啉-1,3,8,10(2H,9H)四酮",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2852,7 +2852,7 @@
     {
       "INCI_Name": "6-(4-Hydroxy-3-(2-methoxyphenylazo)-2-sulfonato-7-naphthylamino)-1,3,5-triazine-2,4-diyl)bis((amino -1-methylethyl)ammonium)formate (CAS No. 108225-03-2)",
       "CAS_No": "108225-03-2",
-      "CN_Name": "甲酸(6-(4-羟基-3-(2-甲氧基苯偶氮基)-2-磺基-7-萘胺基)-1,3,5-三嗪 -2,4-基)双((氨基-1-甲基乙基)铵)",
+      "CN_Name": "甲酸(6-(4-羟基-3-(2-甲氧基苯偶氮基)-2-磺基-7-萘胺基)-1,3,5-三嗪-2,4-基)双((氨基-1-甲基乙基)铵)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2876,7 +2876,7 @@
     {
       "INCI_Name": "(6-((3-Chloro-4-(methylamino)phenyl)imino)-4-methyl-3-oxocyclohexa-1,4-dien-1-yl)urea (HC Red No. 9) (CAS No. 56330-88-2)and its salts",
       "CAS_No": "56330-88-2",
-      "CN_Name": "(6-((3-氯-4-(甲氨基)苯基)亚氨基)-4-甲基-3-氧代环己-1,4-二烯-1-基) 脲 (HC 红 No. 9)及其盐类",
+      "CN_Name": "(6-((3-氯-4-(甲氨基)苯基)亚氨基)-4-甲基-3-氧代环己-1,4-二烯-1-基)脲 (HC 红 No. 9)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2888,7 +2888,7 @@
     {
       "INCI_Name": "6-Amino-2-(2,4-dimethylphenyl)-1H-benz[de]isoquinoline-1,3(2H)-dione (Solvent Yellow 44) (CAS No .2478-20-8) and its salts, when used as a substance in hair dye products",
       "CAS_No": "2478-20-8",
-      "CN_Name": "6-氨基-2-(2,4-二甲苯基)-1H-苯基[de] 异喹啉-1,3(2H)-二酮 (溶剂黄 44) 及其盐类",
+      "CN_Name": "6-氨基-2-(2,4-二甲苯基)-1H-苯基[de] 异喹啉-1,3(2H)-二酮 (溶剂黄44) 及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -2912,7 +2912,7 @@
     {
       "INCI_Name": "6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-(4-(phenylazo)phenylazo)-1,2-dihydro-3-pyridine carbo-nitrile (CAS No. 85136-74-9)",
       "CAS_No": "85136-74-9",
-      "CN_Name": "6-羟基-1-(3-异丙氧基丙基)-4-甲基-2-氧-5-(4-(苯偶氮基)苯偶氮 基)-1,2-二氢-3-吡啶腈",
+      "CN_Name": "6-羟基-1-(3-异丙氧基丙基)-4-甲基-2-氧-5-(4-(苯偶氮基)苯偶氮基)-1,2-二氢-3-吡啶腈",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3044,7 +3044,7 @@
     {
       "INCI_Name": "(8-((4-Amino-2-nitrophenyl)azo)-7-hydroxy-2-naphthyl)trimethylammonium(CAS No. 71134-97-9) and its salts, except Basic Red 118 as impurity in Basic Brown 17",
       "CAS_No": "71134-97-9",
-      "CN_Name": "(8-((4-氨基-2-硝基苯基)偶氮)-7-羟基-2-萘基)三甲铵及其盐类(在碱性 棕17中作为杂质存在的碱性红118除外)",
+      "CN_Name": "(8-((4-氨基-2-硝基苯基)偶氮)-7-羟基-2-萘基)三甲铵及其盐类(在碱性棕17中作为杂质存在的碱性红118除外)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3114,9 +3114,9 @@
       }
     },
     {
-      "INCI_Name": "A 2:1 mixture of: 4-(7-hydroxy-2,4,4-trimethyl-2-chromanyl)resorcinol-4-yl-tris(6-diazo- 5,6-dihydro-5-oxonaphthalen-1-sulfonate) and 4-(7-hydroxy-2,4,4-trimethyl-2-chromanyl) resorcinolbis(6-diazo-5,6-dihydro-5-oxonaphthalen-1-sulfonate) (CAS No. 140698-96-0)",
+      "INCI_Name": "A 2:1 mixture of: 4-(7-hydroxy-2,4,4-trimethyl-2-chromanyl)resorcinol-4-yl-tris(6-diazo-5,6-dihydro-5-oxonaphthalen-1-sulfonate) and 4-(7-hydroxy-2,4,4-trimethyl-2-chromanyl) resorcinolbis(6-diazo-5,6-dihydro-5-oxonaphthalen-1-sulfonate) (CAS No. 140698-96-0)",
       "CAS_No": "140698-96-0",
-      "CN_Name": "4-(7-羟基-2,4,4-三甲基-2-苯并二氢吡喃基)间苯二酚-4-基-三(6-重氮 基-5,6-二氢化-5-氧代萘-1-磺酸盐)和4-(7-羟基-2,4,4-三甲基-2-苯并二 氢吡喃基)间苯二酚双(6-重氮基-5,6-二氢化-5-氧代萘-1-磺酸盐)的2:1 混合物",
+      "CN_Name": "4-(7-羟基-2,4,4-三甲基-2-苯并二氢吡喃基)间苯二酚-4-基-三(6-重氮基-5,6-二氢化-5-氧代萘-1-磺酸盐)和4-(7-羟基-2,4,4-三甲基-2-苯并二氢吡喃基)间苯二酚双(6-重氮基-5,6-二氢化-5-氧代萘-1-磺酸盐)的2:1混合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3128,7 +3128,7 @@
     {
       "INCI_Name": "A mixture of: 1,3,5-tris(3-aminomethylphenyl)-1,3,5-(1H,3H,5H)-triazine-2,4,6-trione and a mixture of oligomers of 3,5-bis(3-aminomethylphenyl)-1-poly(3,5-bis(3-aminomethylphenyl) -2,4,6-trioxo-1,3,5-(1H,3H,5H)-triazin-1-yl)-1,3,5-(1H,3H,5H)-triazine-2,4,6-trione (EC No. 421-550-1)",
       "CAS_No": "",
-      "CN_Name": "1,3,5-三(3-氨基甲基苯基)-1,3,5-(1H,3H,5H)-三嗪-2,4,6-三酮和3,5-双 (3-氨基甲基苯基)-1-聚(3,5-双(3-氨基甲基苯基)-2,4,6-三氧代 -1,3,5-(1H,3H, 5H)-三嗪-1-基)-1,3,5-(1H,3H,5H)-三嗪-2,4,6-三酮混合 低聚物的混合物",
+      "CN_Name": "1,3,5-三(3-氨基甲基苯基)-1,3,5-(1H,3H,5H)-三嗪-2,4,6-三酮和3,5-双(3-氨基甲基苯基)-1-聚(3,5-双(3-氨基甲基苯基)-2,4,6-三氧代-1,3,5-(1H,3H, 5H)-三嗪-1-基)-1,3,5-(1H,3H,5H)-三嗪-2,4,6-三酮混合低聚物的混合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3140,7 +3140,7 @@
     {
       "INCI_Name": "A mixture of: 4-((bis-(4-Fluorophenyl)methylsilyl)methyl)-4H-1,2,4-triazole and 1-((bis-(4-fluorophenyl)methylsilyl)methyl)-1H-1,2,4-triazole(EC No. 403-250-2)",
       "CAS_No": "",
-      "CN_Name": "4-((双-(4-氟苯基)甲基甲硅烷基)甲基)-4H-1,2,4-三唑和 1-((双-(4-氟苯 基)甲基甲硅烷基)甲基)-1H-1,2,4-三唑的混合物",
+      "CN_Name": "4-((双-(4-氟苯基)甲基甲硅烷基)甲基)-4H-1,2,4-三唑和 1-((双-(4-氟苯基)甲基甲硅烷基)甲基)-1H-1,2,4-三唑的混合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3152,7 +3152,7 @@
     {
       "INCI_Name": "A mixture of: 4-allyl-2,6-bis (2,3-epoxypropyl)phenol, 4-allyl-6-(3-(6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epo xypropyl)phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-2-(2,3-ep oxypropyl)phenol, 4-allyl-6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl)-2-(2,3-epoxypropyl)phenoxy) phenol and 4-allyl-6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypro pyl)phenoxy)2-hydroxypropyl)-2-(2,3-epoxypropyl)phenol (EC No. 417-470-1)",
       "CAS_No": "",
-      "CN_Name": "下列化合物的混合物：4-烯丙基-2,6-双(2,3-环氧丙基)苯酚,4-烯丙基 -6-(3-(6-(3-(6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)-苯氧基)2-羟基丙 基)-4-烯丙基-2-(2,3-环氧丙基)-苯氧基-2-羟基丙基)-4-烯丙基-2-(2,3- 环氧丙基)-苯氧基-2-羟基丙基-2-(2,3-环氧丙基)苯酚,4-烯丙基 -6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)- 苯氧基-2-羟基丙基)-2-(2,3-环 氧丙基)苯氧基)苯酚和4-烯丙基-6-(3-(6-(3-(4-烯丙基-2,6-双(2,3-环氧 丙基)-苯氧基)-2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)苯氧基)2-羟基 丙基)-2-(2,3-环氧丙基)苯酚",
+      "CN_Name": "下列化合物的混合物：4-烯丙基-2,6-双(2,3-环氧丙基)苯酚,4-烯丙基-6-(3-(6-(3-(6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)-苯氧基)2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)-苯氧基-2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)-苯氧基-2-羟基丙基-2-(2,3-环氧丙基)苯酚,4-烯丙基-6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)- 苯氧基-2-羟基丙基)-2-(2,3-环氧丙基)苯氧基)苯酚和4-烯丙基-6-(3-(6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)-苯氧基)-2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)苯氧基)2-羟基丙基)-2-(2,3-环氧丙基)苯酚",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3162,9 +3162,9 @@
       }
     },
     {
-      "INCI_Name": "A mixture of: 5-((4-((7-amino-1-hydroxy-3-sulfo-2-naphthyl) azo)-2,5-diethoxyphenyl)azo)-2 -((3-phosphonophenyl)azo)benzoic acid and 5-((4-((7-amino-1-hydroxy-3-sulfo-2-naphthyl)azo)- 2,5-diethoxyphenyl)azo)-3-((3-phosphonophenyl) azo)benzoic acid (CAS No. 163879-69-4)",
+      "INCI_Name": "A mixture of: 5-((4-((7-amino-1-hydroxy-3-sulfo-2-naphthyl) azo)-2,5-diethoxyphenyl)azo)-2 -((3-phosphonophenyl)azo)benzoic acid and 5-((4-((7-amino-1-hydroxy-3-sulfo-2-naphthyl)azo)-2,5-diethoxyphenyl)azo)-3-((3-phosphonophenyl) azo)benzoic acid (CAS No. 163879-69-4)",
       "CAS_No": "163879-69-4",
-      "CN_Name": "5-((4-((7-氨基-1-羟基-3-硫代-2-萘基)偶氮)-2,5-二乙氧基苯基)偶 氮)-2-((3-膦酰基苯基)偶氮)苯甲酸和5-((4-((7-氨基-1-羟基-3-硫代-2- 萘基)偶氮)-2,5-二乙氧基苯基)偶氮)-3-((3-膦酰基苯基)偶氮)苯甲酸的 混合物",
+      "CN_Name": "5-((4-((7-氨基-1-羟基-3-硫代-2-萘基)偶氮)-2,5-二乙氧基苯基)偶氮)-2-((3-膦酰基苯基)偶氮)苯甲酸和5-((4-((7-氨基-1-羟基-3-硫代-2-萘基)偶氮)-2,5-二乙氧基苯基)偶氮)-3-((3-膦酰基苯基)偶氮)苯甲酸的混合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3174,9 +3174,9 @@
       }
     },
     {
-      "INCI_Name": "A mixture of: disodium 4-(3-ethoxycarbonyl-4-(5-(3-ethoxycarbonyl-5-hydroxy-1-(4- sulfonatophenyl)pyrazol-4-yl)penta-2,4-dienylidene)-4,5-dihydro-5-oxopyrazol-1-yl)benzenesulfonate and trisodium 4-(3-ethoxycarbonyl-4-(5-(3-ethoxycarbonyl-5-oxido-1- (4-sulfonatophenyl)pyrazol-4-yl)penta-2,4-dienylidene)-4,5-dihydro-5-oxopyrazol-1-yl)benzenesulfonate (EC No. 402-660-9)",
+      "INCI_Name": "A mixture of: disodium 4-(3-ethoxycarbonyl-4-(5-(3-ethoxycarbonyl-5-hydroxy-1-(4-sulfonatophenyl)pyrazol-4-yl)penta-2,4-dienylidene)-4,5-dihydro-5-oxopyrazol-1-yl)benzenesulfonate and trisodium 4-(3-ethoxycarbonyl-4-(5-(3-ethoxycarbonyl-5-oxido-1-(4-sulfonatophenyl)pyrazol-4-yl)penta-2,4-dienylidene)-4,5-dihydro-5-oxopyrazol-1-yl)benzenesulfonate (EC No. 402-660-9)",
       "CAS_No": "",
-      "CN_Name": "4-(3-乙氧基羰基-4-(5-(3-乙氧基羰基-5-羟基-1-(4-磺酸基苯基)吡唑-4- 基)戊-2,4-二烯基)-4,5-二氢化-5-氧代吡唑-1-基)苯磺酸二钠盐和4-(3- 乙氧基羰基-4-(5-(3-乙氧基羰基-5-环氧基-1-(4-磺酸基苯基)吡唑-4- 基)戊-2,4-二烯基)-4,5-二氢化-5-氧代吡唑-1-基)苯磺酸三钠盐的混合 物",
+      "CN_Name": "4-(3-乙氧基羰基-4-(5-(3-乙氧基羰基-5-羟基-1-(4-磺酸基苯基)吡唑-4-基)戊-2,4-二烯基)-4,5-二氢化-5-氧代吡唑-1-基)苯磺酸二钠盐和4-(3-乙氧基羰基-4-(5-(3-乙氧基羰基-5-环氧基-1-(4-磺酸基苯基)吡唑-4-基)戊-2,4-二烯基)-4,5-二氢化-5-氧代吡唑-1-基)苯磺酸三钠盐的混合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3188,7 +3188,7 @@
     {
       "INCI_Name": "A mixture of: N-(3-Hydroxy-2-(2-Methylacryloylaminomethoxy)propoxymethyl)-2-methylacrylamide and N-(2,3-bis-(2-Methylacryloylaminomethoxy)propoxymethyl)-2-methylacrylamide and methacrylamide and 2-methyl-N-(2-methylacryloylaminomethoxymethyl)-acrylamide and N-(2,3-dihydroxypropoxymethyl)-2-methylacrylamide(EC No. 412-790-8)",
       "CAS_No": "",
-      "CN_Name": "N-(3-羟基-2-(2-甲基丙烯酰氨基甲氧基)丙氧基甲基)-2-甲基丙烯酰胺 和 N-(2,3-双-(2-甲基丙烯酰氨基甲氧基)丙氧基甲基)-2-甲基丙烯酰胺 和甲基丙烯酰胺和 2-甲基-N-(2-甲基丙烯酰氨基甲氧基甲基)-丙烯酰 胺和N-(2,3-二羟基丙氧基甲基)-2-甲基丙烯酰胺的混合物",
+      "CN_Name": "N-(3-羟基-2-(2-甲基丙烯酰氨基甲氧基)丙氧基甲基)-2-甲基丙烯酰胺和 N-(2,3-双-(2-甲基丙烯酰氨基甲氧基)丙氧基甲基)-2-甲基丙烯酰胺和甲基丙烯酰胺和 2-甲基-N-(2-甲基丙烯酰氨基甲氧基甲基)-丙烯酰胺和N-(2,3-二羟基丙氧基甲基)-2-甲基丙烯酰胺的混合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3198,9 +3198,9 @@
       }
     },
     {
-      "INCI_Name": "A mixture of: reaction product of 4,4’-methylenebis(2-(4-hydroxybenzyl)-3,6-dimethylphenol) and 6- diazo-5,6-dihydro-5-oxo-naphthalenesulfonate(1:2) and reaction product of 4,4’-methylenebis (2-(4- hydroxybenzyl)-3,6-dimethylphenol) and 6-diazo-5,6-dihydro-5-oxonaphthalenesulfonate(1:3) (EC No. 417-980-4)",
+      "INCI_Name": "A mixture of: reaction product of 4,4’-methylenebis(2-(4-hydroxybenzyl)-3,6-dimethylphenol) and 6-diazo-5,6-dihydro-5-oxo-naphthalenesulfonate(1:2) and reaction product of 4,4’-methylenebis (2-(4-hydroxybenzyl)-3,6-dimethylphenol) and 6-diazo-5,6-dihydro-5-oxonaphthalenesulfonate(1:3) (EC No. 417-980-4)",
       "CAS_No": "",
-      "CN_Name": "4,4’-亚甲基双(2-(4-羟基苄基)-3,6-二甲基苯酚)和6-重氮基-5,6-二氢化 -5-氧代-萘磺酸盐的1:2反应产物及4,4’-亚甲基双(2-(4-羟基苄基)-3,6- 二甲基苯酚)和6-重氮基-5,6-二氢化-5-氧代萘磺酸盐的1:3反应产物 的混合物",
+      "CN_Name": "4,4’-亚甲基双(2-(4-羟基苄基)-3,6-二甲基苯酚)和6-重氮基-5,6-二氢化-5-氧代-萘磺酸盐的1:2反应产物及4,4’-亚甲基双(2-(4-羟基苄基)-3,6-二甲基苯酚)和6-重氮基-5,6-二氢化-5-氧代萘磺酸盐的1:3反应产物的混合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3212,7 +3212,7 @@
     {
       "INCI_Name": "Absorption oils, bicyclo arom and heterocylic hydrocarbon fraction (CAS No 101316-45-4), if they contain> 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "101316-45-4",
-      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的吸收油, 来自双环芳烃和杂环碳 氢化合物馏分",
+      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的吸收油, 来自双环芳烃和杂环碳氢化合物馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3366,9 +3366,9 @@
       }
     },
     {
-      "INCI_Name": "Alkanes, C (CAS No. 68475-57-0), if they contain > 0.1%(w/w) Butadiene 1-2",
+      "INCI_Name": "Alkanes, C1-2 (CAS No. 68475-57-0), if they contain > 0.1%(w/w) Butadiene",
       "CAS_No": "68475-57-0",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 链烷烃 1-2",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C1-2链烷烃",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3378,9 +3378,9 @@
       }
     },
     {
-      "INCI_Name": "Alkanes, C -branched and linear (CAS No 90622-53-0), except if the full refining history is known 12-26 and it can be shown that the substance from which it is produced is not a carcinogen",
+      "INCI_Name": "Alkanes, C12-26-branched and linear (CAS No 90622-53-0), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "90622-53-0",
-      "CN_Name": "C 支链和直链烷烃, 除非清楚全部精炼过程并且能够证明所获得 12-26 的物质不是致癌物",
+      "CN_Name": "C12-26支链和直链烷烃, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3392,7 +3392,7 @@
     {
       "INCI_Name": "Alkanes, C , C-rich (CAS No. 90622-55-2), if they contain > 0.1%(w/w) butadiene 1-4 3",
       "CAS_No": "90622-55-2",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C 的C 烷烃 3 1-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C3的C1-4烷烃",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3402,9 +3402,9 @@
       }
     },
     {
-      "INCI_Name": "Alkanes, C (CAS No. 68475-58-1), if they contain > 0.1%(w/w) Butadiene 2-3",
+      "INCI_Name": "Alkanes, C2-3 (CAS No. 68475-58-1), if they contain > 0.1%(w/w) Butadiene",
       "CAS_No": "68475-58-1",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 链烷烃 2-3",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C2-3链烷烃",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3414,9 +3414,9 @@
       }
     },
     {
-      "INCI_Name": "Alkanes, C (CAS No. 68475-59-2), if they contain > 0.1%(w/w) Butadiene 3-4",
+      "INCI_Name": "Alkanes, C3-4 (CAS No. 68475-59-2), if they contain > 0.1%(w/w) Butadiene",
       "CAS_No": "68475-59-2",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 链烷烃 3-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C3-4链烷烃",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3426,9 +3426,9 @@
       }
     },
     {
-      "INCI_Name": "Alkanes, C (CAS No. 68475-60-5), if they contain > 0.1%(w/w) Butadiene 4-5",
+      "INCI_Name": "Alkanes, C4-5 (CAS No. 68475-60-5), if they contain > 0.1%(w/w) Butadiene",
       "CAS_No": "68475-60-5",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 链烷烃 4-5",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C4-5链烷烃",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3440,7 +3440,7 @@
     {
       "INCI_Name": "Alkanes,C monochloro (CAS No. 85535-84-8) 10-13",
       "CAS_No": "85535-84-8",
-      "CN_Name": "氯代C 烷烃 10-13",
+      "CN_Name": "氯代C10-13烷烃",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3666,9 +3666,9 @@
       }
     },
     {
-      "INCI_Name": "Aromatic hydrocarbons, C , polycyclic, mixed coal-tar pitch-polyethylene polypropylene 20-28 pyrolysis-derived(CAS No. 101794-74-5), if they contain > 0.005% (w/w) benzo[a]pyrene",
+      "INCI_Name": "Aromatic hydrocarbons, C20-28, polycyclic, mixed coal-tar pitch-polyethylene polypropylene pyrolysis-derived(CAS No. 101794-74-5), if they contain > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "101794-74-5",
-      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的C 多环烃芳碳氢化合物,来自 20-28 煤焦油沥青与聚乙烯聚丙烯混合物的热解衍生物",
+      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的C20-28多环烃芳碳氢化合物,来自煤焦油沥青与聚乙烯聚丙烯混合物的热解衍生物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3678,9 +3678,9 @@
       }
     },
     {
-      "INCI_Name": "Aromatic hydrocarbons, C , polycyclic, mixed coal-tar pitch-polyethylene pyrolysis-derived (CAS 20-28 No.101794-75-6), if they contain > 0.005% (w/w) benzo[a]pyrene",
+      "INCI_Name": "Aromatic hydrocarbons, C20-28, polycyclic, mixed coal-tar pitch-polyethylene pyrolysis-derived (CAS No.101794-75-6), if they contain > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "101794-75-6",
-      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的 C 多环芳烃碳氢化合物, 来 20-28 自煤焦油沥青与聚乙烯混合物的热解衍生物",
+      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的 C20-28多环芳烃碳氢化合物, 来自煤焦油沥青与聚乙烯混合物的热解衍生物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3690,9 +3690,9 @@
       }
     },
     {
-      "INCI_Name": "Aromatic hydrocarbons, C , polycyclic, mixed coal-tar pitch-polystyrene pyrolysis-derived (CAS 20-28 No .101794-76-7), if they contain > 0.005% (w/w) benzo[a]pyrene",
+      "INCI_Name": "Aromatic hydrocarbons, C20-28, polycyclic, mixed coal-tar pitch-polystyrene pyrolysis-derived (CAS No .101794-76-7), if they contain > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "101794-76-7",
-      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的 C 多环芳烃碳氢化合物, 来 20-28 自煤焦油沥青与聚苯乙烯混合物的热解衍生物",
+      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的 C20-28多环芳烃碳氢化合物, 来自煤焦油沥青与聚苯乙烯混合物的热解衍生物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3812,7 +3812,7 @@
     {
       "INCI_Name": "Barium salts, with the exception of barium sulfate, barium sulfide under the conditions laid down in table 3, and lakes, salts and pigments prepared from the colouring agents listed in table 6",
       "CAS_No": "",
-      "CN_Name": "钡盐类（除硫酸钡, 表3中的硫化钡及表6中着色剂的不溶性钡盐, 色 淀和颜料外）",
+      "CN_Name": "钡盐类（除硫酸钡, 表3中的硫化钡及表6中着色剂的不溶性钡盐, 色淀和颜料外）",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3920,7 +3920,7 @@
     {
       "INCI_Name": "Benzenaminium, 3-((4-((diamino(phenylazo)phenyl)azo)-1-naphthalenyl)azo)-N,N,N-trimethyl- (CAS No. 83803-98-9)and its salts",
       "CAS_No": "83803-98-9",
-      "CN_Name": "苯胺, 3-((4-((二氨基(苯偶氮基)苯基)偶氮)-1-萘基)偶氮)-N,N,N-三甲 基- 及其盐类",
+      "CN_Name": "苯胺, 3-((4-((二氨基(苯偶氮基)苯基)偶氮)-1-萘基)偶氮)-N,N,N-三甲基- 及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3932,7 +3932,7 @@
     {
       "INCI_Name": "Benzenaminium, 3-((4-((diamino(phenylazo)phenyl)azo)-2-methylphenyl)azo)-N,N,N-trimethyl- (CAS No. 83803-99-0)and its salts",
       "CAS_No": "83803-99-0",
-      "CN_Name": "苯胺, 3-((4-((二氨基(苯偶氮基)苯基)偶氮)-2-甲苯基)偶氮)-N,N,N-三 甲基-及其盐类",
+      "CN_Name": "苯胺, 3-((4-((二氨基(苯偶氮基)苯基)偶氮)-2-甲苯基)偶氮)-N,N,N-三甲基-及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -3954,7 +3954,7 @@
       }
     },
     {
-      "INCI_Name": "Benzenesulfonic acid, 5-((2,4-dinitrophenyl)amino)-2-(phenylamino)- and its salts(CAS No. 6373-74-6 / CAS No. 15347-52-1)",
+      "INCI_Name": "Benzenesulfonic acid, 5-((2,4-dinitrophenyl)amino)-2-(phenylamino)- and its salts(CAS No. 6373-74-6 /CAS No. 15347-52-1)",
       "CAS_No": "6373-74-6",
       "CN_Name": "苯磺酸, 5-((2,4-二硝基苯基)氨基)-2-(苯胺基)-及其盐类",
       "Status": "PROHIBITED",
@@ -4122,26 +4122,14 @@
       }
     },
     {
-      "INCI_Name": "Benzothiazolium, 2-((4-(ethyl(2-hydroxyethyl)amino)phenyl)azo)-6-methoxy-3-methyl- (CAS No.",
-      "CAS_No": "",
-      "CN_Name": "苯并噻唑, 2-((4-(乙基(2-羟乙基)氨基)苯基)偶氮)-6-甲氧基-3-甲基-",
+      "INCI_Name": "Benzothiazolium, 2-((4-(ethyl(2-hydroxyethyl)amino)phenyl)azo)-6-methoxy-3-methyl- (CAS No. 12270-13-2)and its salts",
+      "CAS_No": "12270-13-2",
+      "CN_Name": "苯并噻唑, 2-((4-(乙基(2-羟乙基)氨基)苯基)偶氮)-6-甲氧基-3-甲基-及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "_original": {
         "reference_number": "344",
-        "jurisdiction": "CN"
-      }
-    },
-    {
-      "INCI_Name": "12270-13-2)and its salts",
-      "CAS_No": "12270-13-2",
-      "CN_Name": "及其盐类",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "表2-1 化妝品禁用組分",
-      "_original": {
-        "reference_number": "",
         "jurisdiction": "CN"
       }
     },
@@ -4976,7 +4964,7 @@
     {
       "INCI_Name": "Choline salts and their esters, including choline chloride (INN) (CAS No. 67-48-1), choline fenofibrate (CAS No. 856676-23-8), choline salicylate (CAS No. 2016-36-6), choline gluconate (CAS No. 507-30-2), choline theophylline (CAS No. 4499-40-5), choline esters of stearic acid and other long alkyl chain carboxylic acids; excluding lecithin (CAS No. 93685-90-6), glycerophosphocholine (CAS No. 28319-77-9), hydrogenated lysophosphatidylcholine (CAS No. 9008-30-4), hydrogenated phosphatidylcholine(CAS No. 97281-48-6), phosphatidylcholine (CAS No. 8002-43-5); the usage of other relevant ingredients requires safety assessment",
       "CAS_No": "67-48-1",
-      "CN_Name": "胆碱的盐类及它们的酯类,包括氯化胆碱、菲诺贝特胆碱、胆碱水杨 酸盐、胆碱葡萄糖酸盐、胆茶碱、硬脂酸等长链烷烃羧酸胆碱酯; 不 包括卵磷脂、甘油磷酸胆碱、氢化溶血卵磷酸酯酰胆碱、氢化卵磷酰 胆碱、卵磷酰胆碱类; 其他相关原料需经安全风险评估方可确定",
+      "CN_Name": "胆碱的盐类及它们的酯类,包括氯化胆碱、菲诺贝特胆碱、胆碱水杨酸盐、胆碱葡萄糖酸盐、胆茶碱、硬脂酸等长链烷烃羧酸胆碱酯; 不包括卵磷脂、甘油磷酸胆碱、氢化溶血卵磷酸酯酰胆碱、氢化卵磷酰胆碱、卵磷酰胆碱类; 其他相关原料需经安全风险评估方可确定",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -5096,7 +5084,7 @@
     {
       "INCI_Name": "Coal liquids, liq solvent extn soln(CAS No. 94114-47-3), if they contain > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "94114-47-3",
-      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的液态煤，来自液体溶剂萃取的煤 溶液",
+      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的液态煤，来自液体溶剂萃取的煤溶液",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -5264,7 +5252,7 @@
     {
       "INCI_Name": "Colouring agent CI 42640, (4-((4-(Dimethylamino)phenyl)(4-(ethyl(3-sulfonatobenzyl)amino)phenyl)methylene)cyclohexa-2,5-dien -1-ylidene)(ethyl)(3-sulfonatobenzyl)ammonium, sodium salt (CAS No .1694-09-3)",
       "CAS_No": "1694-09-3",
-      "CN_Name": "着色剂CI 42640, (4-((4-(二甲基氨基)苯基)(4-(乙基(3-磺苯基)氨基)苯 基)亚甲基)-2,5-亚环己二烯-1-亚基)(乙基)(3-磺苯基)铵、钠盐",
+      "CN_Name": "着色剂CI 42640, (4-((4-(二甲基氨基)苯基)(4-(乙基(3-磺苯基)氨基)苯基)亚甲基)-2,5-亚环己二烯-1-亚基)(乙基)(3-磺苯基)铵、钠盐",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -5336,7 +5324,7 @@
     {
       "INCI_Name": "Creosote oil, acenaphthene fraction, acenaphthene-free (CAS No. 90640-85-0), if it contains > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "90640-85-0",
-      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的不含二氢苊的的杂酚油，来自二 氢苊馏分",
+      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的不含二氢苊的的杂酚油，来自二氢苊馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -5348,7 +5336,7 @@
     {
       "INCI_Name": "Creosote oil, acenaphthene fraction, wash oil, if it contains > 0.005 %(w/w)benzo[a]pyrene (CAS No. 90640-84-9)",
       "CAS_No": "90640-84-9",
-      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的杂酚油, 来自洗涤油的二氢苊馏 分",
+      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的杂酚油, 来自洗涤油的二氢苊馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -5360,7 +5348,7 @@
     {
       "INCI_Name": "Creosote oil, high-boiling distillate, wash oil, if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No. 70321-79-8)",
       "CAS_No": "70321-79-8",
-      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的杂酚油, 来自洗涤油的高沸点馏 分",
+      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的杂酚油, 来自洗涤油的高沸点馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -5384,7 +5372,7 @@
     {
       "INCI_Name": "Creosote oil, low-boiling distillate, wash oil, if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No. 70321-80-1)",
       "CAS_No": "70321-80-1",
-      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的杂酚油, 来自洗涤油的低沸点馏 分",
+      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的杂酚油, 来自洗涤油的低沸点馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -5586,26 +5574,14 @@
       }
     },
     {
-      "INCI_Name": "Diaminotoluene, technical product -mixture of (4-methyl-m-phenylene diamine and",
-      "CAS_No": "",
-      "CN_Name": "工业级的二氨基甲苯(甲基苯二胺, 4-甲基-间-苯二胺和2-甲基-间-苯",
+      "INCI_Name": "Diaminotoluene, technical product -mixture of (4-methyl-m-phenylene diamine and 2-methyl-m-phenylenediamine) 2 methyl-phenylenediamine(CAS No. 25376-45-8)",
+      "CAS_No": "25376-45-8",
+      "CN_Name": "工业级的二氨基甲苯(甲基苯二胺, 4-甲基-间-苯二胺和2-甲基-间-苯二胺的混合物)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "_original": {
         "reference_number": "465",
-        "jurisdiction": "CN"
-      }
-    },
-    {
-      "INCI_Name": "2-methyl-m-phenylenediamine) 2 methyl-phenylenediamine(CAS No. 25376-45-8)",
-      "CAS_No": "25376-45-8",
-      "CN_Name": "二胺的混合物)",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "表2-1 化妝品禁用組分",
-      "_original": {
-        "reference_number": "",
         "jurisdiction": "CN"
       }
     },
@@ -5948,7 +5924,7 @@
     {
       "INCI_Name": "Dinoseb (CAS No. 88-85-7),its salts and esters with the exception of those specified elsewhere in this Standard",
       "CAS_No": "88-85-7",
-      "CN_Name": "地乐酚(2-(1-甲基正丙基)-4,6-二硝基苯酚)及其盐类和酯类, 在本规 范的别处规定的除外",
+      "CN_Name": "地乐酚(2-(1-甲基正丙基)-4,6-二硝基苯酚)及其盐类和酯类, 在本规范的别处规定的除外",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6068,7 +6044,7 @@
     {
       "INCI_Name": "Disodium 4-amino-3-((4’-((2,4-diaminophenyl)azo) (1,1’-biphenyl)-4-yl)azo)-5-hydroxy-6-(phenylazo)naphthalene-2,7-disulfonate (CAS No. 1937-37-7)",
       "CAS_No": "1937-37-7",
-      "CN_Name": "4-氨基-3-((4’-((2,4-二氨基苯)偶氮)(1,1’-联苯)-4-基)偶氮)-5-羟基 -6-(苯偶氮基)萘-2,7-二磺酸二钠",
+      "CN_Name": "4-氨基-3-((4’-((2,4-二氨基苯)偶氮)(1,1’-联苯)-4-基)偶氮)-5-羟基-6-(苯偶氮基)萘-2,7-二磺酸二钠",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6080,7 +6056,7 @@
     {
       "INCI_Name": "Disodium(5-((4’-((2,6-dihydroxy-3-((2-hydroxy-5-sulfophenyl)azo)phenyl) azo) (1,1’-biphenyl)-4-yl)azo)salicylato(4-))cuprate(2-) (CAS No. 16071-86-6)",
       "CAS_No": "16071-86-6",
-      "CN_Name": "(5-((4’-((2,6-二羟基-3-((2-羟基-5-磺苯基)偶氮)苯基)偶氮) (1,1’-联 苯)-4-基)偶氮)水杨酰(4-))铜酸(2-)二钠",
+      "CN_Name": "(5-((4’-((2,6-二羟基-3-((2-羟基-5-磺苯基)偶氮)苯基)偶氮) (1,1’-联苯)-4-基)偶氮)水杨酰(4-))铜酸(2-)二钠",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6128,7 +6104,7 @@
     {
       "INCI_Name": "Distillates (petroleum), acid-treated light (CAS No. 64742-14-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-14-9",
-      "CN_Name": "酸处理的(石油)轻馏分, 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "酸处理的(石油)轻馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6140,7 +6116,7 @@
     {
       "INCI_Name": "Distillates (petroleum), acid-treated middle (CAS No. 64742-13-8), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-13-8",
-      "CN_Name": "酸处理的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所获 得的物质不是致癌物",
+      "CN_Name": "酸处理的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6150,9 +6126,9 @@
       }
     },
     {
-      "INCI_Name": "Distillates (petroleum), C , piperylene-rich (CAS No. 68477-35-0), if they contain > 0.1%(w/w) 3-6 butadiene",
+      "INCI_Name": "Distillates (petroleum), C3-6, piperylene-rich (CAS No. 68477-35-0), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-35-0",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)富戊间二烯的含C 的石油馏分 3-6",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)富戊间二烯的含C3-6的石油馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6164,7 +6140,7 @@
     {
       "INCI_Name": "Distillates (petroleum), carbon-treated light paraffinic (CAS No. 100683-97-4), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "100683-97-4",
-      "CN_Name": "活性炭处理的轻石蜡馏分(石油), 除非清楚全部精炼过程并且能够证 明所获得的物质不是致癌物",
+      "CN_Name": "活性炭处理的轻石蜡馏分(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6176,7 +6152,7 @@
     {
       "INCI_Name": "Distillates (petroleum), catalytic reformer fractionator residue, high-boiling (CAS No. 68477-29-2), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "68477-29-2",
-      "CN_Name": "催化重整分馏塔处理的(石油)残液高沸点馏分, 除非清楚全部精炼过 程并且能够证明所获得的物质不是致癌物",
+      "CN_Name": "催化重整分馏塔处理的(石油)残液高沸点馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6188,7 +6164,7 @@
     {
       "INCI_Name": "Distillates (petroleum), catalytic reformer fractionator residue, intermediate-boiling (CAS No. 68477-30-5), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "68477-30-5",
-      "CN_Name": "催化重整分馏塔处理的(石油)残液中沸点馏分, 除非清楚全部精炼过 程并且能够证明所获得的物质不是致癌物",
+      "CN_Name": "催化重整分馏塔处理的(石油)残液中沸点馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6200,7 +6176,7 @@
     {
       "INCI_Name": "Distillates (petroleum), catalytic reformer fractionator residue, low-boiling (CAS No. 68477-31-6), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "68477-31-6",
-      "CN_Name": "催化重整分馏塔处理的(石油)残液低沸点馏分, 除非清楚全部精炼过 程并且能够证明所获得的物质不是致癌物",
+      "CN_Name": "催化重整分馏塔处理的(石油)残液低沸点馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6212,7 +6188,7 @@
     {
       "INCI_Name": "Distillates (petroleum), catalytic reformer, heavy arom conc(CAS No. 91995-34-5), except if the full refininghistory is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "91995-34-5",
-      "CN_Name": "含浓重芳烃的催化重整(石油)馏分, 除非清楚全部精炼过程并且能够 证明所获得的物质不是致癌物",
+      "CN_Name": "含浓重芳烃的催化重整(石油)馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6224,7 +6200,7 @@
     {
       "INCI_Name": "Distillates (petroleum), chemically neutralised middle (CAS No. 64742-30-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-30-9",
-      "CN_Name": "化学中和的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所 获得的物质不是致癌物",
+      "CN_Name": "化学中和的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6284,7 +6260,7 @@
     {
       "INCI_Name": "Distillates (petroleum), clay-treated middle (CAS No. 64742-38-7), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-38-7",
-      "CN_Name": "粘土处理的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所 获得的物质不是致癌物",
+      "CN_Name": "粘土处理的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6296,7 +6272,7 @@
     {
       "INCI_Name": "Distillates (petroleum), complex dewaxed heavy paraffinic (CAS No. 90640-91-8), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "90640-91-8",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的复合脱蜡处理的重石蜡馏分 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的复合脱蜡处理的重石蜡馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6308,7 +6284,7 @@
     {
       "INCI_Name": "Distillates (petroleum), complex dewaxed light paraffinic (CAS No. 90640-92-9), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "90640-92-9",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的复合脱蜡处理的轻石蜡馏分 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的复合脱蜡处理的轻石蜡馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6356,7 +6332,7 @@
     {
       "INCI_Name": "Distillates (petroleum), highly refined middle (CAS No. 90640-93-0), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "90640-93-0",
-      "CN_Name": "深度精练的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所 获得的物质不是致癌物",
+      "CN_Name": "深度精练的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6368,7 +6344,7 @@
     {
       "INCI_Name": "Distillates (petroleum), hydrocracked solvent-refined light (CAS No. 97488-73-8), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97488-73-8",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢裂解溶剂精制的轻馏分 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢裂解溶剂精制的轻馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6380,7 +6356,7 @@
     {
       "INCI_Name": "Distillates (petroleum), hydrocracked solvent-refined, dewaxed (CAS No. 91995-45-8), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "91995-45-8",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的脱蜡的加氢裂解溶剂精制馏 分(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的脱蜡的加氢裂解溶剂精制馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6428,7 +6404,7 @@
     {
       "INCI_Name": "Distillates (petroleum), hydrodesulfurised middle (CAS No. 64742-80-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-80-9",
-      "CN_Name": "加氢脱硫处理的(石油)中间馏分, 除非清楚全部精炼过程并且能够证 明所获得的物质不是致癌物",
+      "CN_Name": "加氢脱硫处理的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6488,7 +6464,7 @@
     {
       "INCI_Name": "Distillates (petroleum), hydrotreated middle (CAS No. 64742-46-7), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-46-7",
-      "CN_Name": "加氢的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "加氢的(石油)中间馏分, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6500,7 +6476,7 @@
     {
       "INCI_Name": "Distillates (petroleum), intermediate paraffinic, carbon-treated (CAS No. 100683-98-5), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "100683-98-5",
-      "CN_Name": "活性炭处理的中间馏分石蜡(石油), 除非清楚全部精炼过程并且能够 证明所获得的物质不是致癌物",
+      "CN_Name": "活性炭处理的中间馏分石蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6512,7 +6488,7 @@
     {
       "INCI_Name": "Distillates (petroleum), intermediate paraffinic, clay-treated (CAS No. 100683-99-6), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "100683-99-6",
-      "CN_Name": "粘土处理的中间馏分石蜡(石油), 除非清楚全部精炼过程并且能够证 明所获得的物质不是致癌物",
+      "CN_Name": "粘土处理的中间馏分石蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6536,7 +6512,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent dewaxed heavy paraffinic, clay-treated (CAS No. 90640-94-1), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "90640-94-1",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的溶剂脱蜡的重石 蜡馏馏分(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的溶剂脱蜡的重石蜡馏馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6548,7 +6524,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent dewaxed light paraffinic, clay-treated (CAS No. 90640-96-3), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "90640-96-3",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的溶剂脱蜡轻石蜡 馏分(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的溶剂脱蜡轻石蜡馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6560,7 +6536,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent dewaxed light paraffinic, hydrotreated (CAS No. 90640-97-4), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "90640-97-4",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的氢化的溶剂脱蜡轻石蜡馏分 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的氢化的溶剂脱蜡轻石蜡馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6572,7 +6548,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-dewaxed heavy naphthenic (CAS No. 64742-63-8), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-63-8",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂脱蜡处理的重环烷(石油) 馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂脱蜡处理的重环烷(石油)馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6584,7 +6560,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-dewaxed heavy paraffinic (CAS No. 64742-65-0), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-65-0",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂脱蜡处理的重石蜡(石油) 馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂脱蜡处理的重石蜡(石油)馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6596,7 +6572,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-dewaxed light naphthenic (CAS No. 64742-64-9), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-64-9",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂脱蜡处理的轻环烷(石油) 馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂脱蜡处理的轻环烷(石油)馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6608,7 +6584,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-dewaxed light paraffinic (CAS No. 64742-56-9), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-56-9",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂脱蜡处理的轻石蜡(石油) 馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂脱蜡处理的轻石蜡(石油)馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6620,7 +6596,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-refined heavy naphthenic (CAS No. 64741-96-4), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64741-96-4",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂精制处理的重环烷(石油) 馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂精制处理的重环烷(石油)馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6632,7 +6608,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-refined heavy paraffinic (CAS No. 64741-88-4), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64741-88-4",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂精制处理的重石蜡(石油) 馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂精制处理的重石蜡(石油)馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6644,7 +6620,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-refined hydrocracked light (CAS No. 94733-09-2), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "94733-09-2",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂精制的加氢裂解轻馏分 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂精制的加氢裂解轻馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6666,9 +6642,9 @@
       }
     },
     {
-      "INCI_Name": "Distillates (petroleum), solvent-refined hydrotreated heavy, hydrogenated (CAS No. 94733-08-1), if they",
+      "INCI_Name": "Distillates (petroleum), solvent-refined hydrotreated heavy, hydrogenated (CAS No. 94733-08-1), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "94733-08-1",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢的溶剂精制氢化重馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢的溶剂精制氢化重馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6678,21 +6654,9 @@
       }
     },
     {
-      "INCI_Name": "contain> 3 % (w/w) DMSO extract",
-      "CAS_No": "",
-      "CN_Name": "(石油)",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "表2-1 化妝品禁用組分",
-      "_original": {
-        "reference_number": "",
-        "jurisdiction": "CN"
-      }
-    },
-    {
       "INCI_Name": "Distillates (petroleum), solvent-refined light naphthenic (CAS No. 64741-97-5), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64741-97-5",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂精制处理的轻环烷(石油) 馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂精制处理的轻环烷(石油)馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6704,7 +6668,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-refined light naphthenic, hydrotreated (CAS No. 91995-54-9), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "91995-54-9",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢的溶剂精制的轻环烷馏 分(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢的溶剂精制的轻环烷馏分(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6716,7 +6680,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-refined light paraffinic (CAS No. 64741-89-5), if they contain > 3% (w/w) DMSO extract",
       "CAS_No": "64741-89-5",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂精制处理的轻度石蜡(石 油)馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂精制处理的轻度石蜡(石油)馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6728,7 +6692,7 @@
     {
       "INCI_Name": "Distillates (petroleum), solvent-refined middle (CAS No. 64741-91-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64741-91-9",
-      "CN_Name": "溶剂精制的(石油)中间馏分,除非清楚全部精炼过程并且能够证明所 获得的物质不是致癌物",
+      "CN_Name": "溶剂精制的(石油)中间馏分,除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -6740,7 +6704,7 @@
     {
       "INCI_Name": "Distillates (petroleum), sweetened middle (CAS No. 64741-86-2), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64741-86-2",
-      "CN_Name": "脱硫的(石油)中间馏分,除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "脱硫的(石油)中间馏分,除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7112,7 +7076,7 @@
     {
       "INCI_Name": "Dithio-2,2’-bispyridine-dioxide 1,1’(additive with trihydrated magnesium sulfate)-(pyrithione disulfide+magnesium sulfate) (CAS No. 43143-11-9)",
       "CAS_No": "43143-11-9",
-      "CN_Name": "二硫代-2,2’-双吡啶-二氧化物 1,1’(添加三水合硫酸镁)-(双吡硫酮+硫 酸镁)",
+      "CN_Name": "二硫代-2,2’-双吡啶-二氧化物 1,1’(添加三水合硫酸镁)-(双吡硫酮+硫酸镁)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7280,7 +7244,7 @@
     {
       "INCI_Name": "Ethanaminium, N-(4-((4-(diethylamino)phenyl)(4-(ethylamino)-1-naphthalenyl) methylene)-2,5-cyclohexadien-1-ylidene)-N-ethyl-(CAS No. 2390-60-5) and its salts",
       "CAS_No": "2390-60-5",
-      "CN_Name": "N-(4-((4-(二乙基氨基)苯基)(4-(乙基氨基)-1-萘基) 亚甲基)-2,5-环己 二烯-1-亚基)-N-乙基-乙铵及其盐类",
+      "CN_Name": "N-(4-((4-(二乙基氨基)苯基)(4-(乙基氨基)-1-萘基) 亚甲基)-2,5-环己二烯-1-亚基)-N-乙基-乙铵及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7290,9 +7254,9 @@
       }
     },
     {
-      "INCI_Name": "Ethanaminium, N-(4-((4-(diethylamino)phenyl)phenylmethylene)-2,5-cyclohexadien-1-ylidene)-N-ethyl- (CAS No. 633-03-4)and its salts",
+      "INCI_Name": "Ethanaminium, N-(4-((4-(diethylamino)phenyl)phenylmethylene)-2,5-cyclohexadien-1-ylidene)-N-ethyl-(CAS No. 633-03-4)and its salts",
       "CAS_No": "633-03-4",
-      "CN_Name": "N-(4-((4-(二乙胺)苯基)苯亚甲基)-2,5-环己二烯-1-亚基)-N-乙基-乙铵 及其盐类",
+      "CN_Name": "N-(4-((4-(二乙胺)苯基)苯亚甲基)-2,5-环己二烯-1-亚基)-N-乙基-乙铵及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7302,9 +7266,9 @@
       }
     },
     {
-      "INCI_Name": "Ethanaminium, N-(4-(bis(4-(diethylamino)phenyl)methylene)-2,5-cyclohexadien-1-ylidene)-N-ethyl- (CAS No. 2390-59-2)and its salts",
+      "INCI_Name": "Ethanaminium, N-(4-(bis(4-(diethylamino)phenyl)methylene)-2,5-cyclohexadien-1-ylidene)-N-ethyl-(CAS No. 2390-59-2)and its salts",
       "CAS_No": "2390-59-2",
-      "CN_Name": "N-(4-(双(4-(二乙胺基)苯基)亚甲基)-2,5-环己二烯-1-亚基)-N-乙基-乙 铵及其盐类",
+      "CN_Name": "N-(4-(双(4-(二乙胺基)苯基)亚甲基)-2,5-环己二烯-1-亚基)-N-乙基-乙铵及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7316,7 +7280,7 @@
     {
       "INCI_Name": "Ethanol, 2,2'-iminobis-, reaction products with epichlorohydrin and 2-nitro-1,4-benzenediamine (HC Blue No. 5) (CAS No. 68478-64-8/CAS No. 158571-58-5)and its salts",
       "CAS_No": "68478-64-8",
-      "CN_Name": "HC蓝NO. 5 (二乙醇胺和表氯醇、2-硝基-1,4-苯二胺的反应产物)及其 盐类",
+      "CN_Name": "HC蓝NO. 5 (二乙醇胺和表氯醇、2-硝基-1,4-苯二胺的反应产物)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7424,7 +7388,7 @@
     {
       "INCI_Name": "Extract residues (coal), creosote oil acid, wash oil extract residue, if it contains > 0.005 %(w/w) benzo[a]pyrene (CAS No. 122384-77-4)",
       "CAS_No": "122384-77-4",
-      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的煤提取残渣, 来自洗涤油提取残 渣的酸化杂酚油",
+      "CN_Name": "苯并[a]芘的含量大于0.005%(w/w)的煤提取残渣, 来自洗涤油提取残渣的酸化杂酚油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7436,7 +7400,7 @@
     {
       "INCI_Name": "Extracts (petroleum), heavy naphthenic distillate solvent, arom. Conc,. (CAS No. 68783-00-6), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "68783-00-6",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的含高浓度芳烃的重环烷馏分 溶剂提取液(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的含高浓度芳烃的重环烷馏分溶剂提取液(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7448,7 +7412,7 @@
     {
       "INCI_Name": "Extracts (petroleum), heavy naphthenic distillate solvent, hydrodesulfurised (CAS No .93763-10-1), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "93763-10-1",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢脱硫重环烷馏分溶剂提 取(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢脱硫重环烷馏分溶剂提取(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7460,7 +7424,7 @@
     {
       "INCI_Name": "Extracts (petroleum), heavy naphthenic distillate solvent, hydrotreated (CAS No. 90641-07-9), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "90641-07-9",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢重环烷馏分溶剂提取物 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢重环烷馏分溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7472,7 +7436,7 @@
     {
       "INCI_Name": "Extracts (petroleum), heavy paraffinic distillate solvent, clay-treated (CAS No. 92704-08-0), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "92704-08-0",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的重石蜡馏分的溶 剂提取物",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的重石蜡馏分的溶剂提取物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7484,7 +7448,7 @@
     {
       "INCI_Name": "Extracts (petroleum), heavy paraffinic distillate solvent, hydrotreated (CAS No. 90641-08-0), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "90641-08-0",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢重石蜡馏分溶剂提取物 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢重石蜡馏分溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7496,7 +7460,7 @@
     {
       "INCI_Name": "Extracts (petroleum), heavy paraffinic distillates, solvent-deasphalted (CAS No. 68814-89-1), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "68814-89-1",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的重石蜡馏分溶剂脱沥青提取 液(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的重石蜡馏分溶剂脱沥青提取液(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7508,7 +7472,7 @@
     {
       "INCI_Name": "Extracts (petroleum), hydrotreated light paraffinic distillate solvent (CAS No. 91995-73-2), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "91995-73-2",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢轻石蜡馏分溶剂提取物 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢轻石蜡馏分溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7520,7 +7484,7 @@
     {
       "INCI_Name": "Extracts (petroleum), light naphthenic distillate solvent, hydrodesulfurised (CAS No. 91995-75-4), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "91995-75-4",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢脱硫轻环烷馏分溶剂提 取物(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢脱硫轻环烷馏分溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7532,7 +7496,7 @@
     {
       "INCI_Name": "Extracts (petroleum), light paraffinic distillate solvent, acid-treated (CAS No. 91995-76-5), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "91995-76-5",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的酸处理的轻石蜡馏出液溶剂 提取物(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的酸处理的轻石蜡馏出液溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7544,7 +7508,7 @@
     {
       "INCI_Name": "Extracts (petroleum), light paraffinic distillate solvent, carbon-treated (CAS No. 100684-02-4), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "100684-02-4",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的活性炭处理的轻石蜡馏分的 溶剂提取物(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的活性炭处理的轻石蜡馏分的溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7556,7 +7520,7 @@
     {
       "INCI_Name": "Extracts (petroleum), light paraffinic distillate solvent, clay-treated (CAS No. 100684- 03-5), if they contain > 3 %(w/w) DMSO extract",
       "CAS_No": "",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的轻石蜡馏分的溶 剂提取物(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的轻石蜡馏分的溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7566,9 +7530,9 @@
       }
     },
     {
-      "INCI_Name": "Extracts (petroleum), light paraffinic distillate solvent, hydrodesulfurised (CAS No. 91995-77-6), if they",
+      "INCI_Name": "Extracts (petroleum), light paraffinic distillate solvent, hydrodesulfurised (CAS No. 91995-77-6), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "91995-77-6",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢脱硫的轻石蜡馏出液溶",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢脱硫的轻石蜡馏出液溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7578,21 +7542,9 @@
       }
     },
     {
-      "INCI_Name": "contain> 3 % (w/w) DMSO extract",
-      "CAS_No": "",
-      "CN_Name": "剂提取物(石油)",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "表2-1 化妝品禁用組分",
-      "_original": {
-        "reference_number": "",
-        "jurisdiction": "CN"
-      }
-    },
-    {
       "INCI_Name": "Extracts (petroleum), light paraffinic distillate solvent, hydrotreated (CAS No. 90641-09-1), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "90641-09-1",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢轻石蜡馏分溶剂提取物 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢轻石蜡馏分溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7604,7 +7556,7 @@
     {
       "INCI_Name": "Extracts (petroleum), light vacuum gas oil solvent, clay-treated (CAS No. 100684-05-7), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "100684-05-7",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的轻减压柴油溶剂 提取物(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的轻减压柴油溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7616,7 +7568,7 @@
     {
       "INCI_Name": "Extracts (petroleum), light vacuum gas oil solvent, hydrotreated (CAS No. 91995-79-8), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "91995-79-8",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢的轻减压瓦斯油溶剂提 取物(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢的轻减压瓦斯油溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7628,7 +7580,7 @@
     {
       "INCI_Name": "Extracts (petroleum), light vacuum, gas oil solvent, carbon-treated (CAS No. 100684-04-6), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "100684-04-6",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的活性炭处理的轻减压柴油溶 剂提取物(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的活性炭处理的轻减压柴油溶剂提取物(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7640,7 +7592,7 @@
     {
       "INCI_Name": "Extracts (petroleum), solvent-dewaxed heavy paraffinic distillate solvent, hydrodesulfurised (CAS No. 93763-11-2), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "93763-11-2",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢脱硫的溶剂脱蜡重石蜡 馏分溶剂提取物",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢脱硫的溶剂脱蜡重石蜡馏分溶剂提取物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7652,7 +7604,7 @@
     {
       "INCI_Name": "Extracts (petroleum), solvent-refined heavy paraffinic distillate solvent (CAS No. 68783-04-0), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "68783-04-0",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂精制处理的重石蜡馏分 溶剂提取液(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂精制处理的重石蜡馏分溶剂提取液(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -7974,7 +7926,7 @@
       }
     },
     {
-      "INCI_Name": "Foots oil (petroleum), silicic acid-treated (CAS No. 97862-77-6), if it contains > 3 % (w/w) DMSO",
+      "INCI_Name": "Foots oil (petroleum), silicic acid-treated (CAS No. 97862-77-6), if it contains > 3 % (w/w) DMSO extract",
       "CAS_No": "97862-77-6",
       "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的硅酸处理的脚子油(石油)",
       "Status": "PROHIBITED",
@@ -8072,7 +8024,7 @@
     {
       "INCI_Name": "Fuels, diesel (CAS No. 68334-30-5), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "68334-30-5",
-      "CN_Name": "柴油机燃料, 除非清楚全部精炼过程并且能够证明所获得的物质不 是致癌物",
+      "CN_Name": "柴油机燃料, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8180,7 +8132,7 @@
     {
       "INCI_Name": "Furocoumarines (e.g. Trioxysalen (INN) (CAS No. 3902-71-4), 8-methoxypsoralen (CAS No. 298-81-7), 5-methoxypsoralen (CAS No. 484-20-8)) except for normal content in natural essences used. In sun protection and in bronzing products, furocoumarines shall be below 1 mg/kg.",
       "CAS_No": "3902-71-4",
-      "CN_Name": "呋喃香豆素类(如: 三甲沙林, 8-甲氧基补骨脂素(花椒毒素), 5-甲氧 基补骨脂素(佛手柑内酯)等), 天然香料中存在的正常含量除外。在 防晒和晒黑产品中, 呋喃香豆素的含量应小于1mg/kg。",
+      "CN_Name": "呋喃香豆素类(如: 三甲沙林, 8-甲氧基补骨脂素(花椒毒素), 5-甲氧基补骨脂素(佛手柑内酯)等), 天然香料中存在的正常含量除外。在防晒和晒黑产品中, 呋喃香豆素的含量应小于1mg/kg。",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8216,7 +8168,7 @@
     {
       "INCI_Name": "Gas oils (petroleum), acid-treated (CAS No. 64742-12-7), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-12-7",
-      "CN_Name": "酸处理的柴油 (石油), 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "酸处理的柴油 (石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8228,7 +8180,7 @@
     {
       "INCI_Name": "Gas oils (petroleum), chemically neutralised (CAS No. 64742-29-6), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-29-6",
-      "CN_Name": "化学中和的柴油 (石油), 除非清楚全部精炼过程并且能够证明所获 得的物质不是致癌物",
+      "CN_Name": "化学中和的柴油 (石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8252,7 +8204,7 @@
     {
       "INCI_Name": "Gas oils (petroleum), hydrodesulfurised (CAS No. 64742-79-6), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-79-6",
-      "CN_Name": "加氢脱硫的柴油(石油), 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "加氢脱硫的柴油(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8264,7 +8216,7 @@
     {
       "INCI_Name": "Gas oils (petroleum), solvent-refined (CAS No. 64741-90-8), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64741-90-8",
-      "CN_Name": "溶剂精制的柴油(石油), 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "溶剂精制的柴油(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8360,7 +8312,7 @@
     {
       "INCI_Name": "Gas oils, hydrotreated (CAS No. 97862-78-7), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97862-78-7",
-      "CN_Name": "加氢柴油, 除非清楚全部精炼过程并且能够证明所获得的物质不是 致癌物",
+      "CN_Name": "加氢柴油, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8372,7 +8324,7 @@
     {
       "INCI_Name": "Gas oils, paraffinic (CAS No. 93924-33-5), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "93924-33-5",
-      "CN_Name": "石蜡柴油, 除非清楚全部精炼过程并且能够证明所获得的物质不是 致癌物",
+      "CN_Name": "石蜡柴油, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8408,7 +8360,7 @@
     {
       "INCI_Name": "Gases (petroleum), benzene unit hydrodesulfurised off (CAS No. 68477-66-7), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-66-7",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的苯单元产生的加氢脱硫的汽油(石油)尾 气",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的苯单元产生的加氢脱硫的汽油(石油)尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8420,7 +8372,7 @@
     {
       "INCI_Name": "Gases (petroleum), benzene unit hydrotreater depentaniser overheads (CAS No. 68602-82-4), if they contain> 0.1%(w/w)butadiene",
       "CAS_No": "68602-82-4",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自苯单元加氢脱戊烷塔 塔顶馏馏分",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自苯单元加氢脱戊烷塔塔顶馏馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8466,9 +8418,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C , wet (CAS No. 68602-83-5), if they contain > 0.1%(w/w) Butadiene 1-5",
+      "INCI_Name": "Gases (petroleum), C1-5, wet (CAS No. 68602-83-5), if they contain > 0.1%(w/w) Butadiene",
       "CAS_No": "68602-83-5",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的含C 湿汽油(石油) 1-5",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的含C1-5湿汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8478,9 +8430,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C (CAS No. 68477-70-3), if they contain > 0.1%(w/w) butadiene 2-3",
+      "INCI_Name": "Gases (petroleum), C2-3 (CAS No. 68477-70-3), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-70-3",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的含C 汽油(石油) 2-3",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的含C2-3汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8490,9 +8442,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C , sweetened (CAS No. 68783-65-3), if they contain > 0.1%(w/w) butadiene 2-4",
+      "INCI_Name": "Gases (petroleum), C2-4, sweetened (CAS No. 68783-65-3), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68783-65-3",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的脱硫的C 汽油(石油) 2-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的脱硫的C2-4汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8502,9 +8454,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C -return stream (CAS No. 68477-84-9), if they contain > 0.1%(w/w) butadiene 2",
+      "INCI_Name": "Gases (petroleum), C2-return stream (CAS No. 68477-84-9), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-84-9",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 溢流汽油(石油) 2",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C2溢流汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8514,9 +8466,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C (CAS No. 68131-75-9), if they contain > 0.1%(w/w) butadiene 3-4",
+      "INCI_Name": "Gases (petroleum), C3-4 (CAS No. 68131-75-9), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68131-75-9",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的含C 汽油(石油) 3-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的含C3-4汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8526,9 +8478,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C , isobutane-rich (CAS No. 68477-33-8), if they contain > 0.1%(w/w) butadiene 3-4",
+      "INCI_Name": "Gases (petroleum), C3-4, isobutane-rich (CAS No. 68477-33-8), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-33-8",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)富异丁烷的含C 的汽油(石油) 3-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)富异丁烷的含C3-4的汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8540,7 +8492,7 @@
     {
       "INCI_Name": "Gases (petroleum), C olefinic-paraffinic alkylation feed (CAS No. 68477-83-8), if they contain > 3-5 0.1%(w/w) butadiene",
       "CAS_No": "68477-83-8",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的烯烃-烷烃烷基化进料的C 汽油(石油) 3-5",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的烯烃-烷烃烷基化进料的C3-5汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8550,9 +8502,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), C -rich (CAS No. 68477-85-0), if they contain > 0.1%(w/w) butadiene 4",
+      "INCI_Name": "Gases (petroleum), C4-rich (CAS No. 68477-85-0), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-85-0",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C 汽油(石油) 4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C4汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8564,7 +8516,7 @@
     {
       "INCI_Name": "Gases (petroleum), C catalytic reformer (CAS No. 68477-81-6), if they contain > 0.1%(w/w) 6-8 butadiene",
       "CAS_No": "68477-81-6",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 催化重整的汽油(石油) 6-8",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C6-8催化重整的汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8576,7 +8528,7 @@
     {
       "INCI_Name": "Gases (petroleum), C catalytic reformer recycle (CAS No. 68477-80-5), if they contain > 0.1%(w/w) 6-8 butadiene",
       "CAS_No": "68477-80-5",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 催化重整循环的汽油(石油) 6-8",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C6-8催化重整循环的汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8588,7 +8540,7 @@
     {
       "INCI_Name": "Gases (petroleum), C catalytic reformer recycle, hydrogen-rich (CAS No. 68477-82-7), if they 6-8 contain > 0.1%(w/w)butadiene",
       "CAS_No": "68477-82-7",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的催化重整循环的富氢C 汽油(石油) 6-8",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的催化重整循环的富氢C6-8汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8600,7 +8552,7 @@
     {
       "INCI_Name": "Gases (petroleum), catalytic cracked naphtha debutaniser (CAS No. 68952-76-1), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68952-76-1",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自催化裂解石脑油脱丁 烷塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自催化裂解石脑油脱丁烷塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8610,9 +8562,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), catalytic cracked naphtha depropaniser overhead, C -rich acid-free (CAS No. 3 68477-73-6), if they contain > 0.1%(w/w) butadiene",
+      "INCI_Name": "Gases (petroleum), catalytic cracked naphtha depropaniser overhead, C3-rich acid-free (CAS No. 68477-73-6), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-73-6",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C 无酸汽油(石油), 来自催化裂解石 3 脑油脱丙烷塔塔顶馏分",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C3无酸汽油(石油), 来自催化裂解石脑油脱丙烷塔塔顶馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8646,9 +8598,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), catalytic cracker, C -rich (CAS No. 68477-75-8), if they contain > 0.1%(w/w) 1-5 butadiene",
+      "INCI_Name": "Gases (petroleum), catalytic cracker, C1-5-rich (CAS No. 68477-75-8), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-75-8",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C 催化裂解重整的汽油(石油) 1-5",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C1-5催化裂解重整的汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8670,9 +8622,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), catalytic polymd naphtha stabiliser overhead, C -rich (CAS No. 68477-76-9), if 2-4 they contain > 0.1%(w/w) butadiene",
+      "INCI_Name": "Gases (petroleum), catalytic polymd naphtha stabiliser overhead, C2-4-rich (CAS No. 68477-76-9), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-76-9",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富 C 汽油(石油), 来自催化聚合石脑 2-4 油稳定塔塔顶馏分",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富 C2-4汽油(石油), 来自催化聚合石脑油稳定塔塔顶馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8684,7 +8636,7 @@
     {
       "INCI_Name": "Gases (petroleum), catalytic reformed naphtha stripper overheads (CAS No. 68477-77-0), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-77-0",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自催化重整石脑油汽提 塔塔顶馏分",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自催化重整石脑油汽提塔塔顶馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8696,7 +8648,7 @@
     {
       "INCI_Name": "Gases (petroleum), catalytic reformed straight-run naphtha stabiliser overheads (CAS No. 68513-14-4), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68513-14-4",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自催化重整直馏石脑油 稳定塔塔顶馏分",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自催化重整直馏石脑油稳定塔塔顶馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8706,9 +8658,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), catalytic reformer, C -rich (CAS No. 68477-79-2), if they contain > 1-4 0.1%(w/w)butadiene",
+      "INCI_Name": "Gases (petroleum), catalytic reformer, C1-4-rich (CAS No. 68477-79-2), if they contain > 0.1%(w/w)butadiene",
       "CAS_No": "68477-79-2",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的催化重整的富C 汽油(石油) 1-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的催化重整的富C1-4汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8720,7 +8672,7 @@
     {
       "INCI_Name": "Gases (petroleum), catalytic-cracked gas oil depropaniser bottoms, C4-rich acid-free (CAS No. 68477-71-4), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-71-4",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C 无酸汽油(石油), 来自催化裂解柴 4 油脱丙烷塔塔底物",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的富C4无酸汽油(石油), 来自催化裂解柴油脱丙烷塔塔底物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8730,9 +8682,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), catalytic-cracked naphtha debutaniser bottoms, C -rich (CAS No. 68477-72-5), if 3-5 they contain > 0.1%(w/w) butadiene",
+      "INCI_Name": "Gases (petroleum), catalytic-cracked naphtha debutaniser bottoms, C3-5-rich (CAS No. 68477-72-5), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-72-5",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富 C 汽油(石油), 来自催化裂解石脑 3-5 油脱丁烷塔塔底物",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富 C3-5汽油(石油), 来自催化裂解石脑油脱丁烷塔塔底物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8840,7 +8792,7 @@
     {
       "INCI_Name": "Gases (petroleum), distillate unifiner desulfurisation stripper off (CAS No. 68919-01-7), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68919-01-7",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油, 来自加氢精制脱硫汽提塔馏分尾 气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油, 来自加氢精制脱硫汽提塔馏分尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8852,7 +8804,7 @@
     {
       "INCI_Name": "Gases (petroleum), dry sour, gas-concn- unit-off (CAS No. 68477-92-9), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-92-9",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的干酸汽油(石油)尾气, 来自汽油浓缩单 元",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的干酸汽油(石油)尾气, 来自汽油浓缩单元",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8864,7 +8816,7 @@
     {
       "INCI_Name": "Gases (petroleum), fluidised catalytic cracker fractionation off (CAS No. 68919-02-8) if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68919-02-8",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解分馏塔 尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解分馏塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8876,7 +8828,7 @@
     {
       "INCI_Name": "Gases (petroleum), fluidised catalytic cracker scrubbing secondary absorber off (CAS No. 68919-03-9), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68919-03-9",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解洗气二 级吸收塔尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解洗气二级吸收塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8888,7 +8840,7 @@
     {
       "INCI_Name": "Gases (petroleum), fluidised catalytic cracker splitter overheads (CAS No. 68919-20-0), if they contain > 0.1%(w/w)butadiene",
       "CAS_No": "68919-20-0",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解分流塔 塔顶馏分",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解分流塔塔顶馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8900,7 +8852,7 @@
     {
       "INCI_Name": "Gases (petroleum), full-range straight-run naphtha dehexaniser off (CAS No. 68513-15-5), if they contain> 0.1%(w/w) butadiene",
       "CAS_No": "68513-15-5",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自全程馏分的直馏石脑 油脱己烷塔尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自全程馏分的直馏石脑油脱己烷塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8924,7 +8876,7 @@
     {
       "INCI_Name": "Gases (petroleum), gas oil diethanolamine scrubber off (CAS No. 92045-15-3), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "92045-15-3",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自二乙醇胺洗涤塔尾气 的柴油",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自二乙醇胺洗涤塔尾气的柴油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8934,26 +8886,14 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), gas oil hydrodesulfurisation effluent (CAS No. 92045-16-4), if they contain >",
+      "INCI_Name": "Gases (petroleum), gas oil hydrodesulfurisation effluent (CAS No. 92045-16-4), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "92045-16-4",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自加氢脱硫的柴油流出",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自加氢脱硫的柴油流出液",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "_original": {
         "reference_number": "741",
-        "jurisdiction": "CN"
-      }
-    },
-    {
-      "INCI_Name": "0.1%(w/w) butadiene",
-      "CAS_No": "",
-      "CN_Name": "液",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "表2-1 化妝品禁用組分",
-      "_original": {
-        "reference_number": "",
         "jurisdiction": "CN"
       }
     },
@@ -8972,7 +8912,7 @@
     {
       "INCI_Name": "Gases (petroleum), gas recovery plant depropaniser overheads (CAS No. 68477-94-1), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-94-1",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自汽油回收工厂脱丙烷 塔塔顶馏分",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自汽油回收工厂脱丙烷塔塔顶馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -8996,7 +8936,7 @@
     {
       "INCI_Name": "Gases (petroleum), heavy distillate hydrotreater desulfurisation stripper off (CAS No. 68919-04-0), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68919-04-0",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自加氢脱硫汽提塔重馏 分尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自加氢脱硫汽提塔重馏分尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9008,7 +8948,7 @@
     {
       "INCI_Name": "Gases (petroleum), hydrocracking depropaniser off, hydrocarbon-rich (CAS No. 68513-16-6), if they contain> 0.1%(w/w) butadiene",
       "CAS_No": "68513-16-6",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富碳氢汽油(石油), 来自加氢裂解脱丙 烷塔尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富碳氢汽油(石油), 来自加氢裂解脱丙烷塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9044,7 +8984,7 @@
     {
       "INCI_Name": "Gases (petroleum), hydrogenator effluent flash drum off (CAS No. 92045-18-6), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "92045-18-6",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自加氢流出液闪蒸槽尾 气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自加氢流出液闪蒸槽尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9068,7 +9008,7 @@
     {
       "INCI_Name": "Gases (petroleum), hydrotreated sour kerosine depentaniser stabiliser off (CAS No. 68911-58-0), if they contain> 0.1%(w/w) butadiene",
       "CAS_No": "68911-58-0",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自加氢酸化煤油脱戊烷 稳定塔的尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自加氢酸化煤油脱戊烷稳定塔的尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9092,7 +9032,7 @@
     {
       "INCI_Name": "Gases (petroleum), hydrotreater blend oil recycle, hydrogen-nitrogen-rich (CAS No. 68477-98-5), if they contain> 0.1%(w/w) butadiene",
       "CAS_No": "68477-98-5",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富氢-氮汽油(石油), 来自循环加氢调和 油",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富氢-氮汽油(石油), 来自循环加氢调和油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9102,9 +9042,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), isomerised naphtha fractionator, C -rich, hydrogen sulfide-free (CAS No. 4 68477-99-6), if they contain > 0.1%(w/w) butadiene",
+      "INCI_Name": "Gases (petroleum), isomerised naphtha fractionator, C4-rich, hydrogen sulfide-free (CAS No. 68477-99-6), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68477-99-6",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的无硫化氢富 C 汽油(石油), 来自异构化 4 石脑油分馏塔",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的无硫化氢富 C4汽油(石油), 来自异构化石脑油分馏塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9128,7 +9068,7 @@
     {
       "INCI_Name": "Gases (petroleum), light straight run gasoline fractionation stabiliser off (CAS No. 68919-05-1), if they contain> 0.1%(w/w)butadiene",
       "CAS_No": "68919-05-1",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自轻直馏汽油分馏稳定 塔尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自轻直馏汽油分馏稳定塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9140,7 +9080,7 @@
     {
       "INCI_Name": "Gases (petroleum), light straight-run naphtha stabiliser off (CAS No. 68513-17-7), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68513-17-7",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自轻直馏石脑油稳定塔 尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自轻直馏石脑油稳定塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9152,7 +9092,7 @@
     {
       "INCI_Name": "Gases (petroleum), naphtha steam cracking high-pressure residual (CAS No. 92045-19-7), if they contain > 0.1%(w/w)butadiene",
       "CAS_No": "92045-19-7",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自石脑油蒸汽裂解的高 压残液",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自石脑油蒸汽裂解的高压残液",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9164,7 +9104,7 @@
     {
       "INCI_Name": "Gases (petroleum), naphtha unifiner desulfurisation stripper off (CAS No. 68919-06-2), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68919-06-2",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自石脑油精制脱硫汽提 塔尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自石脑油精制脱硫汽提塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9188,7 +9128,7 @@
     {
       "INCI_Name": "Gases (petroleum), platformer products separator off (CAS No. 68814-90-4), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68814-90-4",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的汽油(石油), 来自铂重整产品分离塔尾 气",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的汽油(石油), 来自铂重整产品分离塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9200,7 +9140,7 @@
     {
       "INCI_Name": "Gases (petroleum), platformer stabiliser off, light ends fractionation (CAS No. 68919-07-3), if they contain> 0.1%(w/w) butadiene",
       "CAS_No": "68919-07-3",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自轻馏分分馏的铂重整 稳定塔尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自轻馏分分馏的铂重整稳定塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9212,7 +9152,7 @@
     {
       "INCI_Name": "Gases (petroleum), preflash tower off, crude distn(CAS No. 68919-08-4), if they contain > 0.1%(w/w)butadiene",
       "CAS_No": "68919-08-4",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自原油蒸馏的预闪蒸塔 尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自原油蒸馏的预闪蒸塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9260,7 +9200,7 @@
     {
       "INCI_Name": "Gases (petroleum), reformer effluent high-pressure flash drum off (CAS No. 68513-18-8), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68513-18-8",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自重整流出液高压闪蒸 槽尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自重整流出液高压闪蒸槽尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9272,7 +9212,7 @@
     {
       "INCI_Name": "Gases (petroleum), reformer effluent low-pressure flash drum off (CAS No. 68513-19-9), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68513-19-9",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自重整流出液低压闪蒸 槽尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自重整流出液低压闪蒸槽尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9332,7 +9272,7 @@
     {
       "INCI_Name": "Gases (petroleum), residue visbreaking off (CAS No. 92045-20-0), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "92045-20-0",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自残渣减粘轻度裂解尾 气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自残渣减粘轻度裂解尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9344,7 +9284,7 @@
     {
       "INCI_Name": "Gases (petroleum), secondary absorber off, fluidised catalytic cracker overheads fractionator (CAS No .68602-84-6), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68602-84-6",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解塔顶馏 出物分馏塔的二级吸收塔尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解塔顶馏出物分馏塔的二级吸收塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9356,7 +9296,7 @@
     {
       "INCI_Name": "Gases (petroleum), sponge absorber off, fluidised catalytic cracker and gas oil desulfuriser overhead fractionation(CAS No. 68955-33-9), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68955-33-9",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解及柴油 脱硫塔顶馏分分馏的海绵吸收塔尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自流化催化裂解及柴油脱硫塔顶馏分分馏的海绵吸收塔尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9366,9 +9306,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), steam-cracker C -rich (CAS No. 92045-22-2), if they contain > 0.1%(w/w) butadiene 3",
+      "INCI_Name": "Gases (petroleum), steam-cracker C3-rich (CAS No. 92045-22-2), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "92045-22-2",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的蒸汽裂解富C 汽油(石油) 3",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的蒸汽裂解富C3汽油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9378,9 +9318,9 @@
       }
     },
     {
-      "INCI_Name": "Gases (petroleum), straight-run naphtha catalytic reformer stabiliser overhead (CAS No. 68955-34-0), if",
+      "INCI_Name": "Gases (petroleum), straight-run naphtha catalytic reformer stabiliser overhead (CAS No. 68955-34-0), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68955-34-0",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自直馏石脑油催化重整",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自直馏石脑油催化重整稳定塔塔顶馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9390,21 +9330,9 @@
       }
     },
     {
-      "INCI_Name": "they contain > 0.1%(w/w) butadiene",
-      "CAS_No": "",
-      "CN_Name": "稳定塔塔顶馏分",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "表2-1 化妝品禁用組分",
-      "_original": {
-        "reference_number": "",
-        "jurisdiction": "CN"
-      }
-    },
-    {
       "INCI_Name": "Gases (petroleum), straight-run naphtha catalytic reforming off (CAS No. 68919-09-5), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68919-09-5",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自直馏石脑油催化重整 尾气",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的汽油(石油), 来自直馏石脑油催化重整尾气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9786,9 +9714,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , solvent-extd light naphthenic (CAS No. 97722-08-2), except if the full refining 11-17 history is known and it can be shown that the substance from which it is produced is not a carcinogen",
+      "INCI_Name": "Hydrocarbons, C11-17, solvent-extd light naphthenic (CAS No. 97722-08-2), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97722-08-2",
-      "CN_Name": "来自溶剂萃取的轻环烷烃 C 碳氢化合物, 除非清楚全部精炼过程 11-17 并且能够证明所获得的物质不是致癌物",
+      "CN_Name": "来自溶剂萃取的轻环烷烃 C11-17碳氢化合物, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9798,9 +9726,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , hydrotreated paraffinic, distn lights (CAS No. 97675-86-0), except if the full 12-20 refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
+      "INCI_Name": "Hydrocarbons, C12-20, hydrotreated paraffinic, distn lights (CAS No. 97675-86-0), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97675-86-0",
-      "CN_Name": "来自加氢石蜡轻馏分的 C 碳氢化合物, 除非清楚全部精炼过程并 12-20 且能够证明所获得的物质不是致癌物",
+      "CN_Name": "来自加氢石蜡轻馏分的 C12-20碳氢化合物, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9810,9 +9738,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C (CAS No. 68527-16-2), if they contain > 0.1%(w/w) butadiene 1-3",
+      "INCI_Name": "Hydrocarbons, C1-3 (CAS No. 68527-16-2), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68527-16-2",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 碳氢化合物 1-3",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C1-3碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9822,9 +9750,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , solvent-extd light naphthenic (CAS No. 97722-09-3), if they contain > 3 % (w/w) 13-27 DMSO extract",
+      "INCI_Name": "Hydrocarbons, C13-27, solvent-extd light naphthenic (CAS No. 97722-09-3), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97722-09-3",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自溶剂 13-27 提取的轻环烷",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C13-27碳氢化合物, 来自溶剂提取的轻环烷",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9834,9 +9762,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , arom-rich, solvent-extd naphthenic distillate (CAS No. 95371-04-3), if they 13-30 contain> 3 % (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C13-30, arom-rich, solvent-extd naphthenic distillate (CAS No. 95371-04-3), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "95371-04-3",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自富芳 13-30 烃的溶剂提取的环烷馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C13-30碳氢化合物, 来自富芳烃的溶剂提取的环烷馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9846,9 +9774,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C (CAS No. 68514-31-8), if they contain > 0.1%(w/w) butadiene 1-4",
+      "INCI_Name": "Hydrocarbons, C1-4 (CAS No. 68514-31-8), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68514-31-8",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 碳氢化合物 1-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C1-4碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9858,9 +9786,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , debutaniser fraction (CAS No. 68527-19-5), if they contain > 0.1%(w/w) butadiene 1-4",
+      "INCI_Name": "Hydrocarbons, C1-4, debutaniser fraction (CAS No. 68527-19-5), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68527-19-5",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的脱丁烷馏分C 碳氢化合物 1-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的脱丁烷馏分C1-4碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9870,9 +9798,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , sweetened (CAS No. 68514-36-3), if they contain > 0.1%(w/w) butadiene 1-4",
+      "INCI_Name": "Hydrocarbons, C1-4, sweetened (CAS No. 68514-36-3), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68514-36-3",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的脱硫C 碳氢化合物 1-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的脱硫C1-4碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9882,9 +9810,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , solvent-extd light naphthenic (CAS No. 97722-10-6), if they contain > 3 % (w/w) 14-29 DMSO extract",
+      "INCI_Name": "Hydrocarbons, C14-29, solvent-extd light naphthenic (CAS No. 97722-10-6), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97722-10-6",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自溶剂 14-29 提取的轻环烷",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C14-29碳氢化合物, 来自溶剂提取的轻环烷",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9894,9 +9822,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , hydrotreated middle distillate, distn Lights (CAS No. 97675-85-9), except if the 16-20 full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
+      "INCI_Name": "Hydrocarbons, C16-20, hydrotreated middle distillate, distn Lights (CAS No. 97675-85-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97675-85-9",
-      "CN_Name": "来自加氢中间馏分的轻 C 碳氢化合物, 除非清楚全部精炼过程并 16-20 且能够证明所获得的物质不是致癌物",
+      "CN_Name": "来自加氢中间馏分的轻 C16-20碳氢化合物, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9906,9 +9834,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , arom rich, solvent-extd naphthenic distillate (CAS No. 95371-05-4), if they 16-32 contain> 3 % (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C16-32, arom rich, solvent-extd naphthenic distillate (CAS No. 95371-05-4), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "95371-05-4",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自富芳 16-32 烃的溶剂提取的环烷馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C16-32碳氢化合物, 来自富芳烃的溶剂提取的环烷馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9918,9 +9846,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , hydrotreated distillates, distn Lights (CAS No .97862-82-3), if they contain > 3 % 17-30 (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C17-30, hydrotreated distillates, distn Lights (CAS No .97862-82-3), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97862-82-3",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自加氢 17-30 蒸馏的轻馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C17-30碳氢化合物, 来自加氢蒸馏的轻馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9930,9 +9858,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , hydrotreated solvent-deasphalted atm distn residue, distn lights (CAS No. 17-30 97675-87-1), if they contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C17-30, hydrotreated solvent-deasphalted atm distn residue, distn lights (CAS No. 97675-87-1), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97675-87-1",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自加氢 17-30 溶剂脱沥青常压蒸馏的残液的轻馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C17-30碳氢化合物, 来自加氢溶剂脱沥青常压蒸馏的残液的轻馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9942,9 +9870,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , hydrotreated solvent-deasphalted distn residue, vacuum distn lights (CAS No. 17-40 97722-06-0), if they contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C17-40, hydrotreated solvent-deasphalted distn residue, vacuum distn lights (CAS No. 97722-06-0), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97722-06-0",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自加氢 17-40 溶剂脱沥青蒸馏残液的减压蒸馏轻馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C17-40碳氢化合物, 来自加氢溶剂脱沥青蒸馏残液的减压蒸馏轻馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9954,9 +9882,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , residual oil hydrogenation vacuum distillate (CAS No. 93924-61-9), if they 20-50 contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C20-50, residual oil hydrogenation vacuum distillate (CAS No. 93924-61-9), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "93924-61-9",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自残油 20-50 的氢化减压馏分",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C20-50碳氢化合物, 来自残油的氢化减压馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9966,9 +9894,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , solvent dewaxed heavy paraffinic, hydrotreated (CAS No. 90640-95-2), if they 20-50 contain> 3 % (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C20-50, solvent dewaxed heavy paraffinic, hydrotreated (CAS No. 90640-95-2), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "90640-95-2",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的氢化的溶剂脱蜡重石蜡 C 20-50 碳氢化合物",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的氢化的溶剂脱蜡重石蜡 C20-50碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9978,9 +9906,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , hydrotreated (CAS No. 97926-70-0), if they contain > 3 % (w/w) DMSO extract 20-58",
+      "INCI_Name": "Hydrocarbons, C20-58, hydrotreated (CAS No. 97926-70-0), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97926-70-0",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的加氢C 碳氢化合物 20-58",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的加氢C20-58碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -9990,9 +9918,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C (CAS No. 68606-25-7), if they contain > 0.1%(w/w) butadiene 2-4",
+      "INCI_Name": "Hydrocarbons, C2-4 (CAS No. 68606-25-7), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68606-25-7",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 碳氢化合物 2-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C2-4碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10002,9 +9930,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , C3-rich (CAS No. 68476-49-3), if they contain > 0.1%(w/w) butadiene 2-4",
+      "INCI_Name": "Hydrocarbons, C2-4, C3-rich (CAS No. 68476-49-3), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68476-49-3",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)富C 的C 碳氢化合物 3 2-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)富C3的C2-4碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10014,9 +9942,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , arom.Rich (CAS No. 97722-04-8) 26-55",
+      "INCI_Name": "Hydrocarbons, C26-55, arom.Rich (CAS No. 97722-04-8)",
       "CAS_No": "97722-04-8",
-      "CN_Name": "富含芳烃的C 碳氢化合物 26-55",
+      "CN_Name": "富含芳烃的C26-55碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10026,9 +9954,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , dearomatised (CAS No. 97862-81-2), if they contain > 3 % (w/w) DMSO extract 27-42",
+      "INCI_Name": "Hydrocarbons, C27-42, dearomatised (CAS No. 97862-81-2), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97862-81-2",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的脱芳构化C 碳氢化合物 27-42",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的脱芳构化C27-42碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10038,9 +9966,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , naphthenic (CAS No. 97926-71-1), if they contain > 3 % (w/w) DMSO extract 27-42",
+      "INCI_Name": "Hydrocarbons, C27-42, naphthenic (CAS No. 97926-71-1), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97926-71-1",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的C 环烷烃碳氢化合物 27-42",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的C27-42环烷烃碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10050,9 +9978,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , dearomatised (CAS No. 97926-68-6), if they contain > 3 % (w/w) DMSO extract 27-45",
+      "INCI_Name": "Hydrocarbons, C27-45, dearomatised (CAS No. 97926-68-6), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97926-68-6",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的脱芳构化C 碳氢化合物 27-45",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的脱芳构化C27-45碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10062,9 +9990,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , naphthenic vacuum distn (CAS No. 97862-83-4), if they contain > 3 % (w/w) 27-45 DMSO extract",
+      "INCI_Name": "Hydrocarbons, C27-45, naphthenic vacuum distn (CAS No. 97862-83-4), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97862-83-4",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自环烷 27-45 减压蒸馏",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C27-45碳氢化合物, 来自环烷减压蒸馏",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10074,9 +10002,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C (CAS No. 68606-26-8), if they contain > 0.1%(w/w) butadiene 3",
+      "INCI_Name": "Hydrocarbons, C3 (CAS No. 68606-26-8), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68606-26-8",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 碳氢化合物 3",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C3碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10086,9 +10014,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C (CAS No. 68476-40-4), if they contain > 0.1%(w/w) butadiene 3-4",
+      "INCI_Name": "Hydrocarbons, C3-4 (CAS No. 68476-40-4), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68476-40-4",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 碳氢化合物 3-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C3-4碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10098,9 +10026,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C -rich, petroleum distillate (CAS No. 68512-91-4), if they contain > 0.1%(w/w) 3-4 butadiene",
+      "INCI_Name": "Hydrocarbons, C3-4-rich, petroleum distillate (CAS No. 68512-91-4), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68512-91-4",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的碳氢化合物, 来自富C 的石油馏分 3-4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的碳氢化合物, 来自富C3-4的石油馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10110,9 +10038,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , hydrotreated deasphalted vacuum distn Residues (CAS No. 95371-08-7), if they 37-65 contain> 3 % (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C37-65, hydrotreated deasphalted vacuum distn Residues (CAS No. 95371-08-7), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "95371-08-7",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自加氢 37-65 脱沥青的减压蒸馏的残液",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C37-65碳氢化合物, 来自加氢脱沥青的减压蒸馏的残液",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10122,9 +10050,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , dewaxed deasphalted hydrotreated vacuum distn Residues (CAS No. 95371-07-6), 37-68 if they contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Hydrocarbons, C37-68, dewaxed deasphalted hydrotreated vacuum distn Residues (CAS No. 95371-07-6), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "95371-07-6",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 碳氢化合物, 来自脱蜡 37-68 脱沥青加氢的减压蒸馏的残液",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C37-68碳氢化合物, 来自脱蜡脱沥青加氢的减压蒸馏的残液",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10134,9 +10062,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C (CAS No. 87741-01-3), if they contain > 0.1%(w/w) butadiene 4",
+      "INCI_Name": "Hydrocarbons, C4 (CAS No. 87741-01-3), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "87741-01-3",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 碳氢化合物 4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C4碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10146,9 +10074,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , 1,3-butadiene- and isobutene-free (CAS No. 95465-89-7), if they contain > 4 0.1%(w/w) butadiene",
+      "INCI_Name": "Hydrocarbons, C4, 1,3-butadiene- and isobutene-free (CAS No. 95465-89-7), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "95465-89-7",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的无1,3-丁二烯和异丁烯的C 碳氢化合物 4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的无1,3-丁二烯和异丁烯的C4碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10158,9 +10086,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C , steam-cracker distillate (CAS No. 92045-23-3), if they contain > 0.1%(w/w) 4 butadiene",
+      "INCI_Name": "Hydrocarbons, C4, steam-cracker distillate (CAS No. 92045-23-3), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "92045-23-3",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的蒸汽裂解C 馏分的碳氢化合物 4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的蒸汽裂解C4馏分的碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10170,9 +10098,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons, C (CAS No. 68476-42-6), if they contain > 0.1%(w/w) butadiene 4-5",
+      "INCI_Name": "Hydrocarbons, C4-5 (CAS No. 68476-42-6), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68476-42-6",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的C 碳氢化合物 4-5",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的C4-5碳氢化合物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10184,7 +10112,7 @@
     {
       "INCI_Name": "Hydrocarbons, hydrocracked paraffinic distn residues, solvent-dewaxed (CAS No. 93763-38-3), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "93763-38-3",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的碳氢化合物, 来自溶剂脱蜡的 加氢裂的石蜡蒸馏残液",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的碳氢化合物, 来自溶剂脱蜡的加氢裂的石蜡蒸馏残液",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10194,9 +10122,9 @@
       }
     },
     {
-      "INCI_Name": "Hydrocarbons,C , solvent-dewaxed hydrocracked paraffinic distn.Residue (CAS No. 97675-88-2) 16-20",
+      "INCI_Name": "Hydrocarbons,C16-20, solvent-dewaxed hydrocracked paraffinic distn.Residue (CAS No. 97675-88-2)",
       "CAS_No": "97675-88-2",
-      "CN_Name": "C 碳氢化合物, 来自溶剂脱蜡、加氢裂解的烷烃蒸馏残液 16-20",
+      "CN_Name": "C16-20碳氢化合物, 来自溶剂脱蜡、加氢裂解的烷烃蒸馏残液",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10628,7 +10556,7 @@
     {
       "INCI_Name": "Lubricating greases (CAS No. 74869-21-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "74869-21-9",
-      "CN_Name": "润滑脂, 除非清楚全部精炼过程并且能够证明所获得的物质不是致 癌物",
+      "CN_Name": "润滑脂, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10664,7 +10592,7 @@
     {
       "INCI_Name": "Lubricating oils (petroleum), C>25, solvent-extd, deasphalted, dewaxed, hydrogenated (CAS No. 101316-69-2), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "101316-69-2",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂萃取、脱沥青、脱蜡加氢 处理的碳原子数大于25的润滑油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的溶剂萃取、脱沥青、脱蜡加氢处理的碳原子数大于25的润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10674,9 +10602,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , hydrotreated neutral oil-based (CAS No. 72623-86-0), if they 15-30 contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C15-30, hydrotreated neutral oil-based (CAS No. 72623-86-0), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "72623-86-0",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w) 的加氢中性油基高粘 C 润 15-30 滑油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w) 的加氢中性油基高粘 C15-30润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10686,9 +10614,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , solvent-extd, dewaxed, hydrogenated (CAS No. 101316-70-5), if 17-32 they contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C17-32, solvent-extd, dewaxed, hydrogenated (CAS No. 101316-70-5), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "101316-70-5",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂萃取、脱蜡加氢的 C 17-32 润滑油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂萃取、脱蜡加氢的 C17-32润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10698,9 +10626,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , solvent-extd, dewaxed, hydrotreated (CAS No. 92045-42-6), if they 17-35 contain> 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C17-35, solvent-extd, dewaxed, hydrotreated (CAS No. 92045-42-6), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "92045-42-6",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢的溶剂萃取及脱蜡的 C 润滑油(石油) 17-35",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢的溶剂萃取及脱蜡的C17-35润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10710,9 +10638,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , hydrocracked solvent-dewaxed (CAS No. 97488-95-4), if they 18-27 contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C18-27, hydrocracked solvent-dewaxed (CAS No. 97488-95-4), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "97488-95-4",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的加氢裂解溶剂脱蜡的C 润 18-27 滑油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的加氢裂解溶剂脱蜡的C18-27润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10722,9 +10650,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , solvent-dewaxed hydrocracked distillate-based (CAS No. 18-40 94733-15-0), if they contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C18-40, solvent-dewaxed hydrocracked distillate-based (CAS No. 94733-15-0), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "94733-15-0",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 润滑油, 以溶剂脱蜡的 18-40 加氢裂解轻馏分为基础",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C18-40润滑油, 以溶剂脱蜡的加氢裂解轻馏分为基础",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10734,9 +10662,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , solvent-dewaxed hydrogenated raffinate-based (CAS No. 18-40 94733-16-1), if they contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C18-40, solvent-dewaxed hydrogenated raffinate-based (CAS No. 94733-16-1), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "94733-16-1",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C 润滑油, 以溶剂脱蜡的 18-40 加氢残油为基础",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的 C18-40润滑油, 以溶剂脱蜡的加氢残油为基础",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10746,9 +10674,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , solvent-extd, dewaxed, hydrogenated (CAS No. 101316-71-6), if 20-35 they contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C20-35, solvent-extd, dewaxed, hydrogenated (CAS No. 101316-71-6), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "101316-71-6",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂萃取、脱蜡加氢的 C 20-35 润滑油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂萃取、脱蜡加氢的 C20-35润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10758,9 +10686,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , hydrotreated neutral oil-based (CAS No. 72623- 87-1), if they 20-50 contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C20-50, hydrotreated neutral oil-based (CAS No. 72623- 87-1), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w) 的加氢中性油基高粘 C 润 20-50 滑油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w) 的加氢中性油基高粘 C20-50润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10770,9 +10698,9 @@
       }
     },
     {
-      "INCI_Name": "Lubricating oils (petroleum), C , hydrotreated neutral oil-based, high-viscosity (CAS No. 20-50",
-      "CAS_No": "",
-      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的加氢中性油基高粘C 润滑 20-50",
+      "INCI_Name": "Lubricating oils (petroleum), C20-50, hydrotreated neutral oil-based, high-viscosity (CAS No. 72623-85-9), if they contain > 3 % (w/w) DMSO extract",
+      "CAS_No": "72623-85-9",
+      "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的加氢中性油基高粘C20-50润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10782,21 +10710,9 @@
       }
     },
     {
-      "INCI_Name": "72623-85-9), if they contain > 3 % (w/w) DMSO extract",
-      "CAS_No": "72623-85-9",
-      "CN_Name": "油(石油)",
-      "Status": "PROHIBITED",
-      "Table_Type": "prohibited",
-      "Legal_Basis": "表2-1 化妝品禁用組分",
-      "_original": {
-        "reference_number": "",
-        "jurisdiction": "CN"
-      }
-    },
-    {
-      "INCI_Name": "Lubricating oils (petroleum), C , solvent-extd, dewaxed, hydrogenated (CAS No. 101316-72-7), if 24-50 they contain > 3 % (w/w) DMSO extract",
+      "INCI_Name": "Lubricating oils (petroleum), C24-50, solvent-extd, dewaxed, hydrogenated (CAS No. 101316-72-7), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "101316-72-7",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂萃取、脱蜡加氢的 C 24-50 润滑油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂萃取、脱蜡加氢的 C24-50润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10808,7 +10724,7 @@
     {
       "INCI_Name": "Lubricating oils (petroleum), hydrocracked nonarom solvent-deparaffined (CAS No. 92045-43-7), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "92045-43-7",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢裂解非芳香性的溶剂脱 石蜡处理的润滑油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢裂解非芳香性的溶剂脱石蜡处理的润滑油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -10868,7 +10784,7 @@
     {
       "INCI_Name": "Materials with bovine source: brain, eyes, spinal cord, skull, vertebra (not including caudal vertebrae), spinal column, tonsil, terminal ileum, dorsal root ganglion, ganglion nervi trigemini, blood and blood products, tongue (tongue muscle with calicle mamillary process).Materials with ovine source: skull (including brain, ganglion and eyes), spinal column (including ganglion and spinal cord), tonsil, thymus, spleen, small intestine, adrenal gland, pancreatic gland, liver and their proteinic products, blood and blood products, tongue (tongue muscle with calicle mamillary process).However, the restricted materials listed in Notification No 116 issued by Ministry of Health in 2007(gelatin and collagen derived from bovine bones, beef tallow and dicalcium phosphate containing proteins, derivatives of beef tallow containing proteins) may be used, if the following have been processed during their manufacturing and can be strictly certified by the producer:a) Gelatin and collagen derived from bovine bones, the bones (not including skull and vertebra) must go through the following process: 1) High pressure washing (degreasing); 2) Acid washing to intenerate and remove minerals; 3) Long-time alkali processing; 4) Filtration; 5) Continue sterilizing at or above 138℃ for no less than 4 seconds, or other equivalent disinfecting methods.b) Beef tallow and dicalcium phosphate containing proteins, they must go through pre-killing and post-killing quarantines and are obtained after removing specific high-risk materials such as brain,eyes, spinal cord, spinal column, tonsil, and terminal ileum.c) Derivatives of beef tallow containing proteins, they must be produced in high-temperature and high- pressure hydrolyzed, saponified and transesterification methods.",
       "CAS_No": "",
-      "CN_Name": "牛源性物质：脑、眼、脊髓、头骨、脊椎骨(不包括尾椎骨)、脊柱、 扁桃体、回肠末端、背根神经节、三叉神经节、血液和血液制品、舌 (指舌肌含有杯状乳突)；羊源性物质：头骨(包括脑、神经节和眼)、 脊柱(包括神经节和脊髓)、扁桃体、胸腺、脾脏、小肠、肾上腺、胰 腺、肝脏以及这些组织制备的蛋白制品，血液和血液制品、舌(指舌 肌含有杯状乳突)；但是，卫生部2007年第116号公告中的限用牛源 性物质(骨制明胶和胶原、含蛋白的牛油脂和磷酸二钙、含蛋白的牛 油脂衍生物)可以使用, 如果生产者使用下述方法, 并且是严格保证 的：1.骨制明胶和胶原, 原料骨(不包括头骨和椎骨)需经以下程序进行 加工处理： (1) 高压冲洗(脱脂)； (2) 酸洗软化, 去除矿物质； (3) 长时间碱处理； (4) 过滤； (5) 138℃以上至少灭菌消毒4s，或使用 可降低感染性的其他等效方法。 2.含蛋白的牛油脂和磷酸二钙，须 来源于经过宰前和宰后检验的牛，并剔除了脑、眼、脊髓、脊柱、扁 桃体、回肠末端等特殊风险物质。3.含蛋白的牛油脂衍生物， 需经 高温、高压的水解、皂化和酯交换方法生产。",
+      "CN_Name": "牛源性物质：脑、眼、脊髓、头骨、脊椎骨(不包括尾椎骨)、脊柱、扁桃体、回肠末端、背根神经节、三叉神经节、血液和血液制品、舌(指舌肌含有杯状乳突)；羊源性物质：头骨(包括脑、神经节和眼)、脊柱(包括神经节和脊髓)、扁桃体、胸腺、脾脏、小肠、肾上腺、胰腺、肝脏以及这些组织制备的蛋白制品，血液和血液制品、舌(指舌肌含有杯状乳突)；但是，卫生部2007年第116号公告中的限用牛源性物质(骨制明胶和胶原、含蛋白的牛油脂和磷酸二钙、含蛋白的牛油脂衍生物)可以使用, 如果生产者使用下述方法, 并且是严格保证的：1.骨制明胶和胶原, 原料骨(不包括头骨和椎骨)需经以下程序进行加工处理： (1) 高压冲洗(脱脂)； (2) 酸洗软化, 去除矿物质； (3)长时间碱处理； (4) 过滤； (5) 138℃以上至少灭菌消毒4s，或使用可降低感染性的其他等效方法。 2.含蛋白的牛油脂和磷酸二钙，须来源于经过宰前和宰后检验的牛，并剔除了脑、眼、脊髓、脊柱、扁桃体、回肠末端等特殊风险物质。3.含蛋白的牛油脂衍生物， 需经高温、高压的水解、皂化和酯交换方法生产。",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11096,7 +11012,7 @@
     {
       "INCI_Name": "(Methylenebis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyr idine-5,3-diyl)))-1,1’-dipyridinium dichloride dihydrochloride (EC No. 401-500-5)",
       "CAS_No": "",
-      "CN_Name": "(亚甲基双(4,1-亚苯基偶氮(1-(3-(二甲基氨基)丙基)-1,2-二氢化-6-羟基 -4-甲基-2-氧代嘧啶-5,3-二基)))-1,1’-二吡啶盐的二氯化物二盐酸化物",
+      "CN_Name": "(亚甲基双(4,1-亚苯基偶氮(1-(3-(二甲基氨基)丙基)-1,2-二氢化-6-羟基-4-甲基-2-氧代嘧啶-5,3-二基)))-1,1’-二吡啶盐的二氯化物二盐酸化物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11192,7 +11108,7 @@
     {
       "INCI_Name": "Mineral wool,with the exception of those specified elsewhere in this Standard; (Man-made vitreous (silicate) fibres with random orientation with alkaline oxide and alkali earth oxide (NaO+KO+CaO+MgO+BaO) content greater than 18% by weight) 2 2",
       "CAS_No": "",
-      "CN_Name": "矿石棉, (不规则晶体排列, 且碱金属氧化物和碱土金属氧化物(NaO 2 + KO + CaO + MgO + BaO)含量大于18%(以重量计)的人造玻璃质 2 (硅酸盐)纤维), 在本规范中别处详细说明的那些除外",
+      "CN_Name": "矿石棉, (不规则晶体排列, 且碱金属氧化物和碱土金属氧化物(NaO2 + KO + CaO + MgO + BaO)含量大于18%(以重量计)的人造玻璃质2 (硅酸盐)纤维), 在本规范中别处详细说明的那些除外",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11384,7 +11300,7 @@
     {
       "INCI_Name": "N-(3-carbamoyl-3,3-diphenylpropyl)-N,N-diisopropylmethyl-ammonium salts, e.g. Isopropamide iodide (INN) (CAS No. 71-81-8)",
       "CAS_No": "71-81-8",
-      "CN_Name": "N-(3-氨甲酰基-3,3-二苯丙基)-N,N-二异丙基甲基铵盐类, 如: 异丙碘 铵",
+      "CN_Name": "N-(3-氨甲酰基-3,3-二苯丙基)-N,N-二异丙基甲基铵盐类, 如: 异丙碘铵",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11408,7 +11324,7 @@
     {
       "INCI_Name": "N-(6-((2-Chloro-4-hydroxyphenyl)imino)-4-methoxy-3-oxo-1,4-cyclohexadien-1-yl)acetamide (HC Yellow No. 8) (CAS No. 66612-11-1)and its salts",
       "CAS_No": "66612-11-1",
-      "CN_Name": "N-(6-((2-氯-4-羟基苯基)亚氨基)-4-甲氧基-3-氧代-1,4-环己二烯-1-基) 乙酰胺(HC 黄 No. 8)及其盐类",
+      "CN_Name": "N-(6-((2-氯-4-羟基苯基)亚氨基)-4-甲氧基-3-氧代-1,4-环己二烯-1-基)乙酰胺(HC 黄 No. 8)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11696,7 +11612,7 @@
     {
       "INCI_Name": "Naphtha (petroleum), solvent-refined hydrodesulfurised heavy (CAS No. 97488-96-5), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97488-96-5",
-      "CN_Name": "溶剂精制、加氢脱硫的重石脑油(石油), 除非清楚全部精炼过程并且 能够证明所获得的物质不是致癌物",
+      "CN_Name": "溶剂精制、加氢脱硫的重石脑油(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11720,7 +11636,7 @@
     {
       "INCI_Name": "Naphthenic oils (petroleum), catalytic dewaxed heavy (CAS No. 64742-68-3), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-68-3",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的催化脱蜡处理的重环烷油(石 油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的催化脱蜡处理的重环烷油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11732,7 +11648,7 @@
     {
       "INCI_Name": "Naphthenic oils (petroleum), catalytic dewaxed light (CAS No. 64742-69-4), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-69-4",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的催化脱蜡处理的轻环烷油(石 油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的催化脱蜡处理的轻环烷油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11744,7 +11660,7 @@
     {
       "INCI_Name": "Naphthenic oils (petroleum), complex dewaxed heavy (CAS No. 64742-75-2), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-75-2",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的复合脱蜡处理的重环烷油(石 油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的复合脱蜡处理的重环烷油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -11756,7 +11672,7 @@
     {
       "INCI_Name": "Naphthenic oils (petroleum), complex dewaxed light (CAS No. 64742-76-3), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-76-3",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的复合脱蜡处理的轻环烷油(石 油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的复合脱蜡处理的轻环烷油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12008,7 +11924,7 @@
     {
       "INCI_Name": "Nitrosamines e.g. Dimethylnitrosoamine; Nitrosodipropylamine; 2,2'-Nitrosoimino)bisethanol (CAS No. 62-75-9 / CAS No. 621-64-7 / CAS No. 1116-54-7)",
       "CAS_No": "62-75-9",
-      "CN_Name": "亚硝胺类, 如: N-亚硝基二甲胺、N-亚硝基二丙胺、N-亚硝基二乙醇 胺",
+      "CN_Name": "亚硝胺类, 如: N-亚硝基二甲胺、N-亚硝基二丙胺、N-亚硝基二乙醇胺",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12044,7 +11960,7 @@
     {
       "INCI_Name": "N-Methyl-1,4-diaminoanthraquinone, reaction products with epichlorohydrin and monoethanolamine (HC Blue No. 4) (CAS No. 158571-57-4) and its salts",
       "CAS_No": "158571-57-4",
-      "CN_Name": "HC蓝NO. 4 (N-甲基-1,4-二氨基蒽醌和乙醇胺、表氯醇的反应产物) 及其盐类",
+      "CN_Name": "HC蓝NO. 4 (N-甲基-1,4-二氨基蒽醌和乙醇胺、表氯醇的反应产物)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12344,7 +12260,7 @@
     {
       "INCI_Name": "Paraffin oils (petroleum), catalytic dewaxed heavy (CAS No. 64742-70-7), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-70-7",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的催化脱蜡处理的重石蜡油(石 油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的催化脱蜡处理的重石蜡油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12356,7 +12272,7 @@
     {
       "INCI_Name": "Paraffin oils (petroleum), catalytic dewaxed light (CAS No. 64742-71-8), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "64742-71-8",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的催化脱蜡处理的轻石蜡油(石 油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的催化脱蜡处理的轻石蜡油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12368,7 +12284,7 @@
     {
       "INCI_Name": "Paraffin oils (petroleum), solvent-refined dewaxed heavy (CAS No. 92129-09-4), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "92129-09-4",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂精制的脱蜡重石蜡油(石 油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的溶剂精制的脱蜡重石蜡油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12392,7 +12308,7 @@
     {
       "INCI_Name": "Paraffin waxes (coal), brown-coal high-temp tar, carbon-treated (CAS No. 97926-76-6), if they contain > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "97926-76-6",
-      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体石蜡, 来自活性炭处理的褐 煤高温煤焦油",
+      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体石蜡, 来自活性炭处理的褐煤高温煤焦油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12404,7 +12320,7 @@
     {
       "INCI_Name": "Paraffin waxes (coal), brown-coal high-temp tar, clay-treated (CAS No. 97926-77-7), if they contain > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "97926-77-7",
-      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体石蜡, 来自粘土处理的褐煤 高温煤焦油",
+      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体石蜡, 来自粘土处理的褐煤高温煤焦油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12416,7 +12332,7 @@
     {
       "INCI_Name": "Paraffin waxes (coal), brown-coal high-temp tar, hydrotreated (CAS No. 92045-72-2), if they contain > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "92045-72-2",
-      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体石蜡, 来自加氢处理的褐煤 高温煤焦油",
+      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体石蜡, 来自加氢处理的褐煤高温煤焦油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12428,7 +12344,7 @@
     {
       "INCI_Name": "Paraffin waxes (coal), brown-coal high-temp tar, silicic acid-treated (CAS No. 97926-78-8), if they contain> 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "97926-78-8",
-      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体石蜡, 来自硅酸处理的褐煤 高温煤焦油",
+      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体石蜡, 来自硅酸处理的褐煤高温煤焦油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12572,7 +12488,7 @@
     {
       "INCI_Name": "Petrolatum (CAS No. 8009-03-8), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "8009-03-8",
-      "CN_Name": "矿脂, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌 物",
+      "CN_Name": "矿脂, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12584,7 +12500,7 @@
     {
       "INCI_Name": "Petrolatum (petroleum), alumina-treated (CAS No. 85029-74-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "85029-74-9",
-      "CN_Name": "氧化铝处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获 得的物质不是致癌物",
+      "CN_Name": "氧化铝处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12596,7 +12512,7 @@
     {
       "INCI_Name": "Petrolatum (petroleum), carbon-treated (CAS No. 97862-97-0), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97862-97-0",
-      "CN_Name": "活性炭处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获 得的物质不是致癌物",
+      "CN_Name": "活性炭处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12608,7 +12524,7 @@
     {
       "INCI_Name": "Petrolatum (petroleum), clay-treated (CAS No. 100684-33-1), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "100684-33-1",
-      "CN_Name": "粘土处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "粘土处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12620,7 +12536,7 @@
     {
       "INCI_Name": "Petrolatum (petroleum), hydrotreated (CAS No. 92045-77-7), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "92045-77-7",
-      "CN_Name": "加氢的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得的物 质不是致癌物",
+      "CN_Name": "加氢的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12632,7 +12548,7 @@
     {
       "INCI_Name": "Petrolatum (petroleum), oxidised (CAS No. 64743-01-7), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64743-01-7",
-      "CN_Name": "氧化处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "氧化处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12644,7 +12560,7 @@
     {
       "INCI_Name": "Petrolatum (petroleum), silicic acid-treated (CAS No. 97862-98-1), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97862-98-1",
-      "CN_Name": "硅酸处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "硅酸处理的矿脂(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -12692,7 +12608,7 @@
     {
       "INCI_Name": "Petroleum gases, liquefied, sweetened, C fraction (CAS No. 92045-80-2), if they contain > 0.1%(w/w) 4 butadiene",
       "CAS_No": "92045-80-2",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的脱硫C 馏分液化石油气 4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的脱硫C4馏分液化石油气",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13350,9 +13266,9 @@
       }
     },
     {
-      "INCI_Name": "Radioactive substances(2)",
+      "INCI_Name": "Radioactive substances",
       "CAS_No": "",
-      "CN_Name": "放射性物质(2)",
+      "CN_Name": "放射性物质",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13364,7 +13280,7 @@
     {
       "INCI_Name": "Raffinates (petroleum), steam-cracked C fraction cuprous ammonium acetate extn, C and C unsatd, 4 3-5 3-5 if they contain > 0.1%(w/w) butadiene (CAS No. 97722-19-5)",
       "CAS_No": "97722-19-5",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的含饱和及不饱和C 的残油（石油）, 来 3-5 自蒸汽裂解C 馏分的乙酸亚铜铵萃取物 4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的含饱和及不饱和C3-5的残油（石油）, 来自蒸汽裂解C4馏分的乙酸亚铜铵萃取物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13400,7 +13316,7 @@
     {
       "INCI_Name": "Residual oils (petroleum), carbon-treated solvent-dewaxed (CAS No. 100684-37-5), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "100684-37-5",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的活性炭处理的溶剂脱蜡的残 油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的活性炭处理的溶剂脱蜡的残油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13410,7 +13326,7 @@
       }
     },
     {
-      "INCI_Name": "Residual oils (petroleum), catalytic dewaxed (CAS No. 91770-57-9), if they contain > 3 % (w/w) DMSO",
+      "INCI_Name": "Residual oils (petroleum), catalytic dewaxed (CAS No. 91770-57-9), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "91770-57-9",
       "CN_Name": "二甲基亚砜提取物含量大于3%(w/w)的催化脱蜡的石油残油",
       "Status": "PROHIBITED",
@@ -13436,7 +13352,7 @@
     {
       "INCI_Name": "Residual oils (petroleum), clay-treated solvent-dewaxed (CAS No. 100684-38-6), if they contain > 3 % (w/w) DMSO extract",
       "CAS_No": "100684-38-6",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的溶剂脱蜡的残油 (石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的粘土处理的溶剂脱蜡的残油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13448,7 +13364,7 @@
     {
       "INCI_Name": "Residual oils (petroleum), hydrocracked acid-treated solvent-dewaxed (CAS No. 92061-86-4), if they contain> 3 % (w/w) DMSO extract",
       "CAS_No": "92061-86-4",
-      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢裂解酸处理及溶剂脱蜡 处理的残油(石油)",
+      "CN_Name": "二甲基亚砜提取物含量大于 3%(w/w)的加氢裂解酸处理及溶剂脱蜡处理的残油(石油)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13542,9 +13458,9 @@
       }
     },
     {
-      "INCI_Name": "Residues (petroleum), alkylation splitter, C -rich (CAS No. 68513-66-6), if they contain > 0.1%(w/w) 4 butadiene",
+      "INCI_Name": "Residues (petroleum), alkylation splitter, C4-rich (CAS No. 68513-66-6), if they contain > 0.1%(w/w) butadiene",
       "CAS_No": "68513-66-6",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的来自烷基化分流塔的富C 石油残渣 4",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的来自烷基化分流塔的富C4石油残渣",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13844,7 +13760,7 @@
     {
       "INCI_Name": "Safrole except for normal content in the natural essences used and provided the concentration does not exceed: 100mg/kg in the finished product (CAS No 94-59-7)",
       "CAS_No": "94-59-7",
-      "CN_Name": "黄樟素(黄樟脑), [当加入化妆品中的天然香料中含有, 且不超过如下 浓度时除外: 化妆品成品中100mg/kg]",
+      "CN_Name": "黄樟素(黄樟脑), [当加入化妆品中的天然香料中含有, 且不超过如下浓度时除外: 化妆品成品中100mg/kg]",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13904,7 +13820,7 @@
     {
       "INCI_Name": "Slack wax (petroleum) (CAS No. 64742-61-6), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "64742-61-6",
-      "CN_Name": "软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是 致癌物",
+      "CN_Name": "软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13916,7 +13832,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), acid-treated (CAS No. 90669-77-5), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "90669-77-5",
-      "CN_Name": "酸处理的软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的 物质不是致癌物",
+      "CN_Name": "酸处理的软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13928,7 +13844,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), carbon-treated (CAS No. 100684-49-9), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "100684-49-9",
-      "CN_Name": "活性炭处理的软蜡(石油), 除非清楚全部精炼过程并且能够证明所获 得的物质不是致癌物",
+      "CN_Name": "活性炭处理的软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13940,7 +13856,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), clay-treated (CAS No. 90669-78-6), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "90669-78-6",
-      "CN_Name": "粘土处理的软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得 的物质不是致癌物",
+      "CN_Name": "粘土处理的软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13952,7 +13868,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), hydrotreated (CAS No. 92062-09-4), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "92062-09-4",
-      "CN_Name": "加氢的软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物 质不是致癌物",
+      "CN_Name": "加氢的软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13964,7 +13880,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), low-melting (CAS No. 92062-10-7), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "92062-10-7",
-      "CN_Name": "低熔点软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物 质不是致癌物",
+      "CN_Name": "低熔点软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13976,7 +13892,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), low-melting, carbon-treated (CAS No. 97863-04-2), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97863-04-2",
-      "CN_Name": "活性炭处理的低熔点软蜡(石油), 除非清楚全部精炼过程并且能够证 明所获得的物质不是致癌物",
+      "CN_Name": "活性炭处理的低熔点软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -13988,7 +13904,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), low-melting, clay-treated (CAS No. 97863-05-3), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97863-05-3",
-      "CN_Name": "粘土处理的低熔点软蜡(石油), 除非清楚全部精炼过程并且能够证明 所获得的物质不是致癌物",
+      "CN_Name": "粘土处理的低熔点软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14000,7 +13916,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), low-melting, hydrotreated (CAS No. 92062-11-8), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "92062-11-8",
-      "CN_Name": "加氢的低溶点软蜡(石油), 除非清楚全部精炼过程并且能够证明所获 得的物质不是致癌物",
+      "CN_Name": "加氢的低溶点软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14012,7 +13928,7 @@
     {
       "INCI_Name": "Slack wax (petroleum), low-melting, silicic acid-treated (CAS No. 97863-06-4), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
       "CAS_No": "97863-06-4",
-      "CN_Name": "硅酸处理的低熔点软蜡(石油), 除非清楚全部精炼过程并且能够证明 所获得的物质不是致癌物",
+      "CN_Name": "硅酸处理的低熔点软蜡(石油), 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14204,7 +14120,7 @@
     {
       "INCI_Name": "Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH groups) and their salts 2",
       "CAS_No": "",
-      "CN_Name": "磺胺类药物(磺胺和其氨基的一个或多个氢原子被取代的衍生物)及其 盐类",
+      "CN_Name": "磺胺类药物(磺胺和其氨基的一个或多个氢原子被取代的衍生物)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14228,7 +14144,7 @@
     {
       "INCI_Name": "Sympathicomimetic amines acting on the central nervous system and the medicins, natural and synthetic, controlled by the Drug Administration Law of China (except caffien(CAS No. 300-62-9))",
       "CAS_No": "300-62-9",
-      "CN_Name": "对中枢神经系统起作用的拟交感胺类和中国卫生部发布的管制精神 类药品(咖啡因除外)",
+      "CN_Name": "对中枢神经系统起作用的拟交感胺类和中国卫生部发布的管制精神类药品(咖啡因除外)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14252,7 +14168,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic cracked clarified oil and thermal cracked vacuum residue fractionation reflux drum (CAS No. 68478-21-7), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68478-21-7",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化裂解澄清油及热裂 解分馏回流接收器的减压渣油",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化裂解澄清油及热裂解分馏回流接收器的减压渣油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14264,7 +14180,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic cracked distillate and catalytic cracked naphtha fractionation absorber (CAS No. 68307-98-2), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68307-98-2",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自石油催化裂解的馏分及 催化裂解石脑油馏分吸收塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自石油催化裂解的馏分及催化裂解石脑油馏分吸收塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14276,7 +14192,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic cracked distillate and naphtha stabiliser (CAS No. 68952-77-2), if it contains> 0.1%(w/w) butadiene",
       "CAS_No": "68952-77-2",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化裂解馏分及石脑油 的稳定塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化裂解馏分及石脑油的稳定塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14288,7 +14204,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic cracked naphtha stabilisation absorber (CAS No. 68478-22-8), if it contains> 0.1%(w/w) butadiene",
       "CAS_No": "68478-22-8",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化裂解石脑油稳定吸 收塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化裂解石脑油稳定吸收塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14312,7 +14228,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic cracker, catalytic reformer and hydrodesulfurised combined fractionater (CAS No. 68478-24-0), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68478-24-0",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的石油尾气，来自催化裂解，催化重整及 加氢脱硫联合分馏塔",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的石油尾气，来自催化裂解，催化重整及加氢脱硫联合分馏塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14324,7 +14240,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic hydrodesulfurised naphtha separator (CAS No. 68952-79-4), if it contains > 0.1%(w/w)butadiene",
       "CAS_No": "68952-79-4",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化加氢脱硫石脑油分 离塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化加氢脱硫石脑油分离塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14336,7 +14252,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic polymn. naphtha fractionation stabiliser (CAS No. 68307-99-3), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68307-99-3",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化聚合石脑油分馏稳 定塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化聚合石脑油分馏稳定塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14348,7 +14264,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic reformed naphtha fractionation stabiliser (CAS No. 68478-26-2), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68478-26-2",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化重整石脑油分馏稳 定塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自催化重整石脑油分馏稳定塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14360,7 +14276,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic reformed naphtha fractionation stabiliser, hydrogen sulfide-free (CAS No. 68308-00-9), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68308-00-9",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自催化重整石脑 油分馏稳定塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自催化重整石脑油分馏稳定塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14372,7 +14288,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), catalytic reformed naphtha separator (CAS No. 68478-27-3), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68478-27-3",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自经催化重整石脑油分离 器",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自经催化重整石脑油分离器",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14408,7 +14324,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), cracked distillate hydrotreater stripper (CAS No. 68308-01-0), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68308-01-0",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自石油裂解馏分催化加氢 汽提塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自石油裂解馏分催化加氢汽提塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14456,7 +14372,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), hydrodesulfurised distillate and hydrodesulfurised naphtha fractionator, acid-free (CAS No. 68308-06-5), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68308-06-5",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无酸石油尾气, 来自加氢脱硫馏分及加 氢脱硫石脑油分馏塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无酸石油尾气, 来自加氢脱硫馏分及加氢脱硫石脑油分馏塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14468,7 +14384,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), hydrodesulfurised straight-run naphtha separator (CAS No. 68478-30-8), if it contains> 0.1%(w/w) butadiene",
       "CAS_No": "68478-30-8",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自加氢脱硫直馏石脑油分 离塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自加氢脱硫直馏石脑油分离塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14480,7 +14396,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), hydrodesulfurised vacuum gas oil stripper, hydrogen sulfide-free (CAS No. 68308-07-6), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68308-07-6",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自加氢脱硫真空 柴油汽提塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自加氢脱硫真空柴油汽提塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14492,7 +14408,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), isomerised naphtha fractionation stabiliser (CAS No. 68308-08-7), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68308-08-7",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自异构化石脑油分馏稳定 塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自异构化石脑油分馏稳定塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14504,7 +14420,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), light straight-run naphtha stabiliser, hydrogen sulfide-free (CAS No. 68308-09-8), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68308-09-8",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自直馏石脑油分 馏稳定塔的轻馏分",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自直馏石脑油分馏稳定塔的轻馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14516,7 +14432,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), propane-propylene alkylation feed prep deethaniser (CAS No. 68308-11-2), if it contains> 0.1%(w/w) butadiene",
       "CAS_No": "68308-11-2",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的石油尾气, 来自丙烷-丙烯烷基化进料预 处理脱乙烷塔",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的石油尾气, 来自丙烷-丙烯烷基化进料预处理脱乙烷塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14526,9 +14442,9 @@
       }
     },
     {
-      "INCI_Name": "Tail gas (petroleum), saturate gas plant mixed stream, C -rich (CAS No. 68478-32-0), if it contains > 4 0.1%(w/w) butadiene",
+      "INCI_Name": "Tail gas (petroleum), saturate gas plant mixed stream, C4-rich (CAS No. 68478-32-0), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68478-32-0",
-      "CN_Name": "丁二烯含量大于0.1%(w/w)的石油尾气, 来自饱和汽油工厂的富C 混 4 流",
+      "CN_Name": "丁二烯含量大于0.1%(w/w)的石油尾气, 来自饱和汽油工厂的富C4混流",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14538,9 +14454,9 @@
       }
     },
     {
-      "INCI_Name": "Tail gas (petroleum), saturate gas recovery plant, C -rich (CAS No. 68478-33-1), if it contains > 1-2 0.1%(w/w) butadiene",
+      "INCI_Name": "Tail gas (petroleum), saturate gas recovery plant, C1-2-rich (CAS No. 68478-33-1), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68478-33-1",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富 C 石油尾气, 来自饱和汽油回收工 1-2 厂",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的富 C1-2石油尾气, 来自饱和汽油回收工厂",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14552,7 +14468,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), straight-run distillate hydrodesulfurised, hydrogen sulfide-free (CAS No. 68308-10-1), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68308-10-1",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自加氢脱硫处理 的直馏馏分",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自加氢脱硫处理的直馏馏分",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14576,7 +14492,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), thermal cracked hydrocarbon fractionation stabiliser, petroleum coking (CAS No .68952-82-9), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68952-82-9",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自热裂解碳氢化合物分馏 稳定塔的石油焦化产物",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自热裂解碳氢化合物分馏稳定塔的石油焦化产物",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14588,7 +14504,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), thermal-cracked distillate, gas oil and naphtha absorber (CAS No. 68952-81-8), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68952-81-8",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自热裂解馏分、柴油及石 脑油吸收塔",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的石油尾气, 来自热裂解馏分、柴油及石脑油吸收塔",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14600,7 +14516,7 @@
     {
       "INCI_Name": "Tail gas (petroleum), vacuum gas oil hydrodesulfurised, hydrogen sulfide-free (CAS No. 68308-12-3), if it contains > 0.1%(w/w) butadiene",
       "CAS_No": "68308-12-3",
-      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自加氢脱硫的真 空瓦斯油",
+      "CN_Name": "丁二烯含量大于 0.1%(w/w)的无硫化氢石油尾气, 来自加氢脱硫的真空瓦斯油",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -14780,7 +14696,7 @@
     {
       "INCI_Name": "Tetrasodium 3,3’-((1,1’-biphenyl)-4,4’-diyl bis(azo))bis (5-amino-4-hydroxynaphthalene-2,7-disulfonate) (CAS No. 2602-46-2)",
       "CAS_No": "2602-46-2",
-      "CN_Name": "3,3’-((1,1’-联苯)-4,4’-二基-双(偶氮))双(5-氨基-4-羟基萘-2,7-二磺酸) 四钠",
+      "CN_Name": "3,3’-((1,1’-联苯)-4,4’-二基-双(偶氮))双(5-氨基-4-羟基萘-2,7-二磺酸)四钠",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -15320,7 +15236,7 @@
     {
       "INCI_Name": "Trisodium bis (7-acetamido-2-(4-nitro-2-oxidophenylazo)-3-sulfonato-1-naphtholato)chromate (1-) (EC No. 400-810-8)",
       "CAS_No": "",
-      "CN_Name": "双(7-乙酰氨基-2-(4-硝基-2-氧苯偶氮基)-3-磺基-1-萘酚基)-1-铬酸三 钠",
+      "CN_Name": "双(7-乙酰氨基-2-(4-硝基-2-氧苯偶氮基)-3-磺基-1-萘酚基)-1-铬酸三钠",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -15332,7 +15248,7 @@
     {
       "INCI_Name": "Trisodium(4’-(8-acetylamino-3,6-disulfonato-2-naphthylazo)-4’’-(6-benzoylamino-3-sulfonato-2-naphth ylazo)-biphenyl-1,3’,3’’,1’’’-tetraolato-O,O’,O’’,O’’’)copper(II) (EC No. 413-590-3)",
       "CAS_No": "",
-      "CN_Name": "三钠(4’-(8-乙酰氨基-3,6-二磺基-2-萘偶氮基)-4’’-(6-苯甲酰氨基-3-磺 基-2-萘偶氮基)-联苯-1,3’,3’’,1’’’-四羟连-O,O’,O’’,O’’’)铜(II) (EC No 413-590-3)",
+      "CN_Name": "三钠(4’-(8-乙酰氨基-3,6-二磺基-2-萘偶氮基)-4’’-(6-苯甲酰氨基-3-磺基-2-萘偶氮基)-联苯-1,3’,3’’,1’’’-四羟连-O,O’,O’’,O’’’)铜(II) (EC No 413-590-3)",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -15380,7 +15296,7 @@
     {
       "INCI_Name": "UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C tallow alkylamine (CAS No. 166242-53-1) 16-18",
       "CAS_No": "166242-53-1",
-      "CN_Name": "以下化合物的 UVCB 缩合产物：四倍-氯化羟基甲基膦, 尿素和蒸馏 的氢化C 牛油烷基胺 16-18",
+      "CN_Name": "以下化合物的 UVCB 缩合产物：四倍-氯化羟基甲基膦, 尿素和蒸馏的氢化C16-18牛油烷基胺",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -15392,7 +15308,7 @@
     {
       "INCI_Name": "Vaccines, toxins and serums that used as human medcines shall cover in particular:(1) agents used to produce active immunity, such as cholera vaccine, BCG, polio vaccines, smallpox vaccine;(2) agents used to diagnose the state of immunity, including in particular tuberculin and tuberculin PPD, toxins for the Schick and Dick Tests, brucellin;(3)medcine agents used to produce passive immunity, such as diphtheria antitoxin, anti-smallpox globulin, antilymphocytic globulin",
       "CAS_No": "",
-      "CN_Name": "人类药用的疫苗、毒素或血清，尤其包括下述几种： (1) 用于产生主 动免疫力的制剂，如：霍乱疫苗、卡介苗、脊髓灰质炎疫苗、天花疫 苗；(2) 用于诊断免疫功能状态的制剂，尤其包括结核菌素和结核菌 素纯蛋白衍生物、锡克试验毒素、迪克试验毒素、布氏菌素；(3) 白 喉抗毒素、抗天花球蛋白、抗淋巴细胞球蛋白等用于产生被动免疫力 的药物制剂。",
+      "CN_Name": "人类药用的疫苗、毒素或血清，尤其包括下述几种： (1) 用于产生主动免疫力的制剂，如：霍乱疫苗、卡介苗、脊髓灰质炎疫苗、天花疫苗；(2) 用于诊断免疫功能状态的制剂，尤其包括结核菌素和结核菌素纯蛋白衍生物、锡克试验毒素、迪克试验毒素、布氏菌素；(3) 白喉抗毒素、抗天花球蛋白、抗淋巴细胞球蛋白等用于产生被动免疫力的药物制剂。",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -15476,7 +15392,7 @@
     {
       "INCI_Name": "Waste solids, coal-tar pitch coking (CAS No. 92062-34-5), if they contain > 0.005% (w/w) benzo[a]pyrene",
       "CAS_No": "92062-34-5",
-      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体废弃物, 来自煤焦油的沥青 炼焦过程",
+      "CN_Name": "苯并[a]芘的含量大于 0.005%(w/w)的固体废弃物, 来自煤焦油的沥青炼焦过程",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -15536,7 +15452,7 @@
     {
       "INCI_Name": "Zirconium (CAS No. 7440-67-7) and its compounds,with the exception of the substances listed in table 3 and of zirconium lakes, salts and pigments of colouring agents listed in table 6",
       "CAS_No": "7440-67-7",
-      "CN_Name": "锆及其化合物（表3中的物质, 以及表6中着色剂的锆色淀, 盐和颜 料除外）",
+      "CN_Name": "锆及其化合物（表3中的物质, 以及表6中着色剂的锆色淀, 盐和颜料除外）",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
@@ -15560,7 +15476,7 @@
     {
       "INCI_Name": "(μ-((7,7'-Iminobis(4-hydroxy-3-((2-hydroxy-5-(N-methylsulfamoyl)phenyl)azo)naphthalene-2-sulfonato) )(6-)))dicuprate(2-) (CAS No. 37279-54-2)and its salts",
       "CAS_No": "37279-54-2",
-      "CN_Name": "(μ-((7,7'-亚胺双(4-羟基-3-((2-羟基-5-(N-甲基氨磺酰)苯基)偶氮)萘-2- 磺基))(6-)))二铜酸盐(2-)及其盐类",
+      "CN_Name": "(μ-((7,7'-亚胺双(4-羟基-3-((2-羟基-5-(N-甲基氨磺酰)苯基)偶氮)萘-2-磺基))(6-)))二铜酸盐(2-)及其盐类",
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",

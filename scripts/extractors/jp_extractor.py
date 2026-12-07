@@ -4,19 +4,52 @@ JP (Japan) PDF Extractor
 從日本化妝品標準PDF中提取數據。
 
 數據來源：
-- 化粧品基準 / Standards for Cosmetics
+- 化粧品基準 / Standards for Cosmetics (MHW Notification No. 331, 2000)
 - MHLW (Ministry of Health, Labour and Welfare)
-- 附件2-1: Standards for Cosmetic Products
+- 附件2-1: Standards for Cosmetic Products (provisional English translation, 8 pages)
 
 包含：
-- Negative List (禁用物質)
-- Positive List (準用物質)
-- 使用基準 (使用標準)
+- Appendix 1: Negative List (配合禁止成分) — a numbered text list
+- Appendix 2: Restricted ingredients (配合制限成分) — limits for all cosmetics,
+  limits by type / intended purpose of cosmetic, limits by product-type column
+- Appendix 3: Preservatives (防腐剤) — limits for all cosmetics + by product type
+- Appendix 4: UV absorbers (紫外線吸収剤) — limits for all cosmetics + by product type
+
+All amounts are "g per 100 g" of the cosmetic, i.e. percent by weight.
+In the product-type tables a blank cell means "prohibited" for that type and
+"○" means "no upper limit" for that type (footnote *1 of the standard).
 """
 
+import re
 from pathlib import Path
-from typing import Dict, List, Any
+from typing import Dict, List, Any, Optional, Tuple
 from .base_extractor import BasePDFExtractor
+
+
+APPENDIX_INFO = {
+    1: ("prohibited", "Appendix 1 - Negative List", "negative"),
+    2: ("restricted", "Appendix 2 - Restricted Ingredients", "restricted"),
+    3: ("preservatives", "Appendix 3 - Preservatives", "preservative"),
+    4: ("uv_filters", "Appendix 4 - UV Filters", "uv_filter"),
+}
+
+TYPE_COLUMNS = [
+    "Cosmetics not used for mucosa, rinse-off",
+    "Cosmetics not used for mucosa, leave-on",
+    "Cosmetics that may be used for mucosa",
+]
+
+ALL_COSMETICS = "All cosmetics"
+INDENT = 5  # points: ingredient lines are indented relative to scope lines
+
+# Symbol-font private-use glyphs in the translation ('' is the Greek beta)
+GLYPH_FIXES = {"": "β", "": "α", "": "γ", "ｇ": "g"}
+
+
+def _fix_glyphs(text: str) -> str:
+    for bad, good in GLYPH_FIXES.items():
+        text = text.replace(bad, good)
+    return text
 
 
 class JPExtractor(BasePDFExtractor):
@@ -24,6 +57,181 @@ class JPExtractor(BasePDFExtractor):
 
     def __init__(self):
         super().__init__("JP")
+
+    # ------------------------------------------------------------------
+    # Amount parsing
+    # ------------------------------------------------------------------
+
+    @staticmethod
+    def parse_amount(text: str) -> Tuple[Optional[float], str]:
+        """
+        ('g per 100 g' cell) -> (value in percent or None, description).
+
+        '1.0 g' / '1.0 as total' / '10(*3)' -> number; 'Prohibited' -> prohibited;
+        '○' -> no upper limit; '' -> prohibited (product-type tables only, handled
+        by the caller); '20000 IU as total' -> no percentage limit.
+        """
+        cleaned = re.sub(r"\(\*\d+\)", "", text or "").replace("ｇ", "g").strip()
+        if not cleaned:
+            return None, ""
+        if cleaned.lower().startswith("prohibited"):
+            return None, "prohibited"
+        if cleaned.startswith("○"):
+            return None, "no upper limit"
+        if re.search(r"\bIU\b", cleaned):
+            return None, cleaned
+        match = re.match(r"(\d+(?:\.\d+)?)\s*(?:g\b)?(.*)$", cleaned)
+        if not match:
+            return None, cleaned
+        value = float(match.group(1))
+        rest = match.group(2).strip(" ,;")
+        description = f"{match.group(1)} g/100 g"
+        if rest:
+            description += f" {rest}"
+        return value, description
+
+    # ------------------------------------------------------------------
+    # Table parsing
+    # ------------------------------------------------------------------
+
+    @staticmethod
+    def _cell_lines(page, cell) -> List[Tuple[str, float, float]]:
+        """(text, x0, top) for each text line of a table cell."""
+        if cell is None:
+            return []
+        try:
+            crop = page.crop(cell)
+            lines = crop.extract_text_lines()
+        except Exception:
+            return []
+        return [(_fix_glyphs(ln["text"]).strip(), ln["x0"], ln["top"]) for ln in lines if ln["text"].strip()]
+
+    @staticmethod
+    def _is_header_text(text: str) -> bool:
+        lowered = text.lower()
+        return lowered.startswith("ingredient name") or lowered.startswith("maximum amount")
+
+    @staticmethod
+    def _merge_wrapped_amounts(lines: List[Tuple[str, float, float]]) -> List[Tuple[str, float, float]]:
+        """A line that does not start a new amount continues the previous one ('0.76 g ( limited ...' + 'amount of ...')."""
+        merged: List[Tuple[str, float, float]] = []
+        for text, x0, top in lines:
+            if merged and not re.match(r"^(\d|Prohibited|○)", text):
+                prev_text, prev_x0, prev_top = merged[-1]
+                merged[-1] = (f"{prev_text} {text}", prev_x0, prev_top)
+            else:
+                merged.append((text, x0, top))
+        return merged
+
+    def parse_type_table(self, table: List[List[Any]]) -> List[Dict[str, Any]]:
+        """4-column table: name + one limit per product-type column."""
+        entries = []
+        for row in table:
+            if len(row) < 4:
+                continue
+            name = self.join_lines(_fix_glyphs(self.cell_text(row[0])))
+            if not name or self._is_header_text(name):
+                continue
+            values = []
+            parts = []
+            unlimited = False
+            for label, cell in zip(TYPE_COLUMNS, row[1:4]):
+                value, description = self.parse_amount(self.cell_text(cell))
+                if not description:
+                    description = "prohibited"
+                if description == "no upper limit":
+                    unlimited = True
+                if value is not None:
+                    values.append(value)
+                parts.append(f"{label}: {description}")
+            entries.append({
+                "name": name,
+                "scopes": parts,
+                "values": values,
+                "unlimited": unlimited,
+                "raw": " / ".join(self.cell_text(cell) for cell in row[1:4]),
+            })
+        return entries
+
+    def parse_simple_table(self, table: List[List[Any]]) -> List[Dict[str, Any]]:
+        """2-column table with one ingredient per row (Appendix 3/4 section 1)."""
+        entries = []
+        for row in table:
+            if len(row) < 2:
+                continue
+            name = self.join_lines(_fix_glyphs(self.cell_text(row[0])))
+            amount = self.join_lines(self.cell_text(row[1]))
+            if not name or self._is_header_text(name):
+                continue
+            value, description = self.parse_amount(amount)
+            entries.append({
+                "name": name,
+                "scopes": [f"{ALL_COSMETICS}: {description}"] if description else [],
+                "values": [value] if value is not None else [],
+                "unlimited": description == "no upper limit",
+                "raw": amount,
+            })
+        return entries
+
+    def scope_table_rows(self, page, table, logical: List[Dict[str, Any]]) -> None:
+        """
+        Append the rows of an Appendix 2 two-column table to `logical` as
+        {scope: [lines], ingredients: [(text, top)], amounts: [(text, top)]}.
+
+        In section 2 the first column holds the type of cosmetic (flush left)
+        followed by the indented ingredient names; in section 1 it holds names
+        only. A row without any scope line continues the previous logical row,
+        also across a page break (hence the shared `logical` list).
+        """
+        x_left = table.bbox[0]
+        rows = []
+        for row in table.rows:
+            col0 = self._cell_lines(page, row.cells[0]) if row.cells else []
+            col1 = self._merge_wrapped_amounts(self._cell_lines(page, row.cells[1])) if len(row.cells) > 1 else []
+            if not col0 and not col1:
+                continue
+            if col0 and self._is_header_text(col0[0][0]):
+                continue
+            rows.append((col0, col1))
+
+        indented = any(x0 > x_left + INDENT for col0, _ in rows for _, x0, _ in col0)
+        for col0, col1 in rows:
+            amounts = [(text, top) for text, _, top in col1]
+            if not indented:
+                # Section 1: every line is a name; wrapped names are grouped by
+                # the vertical mid-points between consecutive amount lines.
+                amounts.sort(key=lambda item: item[1])
+                bounds = [(amounts[i][1] + amounts[i + 1][1]) / 2 for i in range(len(amounts) - 1)]
+                groups: List[List[str]] = [[] for _ in range(max(len(amounts), 1))]
+                for text, _, top in col0:
+                    groups[sum(1 for bound in bounds if top > bound)].append(text)
+                ingredients = [(" ".join(group), amounts[i][1] if i < len(amounts) else 0.0)
+                               for i, group in enumerate(groups) if group]
+                logical.append({"scope": [], "ingredients": ingredients, "amounts": amounts, "section1": True})
+                continue
+
+            scope = [text for text, x0, _ in col0 if x0 <= x_left + INDENT]
+            ingredients = [(text, top) for text, x0, top in col0 if x0 > x_left + INDENT]
+            if scope or not logical or logical[-1]["section1"]:
+                logical.append({"scope": scope, "ingredients": ingredients, "amounts": amounts, "section1": False})
+            else:
+                logical[-1]["ingredients"] += ingredients
+                logical[-1]["amounts"] += amounts
+
+    @staticmethod
+    def pair_amounts(ingredients: List[Tuple[str, float]], amounts: List[Tuple[str, float]]) -> List[Tuple[str, str]]:
+        """Match ingredient lines to amount lines: in order when the counts agree, else by position."""
+        if len(ingredients) == len(amounts):
+            return [(name, amount) for (name, _), (amount, _) in zip(ingredients, amounts)]
+        pairs = []
+        for name, top in ingredients:
+            best = min(amounts, key=lambda item: abs(item[1] - top), default=None)
+            pairs.append((name, best[0] if best and abs(best[1] - top) < 12 else ""))
+        return pairs
+
+    # ------------------------------------------------------------------
+    # Extraction
+    # ------------------------------------------------------------------
 
     def extract(self) -> Dict[str, Any]:
         """
@@ -45,89 +253,19 @@ class JPExtractor(BasePDFExtractor):
         pdf_path = pdf_files[0]
         print(f"📄 處理文件: {pdf_path.name}")
 
+        all_data: Dict[str, Any] = {}
+        total_count = 0
         try:
-            # 使用PyPDF2提取文本
-            texts = self.extract_text_pypdf2(pdf_path, start_page=0, end_page=100)
-
-            # 查找各類表格
-            print("\n掃描PDF內容...")
-
-            # 查找Appendix 1（禁用清單）
-            prohibited_page = None
-            for i, text in enumerate(texts):
-                if "Appendix 1" in text or ("ネガティブリスト" in text or "配合してはならない" in text):
-                    prohibited_page = i
-                    print(f"   ✓ 找到禁用清單（Appendix 1）於第 {i + 1} 頁")
-                    break
-
-            # 查找Appendix 2（限用清單）
-            restricted_page = None
-            for i, text in enumerate(texts):
-                if "Appendix 2" in text:
-                    restricted_page = i
-                    print(f"   ✓ 找到限用清單（Appendix 2）於第 {i + 1} 頁")
-                    break
-
-            # 查找Appendix 3（防腐劑、著色劑）或Appendix 4（UV過濾劑）
-            positive_page = None
-            for i, text in enumerate(texts):
-                if "Appendix 3" in text or "Appendix 4" in text or ("ポジティブリスト" in text or "配合できる" in text):
-                    if positive_page is None:  # 只記錄第一個
-                        positive_page = i
-                        print(f"   ✓ 找到準用清單（Appendix 3/4）於第 {i + 1} 頁")
-                        break
-
-            # 提取實際表格數據
-            all_data = {}
-
-            # 提取禁用清單
-            if prohibited_page is not None:
-                all_data["prohibited"] = self.extract_negative_list(pdf_path, prohibited_page)
-            else:
-                all_data["prohibited"] = {
-                    "name": "Appendix 1 - Negative List",
-                    "description": "Prohibited ingredients",
-                    "ingredients_count": 0,
-                    "ingredients": [],
-                    "extraction_status": "not_found"
-                }
-
-            # 提取限用成分
-            if restricted_page is not None:
-                all_data["restricted"] = self.extract_restricted_list(pdf_path, restricted_page)
-            else:
-                all_data["restricted"] = {
-                    "name": "Appendix 2 - Restricted Ingredients",
-                    "ingredients_count": 0,
-                    "ingredients": [],
-                    "extraction_status": "not_found"
-                }
-
-            # 提取準用清單
-            if positive_page is not None:
-                all_data["positive_list"] = self.extract_positive_list(pdf_path, positive_page)
-            else:
-                all_data["positive_list"] = {
-                    "name": "Appendix 3/4 - Positive List",
-                    "description": "Allowed ingredients (preservatives, UV filters, colorants)",
-                    "ingredients_count": 0,
-                    "ingredients": [],
-                    "extraction_status": "not_found"
-                }
-
-            # 計算總數
+            all_data = self.extract_appendices(pdf_path)
             total_count = sum(
                 data.get("ingredients_count", 0)
                 for data in all_data.values()
                 if isinstance(data, dict)
             )
-
         except Exception as e:
             print(f"❌ 提取失敗: {str(e)}")
             import traceback
             traceback.print_exc()
-            all_data = {}
-            total_count = 0
 
         # 生成輸出
         output = {
@@ -151,251 +289,131 @@ class JPExtractor(BasePDFExtractor):
 
         return output
 
-    def extract_negative_list(self, pdf_path: Path, start_page: int) -> Dict[str, Any]:
-        """提取禁用清單 (Negative List)"""
-        print("\n提取ネガティブリスト...")
+    def extract_appendices(self, pdf_path: Path) -> Dict[str, Any]:
+        import pdfplumber
 
-        try:
-            import pdfplumber
+        entries: Dict[int, List[Dict[str, Any]]] = {1: [], 2: [], 3: [], 4: []}
+        pages_seen: Dict[int, List[int]] = {1: [], 2: [], 3: [], 4: []}
+        scope_rows: List[Dict[str, Any]] = []  # Appendix 2 two-column tables, across pages
+        current_appendix: Optional[int] = None
 
-            ingredients = []
+        with pdfplumber.open(str(pdf_path)) as pdf:
+            for page_num, page in enumerate(pdf.pages):
+                lines = page.extract_text_lines()
+                markers = []
+                for ln in lines:
+                    match = re.match(r"^\s*Appendix\s+(\d)\b", ln["text"])
+                    if match:
+                        markers.append((ln["top"], int(match.group(1))))
+                markers.sort()
 
-            with pdfplumber.open(str(pdf_path)) as pdf:
-                # 從找到的起始頁開始掃描（通常禁用清單不會太長）
-                for page_num in range(start_page, min(start_page + 30, len(pdf.pages))):
-                    page = pdf.pages[page_num]
-                    tables = page.extract_tables()
-
-                    for table in tables:
-                        if not table or len(table) < 2:
+                # Appendix 1 is a numbered text list, not a table
+                if any(n == 1 for _, n in markers) or current_appendix == 1:
+                    start = next((top for top, n in markers if n == 1), -1)
+                    end = next((top for top, n in markers if n > 1 and top > start), float("inf"))
+                    for ln in lines:
+                        if not (start < ln["top"] < end):
                             continue
+                        match = re.match(r"^\s*(\d{1,3})\.\s+(.+?)\s*$", ln["text"])
+                        if match:
+                            entries[1].append({"reference_number": match.group(1), "name": match.group(2)})
+                    pages_seen[1].append(page_num + 1)
 
-                        for row in table:
-                            if len(row) < 2:
-                                continue
+                for table in sorted(page.find_tables(), key=lambda t: t.bbox[1]):
+                    appendix = current_appendix
+                    for top, n in markers:
+                        if top < table.bbox[1]:
+                            appendix = n
+                    if appendix is None or appendix == 1:
+                        continue
+                    pages_seen[appendix].append(page_num + 1)
+                    grid = table.extract()
+                    width = max(len(row) for row in grid) if grid else 0
+                    if width >= 4:
+                        entries[appendix].extend(self.parse_type_table(grid))
+                    elif appendix == 2:
+                        self.scope_table_rows(page, table, scope_rows)
+                    else:
+                        entries[appendix].extend(self.parse_simple_table(grid))
 
-                            # 跳過表頭
-                            first_col = str(row[0] or "").strip()
-                            if any(keyword in first_col for keyword in ["番号", "成分", "物質", "No"]):
-                                continue
+                if markers:
+                    current_appendix = markers[-1][1]
 
-                            # 提取數據
-                            ref_number = self.clean_text(str(row[0])) if row[0] else ""
-                            ingredient_name = self.clean_text(str(row[1])) if len(row) > 1 and row[1] else ""
+        # Appendix 2 two-column tables -> one entry per (scope, ingredient, amount)
+        for row in scope_rows:
+            scope = " ".join(row["scope"]) if row["scope"] else ALL_COSMETICS
+            for name, amount in self.pair_amounts(row["ingredients"], row["amounts"]):
+                value, description = self.parse_amount(amount)
+                entries[2].append({
+                    "name": name,
+                    "scopes": [f"{scope}: {description or 'see source'}"],
+                    "values": [value] if value is not None else [],
+                    "unlimited": description == "no upper limit",
+                    "raw": amount,
+                })
 
-                            # 跳過空行
-                            if not ingredient_name or not ref_number:
-                                continue
-
-                            # 提取CAS號
-                            cas_no = None
-                            if len(row) > 2 and row[2]:
-                                cas_text = self.clean_text(str(row[2]))
-                                cas_no = self.extract_cas_number(cas_text)
-
-                            ingredient = {
-                                "reference_number": ref_number,
-                                "ingredient_name": ingredient_name,
-                                "cas_no": cas_no,
-                                "list_type": "negative"
-                            }
-
-                            ingredients.append(ingredient)
-
-                    # 進度顯示
-                    if (page_num - start_page) % 5 == 0:
-                        print(f"   已掃描到第 {page_num + 1} 頁，找到 {len(ingredients)} 條記錄...")
-
-            print(f"   ✓ 提取完成：{len(ingredients)} 條記錄")
-
-            return {
-                "name": "ネガティブリスト (Negative List)",
-                "description": "配合してはならない成分",
-                "start_page": start_page + 1,
-                "ingredients_count": len(ingredients),
-                "ingredients": ingredients,
-                "extraction_status": "completed"
+        result: Dict[str, Any] = {}
+        for appendix, (key, label, list_type) in APPENDIX_INFO.items():
+            if appendix == 1:
+                records = [{
+                    "reference_number": entry["reference_number"],
+                    "ingredient_name": entry["name"],
+                    "cas_no": self.extract_cas_number(entry["name"]),
+                    "list_type": list_type,
+                } for entry in entries[1]]
+            else:
+                records = self.merge_entries(entries[appendix], list_type)
+            with_limit = sum(1 for record in records if record.get("max_conc_percent") is not None)
+            print(f"   ✓ {label}: {len(records)} 條 (最大濃度 {with_limit}; 頁 {sorted(set(pages_seen[appendix]))})")
+            result[key] = {
+                "name": label,
+                "pages": sorted(set(pages_seen[appendix])),
+                "ingredients_count": len(records),
+                "ingredients": records,
+                "extraction_status": "completed" if records else "not_found",
             }
+        return result
 
-        except ImportError:
-            print("   ⚠️  pdfplumber未安裝")
-            return {
-                "name": "ネガティブリスト (Negative List)",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "pending",
-                "note": "需要安裝pdfplumber"
-            }
-        except Exception as e:
-            print(f"   ❌ 提取失敗: {str(e)}")
-            return {
-                "name": "ネガティブリスト (Negative List)",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "error",
-                "error": str(e)
-            }
+    def merge_entries(self, entries: List[Dict[str, Any]], list_type: str) -> List[Dict[str, Any]]:
+        """
+        One record per substance. Max_Conc_Percent is the highest numeric limit
+        over the product types / purposes listed for it; it is left empty when
+        some type has no upper limit or no numeric limit is given, and the
+        per-type limits are kept in `conditions`.
+        """
+        merged: Dict[str, Dict[str, Any]] = {}
+        order: List[str] = []
+        for entry in entries:
+            display = self.strip_footnote_marker(entry["name"])
+            if len(display) < 3:
+                continue  # fragment
+            key = re.sub(r"\s+", " ", display).lower()
+            if key not in merged:
+                merged[key] = {"name": display, "scopes": [], "values": [], "unlimited": False, "raw": []}
+                order.append(key)
+            target = merged[key]
+            target["scopes"].extend(entry["scopes"])
+            target["values"].extend(entry["values"])
+            target["unlimited"] = target["unlimited"] or entry["unlimited"]
+            if entry["raw"]:
+                target["raw"].append(entry["raw"])
 
-    def extract_restricted_list(self, pdf_path: Path, start_page: int) -> Dict[str, Any]:
-        """提取限用成分 (Appendix 2)"""
-        print("\n提取Appendix 2: Restricted Ingredients...")
-
-        try:
-            import pdfplumber
-
-            ingredients = []
-
-            with pdfplumber.open(str(pdf_path)) as pdf:
-                # 掃描Appendix 2（通常包含兩個部分：全部化妝品的限用成分 + 按類型限用的成分）
-                for page_num in range(start_page, min(start_page + 5, len(pdf.pages))):
-                    page = pdf.pages[page_num]
-                    tables = page.extract_tables()
-
-                    for table in tables:
-                        if not table or len(table) < 2:
-                            continue
-
-                        for row in table:
-                            if len(row) < 2:
-                                continue
-
-                            # 跳過表頭
-                            first_col = str(row[0] or "").strip()
-                            if any(keyword in first_col.lower() for keyword in ["ingredient name", "maximum amount", "cosmetics"]):
-                                continue
-
-                            # 提取數據（第一列是成分名稱，第二列是最大量）
-                            ingredient_name = self.clean_text(str(row[0])) if row[0] else ""
-                            max_amount = self.clean_text(str(row[1])) if len(row) > 1 and row[1] else ""
-
-                            # 跳過空行
-                            if not ingredient_name or len(ingredient_name) < 3:
-                                continue
-
-                            # 提取CAS號
-                            cas_no = self.extract_cas_number(ingredient_name)
-
-                            ingredient = {
-                                "ingredient_name": ingredient_name,
-                                "max_amount": max_amount,
-                                "cas_no": cas_no,
-                                "list_type": "restricted"
-                            }
-
-                            ingredients.append(ingredient)
-
-            print(f"   ✓ 提取完成：{len(ingredients)} 條記錄")
-
-            return {
-                "name": "Appendix 2 - Restricted Ingredients",
-                "description": "Ingredients with usage restrictions",
-                "start_page": start_page + 1,
-                "ingredients_count": len(ingredients),
-                "ingredients": ingredients,
-                "extraction_status": "completed"
-            }
-
-        except ImportError:
-            print("   ⚠️  pdfplumber未安裝")
-            return {
-                "name": "Appendix 2 - Restricted Ingredients",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "pending"
-            }
-        except Exception as e:
-            print(f"   ❌ 提取失敗: {str(e)}")
-            return {
-                "name": "Appendix 2 - Restricted Ingredients",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "error",
-                "error": str(e)
-            }
-
-    def extract_positive_list(self, pdf_path: Path, start_page: int) -> Dict[str, Any]:
-        """提取準用清單 (Positive List)"""
-        print("\n提取ポジティブリスト...")
-
-        try:
-            import pdfplumber
-
-            ingredients = []
-
-            with pdfplumber.open(str(pdf_path)) as pdf:
-                # 掃描準用清單（可能包含防腐劑、UV過濾劑、著色劑等）
-                for page_num in range(start_page, min(start_page + 50, len(pdf.pages))):
-                    page = pdf.pages[page_num]
-                    tables = page.extract_tables()
-
-                    for table in tables:
-                        if not table or len(table) < 2:
-                            continue
-
-                        for row in table:
-                            if len(row) < 2:
-                                continue
-
-                            # 跳過表頭
-                            first_col = str(row[0] or "").strip()
-                            if any(keyword in first_col for keyword in ["番号", "成分", "物質", "名称"]):
-                                continue
-
-                            # 提取數據
-                            ingredient_name = self.clean_text(str(row[0])) if row[0] else ""
-                            usage = self.clean_text(str(row[1])) if len(row) > 1 and row[1] else ""
-
-                            # 跳過空行
-                            if not ingredient_name:
-                                continue
-
-                            # 提取CAS號
-                            cas_no = self.extract_cas_number(ingredient_name)
-                            if not cas_no and len(row) > 2:
-                                cas_no = self.extract_cas_number(str(row[2]))
-
-                            ingredient = {
-                                "ingredient_name": ingredient_name,
-                                "usage": usage,
-                                "cas_no": cas_no,
-                                "list_type": "positive"
-                            }
-
-                            ingredients.append(ingredient)
-
-                    # 進度顯示
-                    if (page_num - start_page) % 10 == 0:
-                        print(f"   已掃描到第 {page_num + 1} 頁，找到 {len(ingredients)} 條記錄...")
-
-            print(f"   ✓ 提取完成：{len(ingredients)} 條記錄")
-
-            return {
-                "name": "ポジティブリスト (Positive List)",
-                "description": "配合できる成分",
-                "start_page": start_page + 1,
-                "includes": ["防腐劑", "UV過濾劑", "著色劑"],
-                "ingredients_count": len(ingredients),
-                "ingredients": ingredients,
-                "extraction_status": "completed"
-            }
-
-        except ImportError:
-            print("   ⚠️  pdfplumber未安裝")
-            return {
-                "name": "ポジティブリスト (Positive List)",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "pending"
-            }
-        except Exception as e:
-            print(f"   ❌ 提取失敗: {str(e)}")
-            return {
-                "name": "ポジティブリスト (Positive List)",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "error",
-                "error": str(e)
-            }
+        records = []
+        for key in order:
+            item = merged[key]
+            max_conc = max(item["values"]) if item["values"] and not item["unlimited"] else None
+            conditions = "; ".join(dict.fromkeys(item["scopes"]))
+            if max_conc is not None and len(set(item["values"])) > 1:
+                conditions += " (Max_Conc_Percent = least restrictive type; check the type-specific limit)"
+            records.append({
+                "ingredient_name": item["name"],
+                "cas_no": self.extract_cas_number(item["name"]),
+                "max_amount": "; ".join(item["raw"]),
+                "max_conc_percent": max_conc,
+                "conditions": conditions,
+                "list_type": list_type,
+            })
+        return records
 
 
 if __name__ == "__main__":
