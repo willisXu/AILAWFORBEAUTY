@@ -49,11 +49,13 @@ class DiffGenerator:
         removed_ids = old_ids - new_ids
         common_ids = old_ids & new_ids
 
-        added = [new_clauses[id] for id in added_ids]
-        removed = [old_clauses[id] for id in removed_ids]
+        # Deterministic order (set iteration varies between runs, which would make
+        # every regeneration of the same diff look like a change)
+        added = [new_clauses[id] for id in sorted(added_ids)]
+        removed = [old_clauses[id] for id in sorted(removed_ids)]
 
         modified = []
-        for id in common_ids:
+        for id in sorted(common_ids):
             old_clause = old_clauses[id]
             new_clause = new_clauses[id]
 
@@ -89,7 +91,7 @@ class DiffGenerator:
                 "removed": removed,
                 "modified": modified,
             },
-            "affected_ingredients": list(affected_ingredients),
+            "affected_ingredients": sorted(affected_ingredients),
         }
 
         return diff
@@ -247,11 +249,27 @@ class DiffGenerator:
         return "\n".join(lines)
 
     def save_diff(self, diff: Dict[str, Any]) -> Path:
-        """Save diff to file"""
+        """Save diff to file (idempotent: an identical existing diff is left untouched)"""
         from_ver = diff["from_version"]
         to_ver = diff["to_version"]
         filename = f"{from_ver}_to_{to_ver}.json"
         output_path = self.diff_dir / filename
+
+        # The generate-diff workflow re-runs on every rules push and commits whatever
+        # changed; only the timestamp differs when the snapshots are the same pair, so
+        # do not rewrite (and re-commit) an unchanged diff.
+        if output_path.exists():
+            try:
+                existing = load_json(output_path)
+            except Exception:  # unreadable previous output: regenerate it
+                existing = None
+            if existing is not None:
+                def _without_timestamp(d: Dict[str, Any]) -> Dict[str, Any]:
+                    return {k: v for k, v in d.items() if k != "generated_at"}
+                if _without_timestamp(existing) == _without_timestamp(diff):
+                    logger.info(f"Diff unchanged, keeping {output_path}")
+                    return output_path
+
         save_json(diff, output_path)
 
         # Save changelog

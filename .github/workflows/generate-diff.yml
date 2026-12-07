@@ -132,12 +132,21 @@ jobs:
                 const changelogPath = path.join(jurisDir, mdFiles[0]);
                 const changelog = fs.readFileSync(changelogPath, 'utf8');
 
-                // Create discussion or issue
+                // GitHub rejects issue bodies above 65,536 characters (a full ACD release
+                // diff is ~220k); keep the head of the changelog and link the committed file.
+                const LIMIT = 60000;
+                const fileUrl = `https://github.com/${context.repo.owner}/${context.repo.repo}/blob/${process.env.GITHUB_REF_NAME}/data/diff/${juris}/${mdFiles[0]}`;
+                let body = changelog;
+                if (body.length > LIMIT) {
+                  body = body.slice(0, LIMIT) + `\n\n… (truncated, ${changelog.length - LIMIT} more characters)`;
+                }
+                body += `\n\n---\nFull changelog: ${fileUrl}\n\n*This notification was automatically generated.*`;
+
                 await github.rest.issues.create({
                   owner: context.repo.owner,
                   repo: context.repo.repo,
                   title: `📋 Regulation Changes Detected: ${juris}`,
-                  body: `${changelog}\n\n---\n*This notification was automatically generated.*`,
+                  body,
                   labels: ['regulation-update', juris.toLowerCase()]
                 });
               }
