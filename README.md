@@ -4,44 +4,56 @@ Cross-Border Cosmetics Regulation Compliance Audit System
 
 ## 概述 Overview
 
-自動化法規追蹤與成分合規性檢查系統，支援 EU/JP/CN/CA/ASEAN 市場。
+以各國官方法規文件（PDF）為來源的化妝品成分合規檢查系統，支援 EU / JP / CN / CA / ASEAN 市場。
+成分比對完全在瀏覽器端完成。
 
-Automated regulation tracking and ingredient compliance checking system for EU/JP/CN/CA/ASEAN markets.
+Ingredient compliance checking for EU / JP / CN / CA / ASEAN, sourced from the official regulation documents (PDF).
+All ingredient matching runs in the browser.
+
+線上站點 Live site: <https://willisxu.github.io/AILAWFORBEAUTY/>
 
 ## 功能特點 Features
 
-- ✅ 每週自動抓取化妝品法規更新 (Weekly automated regulation updates)
-- ✅ 成分表上傳與即時合規比對 (Ingredient upload and real-time compliance check)
-- ✅ 多市場風險矩陣 (Multi-market risk matrix)
-- ✅ 法規變更影響告警 (Regulation change impact alerts)
-- ✅ 瀏覽器端處理，無資料上傳 (Browser-side processing, no data upload)
-- ✅ 完整版本控制與追溯 (Full version control and traceability)
+- ✅ 成分表（CSV / Excel）上傳與即時合規比對，依 INCI 名稱與 CAS 號比對 (Ingredient upload and real-time check by INCI name and CAS number)
+- ✅ 多市場合規矩陣，可匯出 CSV / PDF (Multi-market compliance matrix with CSV / PDF export)
+- ✅ 法規瀏覽：各市場的禁用／限用／准用防腐劑／防曬劑／著色劑清單 (Regulations Browser: prohibited / restricted / preservatives / UV filters / colorants per market)
+- ✅ 跨市場比較 (Cross-market comparison)
+- ✅ 官方 PDF 擷取管線，結果版本化並提交到倉庫 (PDF extraction pipeline with versioned, committed output)
+- ✅ 瀏覽器端處理，成分表不離開使用者裝置 (Browser-side processing; ingredient lists never leave the device)
+
+## 合規判定 Compliance verdicts
+
+| 狀態 Status | 意義 Meaning |
+|---|---|
+| `banned` | 成分列於禁用清單 Listed as prohibited |
+| `non_compliant` | 濃度超過上限或產品類型不允許 Exceeds the concentration limit or product type not allowed |
+| `restricted_compliant` | 列於限用清單且符合已知條件 Restricted and within the known conditions |
+| `compliant` | 未列於任何清單，或列於准用清單且符合上限 Not listed, or permitted and within the limit |
+| `insufficient_info` | 缺少濃度、資料庫無上限資料、或法規資料無法載入——**需人工核對** Missing concentration, no limit data, or rules could not be loaded — **verify manually** |
+
+系統不會把「缺少資訊」判成「合規」：空白濃度、准用／限用清單中沒有濃度上限的條目、以及載入失敗的市場，一律回報 `insufficient_info`。
+
+The checker never turns missing information into a pass: blank concentrations, list entries without a limit in the database, and markets whose rule files failed to load are all reported as `insufficient_info`.
 
 ## 系統架構 Architecture
 
 ```
-┌─────────────────────────────────────────────────────────┐
-│                    GitHub Repository                     │
-├─────────────────────────────────────────────────────────┤
-│                                                          │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐  │
-│  │   Frontend   │  │   Scripts    │  │  Workflows   │  │
-│  │  (Next.js)   │  │  (Python)    │  │  (Actions)   │  │
-│  └──────────────┘  └──────────────┘  └──────────────┘  │
-│                                                          │
-│  ┌──────────────────────────────────────────────────┐  │
-│  │           Data (Versioned JSON)                  │  │
-│  │  /raw  /parsed  /rules  /diff                    │  │
-│  └──────────────────────────────────────────────────┘  │
-│                                                          │
-└─────────────────────────────────────────────────────────┘
-                          │
-                          ▼
-                ┌──────────────────┐
-                │  GitHub Pages    │
-                │  Static Website  │
-                └──────────────────┘
+官方法規 PDF  ──►  data/raw/<J>/            (上傳或提交 Uploaded or committed)
+                     │  scripts/extract_regulations_from_pdfs.py
+                     ▼
+                  data/extracted/<J>/extracted_latest.json
+                     │  scripts/convert_extracted_to_parsed.py --sync
+                     ▼
+                  data/parsed/<J>/<table>_latest.json   ◄─ 法規瀏覽 / 合規檢查 (Browser reads these)
+                  data/rules/<J>/latest.json            ◄─ 舊版條款：濃度上限、產品類型 (legacy clauses: limits, product types)
+                     │  .github/workflows/deploy.yml (Next.js static export + data copy)
+                     ▼
+                  GitHub Pages
 ```
+
+- **前端 Frontend**：Next.js 14 靜態匯出（`app/`），`basePath` 為 `/AILAWFORBEAUTY`。合規邏輯在 `app/src/lib/complianceChecker.ts`。
+- **擷取 Extraction**：`scripts/extractors/<j>_extractor.py`（pdfplumber），每個市場一個擷取器。
+- **上傳 API Upload API（選用 Optional）**：`api/upload-regulation.js`，部署於 Vercel；需要 `UPLOAD_TOKEN`，見 `docs/REGULATION_FILE_UPLOAD.md`。
 
 ## 快速開始 Quick Start
 
@@ -49,109 +61,119 @@ Automated regulation tracking and ingredient compliance checking system for EU/J
 
 ```bash
 cd app
-npm install
-npm run dev
+npm ci
+npm run dev        # http://localhost:3000/AILAWFORBEAUTY/
 ```
 
-### 執行爬蟲 Run Scrapers
+### 更新法規資料 Update regulation data
 
 ```bash
-cd scripts
-pip install -r requirements.txt
-python -m scrapers.fetch_all
+pip install -r scripts/requirements.txt
+
+# 1. 把官方 PDF 放到 data/raw/<J>/（J = EU, JP, CN, CA, ASEAN）
+# 2. 擷取 Extract
+python scripts/extract_regulations_from_pdfs.py --jurisdictions CN EU
+# 3. 轉成前端格式並同步到 data/parsed 與 app/public Convert and sync
+python scripts/convert_extracted_to_parsed.py --jurisdictions CN EU --sync
 ```
 
-### 手動觸發更新 Manual Update Trigger
+也可在 [Actions](../../actions) 手動執行 `Extract PDF Regulations` 工作流程。
 
-前往 [Actions](../../actions) 頁面，執行 `Fetch Regulations` 工作流程。
+The `Extract PDF Regulations` workflow can also be run manually from the Actions page.
 
-Go to [Actions](../../actions) page and run the `Fetch Regulations` workflow.
+### 成分表格式 Ingredient list format
+
+```
+排序,INCI NAME,CAS.No.,%,Function
+1,AQUA,7732-18-5,,SOLVENT
+2,SALICYLIC ACID,69-72-7,2,EXFOLIANT
+```
+
+必要欄位 `INCI NAME`；`CAS.No.` 可大幅提高命中率（官方清單條目多為描述語句）；`%` 留空則需要濃度的條目會回報 `insufficient_info`。
+
+`INCI NAME` is required; `CAS.No.` greatly improves matching (official entries are often descriptive phrases); a blank `%` makes limit-bearing entries report `insufficient_info`.
 
 ## 專案結構 Project Structure
 
 ```
 .
-├── app/                    # Next.js 前端應用
-│   ├── components/         # React 組件
-│   ├── pages/             # 頁面路由
-│   ├── lib/               # 工具函數
-│   └── public/            # 靜態資源
-├── scripts/               # Python 腳本
-│   ├── scrapers/          # 爬蟲模組
-│   ├── parsers/           # 解析器
-│   └── utils/             # 工具函數
-├── data/                  # 資料目錄 (版本化)
-│   ├── raw/               # 原始資料
-│   ├── parsed/            # 解析後資料
-│   ├── rules/             # 規則資料集
-│   └── diff/              # 版本差異
-└── .github/workflows/     # GitHub Actions
-
+├── app/                        # Next.js 前端 (static export)
+│   └── src/
+│       ├── components/         # UploadSection, ComplianceMatrix, RegulationsBrowser, ...
+│       └── lib/                # complianceChecker.ts, dataFetcher.ts, basePath.ts
+├── api/                        # Vercel serverless functions (upload-regulation, parsed-tables)
+├── scripts/
+│   ├── extractors/             # PDF 擷取器 (per jurisdiction)
+│   ├── extract_regulations_from_pdfs.py
+│   ├── convert_extracted_to_parsed.py
+│   ├── process_uploaded_file.py
+│   ├── parsers/                # V2 多表解析器 (JSON input)
+│   └── tests/
+├── data/
+│   ├── raw/                    # 官方 PDF / 上傳檔
+│   ├── extracted/              # 擷取中間結果
+│   ├── parsed/                 # 前端讀取的六表 JSON
+│   └── rules/                  # 舊版條款 (含濃度上限)
+├── docs/
+└── .github/workflows/          # deploy, extract-pdf-regulations, process-uploaded-regulation, ...
 ```
 
 ## 支援市場 Supported Markets
 
-| 市場 Market | 資料來源 Data Source | 更新週期 Update Frequency |
-|------------|---------------------|-------------------------|
-| 🇪🇺 EU | EC Cosmetics Regulation | Weekly |
-| 🇯🇵 JP | MHLW Notifications | Weekly |
-| 🇨🇳 CN | NMPA Cosmetics Database | Weekly |
-| 🇨🇦 CA | Health Canada Cosmetics | Weekly |
-| 🌏 ASEAN | ASEAN Cosmetic Directive | Weekly |
+| 市場 Market | 資料來源 Data Source |
+|------------|---------------------|
+| 🇪🇺 EU | Regulation (EC) No 1223/2009 Annexes II–VI |
+| 🇯🇵 JP | 化粧品基準 Standards for Cosmetics |
+| 🇨🇳 CN | 化妝品安全技術規範（2015 年版）表 2-1 至表 7 |
+| 🇨🇦 CA | Health Canada Cosmetic Ingredient Hotlist |
+| 🌏 ASEAN | ASEAN Cosmetic Directive Annexes |
+
+資料更新由上傳新版官方文件觸發，不是自動排程抓取；各表的版本與擷取時間記錄在 JSON 的 `version` / `generated_at` 欄位。
+
+Updates are driven by uploading a new official document, not by scheduled scraping; each table records its `version` and `generated_at`.
 
 ## 資料模型 Data Model
 
-### Ingredient 成分
+### 解析表格記錄 Parsed table record（`data/parsed/<J>/<table>_latest.json`）
 
 ```json
 {
-  "id": "string",
-  "inci": "string",
-  "cas": "string",
-  "synonyms": ["string"],
-  "family": {
-    "salts_of": "string",
-    "esters_of": "string",
-    "polymer_range": "string"
-  }
+  "INCI_Name": "Salicylic acid",
+  "CAS_No": "69-72-7",
+  "CN_Name": "水杨酸",
+  "Status": "RESTRICTED",
+  "Table_Type": "restricted",
+  "Max_Conc_Percent": 3.0,
+  "Conditions": "Rinse-off hair products 3 %; other products 2 %",
+  "Legal_Basis": "Annex III"
 }
 ```
 
-### Clause 條款
+`table` ∈ `prohibited | restricted | preservatives | uv_filters | colorants`。
+
+### 舊版條款 Legacy clause（`data/rules/<J>/latest.json`）
 
 ```json
 {
-  "id": "string",
-  "jurisdiction": "EU|JP|CN|CA|ASEAN",
-  "ingredient_ref": "string",
-  "category": "banned|restricted|allowed|colorant|preservative|uv",
-  "conditions": {
-    "max_pct": "number",
-    "product_type": ["string"],
-    "site": ["string"],
-    "age": "string"
-  },
-  "notes": "string",
-  "version": "string",
-  "source_ref": "string"
+  "ingredient_ref": "Salicylic Acid",
+  "cas": "69-72-7",
+  "category": "restricted",
+  "conditions": { "max_pct": 3.0, "product_type": ["rinse-off"] },
+  "source_ref": "Annex III"
 }
 ```
 
-## 效能指標 Performance Metrics
+## 效能 Performance
 
-- ⚡ 100 條成分比對：≤ 10 秒 (P95)
-- ⚡ 1000 條成分比對：≤ 45 秒 (P95)
-- 🎯 匹配精確率：≥ 98%
-- 🎯 匹配召回率：≥ 97%
-- 🎯 命名正規化準確率：≥ 98%
+實測（Node 環境、規則載入後）：1,000 條成分 × 5 個市場約 10 ms；規則以名稱／CAS 索引，查詢 O(1)。
+
+Measured (Node, after rules are loaded): 1,000 ingredients × 5 markets in about 10 ms; rules are indexed by name and CAS for O(1) lookup.
 
 ## 隱私與安全 Privacy & Security
 
-- ✅ 所有比對在瀏覽器端完成
-- ✅ 不上傳使用者檔案至伺服器
-- ✅ 不蒐集使用者行為紀錄
-- ✅ 本地 SKU 清單僅存於 localStorage
-- ✅ 可一鍵清除所有本地資料
+- ✅ 成分比對在瀏覽器端完成，成分表不會上傳到任何伺服器 (Ingredient lists are processed in the browser and never uploaded)
+- ✅ 不蒐集使用者行為紀錄 (No analytics or tracking)
+- ✅ 法規文件上傳 API 需要授權碼，且只接受明確設定的目標分支 (The regulation upload API requires a token and an explicitly configured target branch)
 
 ## 授權 License
 

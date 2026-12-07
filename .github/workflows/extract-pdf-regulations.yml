@@ -13,10 +13,10 @@ on:
   schedule:
     - cron: '0 0 1 * *'
 
-  # Push到main時執行（僅當PDF文件變更）
+  # 推送到正式分支時執行（僅當PDF文件或擷取器變更）
   push:
     branches:
-      - main
+      - claude/knowledge-base-onedrive-01GxfSqHywkuYBxiFwVUxszS
     paths:
       - 'data/raw/**/**.pdf'
       - 'scripts/extractors/**'

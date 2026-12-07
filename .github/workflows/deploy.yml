@@ -1,10 +1,11 @@
 name: Deploy to GitHub Pages
 
+# Only the release branch publishes: with force_orphan below, whichever branch
+# ran last would otherwise replace the live site.
 on:
   push:
     branches:
-      - main
-      - 'claude/**'  # Allow deployment from feature branches
+      - claude/knowledge-base-onedrive-01GxfSqHywkuYBxiFwVUxszS
   workflow_dispatch:
 
 # 設置 GITHUB_TOKEN 權限以允許推送到 gh-pages 分支
