@@ -84,6 +84,8 @@ jobs:
               -m "觸發方式: $EVENT_NAME" \
               -m "轄區: $JURISDICTIONS"
 
+            # another workflow (generate-diff) may have pushed meanwhile
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
             echo "✓ 數據已推送"
           fi

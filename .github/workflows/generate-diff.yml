@@ -32,86 +32,94 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
       - name: Install dependencies
-        run: |
-          cd scripts
-          pip install -r requirements.txt
+        run: pip install -r scripts/requirements.txt
 
       - name: Generate diffs
         id: diff
+        env:
+          REQUESTED: ${{ github.event.inputs.jurisdiction }}
         run: |
-          cd scripts
-
-          # Find changed jurisdictions
-          CHANGED_FILES=$(git diff --name-only HEAD~1 HEAD | grep 'data/rules/.*/.*\.json' || true)
-
-          if [ -z "$CHANGED_FILES" ]; then
-            echo "No rule changes detected"
-            exit 0
+          # Jurisdictions to diff: the dispatch input, or whatever the push changed under data/rules
+          if [ -n "$REQUESTED" ]; then
+            JURISDICTIONS="$REQUESTED"
+          else
+            CHANGED_FILES=$(git diff --name-only HEAD~1 HEAD -- 'data/rules/*/*.json' || true)
+            JURISDICTIONS=$(echo "$CHANGED_FILES" | sed -n 's|data/rules/\([^/]*\)/.*|\1|p' | sort -u | tr '\n' ' ')
           fi
 
-          # Extract jurisdictions from changed files
-          JURISDICTIONS=$(echo "$CHANGED_FILES" | sed -n 's|data/rules/\([^/]*\)/.*|\1|p' | sort -u)
-
+          if [ -z "${JURISDICTIONS// /}" ]; then
+            echo "No rule changes detected"
+            echo "jurisdictions=" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           echo "Changed jurisdictions: $JURISDICTIONS"
+          echo "jurisdictions=$JURISDICTIONS" >> "$GITHUB_OUTPUT"
 
           for JURIS in $JURISDICTIONS; do
             echo "Generating diff for $JURIS"
 
-            # Find previous and current versions
-            CURRENT=$(ls -t data/rules/$JURIS/*.json | grep -v latest.json | head -1)
-            PREVIOUS=$(ls -t data/rules/$JURIS/*.json | grep -v latest.json | head -2 | tail -1)
+            # Versioned snapshots are named after their release (20240424.json, 2024-2.json, 2026-1.json);
+            # a fresh checkout gives every file the same mtime, so order by version, not by time.
+            VERSIONS=$(ls data/rules/"$JURIS"/*.json 2>/dev/null | grep -v -e '/latest\.json$' -e '/None\.json$' | sort -V)
+            CURRENT=$(echo "$VERSIONS" | tail -1)
+            PREVIOUS=$(echo "$VERSIONS" | tail -2 | head -1)
 
-            if [ -n "$PREVIOUS" ] && [ "$PREVIOUS" != "$CURRENT" ]; then
-              python diff_generator.py --jurisdiction $JURIS --old $PREVIOUS --new $CURRENT
+            if [ -n "$PREVIOUS" ] && [ -n "$CURRENT" ] && [ "$PREVIOUS" != "$CURRENT" ]; then
+              python scripts/diff_generator.py --jurisdiction "$JURIS" --old "$PREVIOUS" --new "$CURRENT"
             else
               echo "No previous version found for $JURIS"
             fi
           done
 
       - name: Commit diffs
+        id: commit
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          git add data/diff/
+          if [ -d data/diff ]; then
+            git add data/diff/
+          fi
 
           if git diff --staged --quiet; then
             echo "No diff changes to commit"
+            echo "committed=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "$(cat <<'EOF'
-          chore: Generate regulation diffs
-
-          Automated diff generation for regulation changes
-          - Generated at: $(date -u +"%Y-%m-%d %H:%M:%S UTC")
-          EOF
-          )"
-
+            git commit \
+              -m "chore: Generate regulation diffs [skip ci]" \
+              -m "Automated diff generation for regulation changes" \
+              -m "Generated at: $(date -u +"%Y-%m-%d %H:%M:%S UTC")"
+            # another workflow (extract-pdf-regulations) may have pushed meanwhile
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
+            echo "committed=true" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Create change notification
-        if: success()
+        if: steps.commit.outputs.committed == 'true'
         uses: actions/github-script@v7
+        env:
+          JURISDICTIONS: ${{ steps.diff.outputs.jurisdictions }}
         with:
           script: |
             const fs = require('fs');
             const path = require('path');
 
-            // Find newly created diff files
+            // Only the jurisdictions diffed in this run
             const diffDir = path.join(process.cwd(), 'data', 'diff');
+            const jurisdictions = (process.env.JURISDICTIONS || '').split(/\s+/).filter(Boolean)
+              .filter(j => fs.existsSync(path.join(diffDir, j)));
 
-            if (!fs.existsSync(diffDir)) {
+            if (jurisdictions.length === 0) {
               console.log('No diff directory found');
               return;
             }
-
-            const jurisdictions = fs.readdirSync(diffDir);
 
             for (const juris of jurisdictions) {
               const jurisDir = path.join(diffDir, juris);

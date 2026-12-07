@@ -120,20 +120,29 @@ class DiffGenerator:
                 "severity": "high",
             })
 
-        # Compare conditions
-        old_conditions = old_clause.get("conditions", {})
-        new_conditions = new_clause.get("conditions", {})
+        # Compare conditions. Scraped files (ASEAN, parts of EU) store them as free
+        # text, extracted files as {max_pct, product_type, ...}.
+        old_conditions = old_clause.get("conditions") or {}
+        new_conditions = new_clause.get("conditions") or {}
 
-        # Compare max_pct
-        old_pct = old_conditions.get("max_pct")
-        new_pct = new_conditions.get("max_pct")
-        if old_pct != new_pct:
-            severity = "high" if (new_pct is not None and old_pct is not None and new_pct < old_pct) else "medium"
+        if isinstance(old_conditions, dict) and isinstance(new_conditions, dict):
+            # Compare max_pct
+            old_pct = old_conditions.get("max_pct")
+            new_pct = new_conditions.get("max_pct")
+            if old_pct != new_pct:
+                severity = "high" if (new_pct is not None and old_pct is not None and new_pct < old_pct) else "medium"
+                changes.append({
+                    "field": "max_pct",
+                    "old_value": old_pct,
+                    "new_value": new_pct,
+                    "severity": severity,
+                })
+        elif old_conditions != new_conditions:
             changes.append({
-                "field": "max_pct",
-                "old_value": old_pct,
-                "new_value": new_pct,
-                "severity": severity,
+                "field": "conditions",
+                "old_value": old_conditions,
+                "new_value": new_conditions,
+                "severity": "medium",
             })
 
         # Compare warnings
