@@ -1,20 +1,13 @@
 {
-  "buildCommand": "cd app && npm install && npm run build",
+  "buildCommand": "cd app && npm ci && npm run build",
   "outputDirectory": "app/out",
   "devCommand": "cd app && npm run dev",
-  "installCommand": "cd app && npm install",
+  "installCommand": "cd app && npm ci",
   "framework": "nextjs",
   "functions": {
-    "api/trigger-update.js": {
-      "memory": 1024,
-      "maxDuration": 10
-    },
     "api/upload-regulation.js": {
       "memory": 1024,
       "maxDuration": 60
     }
-  },
-  "env": {
-    "GITHUB_TOKEN": "@github_token"
   }
 }

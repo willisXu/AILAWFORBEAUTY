@@ -21,12 +21,16 @@ const FILE_TYPES = [
   { value: 'html', label: 'HTML Page' },
 ]
 
+const MAX_FILE_SIZE = 50 * 1024 * 1024 // 50MB
+const VERSION_PATTERN = /^[A-Za-z0-9._-]{1,64}$/
+
 export default function RegulationFileUpload({ onUploadComplete }: RegulationFileUploadProps) {
   const [file, setFile] = useState<File | null>(null)
   const [jurisdiction, setJurisdiction] = useState<string>('EU')
   const [fileType, setFileType] = useState<string>('pdf')
   const [annex, setAnnex] = useState<string>('')
   const [version, setVersion] = useState<string>('')
+  const [uploadToken, setUploadToken] = useState<string>('')
   const [loading, setLoading] = useState(false)
   const [uploadProgress, setUploadProgress] = useState<number>(0)
   const [uploadResult, setUploadResult] = useState<any>(null)
@@ -45,12 +49,23 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
 
   const handleUpload = useCallback(async () => {
     if (!file) {
-      setError('请选择要上传的文件 Please select a file to upload')
+      setError('請選擇要上傳的文件 Please select a file to upload')
       return
     }
 
     if (!jurisdiction) {
-      setError('请选择法规辖区 Please select a jurisdiction')
+      setError('請選擇法規辖區 Please select a jurisdiction')
+      return
+    }
+
+    const token = uploadToken.trim()
+    if (!token) {
+      setError('請輸入上傳授權碼 Upload token is required (UPLOAD_TOKEN configured on the upload API)')
+      return
+    }
+
+    if (version && !VERSION_PATTERN.test(version)) {
+      setError('版本標識只能包含字母、數字、"."、"_"、"-"（最多 64 字元） Version may only contain letters, digits, ".", "_" or "-" (max 64 characters)')
       return
     }
 
@@ -60,13 +75,10 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
     setUploadProgress(0)
 
     try {
-      // Validate file size (50MB limit)
-      const maxSize = 50 * 1024 * 1024 // 50MB
-      if (file.size > maxSize) {
+      if (file.size > MAX_FILE_SIZE) {
         throw new Error(`文件過大 File too large: ${(file.size / 1024 / 1024).toFixed(2)}MB (max: 50MB)`)
       }
 
-      // Create form data
       const formData = new FormData()
       formData.append('file', file)
       formData.append('jurisdiction', jurisdiction)
@@ -77,6 +89,7 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
       const result = await new Promise<any>((resolve, reject) => {
         const xhr = new XMLHttpRequest()
         xhr.open('POST', getUploadEndpoint())
+        xhr.setRequestHeader('x-upload-token', token)
 
         xhr.upload.onprogress = (e) => {
           if (e.lengthComputable) {
@@ -95,6 +108,11 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
             return
           }
 
+          if (xhr.status === 401) {
+            reject(new Error('上傳授權碼無效 Invalid upload token'))
+            return
+          }
+
           if (xhr.status === 413) {
             reject(new Error('文件超過伺服器上傳限制 File exceeds the server upload limit'))
             return
@@ -109,7 +127,12 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
           }
         }
 
-        xhr.onerror = () => reject(new Error('網路錯誤，無法連接上傳服務 Network error: could not reach upload service'))
+        // Also fires on a blocked cross-origin request (status 0): the API must
+        // list this site's origin in UPLOAD_ALLOWED_ORIGINS.
+        xhr.onerror = () => reject(new Error(
+          '網路錯誤，無法連接上傳服務（若為跨網域呼叫，請確認 API 已允許此站點來源） ' +
+          'Network error: could not reach the upload service (for cross-origin calls, make sure the API allows this site\'s origin)'
+        ))
         xhr.send(formData)
       })
 
@@ -117,12 +140,11 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
       setUploadResult(result)
       onUploadComplete?.(result)
 
-      // Reset form
+      // Reset form (keep the token for the next upload)
       setFile(null)
       setAnnex('')
       setVersion('')
 
-      // Reset file input
       const fileInput = document.getElementById('regulation-file-upload') as HTMLInputElement
       if (fileInput) fileInput.value = ''
 
@@ -133,7 +155,7 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
       setLoading(false)
       setUploadProgress(0)
     }
-  }, [file, jurisdiction, fileType, annex, version, onUploadComplete])
+  }, [file, jurisdiction, fileType, annex, version, uploadToken, onUploadComplete])
 
   return (
     <div className="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
@@ -215,6 +237,22 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
             value={version}
             onChange={(e) => setVersion(e.target.value)}
             placeholder="例如: 2024-12 或留空使用時間戳"
+            className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 dark:bg-gray-700 dark:border-gray-600 dark:text-white"
+            disabled={loading}
+          />
+        </div>
+
+        {/* Upload token */}
+        <div>
+          <label className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+            上傳授權碼 Upload Token *
+          </label>
+          <input
+            type="password"
+            autoComplete="off"
+            value={uploadToken}
+            onChange={(e) => setUploadToken(e.target.value)}
+            placeholder="與上傳 API 的 UPLOAD_TOKEN 相同 Same value as the API's UPLOAD_TOKEN"
             className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 dark:bg-gray-700 dark:border-gray-600 dark:text-white"
             disabled={loading}
           />
@@ -312,6 +350,7 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
             <p><strong>Jurisdiction:</strong> {uploadResult.data?.jurisdiction}</p>
             <p><strong>File:</strong> {uploadResult.data?.filename}</p>
             <p><strong>Path:</strong> {uploadResult.data?.file_path}</p>
+            {uploadResult.data?.branch && <p><strong>Branch:</strong> {uploadResult.data.branch}</p>}
           </div>
           <p className="text-xs text-green-600 dark:text-green-500 mt-2">
             處理工作流已觸發，請檢查 GitHub Actions 查看處理進度。
@@ -330,7 +369,8 @@ export default function RegulationFileUpload({ onUploadComplete }: RegulationFil
           <li>選擇對應的法規辖區 (EU, ASEAN, CN, JP, CA)</li>
           <li>對於 EU 和 ASEAN，可選擇附錄編號 (Annex II-VI)</li>
           <li>上傳 PDF、JSON 或 HTML 格式的法規文件</li>
-          <li>系統將自動解析並更新法規數據庫</li>
+          <li>需輸入管理者提供的上傳授權碼（對應上傳 API 的 UPLOAD_TOKEN）</li>
+          <li>JSON 文件由系統自動解析並更新法規數據庫；PDF 需再執行 PDF 擷取流程</li>
           <li>處理完成後，結果將自動提交到 GitHub</li>
           <li className="font-medium text-primary-600 dark:text-primary-400">
             📊 上傳完成後，可前往「法規瀏覽」頁面查看解析結果

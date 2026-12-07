@@ -8,8 +8,12 @@
  * 基于新的多表架构（Multi-Table Model）
  */
 
-const fs = require('fs').promises;
-const path = require('path');
+// api/package.json declares "type": "module", so CommonJS require() is not available here
+import fs from 'fs/promises';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 // 数据文件路径
 const DATA_DIR = path.join(__dirname, '..', 'data', 'integrated');

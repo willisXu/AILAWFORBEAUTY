@@ -120,11 +120,13 @@ def process_uploaded_file(
         logger.info(f"Loaded JSON file with keys: {list(raw_data.keys())}")
         raw_data_path = file_path
     else:
-        # Copy the PDF/HTML into the versioned upload directory and write a
-        # metadata JSON next to it; the V2 parsers consume that JSON.
+        # Place the PDF/HTML in the versioned upload directory (the upload API
+        # already commits it there under this very name) and write a metadata
+        # JSON next to it; the V2 parsers consume that JSON.
         dest_path = upload_dir / f"{stem}{file_path.suffix}"
-        shutil.copy2(file_path, dest_path)
-        logger.info(f"Copied file to {dest_path}")
+        if dest_path.resolve() != file_path.resolve():
+            shutil.copy2(file_path, dest_path)
+            logger.info(f"Copied file to {dest_path}")
 
         raw_data = {
             "jurisdiction": jurisdiction,
@@ -172,13 +174,32 @@ def process_uploaded_file(
         # table; a PDF upload only yields a metadata JSON, which parses to nothing.
         raise ValueError(
             f"No records parsed from {file_path.name} ({file_type}); nothing saved. "
-            "PDF uploads are extracted by scripts/extract_regulations_from_pdfs.py, not by the V2 parsers."
+            "The V2 parsers only read JSON. PDFs are extracted by scripts/extract_regulations_from_pdfs.py, "
+            f"which scans data/raw/{jurisdiction}/ and data/raw/{jurisdiction}/pdfs/."
         )
 
     perf.start("saving")
     try:
+        # Only tables that received records: an upload covering one annex must
+        # not blank the other tables' latest.json.
+        parser.tables = {name: records for name, records in parser.tables.items() if records}
         saved_paths = parser.save_tables(version)
-        logger.info(f"Saved tables: {list(saved_paths.keys())}")
+
+        # BaseParserV2 writes under data/parsed/<J>/v2; the frontend reads
+        # data/parsed/<J>/ (GitHub Pages) and app/public/data/parsed/<J>/ (Vercel, dev).
+        data_dir = RAW_DATA_DIR.parent
+        v2_dir = data_dir / "parsed" / jurisdiction / "v2"
+        frontend_dirs = [
+            data_dir / "parsed" / jurisdiction,
+            data_dir.parent / "app" / "public" / "data" / "parsed" / jurisdiction,
+        ]
+        for table_type in saved_paths:
+            latest = v2_dir / f"{table_type}_latest.json"
+            for target_dir in frontend_dirs:
+                target_dir.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(latest, target_dir / latest.name)
+
+        logger.info(f"Saved tables: {list(saved_paths.keys())}; synced latest files to {len(frontend_dirs)} frontend directories")
     except Exception as e:
         logger.error(f"Failed to save tables: {e}", exc_info=True)
         raise ValueError(f"Save failed: {e}") from e

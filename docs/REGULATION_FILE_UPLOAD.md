@@ -219,18 +219,28 @@ data/
 
 ## 環境變量 Environment Variables
 
-需要配置以下環境變量：
+在 Vercel 專案設定中配置以下環境變量（不要寫進倉庫；`vercel.json` 不再引用 `@secret`）：
 
 ```bash
-# GitHub Personal Access Token (需要 repo 和 workflow 權限)
+# GitHub Personal Access Token (需要 contents 與 actions 的寫入權限)
 GITHUB_TOKEN=your_github_token
 
-# GitHub 分支 (可選；未設定時自動使用倉庫的預設分支 default branch)
-GITHUB_BRANCH=
+# 上傳授權碼（必填）。前端以 x-upload-token 標頭送出；未設定時 API 回 503，不符時回 401
+UPLOAD_TOKEN=a-long-random-secret
+
+# 提交與觸發工作流的分支（必填其一）。未設定時使用 Vercel 的 VERCEL_GIT_COMMIT_REF
+# （本次部署所建置的分支）；兩者皆無時 API 回 503，不會回退到倉庫預設分支
+GITHUB_BRANCH=claude/knowledge-base-onedrive-01GxfSqHywkuYBxiFwVUxszS
+
+# 允許跨網域呼叫的站點來源（可選，逗號分隔；預設 https://willisxu.github.io）
+UPLOAD_ALLOWED_ORIGINS=https://willisxu.github.io
 ```
 
-> `GITHUB_BRANCH` 未設定時，API 會透過 GitHub API 查詢倉庫的預設分支，避免將檔案提交到過時的 `main`。
-> When `GITHUB_BRANCH` is unset, the API looks up the repository's default branch instead of assuming `main`.
+> 此 API 會以 `GITHUB_TOKEN` 直接提交檔案到倉庫並觸發工作流，因此必須以 `UPLOAD_TOKEN` 保護。
+> 分支刻意不回退到倉庫預設分支：預設分支可能落後、且其工作流版本可能與部署的 API 不一致。
+> The API commits straight into the repository with `GITHUB_TOKEN`, so it is closed until `UPLOAD_TOKEN`
+> is set. It deliberately does not fall back to the repository default branch, which may be stale and carry
+> a different workflow version than the deployed API.
 
 ## 注意事項 Notes
 

@@ -182,6 +182,28 @@ source until this branch's first push; it is now merged here so the site has bot
 | 限用但無上限 | 資料庫無濃度上限的限用成分回報「資訊不足，請核對原始法規」而非「合規」 |
 | 資料清理 | 過濾擷取時混入的表頭列（"Ingredient"、"CAS Number" 等） |
 
+### 7. 審查修復 Review Fixes (Phase 4)
+
+對目前程式碼進行四面向（檢查器、資料管線、API/部署安全、前端）的對抗式審查，12 項確認的問題全部修復：
+
+| 問題 Issue | 修復 Fix |
+|-----------|---------|
+| 成分表 `%` 欄空白時被當成 0，限用成分因此被判「符合條件」 | `UploadSection` 以 `parseConcentration()` 保留「未知」（支援 `0,5`、`2.00%`；XLSX 以 `raw:false` 讀取） |
+| 規則檔全部載入失敗時所有成分回報「合規」 | 載入失敗改為拋錯；`checkFormulation` 以 `allSettled` 逐市場回報「法規資料無法載入」而非中止或放行 |
+| 准用清單（防腐劑／防曬劑／著色劑）命中但無濃度上限時回報「符合條件」 | 與限用邏輯一致：無上限資料時回報「資訊不足，請核對原始法規」 |
+| 上傳 API 無驗證，任何人可提交檔案並觸發工作流；`annex`/`version` 未過濾 | 必填 `UPLOAD_TOKEN`（`x-upload-token`）、CORS 來源白名單、`annex` 限 II–VI、`version` 限 `[A-Za-z0-9._-]` |
+| 上傳 API 回退到倉庫預設分支（落後且工作流為舊版） | 僅接受 `GITHUB_BRANCH` 或 `VERCEL_GIT_COMMIT_REF`，否則 503；dispatch 失敗回 502 並附已提交路徑 |
+| `process-uploaded-regulation.yml` 的 summary／issue 步驟直接內插 `inputs.*`（可注入 shell／JS） | 全部改由 `env:` 傳入 |
+| `parse-regulations.yml`、`generate-diff.yml` 無 `permissions` | 補上 `contents`/`issues: write` |
+| CN 拆表失敗時轉換器仍把七張表全寫成「禁用」 | 轉換器偵測 `merged_tables_unsplit` 即中止；單表擷取不再被誤判 |
+| `MultiTableDisplay` 快速切換轄區時顯示舊轄區資料 | request-id 守衛丟棄過期回應 |
+| `dataFetcher` 與 `complianceChecker` 的 basePath 處理不一致；`npm run dev` 讀不到 `data/rules` | 共用 `lib/basePath.ts`；`data/rules` 鏡射到 `app/public/data/rules` 並由同步流程維護 |
+| `vercel.json` 引用已刪除的 `api/trigger-update.js`（Vercel 建置失敗） | 移除；改用 `npm ci` |
+| CSV 匯出未對含逗號的成分名加引號 | 所有欄位加引號 |
+
+其他：`deploy.yml` 只複製 `data/parsed` 與 `data/rules`（不再把原始 PDF 發佈到站點）、加入 `concurrency`；
+`process_uploaded_file.py` 僅儲存有資料的表、同步到前端讀取目錄、避免與 API 已提交的同名檔案 `SameFileError`。
+
 ## 部署驗證 Deployment Verification
 
 - GitHub Pages 站點：<https://willisxu.github.io/AILAWFORBEAUTY/>

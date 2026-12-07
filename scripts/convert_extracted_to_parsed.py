@@ -19,6 +19,7 @@ data/parsed/目录下的前端兼容格式。
 
 --sync 会把 data/parsed/<J>/v2/*_latest.json 复制到前端读取的位置：
     data/parsed/<J>/*_latest.json 与 app/public/data/parsed/<J>/*_latest.json
+并把 data/rules/<J>/latest.json 镜射到 app/public/data/rules/<J>/latest.json。
 """
 
 import argparse
@@ -198,6 +199,11 @@ def convert_jurisdiction(jurisdiction: str, extracted_file: Path) -> Dict[str, i
         if jurisdiction == 'CN':
             # 旧的提取结果可能把所有表都放在 prohibited 里
             tables = split_merged_tables(tables)
+            if (tables.get('prohibited') or {}).get('extraction_status') == 'merged_tables_unsplit':
+                raise ValueError(
+                    "CN prohibited list still contains every STSC table (merged_tables_unsplit); "
+                    "refusing to write it as prohibited_latest.json. Fix MERGED_TABLE_ORDER or the extraction first."
+                )
 
         for table_name, table_data in tables.items():
             if not isinstance(table_data, dict):
@@ -245,13 +251,20 @@ def convert_jurisdiction(jurisdiction: str, extracted_file: Path) -> Dict[str, i
 
 
 def sync_frontend_copies(jurisdiction: str) -> None:
-    """把 v2 的 *_latest.json 复制到前端读取的两个位置"""
+    """把 v2 的 *_latest.json 与 data/rules 的 latest.json 复制到前端读取的位置"""
     source_dir = Path(f"data/parsed/{jurisdiction}/v2")
     for target_dir in (Path(f"data/parsed/{jurisdiction}"), Path(f"app/public/data/parsed/{jurisdiction}")):
         target_dir.mkdir(parents=True, exist_ok=True)
         for source in sorted(source_dir.glob("*_latest.json")):
             shutil.copyfile(source, target_dir / source.name)
             print(f"  同步 {source} -> {target_dir / source.name}")
+
+    rules_latest = Path(f"data/rules/{jurisdiction}/latest.json")
+    if rules_latest.exists():
+        mirror_dir = Path(f"app/public/data/rules/{jurisdiction}")
+        mirror_dir.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(rules_latest, mirror_dir / rules_latest.name)
+        print(f"  同步 {rules_latest} -> {mirror_dir / rules_latest.name}")
 
 
 def main():
@@ -260,7 +273,7 @@ def main():
     parser.add_argument('--jurisdictions', nargs='+', choices=ALL_JURISDICTIONS, default=ALL_JURISDICTIONS,
                         help='要转换的管辖区（默认全部）')
     parser.add_argument('--sync', action='store_true',
-                        help='同步 v2 结果到 data/parsed/<J>/ 与 app/public/data/parsed/<J>/')
+                        help='同步 v2 结果到 data/parsed/<J>/ 与 app/public/data/parsed/<J>/，并镜射 data/rules')
     args = parser.parse_args()
 
     print("="*80)
@@ -268,6 +281,7 @@ def main():
     print("="*80)
 
     total_stats = {}
+    failed = []
 
     for jurisdiction in args.jurisdictions:
         extracted_file = Path(f"data/extracted/{jurisdiction}/extracted_latest.json")
@@ -282,6 +296,7 @@ def main():
             if args.sync:
                 sync_frontend_copies(jurisdiction)
         except Exception as e:
+            failed.append(jurisdiction)
             print(f"\n❌ {jurisdiction}: 转换失败 - {e}")
             import traceback
             traceback.print_exc()
@@ -301,6 +316,10 @@ def main():
 
     print(f"\n总计: {grand_total} 条记录")
     print("="*80)
+
+    if failed:
+        print(f"\n❌ 转换失败的管辖区: {', '.join(failed)}")
+        sys.exit(1)
 
 
 if __name__ == "__main__":

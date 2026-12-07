@@ -106,10 +106,18 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          # Raw upload, V2 parsed tables (data/parsed/<J>/v2) and any rules output
-          git add "data/raw/$JURISDICTION/uploads/"
-          git add "data/parsed/$JURISDICTION/"
-          git add "data/rules/$JURISDICTION/"
+          # Raw upload, V2 parsed tables (data/parsed/<J>/v2), the frontend
+          # copies the processing script syncs, and any rules output
+          for p in \
+            "data/raw/$JURISDICTION/uploads" \
+            "data/parsed/$JURISDICTION" \
+            "data/rules/$JURISDICTION" \
+            "app/public/data/parsed/$JURISDICTION" \
+            "app/public/data/rules/$JURISDICTION"; do
+            if [ -d "$p" ]; then
+              git add "$p"
+            fi
+          done
 
           if git diff --staged --quiet; then
             echo "No changes to commit"
@@ -130,43 +138,55 @@ jobs:
 
       - name: Create summary
         if: always()
+        env:
+          SUCCESS: ${{ steps.result.outputs.success }}
+          JURISDICTION: ${{ inputs.jurisdiction }}
+          FILE_PATH: ${{ inputs.file_path }}
+          ANNEX: ${{ inputs.annex }}
+          STATISTICS: ${{ steps.result.outputs.statistics }}
         run: |
-          echo "## Processing Result" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
+          {
+            echo "## Processing Result"
+            echo ""
 
-          if [ "${{ steps.result.outputs.success }}" = "true" ]; then
-            echo "✅ **Status:** Success" >> $GITHUB_STEP_SUMMARY
-            echo "" >> $GITHUB_STEP_SUMMARY
-            echo "**Jurisdiction:** ${{ inputs.jurisdiction }}" >> $GITHUB_STEP_SUMMARY
-            echo "**File:** ${{ inputs.file_path }}" >> $GITHUB_STEP_SUMMARY
+            if [ "$SUCCESS" = "true" ]; then
+              echo "✅ **Status:** Success"
+              echo ""
+              echo "**Jurisdiction:** $JURISDICTION"
+              echo "**File:** $FILE_PATH"
 
-            if [ -n "${{ inputs.annex }}" ]; then
-              echo "**Annex:** ${{ inputs.annex }}" >> $GITHUB_STEP_SUMMARY
+              if [ -n "$ANNEX" ]; then
+                echo "**Annex:** $ANNEX"
+              fi
+
+              echo ""
+              echo "**Statistics:**"
+              echo '```json'
+              printf '%s\n' "$STATISTICS" | jq '.'
+              echo '```'
+            else
+              echo "❌ **Status:** Failed"
+              echo ""
+              echo "**Jurisdiction:** $JURISDICTION"
+              echo "**File:** $FILE_PATH"
+
+              if [ -f processing_result.json ]; then
+                echo ""
+                echo "**Error:**"
+                echo '```'
+                jq -r '.error // "Unknown error"' processing_result.json
+                echo '```'
+              fi
             fi
-
-            echo "" >> $GITHUB_STEP_SUMMARY
-            echo "**Statistics:**" >> $GITHUB_STEP_SUMMARY
-            echo '```json' >> $GITHUB_STEP_SUMMARY
-            echo '${{ steps.result.outputs.statistics }}' | jq '.' >> $GITHUB_STEP_SUMMARY
-            echo '```' >> $GITHUB_STEP_SUMMARY
-          else
-            echo "❌ **Status:** Failed" >> $GITHUB_STEP_SUMMARY
-            echo "" >> $GITHUB_STEP_SUMMARY
-            echo "**Jurisdiction:** ${{ inputs.jurisdiction }}" >> $GITHUB_STEP_SUMMARY
-            echo "**File:** ${{ inputs.file_path }}" >> $GITHUB_STEP_SUMMARY
-
-            if [ -f processing_result.json ]; then
-              echo "" >> $GITHUB_STEP_SUMMARY
-              echo "**Error:**" >> $GITHUB_STEP_SUMMARY
-              echo '```' >> $GITHUB_STEP_SUMMARY
-              jq -r '.error // "Unknown error"' processing_result.json >> $GITHUB_STEP_SUMMARY
-              echo '```' >> $GITHUB_STEP_SUMMARY
-            fi
-          fi
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Create issue on failure
         if: steps.result.outputs.success != 'true'
         uses: actions/github-script@v7
+        env:
+          JURISDICTION: ${{ inputs.jurisdiction }}
+          FILE_PATH: ${{ inputs.file_path }}
+          ANNEX: ${{ inputs.annex }}
         with:
           script: |
             const fs = require('fs');
@@ -179,15 +199,19 @@ jobs:
               errorMsg = 'Failed to read processing result';
             }
 
+            // Inputs come from the unauthenticated upload API: read them from
+            // env rather than interpolating them into this script.
+            const { JURISDICTION, FILE_PATH, ANNEX } = process.env;
+
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: `❌ Regulation File Processing Failed: ${{ inputs.jurisdiction }}`,
+              title: `❌ Regulation File Processing Failed: ${JURISDICTION}`,
               body: `The uploaded regulation file processing failed.
 
-              **Jurisdiction:** ${{ inputs.jurisdiction }}
-              **File:** ${{ inputs.file_path }}
-              **Annex:** ${{ inputs.annex }}
+              **Jurisdiction:** ${JURISDICTION}
+              **File:** ${FILE_PATH}
+              **Annex:** ${ANNEX}
               **Run:** ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}
               **Date:** ${new Date().toISOString()}
 

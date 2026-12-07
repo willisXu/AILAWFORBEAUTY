@@ -70,6 +70,10 @@ def split_merged_tables(tables: Dict[str, Any]) -> Dict[str, Any]:
         if number is not None:
             previous = number
 
+    if len(segments) == 1:
+        # Nothing merged: a genuine single-table extraction
+        return tables
+
     if len(segments) != len(MERGED_TABLE_ORDER):
         print(f"   ⚠️  序號重置 {len(segments)} 段，與預期的 {len(MERGED_TABLE_ORDER)} 張表不符，保持合併狀態")
         prohibited["extraction_status"] = "merged_tables_unsplit"
