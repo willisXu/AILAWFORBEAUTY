@@ -5,7 +5,7 @@
   "regulation": "Regulation (EC) No 1223/2009",
   "metadata": {
     "jurisdiction": "EU",
-    "extracted_at": "2026-12-07T09:01:06.311723Z",
+    "extracted_at": "2026-12-07T08:06:31.983309Z",
     "total_ingredients": 2152,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
@@ -32014,6 +32014,7 @@
           "product_type": "",
           "max_concentration": "20% (as anhydrous aluminium zirconium chloride hydroxide) 5.4% (as zirconium)",
           "max_conc_percent": 20.0,
+          "min_conc_percent": 5.4,
           "other_restrictions": "1. The ratio of the number of aluminium atoms to that of zirconium atoms must be between 2 and 10 2. The ratio of the number of (Al+Zr) atoms to that of chlorine atoms must be between 0.9 and 2.1 3. Not to be used in aerosols",
           "warnings": "Do not apply to irritated or damaged skin",
           "update_date": "17/10/2010",
@@ -33872,7 +33873,8 @@
           "ec_number": "203-909-2",
           "product_type": "",
           "max_concentration": "(b) 0.002% when used alone When present in combination with methyl heptine carbonate, the combined level in the finished product should not exceed 0.01% (of which methyl octine carbonate should not be more than 0.002%)",
-          "max_conc_percent": 0.002,
+          "max_conc_percent": 0.01,
+          "min_conc_percent": 0.002,
           "other_restrictions": "",
           "warnings": "",
           "update_date": "23/05/2013",
@@ -34412,7 +34414,8 @@
           "ec_number": "- / 280-622-9",
           "product_type": "",
           "max_concentration": "(b) 0.68% as free base (1.0% as dihydrochloride)",
-          "max_conc_percent": 0.68,
+          "max_conc_percent": 1.0,
+          "min_conc_percent": 0.68,
           "other_restrictions": "For (a) and (c): After mixing under oxidative conditions the maximum use concentration applied to hair or eyeslashes must not exceed 0.68% calculated as free base (1.0% as dihydrochloride). For (a) (b) and (c): - Do not use with nitrosating agents - Maximum nitrosamine content: 50 microgram/kg - Keep in nitrite-free containers (c) For professional use only",
           "warnings": "(a) To be printed on the label: The mixing ratio. “ Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary ‘black henna’ tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary ‘black henna’ tattoo in the past (b) Can cause allergic reaction (c) To be printed on the label: The mixing ratio. “For professional use only. This product can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16.Temporary ‘black henna’ tattoos may increase the risk of allergy. Eyelashes shall not be coloured if the consumer: — has",
           "update_date": "10/02/2014",
@@ -34739,7 +34742,8 @@
           "ec_number": "279-845-4 /278-022-7",
           "product_type": "",
           "max_concentration": "(b) 1,2 % as free base (1,8 % as tetrahydrochloride salt)",
-          "max_conc_percent": 1.2,
+          "max_conc_percent": 1.8,
+          "min_conc_percent": 1.2,
           "other_restrictions": "(a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1,2 % calculated as free base (1,8 % as tetrahydrochloride salt).",
           "warnings": "(a) To be printed on the label: The mixing ratio. ‘imageHair colourants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: — you have a rash on your face or sensitive, irritated and damaged scalp, — you have ever experienced any reaction after colouring your hair, — you have experienced a reaction to a temporary “black henna” tattoo in the past.’ (b) Can cause allergic reaction",
           "update_date": "04/10/2023",
@@ -35727,7 +35731,7 @@
         },
         {
           "reference_number": "299",
-          "chemical_name": "Di[2-[4-[(E)-2- [2,4,5-trimethoxyphenyl]vinyl]pyridinin-1-ium]butanoyl]aminoethyl]disulfa nyl dichloride",
+          "chemical_name": "Di[2-[4-[(E)-2- [2,4,5-trimethoxyphenyl]vinyl]pyridinin-1-ium]butanoyl]aminoethyl]disulfanyl dichloride",
           "inci_name": "HC YELLOW NO 17",
           "cas_no": "1450801-55-4",
           "cas_numbers": [
@@ -36054,7 +36058,7 @@
           "product_type": "",
           "max_concentration": "(a) 25 %; (b) 1,4 % for general consu mers, and 1.1 % for pro fessional use.",
           "max_conc_percent": 25.0,
-          "min_conc_percent": 1.4,
+          "min_conc_percent": 1.1,
           "other_restrictions": "a) (b) Only in the pigmentary form (c) Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation",
           "warnings": "",
           "update_date": "23/03/2022",
@@ -37302,7 +37306,7 @@
         },
         {
           "reference_number": "16",
-          "chemical_name": "Disodium 2-amino-5-[(4-sulphonatophenyl)azo]benzenesu lphonate",
+          "chemical_name": "Disodium 2-amino-5-[(4-sulphonatophenyl)azo]benzenesulphonate",
           "inci_name": "CI 13015",
           "cas_no": "2706-28-7",
           "cas_numbers": [
@@ -37322,7 +37326,7 @@
         },
         {
           "reference_number": "17",
-          "chemical_name": "Sodium 4-(2,4-dihydroxyphenylazo)benzenesulp honate",
+          "chemical_name": "Sodium 4-(2,4-dihydroxyphenylazo)benzenesulphonate",
           "inci_name": "CI 14270",
           "cas_no": "547-57-9",
           "cas_numbers": [
@@ -37362,7 +37366,7 @@
         },
         {
           "reference_number": "19",
-          "chemical_name": "Disodium 4-hydroxy-3-[(4-sulphonatonaphthyl)azo]naphtha lenesulphonate",
+          "chemical_name": "Disodium 4-hydroxy-3-[(4-sulphonatonaphthyl)azo]naphthalenesulphonate",
           "inci_name": "CI 14720",
           "cas_no": "3567-69-9",
           "cas_numbers": [
@@ -37462,7 +37466,7 @@
         },
         {
           "reference_number": "24",
-          "chemical_name": "Sodium 4-[(2-Hydroxy-1-naphthyl)azo]naphthalenesulpho nate",
+          "chemical_name": "Sodium 4-[(2-Hydroxy-1-naphthyl)azo]naphthalenesulphonate",
           "inci_name": "CI 15620",
           "cas_no": "1658-56-6",
           "cas_numbers": [
@@ -37482,7 +37486,7 @@
         },
         {
           "reference_number": "25",
-          "chemical_name": "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalen esulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+          "chemical_name": "Sodium 2-[(2-hydroxynaphthyl)azo]naphthalenesulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
           "inci_name": "CI 15630",
           "cas_no": "1248-18-6",
           "cas_numbers": [
@@ -37563,7 +37567,7 @@
         },
         {
           "reference_number": "30",
-          "chemical_name": "Disodium 6-hydroxy-5-[(3-sulphonatophenyl)azo]naphthale ne-2-sulphonate",
+          "chemical_name": "Disodium 6-hydroxy-5-[(3-sulphonatophenyl)azo]naphthalene-2-sulphonate",
           "inci_name": "CI 15980",
           "cas_no": "2347-72-0",
           "cas_numbers": [
@@ -37583,7 +37587,7 @@
         },
         {
           "reference_number": "31",
-          "chemical_name": "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthale ne-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
+          "chemical_name": "Disodium 6-hydroxy-5-[(4-sulphonatophenyl)azo]naphthalene-2-sulphonate and its insoluble barium, strontium and zirconium lakes, salts and pigments",
           "inci_name": "CI 15985",
           "cas_no": "2783-94-0",
           "cas_numbers": [
@@ -37623,7 +37627,7 @@
         },
         {
           "reference_number": "33",
-          "chemical_name": "Trisodium 3-hydroxy-4-(4'-sulphonatonaphthylazo)naphthal ene-2,7-disulphonate",
+          "chemical_name": "Trisodium 3-hydroxy-4-(4'-sulphonatonaphthylazo)naphthalene-2,7-disulphonate",
           "inci_name": "CI 16185",
           "cas_no": "642-59-1",
           "cas_numbers": [
@@ -37945,7 +37949,7 @@
         },
         {
           "reference_number": "50",
-          "chemical_name": "Disodium 4,6-dihydroxy-3-[[4-[1-[4-[[1-hydroxy-7-[(phenylsulphonyl)oxy]-3-sulphonato-2-naphthyl]azo]phenyl]cyclohexyl]p henyl]azo]naphthalene-2-sulphonate",
+          "chemical_name": "Disodium 4,6-dihydroxy-3-[[4-[1-[4-[[1-hydroxy-7-[(phenylsulphonyl)oxy]-3-sulphonato-2-naphthyl]azo]phenyl]cyclohexyl]phenyl]azo]naphthalene-2-sulphonate",
           "inci_name": "CI 24790",
           "cas_no": "13421-53-9",
           "cas_numbers": [
@@ -38005,7 +38009,7 @@
         },
         {
           "reference_number": "54",
-          "chemical_name": "Benzenesulfonic acid, 2,2'-(1,2-ethenediyl)bis-5-nitro-, disodium salt, reaction products with 4-[(4-aminophenyl)azo]benzenesulfoni c acid, sodium salts",
+          "chemical_name": "Benzenesulfonic acid, 2,2'-(1,2-ethenediyl)bis-5-nitro-, disodium salt, reaction products with 4-[(4-aminophenyl)azo]benzenesulfonic acid, sodium salts",
           "inci_name": "CI 40215",
           "cas_no": "1325-54-8",
           "cas_numbers": [
@@ -38147,7 +38151,7 @@
         },
         {
           "reference_number": "61",
-          "chemical_name": "Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)pheny l)(4-hydroxy-2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium",
+          "chemical_name": "Benzene-methanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)phenyl)(4-hydroxy-2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium",
           "inci_name": "CI 42053/ FAST GREEN FCF",
           "cas_no": "2353-45-9",
           "cas_numbers": [
@@ -38167,7 +38171,7 @@
         },
         {
           "reference_number": "63",
-          "chemical_name": "Benzenemethanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)pheny l)(2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt",
+          "chemical_name": "Benzenemethanaminium, N-ethyl-N-(4-((4-(ethyl((3-sulfophenyl)methyl)amino)phenyl)(2-sulfophenyl)methylene)-2,5-cyclohexadien-1-ylidene)-3-sulfo-, hydroxide, inner salt, disodium salt",
           "inci_name": "CI 42090/ ACID BLUE 9; ACID BLUE 9 AMMONIUM SALT; ACID BLUE 9 ALUMINUM LAKE",
           "cas_no": "2650-18-2",
           "cas_numbers": [
@@ -38289,7 +38293,7 @@
         },
         {
           "reference_number": "69",
-          "chemical_name": "[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylen e]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride",
+          "chemical_name": "[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylene]cyclohexa-2,5-dien-1-ylidene]dimethylammonium chloride",
           "inci_name": "CI 44045",
           "cas_no": "2580-56-5",
           "cas_numbers": [
@@ -40133,7 +40137,7 @@
         {
           "reference_number": "12 a",
           "chemical_name": "Butyl 4-hydroxy benzoate and its salts Propyl 4-hydroxy benzoate and its salts",
-          "inci_name": "BUTYLPARABEN/PROPYLPARABE N/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
+          "inci_name": "BUTYLPARABEN/PROPYLPARABEN/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
           "cas_no": "94-26-8",
           "cas_numbers": [
             "94-26-8",
@@ -40146,7 +40150,8 @@
           "ec_number": "202-318-7/202-307-7/252-488-1/253-049-7/254-009-1/284-597-5",
           "product_type": "",
           "max_concentration": "- 0,14% (as acid) for the sum of the individual concentrations - 0,8% (as acid) for mixtures of substances mentioned in entry 12 and 12a, here the sum of the individual concentrations of butyl and propylparaben and their salts does not exceed 0,14%",
-          "max_conc_percent": 0.14,
+          "max_conc_percent": 0.8,
+          "min_conc_percent": 0.14,
           "other_restrictions": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age.",
           "warnings": "For leave-on products designed for children under three years of age: \"Do not use on the nappy area\"",
           "update_date": "02/08/2021",
@@ -40173,7 +40178,8 @@
           "ec_number": "202-804-9/202-785-7/253-048-1/240-830-2/225-714-1/252-487-6/204-399-4/204-051-1/247-464-2/274-235-4",
           "product_type": "",
           "max_concentration": "0,4% (as acid) for single ester 0,8% (as acid) for mixtures of esters",
-          "max_conc_percent": 0.4,
+          "max_conc_percent": 0.8,
+          "min_conc_percent": 0.4,
           "other_restrictions": "",
           "warnings": "",
           "update_date": "11/08/2020",
@@ -40204,7 +40210,7 @@
         },
         {
           "reference_number": "15",
-          "chemical_name": "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidi ne and its salts (including isethionate)",
+          "chemical_name": "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidine and its salts (including isethionate)",
           "inci_name": "Dibromohexamidine isethionate",
           "cas_no": "93856-83-8",
           "cas_numbers": [
@@ -40954,6 +40960,7 @@
           "product_type": "",
           "max_concentration": "0,2% corresponding to 0,0024% of silver",
           "max_conc_percent": 0.2,
+          "min_conc_percent": 0.0024,
           "other_restrictions": "Not to be used in oral producrs and eye products",
           "warnings": "",
           "update_date": "06/08/2020",
@@ -41140,7 +41147,7 @@
         },
         {
           "reference_number": "11",
-          "chemical_name": "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl}acrylamid e",
+          "chemical_name": "Polymer of N-{(2 and 4)-[(2-oxoborn-3-ylidene)methyl]benzyl}acrylamide",
           "inci_name": "POLYACRYLAMIDOMETHYL BENZYLIDENE CAMPHOR",
           "cas_no": "113783-61-2",
           "cas_numbers": [
@@ -41254,7 +41261,7 @@
         },
         {
           "reference_number": "17",
-          "chemical_name": "Benzoic acid, 4,4-{[6-[[[(1,1-dimethylethyl)amino]carbonyl]ph enyl]amino]-1,3-5-triazine-2,4-diyl]diimino}bis-, bis(2-ethylhexyl)ester / Iscotrizinol",
+          "chemical_name": "Benzoic acid, 4,4-{[6-[[[(1,1-dimethylethyl)amino]carbonyl]phenyl]amino]-1,3-5-triazine-2,4-diyl]diimino}bis-, bis(2-ethylhexyl)ester / Iscotrizinol",
           "inci_name": "DIETHYLHEXYL BUTAMIDO TRIAZONE",
           "cas_no": "154702-15-5",
           "cas_numbers": [

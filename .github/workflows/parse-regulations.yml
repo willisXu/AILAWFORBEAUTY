@@ -1,10 +1,20 @@
+# Legacy parser for the JSON scrapes in data/raw/<J>/latest.json (the 2024-2
+# snapshots). It is kept for manual re-parsing of JSON uploads only: the PDF
+# pipeline (extract-pdf-regulations.yml -> scripts/extract_regulations_from_pdfs.py
+# -> scripts/convert_extracted_to_parsed.py) is authoritative for every
+# jurisdiction and already produces data/rules and data/parsed. Running this
+# automatically on every push would overwrite those tables with stale data, so
+# it only runs on workflow_dispatch and never files issues; the outcome goes to
+# the step summary instead.
 name: Parse Regulations
 
 on:
-  push:
-    paths:
-      - 'data/raw/**/*.json'
   workflow_dispatch:
+    inputs:
+      reason:
+        description: 'Why the JSON scrapes are being re-parsed (recorded in the step summary)'
+        required: false
+        default: ''
 
 jobs:
   parse:
@@ -12,7 +22,6 @@ jobs:
     timeout-minutes: 20
     permissions:
       contents: write
-      issues: write
 
     steps:
       - name: Checkout repository
@@ -21,15 +30,13 @@ jobs:
           fetch-depth: 0
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
           cache: 'pip'
 
       - name: Install dependencies
-        run: |
-          cd scripts
-          pip install -r requirements.txt
+        run: pip install -r scripts/requirements.txt
 
       - name: Parse regulation data
         id: parse
@@ -38,13 +45,8 @@ jobs:
           python parsers/parse_all_v2.py --integrate
         continue-on-error: true
 
-      - name: Check parse status
-        if: steps.parse.outcome == 'failure'
-        run: |
-          echo "::error::Regulation parsing failed"
-          exit 1
-
       - name: Commit parsed data
+        id: commit
         if: steps.parse.outcome == 'success'
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
@@ -54,32 +56,37 @@ jobs:
 
           if git diff --staged --quiet; then
             echo "No changes to commit"
+            echo "committed=false" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "$(cat <<'EOF'
-          chore: Parse regulation data
-
-          Automated parsing of regulation data to structured format
-          - Parsed at: $(date -u +"%Y-%m-%d %H:%M:%S UTC")
-          EOF
-          )"
-
+            git commit \
+              -m "chore: Parse regulation data (manual run)" \
+              -m "Legacy JSON parser re-run via workflow_dispatch" \
+              -m "Parsed at: $(date -u +"%Y-%m-%d %H:%M:%S UTC")"
+            # another bot workflow (generate-diff, extract-pdf-regulations) may have pushed meanwhile
+            git pull --rebase origin "$GITHUB_REF_NAME"
             git push
+            echo "committed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Create issue on failure
-        if: failure()
-        uses: actions/github-script@v7
-        with:
-          script: |
-            github.rest.issues.create({
-              owner: context.repo.owner,
-              repo: context.repo.repo,
-              title: '❌ Regulation Parsing Failed',
-              body: `The regulation parsing workflow failed.
+      - name: Summary
+        if: always()
+        env:
+          PARSE_OUTCOME: ${{ steps.parse.outcome }}
+          COMMITTED: ${{ steps.commit.outputs.committed }}
+          REASON: ${{ github.event.inputs.reason }}
+        run: |
+          {
+            echo "## Parse Regulations (legacy JSON parser)"
+            echo ""
+            echo "- Trigger: manual (workflow_dispatch)${REASON:+ — $REASON}"
+            echo "- Parser outcome: **${PARSE_OUTCOME}**"
+            echo "- data/rules committed: ${COMMITTED:-false}"
+            echo ""
+            echo "The PDF pipeline is authoritative; this run only re-parses data/raw/<J>/latest.json."
+          } >> "$GITHUB_STEP_SUMMARY"
 
-              **Run:** ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}
-              **Date:** ${new Date().toISOString()}
-
-              Please check the logs and verify the raw data format.`,
-              labels: ['automation', 'error']
-            })
+      - name: Fail the run if parsing failed
+        if: steps.parse.outcome == 'failure'
+        run: |
+          echo "::error::Regulation parsing failed (see the step summary; no issue is filed)"
+          exit 1

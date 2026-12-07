@@ -2,7 +2,7 @@
   "jurisdiction": "CN",
   "table_type": "restricted",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.923841+00:00",
+  "generated_at": "2026-12-07T08:07:03.659357+00:00",
   "total_records": 125,
   "records": [
     {
@@ -80,7 +80,7 @@
       }
     },
     {
-      "INCI_Name": "Quinolin-8-ol and bis(8-hydroxyquinoli nium) sulfate",
+      "INCI_Name": "Quinolin-8-ol and bis(8-hydroxyquinolinium) sulfate",
       "CAS_No": "",
       "CN_Name": "8-羟基喹啉, 羟基喹啉硫酸盐",
       "Status": "RESTRICTED",
@@ -237,7 +237,7 @@
       }
     },
     {
-      "INCI_Name": "2,4-Diamino-pyrimid ine-3-oxide",
+      "INCI_Name": "2,4-Diamino-pyrimidine-3-oxide",
       "CAS_No": "",
       "CN_Name": "二氨基嘧啶氧化物",
       "Status": "RESTRICTED",
@@ -251,7 +251,7 @@
       }
     },
     {
-      "INCI_Name": "1,3-Bis(hydroxymeth yl)imidazolidine-2-th ione",
+      "INCI_Name": "1,3-Bis(hydroxymethyl)imidazolidine-2-thione",
       "CAS_No": "",
       "CN_Name": "二(羟甲基)亚乙基硫脲",
       "Status": "RESTRICTED",
@@ -265,7 +265,7 @@
       }
     },
     {
-      "INCI_Name": "Etidronic acid and its salts(1-hydroxyethyli dene-di-phosphonic acid and its salts)",
+      "INCI_Name": "Etidronic acid and its salts(1-hydroxyethylidene-di-phosphonic acid and its salts)",
       "CAS_No": "",
       "CN_Name": "羟乙二磷酸及其盐类",
       "Status": "RESTRICTED",
@@ -287,7 +287,7 @@
       "Table_Type": "restricted",
       "Max_Conc_Percent": 12.0,
       "Min_Conc_Percent": 2.0,
-      "Conditions": "使用范围: (a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品 | 最大允许浓度: (a) 总量12%（以存在或释放的HO 计）2 2 (b) 总量 4%（以存在或释放的HO 计）2 2 (c) 总量 2%（以存在或释放的HO 计）2 2 | 标签: (a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
+      "Conditions": "使用范围: (a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品 | 最大允许浓度: (a) 总量12%（以存在或释放的H2O2计）(b) 总量 4%（以存在或释放的H2O2计）(c) 总量 2%（以存在或释放的H2O2计） | 标签: (a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
       "Legal_Basis": "表3 化妝品限用組分",
       "_original": {
         "reference_number": "19",
@@ -453,9 +453,9 @@
       }
     },
     {
-      "INCI_Name": "Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cland the aluminiumz zirconium chloride hydroxide glycine complexes",
+      "INCI_Name": "Aluminium zirconium chloride hydroxide complexes;AlxZr(OH)y Clzand the aluminium zirconium chloride hydroxide glycine complexes",
       "CAS_No": "",
-      "CN_Name": "氯化羟锆铝配合物(Al Zr(OH) Cl)和氯x y z化羟锆铝甘氨酸配合物",
+      "CN_Name": "氯化羟锆铝配合物(AlxZr(OH)yClz)和氯化羟锆铝甘氨酸配合物",
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 20.0,
@@ -705,7 +705,7 @@
       }
     },
     {
-      "INCI_Name": "Water-soluble zinc salts with the exception of zinc 4-hydroxybenzenesul phonate and zinc pyrithione",
+      "INCI_Name": "Water-soluble zinc salts with the exception of zinc 4-hydroxybenzenesulphonate and zinc pyrithione",
       "CAS_No": "",
       "CN_Name": "水溶性锌盐（苯酚磺酸锌和吡硫鎓锌除外）",
       "Status": "RESTRICTED",
@@ -1223,7 +1223,7 @@
       }
     },
     {
-      "INCI_Name": "6-Methoxy-2-methylamino-3-aminopyri dine HCl",
+      "INCI_Name": "6-Methoxy-2-methylamino-3-aminopyridine HCl",
       "CAS_No": "",
       "CN_Name": "6-甲氧基-2-甲氨基-3-氨基吡啶盐酸盐 (HC蓝7号)",
       "Status": "RESTRICTED",
@@ -1242,7 +1242,7 @@
       "Status": "RESTRICTED",
       "Table_Type": "restricted",
       "Max_Conc_Percent": 1.0,
-      "Conditions": "最大允许浓度: 非氧化型染发产品: 1.0% | 其他限制和要求: 所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedio ne) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
+      "Conditions": "最大允许浓度: 非氧化型染发产品: 1.0% | 其他限制和要求: 所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedione) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
       "Legal_Basis": "表7 化妝品準用染髮劑",
       "_original": {
         "reference_number": "37",
@@ -1520,7 +1520,7 @@
       }
     },
     {
-      "INCI_Name": "N,N-bis(2-hydroxyethyl)-p-phenylenedi amine sulfate",
+      "INCI_Name": "N,N-bis(2-hydroxyethyl)-p-phenylenediamine sulfate",
       "CAS_No": "",
       "CN_Name": "N,N-双(2-羟乙基)对苯二胺硫酸盐",
       "Status": "RESTRICTED",

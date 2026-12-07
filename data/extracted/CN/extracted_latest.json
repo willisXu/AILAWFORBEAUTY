@@ -5,7 +5,7 @@
   "pdf_path": "data/raw/CN/cosmetics_safety_technical_standards_2015.pdf",
   "metadata": {
     "jurisdiction": "CN",
-    "extracted_at": "2026-12-07T09:00:50.478888Z",
+    "extracted_at": "2026-12-07T08:06:37.140346Z",
     "total_ingredients": 1748,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
@@ -448,7 +448,7 @@
         {
           "serial_number": "54",
           "ingredient_name_cn": "异狄氏剂",
-          "ingredient_name_en": "(1R,4S,5R,8S)-1,2,3,4,10,10-Hexachloro-6,7-epoxy-1,4,4a,5,6,7,8,8a-octahydro-1,4:5,8-dimethano-naph thalene (endrin-ISO) (CAS No. 72-20-8)",
+          "ingredient_name_en": "(1R,4S,5R,8S)-1,2,3,4,10,10-Hexachloro-6,7-epoxy-1,4,4a,5,6,7,8,8a-octahydro-1,4:5,8-dimethano-naphthalene (endrin-ISO) (CAS No. 72-20-8)",
           "cas_no": "72-20-8",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -1104,7 +1104,7 @@
         {
           "serial_number": "136",
           "ingredient_name_cn": "3-((4-(乙酰氨基)苯基)偶氮)-4-羟基-7-((((5-羟基-6-(苯偶氮基)-7-硫代-2-萘基)氨基)羰基)氨基)-2-萘磺酸及其盐类",
-          "ingredient_name_en": "3-((4-(Acetylamino)phenyl)azo)-4-hydroxy-7-((((5-hydroxy-6-(phenylazo)-7-sulfo-2-naphthalenyl)amin o)carbonyl)amino)-2-naphthalenesulfonic acid (CAS No. 3441-14-3)and its salts",
+          "ingredient_name_en": "3-((4-(Acetylamino)phenyl)azo)-4-hydroxy-7-((((5-hydroxy-6-(phenylazo)-7-sulfo-2-naphthalenyl)amino)carbonyl)amino)-2-naphthalenesulfonic acid (CAS No. 3441-14-3)and its salts",
           "cas_no": "3441-14-3",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -1960,7 +1960,7 @@
         {
           "serial_number": "243",
           "ingredient_name_cn": "6-羟基-1-(3-异丙氧基丙基)-4-甲基-2-氧-5-(4-(苯偶氮基)苯偶氮基)-1,2-二氢-3-吡啶腈",
-          "ingredient_name_en": "6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-(4-(phenylazo)phenylazo)-1,2-dihydro-3-pyridine carbo-nitrile (CAS No. 85136-74-9)",
+          "ingredient_name_en": "6-Hydroxy-1-(3-isopropoxypropyl)-4-methyl-2-oxo-5-(4-(phenylazo)phenylazo)-1,2-dihydro-3-pyridinecarbo-nitrile (CAS No. 85136-74-9)",
           "cas_no": "85136-74-9",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -2120,7 +2120,7 @@
         {
           "serial_number": "263",
           "ingredient_name_cn": "下列化合物的混合物：4-烯丙基-2,6-双(2,3-环氧丙基)苯酚,4-烯丙基-6-(3-(6-(3-(6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)-苯氧基)2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)-苯氧基-2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)-苯氧基-2-羟基丙基-2-(2,3-环氧丙基)苯酚,4-烯丙基-6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)- 苯氧基-2-羟基丙基)-2-(2,3-环氧丙基)苯氧基)苯酚和4-烯丙基-6-(3-(6-(3-(4-烯丙基-2,6-双(2,3-环氧丙基)-苯氧基)-2-羟基丙基)-4-烯丙基-2-(2,3-环氧丙基)苯氧基)2-羟基丙基)-2-(2,3-环氧丙基)苯酚",
-          "ingredient_name_en": "A mixture of: 4-allyl-2,6-bis (2,3-epoxypropyl)phenol, 4-allyl-6-(3-(6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epo xypropyl)phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-2-(2,3-ep oxypropyl)phenol, 4-allyl-6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl)-2-(2,3-epoxypropyl)phenoxy) phenol and 4-allyl-6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypro pyl)phenoxy)2-hydroxypropyl)-2-(2,3-epoxypropyl)phenol (EC No. 417-470-1)",
+          "ingredient_name_en": "A mixture of: 4-allyl-2,6-bis (2,3-epoxypropyl)phenol, 4-allyl-6-(3-(6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-2-(2,3-epoxypropyl)phenol, 4-allyl-6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)phenoxy)-2-hydroxypropyl)-2-(2,3-epoxypropyl)phenoxy) phenol and 4-allyl-6-(3-(6-(3-(4-allyl-2,6-bis(2,3-epoxypropyl)-phenoxy)-2-hydroxypropyl)-4-allyl-2-(2,3-epoxypropyl)phenoxy)2-hydroxypropyl)-2-(2,3-epoxypropyl)phenol (EC No. 417-470-1)",
           "cas_no": null,
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -2271,7 +2271,7 @@
         },
         {
           "serial_number": "282",
-          "ingredient_name_cn": "C12-26支链和直链烷烃, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
+          "ingredient_name_cn": "C12-26 支链和直链烷烃, 除非清楚全部精炼过程并且能够证明所获得的物质不是致癌物",
           "ingredient_name_en": "Alkanes, C12-26-branched and linear (CAS No 90622-53-0), except if the full refining history is known and it can be shown that the substance from which it is produced is not a carcinogen",
           "cas_no": "90622-53-0",
           "table": "prohibited",
@@ -2280,7 +2280,7 @@
         {
           "serial_number": "283",
           "ingredient_name_cn": "丁二烯含量大于0.1%(w/w)的富C3的C1-4烷烃",
-          "ingredient_name_en": "Alkanes, C , C-rich (CAS No. 90622-55-2), if they contain > 0.1%(w/w) butadiene 1-4 3",
+          "ingredient_name_en": "Alkanes, C1-4, C3-rich (CAS No. 90622-55-2), if they contain > 0.1%(w/w) butadiene",
           "cas_no": "90622-55-2",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -2312,7 +2312,7 @@
         {
           "serial_number": "287",
           "ingredient_name_cn": "氯代C10-13烷烃",
-          "ingredient_name_en": "Alkanes,C monochloro (CAS No. 85535-84-8) 10-13",
+          "ingredient_name_en": "Alkanes,C10-13 monochloro (CAS No. 85535-84-8)",
           "cas_no": "85535-84-8",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -4823,7 +4823,7 @@
         },
         {
           "serial_number": "601",
-          "ingredient_name_cn": "骨化醇和胆骨化醇(维生素D 和D) 2 3",
+          "ingredient_name_cn": "骨化醇和胆骨化醇(维生素D2和D3)",
           "ingredient_name_en": "Ergocalciferol (INN) and cholecalciferol (vitamins D2 and D3) (CAS No. 50-14-6 / CAS No. 67-97-0)",
           "cas_no": "50-14-6",
           "table": "prohibited",
@@ -5680,7 +5680,7 @@
         {
           "serial_number": "708",
           "ingredient_name_cn": "丁二烯含量大于0.1%(w/w)的烯烃-烷烃烷基化进料的C3-5汽油(石油)",
-          "ingredient_name_en": "Gases (petroleum), C olefinic-paraffinic alkylation feed (CAS No. 68477-83-8), if they contain > 3-5 0.1%(w/w) butadiene",
+          "ingredient_name_en": "Gases (petroleum), C3-5 olefinic-paraffinic alkylation feed (CAS No. 68477-83-8), if they contain > 0.1%(w/w) butadiene",
           "cas_no": "68477-83-8",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -5696,7 +5696,7 @@
         {
           "serial_number": "710",
           "ingredient_name_cn": "丁二烯含量大于0.1%(w/w)的C6-8催化重整的汽油(石油)",
-          "ingredient_name_en": "Gases (petroleum), C catalytic reformer (CAS No. 68477-81-6), if they contain > 0.1%(w/w) 6-8 butadiene",
+          "ingredient_name_en": "Gases (petroleum), C6-8 catalytic reformer (CAS No. 68477-81-6), if they contain > 0.1%(w/w) butadiene",
           "cas_no": "68477-81-6",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -5704,7 +5704,7 @@
         {
           "serial_number": "711",
           "ingredient_name_cn": "丁二烯含量大于0.1%(w/w)的C6-8催化重整循环的汽油(石油)",
-          "ingredient_name_en": "Gases (petroleum), C catalytic reformer recycle (CAS No. 68477-80-5), if they contain > 0.1%(w/w) 6-8 butadiene",
+          "ingredient_name_en": "Gases (petroleum), C6-8 catalytic reformer recycle (CAS No. 68477-80-5), if they contain > 0.1%(w/w) butadiene",
           "cas_no": "68477-80-5",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -5712,7 +5712,7 @@
         {
           "serial_number": "712",
           "ingredient_name_cn": "丁二烯含量大于0.1%(w/w)的催化重整循环的富氢C6-8汽油(石油)",
-          "ingredient_name_en": "Gases (petroleum), C catalytic reformer recycle, hydrogen-rich (CAS No. 68477-82-7), if they 6-8 contain > 0.1%(w/w)butadiene",
+          "ingredient_name_en": "Gases (petroleum), C6-8 catalytic reformer recycle, hydrogen-rich (CAS No. 68477-82-7), if they contain > 0.1%(w/w)butadiene",
           "cas_no": "68477-82-7",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -7360,7 +7360,7 @@
         {
           "serial_number": "918",
           "ingredient_name_cn": "(亚甲基双(4,1-亚苯基偶氮(1-(3-(二甲基氨基)丙基)-1,2-二氢化-6-羟基-4-甲基-2-氧代嘧啶-5,3-二基)))-1,1’-二吡啶盐的二氯化物二盐酸化物",
-          "ingredient_name_en": "(Methylenebis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyr idine-5,3-diyl)))-1,1’-dipyridinium dichloride dihydrochloride (EC No. 401-500-5)",
+          "ingredient_name_en": "(Methylenebis(4,1-phenylenazo(1-(3-(dimethylamino)propyl)-1,2-dihydro-6-hydroxy-4-methyl-2-oxopyridine-5,3-diyl)))-1,1’-dipyridinium dichloride dihydrochloride (EC No. 401-500-5)",
           "cas_no": null,
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -7423,8 +7423,8 @@
         },
         {
           "serial_number": "926",
-          "ingredient_name_cn": "矿石棉, (不规则晶体排列, 且碱金属氧化物和碱土金属氧化物(NaO2 + KO + CaO + MgO + BaO)含量大于18%(以重量计)的人造玻璃质2 (硅酸盐)纤维), 在本规范中别处详细说明的那些除外",
-          "ingredient_name_en": "Mineral wool,with the exception of those specified elsewhere in this Standard; (Man-made vitreous (silicate) fibres with random orientation with alkaline oxide and alkali earth oxide (NaO+KO+CaO+MgO+BaO) content greater than 18% by weight) 2 2",
+          "ingredient_name_cn": "矿石棉, (不规则晶体排列, 且碱金属氧化物和碱土金属氧化物(Na2O + K2O + CaO + MgO + BaO)含量大于18%(以重量计)的人造玻璃质(硅酸盐)纤维), 在本规范中别处详细说明的那些除外",
+          "ingredient_name_en": "Mineral wool,with the exception of those specified elsewhere in this Standard; (Man-made vitreous (silicate) fibres with random orientation with alkaline oxide and alkali earth oxide (Na2O+K2O+CaO+MgO+BaO) content greater than 18% by weight)",
           "cas_no": null,
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -8424,7 +8424,7 @@
         {
           "serial_number": "1051",
           "ingredient_name_cn": "丁二烯含量大于0.1%(w/w)的脱硫C4馏分液化石油气",
-          "ingredient_name_en": "Petroleum gases, liquefied, sweetened, C fraction (CAS No. 92045-80-2), if they contain > 0.1%(w/w) 4 butadiene",
+          "ingredient_name_en": "Petroleum gases, liquefied, sweetened, C4 fraction (CAS No. 92045-80-2), if they contain > 0.1%(w/w) butadiene",
           "cas_no": "92045-80-2",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -8872,7 +8872,7 @@
         {
           "serial_number": "1107",
           "ingredient_name_cn": "丁二烯含量大于0.1%(w/w)的含饱和及不饱和C3-5的残油（石油）, 来自蒸汽裂解C4馏分的乙酸亚铜铵萃取物",
-          "ingredient_name_en": "Raffinates (petroleum), steam-cracked C fraction cuprous ammonium acetate extn, C and C unsatd, 4 3-5 3-5 if they contain > 0.1%(w/w) butadiene (CAS No. 97722-19-5)",
+          "ingredient_name_en": "Raffinates (petroleum), steam-cracked C4 fraction cuprous ammonium acetate extn, C3-5 and C3-5 unsatd, if they contain > 0.1%(w/w) butadiene (CAS No. 97722-19-5)",
           "cas_no": "97722-19-5",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -9432,7 +9432,7 @@
         {
           "serial_number": "1177",
           "ingredient_name_cn": "磺胺类药物(磺胺和其氨基的一个或多个氢原子被取代的衍生物)及其盐类",
-          "ingredient_name_en": "Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH groups) and their salts 2",
+          "ingredient_name_en": "Sulphonamides (sulphanilamide and its derivatives obtained by substitution of one or more H-atoms of the -NH2 groups) and their salts",
           "cas_no": null,
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -10184,7 +10184,7 @@
         {
           "serial_number": "1271",
           "ingredient_name_cn": "三钠(4’-(8-乙酰氨基-3,6-二磺基-2-萘偶氮基)-4’’-(6-苯甲酰氨基-3-磺基-2-萘偶氮基)-联苯-1,3’,3’’,1’’’-四羟连-O,O’,O’’,O’’’)铜(II) (EC No 413-590-3)",
-          "ingredient_name_en": "Trisodium(4’-(8-acetylamino-3,6-disulfonato-2-naphthylazo)-4’’-(6-benzoylamino-3-sulfonato-2-naphth ylazo)-biphenyl-1,3’,3’’,1’’’-tetraolato-O,O’,O’’,O’’’)copper(II) (EC No. 413-590-3)",
+          "ingredient_name_en": "Trisodium(4’-(8-acetylamino-3,6-disulfonato-2-naphthylazo)-4’’-(6-benzoylamino-3-sulfonato-2-naphthylazo)-biphenyl-1,3’,3’’,1’’’-tetraolato-O,O’,O’’,O’’’)copper(II) (EC No. 413-590-3)",
           "cas_no": null,
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -10216,7 +10216,7 @@
         {
           "serial_number": "1275",
           "ingredient_name_cn": "以下化合物的 UVCB 缩合产物：四倍-氯化羟基甲基膦, 尿素和蒸馏的氢化C16-18牛油烷基胺",
-          "ingredient_name_en": "UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C tallow alkylamine (CAS No. 166242-53-1) 16-18",
+          "ingredient_name_en": "UVCB condensation product of: tetrakis-hydroxymethylphosphonium chloride, urea and distilled hydrogenated C16-18 tallow alkylamine (CAS No. 166242-53-1)",
           "cas_no": "166242-53-1",
           "table": "prohibited",
           "source_table": "表2-1 化妝品禁用組分"
@@ -11210,7 +11210,7 @@
         {
           "serial_number": "5",
           "ingredient_name_cn": "8-羟基喹啉, 羟基喹啉硫酸盐",
-          "ingredient_name_en": "Quinolin-8-ol and bis(8-hydroxyquinoli nium) sulfate",
+          "ingredient_name_en": "Quinolin-8-ol and bis(8-hydroxyquinolinium) sulfate",
           "cas_no": null,
           "table": "restricted",
           "inci_name_listed": "Oxyquinoline, oxyquinoline sulfate",
@@ -11361,7 +11361,7 @@
         {
           "serial_number": "16",
           "ingredient_name_cn": "二氨基嘧啶氧化物",
-          "ingredient_name_en": "2,4-Diamino-pyrimid ine-3-oxide",
+          "ingredient_name_en": "2,4-Diamino-pyrimidine-3-oxide",
           "cas_no": null,
           "table": "restricted",
           "inci_name_listed": "Diaminopyrimidine oxide",
@@ -11374,7 +11374,7 @@
         {
           "serial_number": "17",
           "ingredient_name_cn": "二(羟甲基)亚乙基硫脲",
-          "ingredient_name_en": "1,3-Bis(hydroxymeth yl)imidazolidine-2-th ione",
+          "ingredient_name_en": "1,3-Bis(hydroxymethyl)imidazolidine-2-thione",
           "cas_no": null,
           "table": "restricted",
           "inci_name_listed": "Dimethylol ethylene thiourea",
@@ -11389,7 +11389,7 @@
         {
           "serial_number": "18",
           "ingredient_name_cn": "羟乙二磷酸及其盐类",
-          "ingredient_name_en": "Etidronic acid and its salts(1-hydroxyethyli dene-di-phosphonic acid and its salts)",
+          "ingredient_name_en": "Etidronic acid and its salts(1-hydroxyethylidene-di-phosphonic acid and its salts)",
           "cas_no": null,
           "table": "restricted",
           "scope": "(a) 发用产品(b) 香皂",
@@ -11406,11 +11406,11 @@
           "cas_no": null,
           "table": "restricted",
           "scope": "(a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品",
-          "max_concentration": "(a) 总量12%（以存在或释放的HO 计）2 2 (b) 总量 4%（以存在或释放的HO 计）2 2 (c) 总量 2%（以存在或释放的HO 计）2 2",
+          "max_concentration": "(a) 总量12%（以存在或释放的H2O2计）(b) 总量 4%（以存在或释放的H2O2计）(c) 总量 2%（以存在或释放的H2O2计）",
           "max_conc_percent": 12.0,
           "min_conc_percent": 2.0,
           "label_requirements": "(a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
-          "conditions": "使用范围: (a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品 | 最大允许浓度: (a) 总量12%（以存在或释放的HO 计）2 2 (b) 总量 4%（以存在或释放的HO 计）2 2 (c) 总量 2%（以存在或释放的HO 计）2 2 | 标签: (a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
+          "conditions": "使用范围: (a) 发用产品(b) 肤用产品(c) 指（趾）甲硬化产品 | 最大允许浓度: (a) 总量12%（以存在或释放的H2O2计）(b) 总量 4%（以存在或释放的H2O2计）(c) 总量 2%（以存在或释放的H2O2计） | 标签: (a) 需戴合适手套；含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(b) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗(c) 含过氧化氢；避免接触眼睛；如果产品不慎入眼，应立即冲洗",
           "source_table": "表3 化妝品限用組分"
         },
         {
@@ -11464,7 +11464,7 @@
           "scope": "(a) 氧化型染发产品(b) 烫发产品（含拉直产品）(c) 面部用自动晒黑产品(d) 体用自动晒黑产品(e) 其他产品",
           "max_concentration": "(a) 总量0.67%（以游离SO2计）(b) 总量6.7 %（以游离SO2计）(c) 总量0.45%（以游离SO2计）(d) 总量0.40%（以游离SO2计）(3) 总量 0.2%（以游离 SO2计）",
           "max_conc_percent": 6.7,
-          "min_conc_percent": 0.4,
+          "min_conc_percent": 0.2,
           "conditions": "使用范围: (a) 氧化型染发产品(b) 烫发产品（含拉直产品）(c) 面部用自动晒黑产品(d) 体用自动晒黑产品(e) 其他产品 | 最大允许浓度: (a) 总量0.67%（以游离SO2计）(b) 总量6.7 %（以游离SO2计）(c) 总量0.45%（以游离SO2计）(d) 总量0.40%（以游离SO2计）(3) 总量 0.2%（以游离 SO2计）",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11570,13 +11570,14 @@
         },
         {
           "serial_number": "29",
-          "ingredient_name_cn": "氯化羟锆铝配合物(Al Zr(OH) Cl)和氯x y z化羟锆铝甘氨酸配合物",
-          "ingredient_name_en": "Aluminium zirconium chloride hydroxide complexes;Al Zr(OH) x y Cland the aluminiumz zirconium chloride hydroxide glycine complexes",
+          "ingredient_name_cn": "氯化羟锆铝配合物(AlxZr(OH)yClz)和氯化羟锆铝甘氨酸配合物",
+          "ingredient_name_en": "Aluminium zirconium chloride hydroxide complexes;AlxZr(OH)y Clzand the aluminium zirconium chloride hydroxide glycine complexes",
           "cas_no": null,
           "table": "restricted",
           "scope": "抑汗产品",
           "max_concentration": "总量 20%（以无水氯化羟锆铝计）总量5.4%（以锆计）",
           "max_conc_percent": 20.0,
+          "min_conc_percent": 5.4,
           "other_restrictions": "铝原子数与锆原子数之比应在 2 和 10之间; （Al+Zr）的原子数与氯原子数之比应在 0.9 和 2.1 之间; 禁用于喷雾产品",
           "label_requirements": "不得用于受刺激的或受损伤的皮肤",
           "conditions": "使用范围: 抑汗产品 | 最大允许浓度: 总量 20%（以无水氯化羟锆铝计）总量5.4%（以锆计） | 其他限制和要求: 铝原子数与锆原子数之比应在 2 和 10之间; （Al+Zr）的原子数与氯原子数之比应在 0.9 和 2.1 之间; 禁用于喷雾产品 | 标签: 不得用于受刺激的或受损伤的皮肤",
@@ -11801,7 +11802,7 @@
         {
           "serial_number": "47",
           "ingredient_name_cn": "水溶性锌盐（苯酚磺酸锌和吡硫鎓锌除外）",
-          "ingredient_name_en": "Water-soluble zinc salts with the exception of zinc 4-hydroxybenzenesul phonate and zinc pyrithione",
+          "ingredient_name_en": "Water-soluble zinc salts with the exception of zinc 4-hydroxybenzenesulphonate and zinc pyrithione",
           "cas_no": null,
           "table": "restricted",
           "max_concentration": "总量1%（以锌计）",
@@ -11932,7 +11933,7 @@
         {
           "serial_number": "10",
           "ingredient_name_cn": "溴氯芬",
-          "ingredient_name_en": "6,6-Dibromo-4,4-dichloro-2,2’-meth ylene-diphenol",
+          "ingredient_name_en": "6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol",
           "cas_no": null,
           "table": "preservatives",
           "inci_name_listed": "Bromochlorophene",
@@ -12030,7 +12031,7 @@
         {
           "serial_number": "18",
           "ingredient_name_cn": "双(羟甲基)咪唑烷基脲",
-          "ingredient_name_en": "N-(Hydroxymethyl)-N-(dihydroxym ethyl-1,3-dioxo-2,5-imidazolinidyl-4)-N’-(hydroxymethyl) urea",
+          "ingredient_name_en": "N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolinidyl-4)-N’-(hydroxymethyl) urea",
           "cas_no": null,
           "table": "preservatives",
           "inci_name_listed": "Diazolidinyl urea",
@@ -12042,7 +12043,7 @@
         {
           "serial_number": "19",
           "ingredient_name_cn": "二溴己脒及其盐类, 包括二溴己脒羟乙磺酸盐",
-          "ingredient_name_en": "3,3’-Dibromo-4,4’-hexamethylenedi oxydibenzamidine and its salts (including isethionate)",
+          "ingredient_name_en": "3,3’-Dibromo-4,4’-hexamethylenedioxydibenzamidine and its salts (including isethionate)",
           "cas_no": null,
           "table": "preservatives",
           "max_concentration": "总量0.1%",
@@ -12078,7 +12079,7 @@
         {
           "serial_number": "22",
           "ingredient_name_cn": "DMDM乙内酰脲",
-          "ingredient_name_en": "1,3-Bis(hydroxymethyl)-5,5-dimethyl imidazolidine-2,4-dione",
+          "ingredient_name_en": "1,3-Bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione",
           "cas_no": null,
           "table": "preservatives",
           "inci_name_listed": "DMDM hydantoin",
@@ -12128,7 +12129,7 @@
         {
           "serial_number": "26",
           "ingredient_name_cn": "己脒定及其盐, 包括己脒定二个羟乙基磺酸盐和己脒定对羟基苯甲酸盐",
-          "ingredient_name_en": "1,6-Di(4-amidinophenoxy)-n-hexan e and its salts (including isethionate and p-hydroxybenzoate)",
+          "ingredient_name_en": "1,6-Di(4-amidinophenoxy)-n-hexane and its salts (including isethionate and p-hydroxybenzoate)",
           "cas_no": null,
           "table": "preservatives",
           "max_concentration": "总量0.1%",
@@ -12151,7 +12152,7 @@
         {
           "serial_number": "28",
           "ingredient_name_cn": "咪唑烷基脲",
-          "ingredient_name_en": "3,3’-Bis(1-hydroxymethyl-2,5-diox oimidazolidin-4-yl)-1,1’-methylene diurea",
+          "ingredient_name_en": "3,3’-Bis(1-hydroxymethyl-2,5-dioxoimidazolidin-4-yl)-1,1’-methylenediurea",
           "cas_no": null,
           "table": "preservatives",
           "inci_name_listed": "Imidazolidinyl urea",
@@ -12241,7 +12242,8 @@
           "cas_no": null,
           "table": "preservatives",
           "max_concentration": "单一酯 0.4%（以酸计）；混合酯总量 0.8%（以酸计）；且其丙酯及其盐类、丁酯及其盐类之和分别不得超过0.14%（以酸计）",
-          "max_conc_percent": 0.4,
+          "max_conc_percent": 0.8,
+          "min_conc_percent": 0.14,
           "conditions": "最大允许浓度: 单一酯 0.4%（以酸计）；混合酯总量 0.8%（以酸计）；且其丙酯及其盐类、丁酯及其盐类之和分别不得超过0.14%（以酸计）",
           "source_table": "表4 化妝品準用防腐劑"
         },
@@ -12286,7 +12288,7 @@
         {
           "serial_number": "39",
           "ingredient_name_cn": "吡罗克酮和吡罗克酮乙醇胺盐",
-          "ingredient_name_en": "1-Hydroxy-4-methyl-6(2,4,4-trimet hylpentyl)2-pyridon and its monoethanolamine salt",
+          "ingredient_name_en": "1-Hydroxy-4-methyl-6(2,4,4-trimethylpentyl)2-pyridon and its monoethanolamine salt",
           "cas_no": null,
           "table": "preservatives",
           "scope": "(a) 淋洗类产品(b) 其他产品",
@@ -12299,7 +12301,7 @@
         {
           "serial_number": "40",
           "ingredient_name_cn": "聚氨丙基双胍",
-          "ingredient_name_en": "Poly(methylene),.alpha.,.omega.-bis [[[(aminoiminomethyl)amino]imino methyl]amino]-, dihydrochloride",
+          "ingredient_name_en": "Poly(methylene),.alpha.,.omega.-bis [[[(aminoiminomethyl)amino]iminomethyl]amino]-, dihydrochloride",
           "cas_no": null,
           "table": "preservatives",
           "inci_name_listed": "Polyaminopropyl biguanide",
@@ -12351,10 +12353,10 @@
           "ingredient_name_en": "Silver chloride deposited on titanium dioxide",
           "cas_no": null,
           "table": "preservatives",
-          "scope": "沉积在 TiO2上的 20% (w/w) AgCl，禁用于三岁以下儿童使用的产品、眼部及口唇产品",
+          "scope": "沉积在 TiO2 上的 20% (w/w) AgCl，禁用于三岁以下儿童使用的产品、眼部及口唇产品",
           "max_concentration": "0.004%（以AgCl计）",
           "max_conc_percent": 0.004,
-          "conditions": "使用范围: 沉积在 TiO2上的 20% (w/w) AgCl，禁用于三岁以下儿童使用的产品、眼部及口唇产品 | 最大允许浓度: 0.004%（以AgCl计）",
+          "conditions": "使用范围: 沉积在 TiO2 上的 20% (w/w) AgCl，禁用于三岁以下儿童使用的产品、眼部及口唇产品 | 最大允许浓度: 0.004%（以AgCl计）",
           "source_table": "表4 化妝品準用防腐劑"
         },
         {
@@ -12516,7 +12518,7 @@
         {
           "serial_number": "6",
           "ingredient_name_cn": "双-乙基己氧苯酚甲氧苯基三嗪",
-          "ingredient_name_en": "2,2’-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-di yl)bis(5-((2-ethylhexyl)oxy)phenol)",
+          "ingredient_name_en": "2,2’-(6-(4-Methoxyphenyl)-1,3,5-triazine-2,4-diyl)bis(5-((2-ethylhexyl)oxy)phenol)",
           "cas_no": null,
           "table": "uv_filters",
           "inci_name_listed": "Bis-ethylhexyloxyphenol methoxyphenyl triazine",
@@ -12588,7 +12590,7 @@
         {
           "serial_number": "12",
           "ingredient_name_cn": "甲酚曲唑三硅氧烷",
-          "ingredient_name_en": "Phenol, 2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsily l)oxy)-disiloxanyl)propyl",
+          "ingredient_name_en": "Phenol, 2-(2H-benzotriazol-2-yl)-4-methyl-6-(2-methyl-3-(1,3,3,3-tetramethyl-1-(trimethylsilyl)oxy)-disiloxanyl)propyl",
           "cas_no": null,
           "table": "uv_filters",
           "inci_name_listed": "Drometrizole trisiloxane",
@@ -12743,7 +12745,7 @@
         {
           "serial_number": "25",
           "ingredient_name_cn": "对苯二亚甲基二樟脑磺酸及其盐类",
-          "ingredient_name_en": "3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethy l-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts",
+          "ingredient_name_en": "3,3’-(1,4-Phenylenedimethylene)bis(7,7-dimethyl-2-oxobicyclo-[2.2.1]hept-1-yl-methanesulfonic acid) and its salts",
           "cas_no": null,
           "table": "uv_filters",
           "max_concentration": "总量 10%（以酸计）",
@@ -12772,9 +12774,7 @@
           "inci_name_listed": "Zinc oxide",
           "max_concentration": "25%",
           "max_conc_percent": 25.0,
-          "other_restrictions": "各种化妆品",
-          "label_requirements": "除眼部化妆品之外的其他化妆品",
-          "conditions": "最大允许浓度: 25% | 其他限制和要求: 各种化妆品 | 标签: 除眼部化妆品之外的其他化妆品",
+          "conditions": "最大允许浓度: 25%",
           "source_table": "表5 化妝品準用防曬劑"
         }
       ],
@@ -12795,7 +12795,8 @@
           "ci_number": "CI 10006",
           "ci_generic_name": "PIGMENT GREEN 8",
           "color": "绿",
-          "conditions": "C.I. generic name: PIGMENT GREEN 8 | 颜色: 绿",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: PIGMENT GREEN 8 | 颜色: 绿 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12807,8 +12808,9 @@
           "ci_number": "CI 10020",
           "ci_generic_name": "ACID GREEN 1",
           "color": "绿",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: ACID GREEN 1 | 颜色: 绿 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: ACID GREEN 1 | 颜色: 绿 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12820,8 +12822,9 @@
           "ci_number": "CI 10316",
           "ci_generic_name": "ACID YELLOW 1",
           "color": "黄",
+          "scope": "除眼部化妆品之外的其他化妆品",
           "other_restrictions": "1-萘酚(1-Naphthol)不超过 0.2%; 2,4-二硝基-1-萘酚(2,4-Dinitro-1-naphthol)不超过0.03%",
-          "conditions": "C.I. generic name: ACID YELLOW 1 | 颜色: 黄 | 其他限制和要求: 1-萘酚(1-Naphthol)不超过 0.2%; 2,4-二硝基-1-萘酚(2,4-Dinitro-1-naphthol)不超过0.03%",
+          "conditions": "C.I. generic name: ACID YELLOW 1 | 颜色: 黄 | 使用范围: 除眼部化妆品之外的其他化妆品 | 其他限制和要求: 1-萘酚(1-Naphthol)不超过 0.2%; 2,4-二硝基-1-萘酚(2,4-Dinitro-1-naphthol)不超过0.03%",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12833,7 +12836,8 @@
           "ci_number": "CI 11680",
           "ci_generic_name": "FOOD YELLOW 1",
           "color": "黄",
-          "conditions": "C.I. generic name: FOOD YELLOW 1 | 颜色: 黄",
+          "scope": "专用于不与粘膜接触的化妆品",
+          "conditions": "C.I. generic name: FOOD YELLOW 1 | 颜色: 黄 | 使用范围: 专用于不与粘膜接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12845,7 +12849,8 @@
           "ci_number": "CI 11710",
           "ci_generic_name": "PIGMENT YELLOW 3",
           "color": "黄",
-          "conditions": "C.I. generic name: PIGMENT YELLOW 3 | 颜色: 黄",
+          "scope": "专用于不与粘膜接触的化妆品",
+          "conditions": "C.I. generic name: PIGMENT YELLOW 3 | 颜色: 黄 | 使用范围: 专用于不与粘膜接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12857,7 +12862,8 @@
           "ci_number": "CI 11725",
           "ci_generic_name": "PIGMENT ORANGE 1",
           "color": "橙",
-          "conditions": "C.I. generic name: PIGMENT ORANGE 1 | 颜色: 橙",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: PIGMENT ORANGE 1 | 颜色: 橙 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12869,9 +12875,9 @@
           "ci_number": "CI 11920",
           "ci_generic_name": "FOOD ORANGE 3",
           "color": "橙",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: FOOD ORANGE 3 | 颜色: 橙 | 使用范围: 使用范围 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: FOOD ORANGE 3 | 颜色: 橙 | 使用范围: 各种化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12883,8 +12889,9 @@
           "ci_number": "CI 12010",
           "ci_generic_name": "SOLVENT RED 3",
           "color": "红",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: SOLVENT RED 3 | 颜色: 红 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: SOLVENT RED 3 | 颜色: 红 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12896,9 +12903,9 @@
           "ci_number": "CI 12085",
           "ci_generic_name": "PIGMENT RED 4",
           "color": "红",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "化 妆 品 中 最 大 浓 度 3%; 2- 氯 -4- 硝 基 苯 胺(2-Chloro-4-nitrobenzenamine) 不 超 过 0.3%; 2- 萘 酚(2-Naphthalenol) 不 超 过 1%; 2,4- 二 硝 基 苯 胺(2,4-Dinitrobenzenamine)不超过 0.02%; 1-[(2,4-二硝基苯基 ) 偶 氮 ]-2- 萘 酚 (1-[(2,4-Dinitrophenyl)azo]-2-naphthalenol)不超过0.5%; 4-[(2-氯-4-硝基苯基)偶氮]-1-萘酚(4-[(2-Chloro-4-nitrophenyl)azo]-1-naphthalenol)不超过 0.5%; 1-[(4- 硝 基 苯 基 ) 偶 氮 ]-2- 萘 酚 (1-[(4-Nitrophenyl)azo]-2-naphthalenol)不超过 0.3%; 1-[(4-氯-2-硝基苯基)偶氮]-2-萘酚(1-[(4-Chloro-2-nitrophenyl) azo]-2-naphthalenol)不超过0.3% ；禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT RED 4 | 颜色: 红 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 化 妆 品 中 最 大 浓 度 3%; 2- 氯 -4- 硝 基 苯 胺(2-Chloro-4-nitrobenzenamine) 不 超 过 0.3%; 2- 萘 酚(2-Naphthalenol) 不 超 过 1%; 2,4- 二 硝 基 苯 胺(2,4-Dinitrobenzenamine)不超过 0.02%; 1-[(2,4-二硝基苯基 ) 偶 氮 ]-2- 萘 酚 (1-[(2,4-Dinitrophenyl)azo]-2-naphthalenol)不超过0.5%; 4-[(2-氯-4-硝基苯基)偶氮]-1-萘酚(4-[(2-Chloro-4-nitrophenyl)azo]-1-naphthalenol)不超过 0.5%; 1-[(4- 硝 基 苯 基 ) 偶 氮 ]-2- 萘 酚 (1-[(4-Nitrophenyl)azo]-2-naphthalenol)不超过 0.3%; 1-[(4-氯-2-硝基苯基)偶氮]-2-萘酚(1-[(4-Chloro-2-nitrophenyl) azo]-2-naphthalenol)不超过0.3% ；禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT RED 4 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 化 妆 品 中 最 大 浓 度 3%; 2- 氯 -4- 硝 基 苯 胺(2-Chloro-4-nitrobenzenamine) 不 超 过 0.3%; 2- 萘 酚(2-Naphthalenol) 不 超 过 1%; 2,4- 二 硝 基 苯 胺(2,4-Dinitrobenzenamine)不超过 0.02%; 1-[(2,4-二硝基苯基 ) 偶 氮 ]-2- 萘 酚 (1-[(2,4-Dinitrophenyl)azo]-2-naphthalenol)不超过0.5%; 4-[(2-氯-4-硝基苯基)偶氮]-1-萘酚(4-[(2-Chloro-4-nitrophenyl)azo]-1-naphthalenol)不超过 0.5%; 1-[(4- 硝 基 苯 基 ) 偶 氮 ]-2- 萘 酚 (1-[(4-Nitrophenyl)azo]-2-naphthalenol)不超过 0.3%; 1-[(4-氯-2-硝基苯基)偶氮]-2-萘酚(1-[(4-Chloro-2-nitrophenyl) azo]-2-naphthalenol)不超过0.3% ；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12910,7 +12917,8 @@
           "ci_number": "CI 12120",
           "ci_generic_name": "PIGMENT RED 3",
           "color": "红",
-          "conditions": "C.I. generic name: PIGMENT RED 3 | 颜色: 红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: PIGMENT RED 3 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12922,8 +12930,9 @@
           "ci_number": "CI 12370",
           "ci_generic_name": "PIGMENT RED 112",
           "color": "红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT RED 112 | 颜色: 红 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT RED 112 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12935,8 +12944,9 @@
           "ci_number": "CI 12420",
           "ci_generic_name": "PIGMENT RED 7",
           "color": "红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "该着色剂中 4-氯邻甲苯胺(4-Chloro-o-toluidine)的最大浓度: 5mg/kg",
-          "conditions": "C.I. generic name: PIGMENT RED 7 | 颜色: 红 | 其他限制和要求: 该着色剂中 4-氯邻甲苯胺(4-Chloro-o-toluidine)的最大浓度: 5mg/kg",
+          "conditions": "C.I. generic name: PIGMENT RED 7 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 该着色剂中 4-氯邻甲苯胺(4-Chloro-o-toluidine)的最大浓度: 5mg/kg",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12948,7 +12958,8 @@
           "ci_number": "CI 12480",
           "ci_generic_name": "PIGMENT BROWN 1",
           "color": "棕",
-          "conditions": "C.I. generic name: PIGMENT BROWN 1 | 颜色: 棕",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: PIGMENT BROWN 1 | 颜色: 棕 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12960,9 +12971,9 @@
           "ci_number": "CI 12490",
           "ci_generic_name": "PIGMENT RED 5",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT RED 5 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT RED 5 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12972,9 +12983,10 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 12700",
-          "ci_generic_name": "DISPERSE YELLOW16",
+          "ci_generic_name": "DISPERSE YELLOW 16",
           "color": "黄",
-          "conditions": "C.I. generic name: DISPERSE YELLOW16 | 颜色: 黄",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: DISPERSE YELLOW 16 | 颜色: 黄 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12986,8 +12998,8 @@
           "ci_number": "CI 13015",
           "ci_generic_name": "FOOD YELLOW 2",
           "color": "黄",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD YELLOW 2 | 颜色: 黄 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD YELLOW 2 | 颜色: 黄 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -12999,9 +13011,9 @@
           "ci_number": "CI 14270",
           "ci_generic_name": "ACID ORANGE 6",
           "color": "橙",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: ACID ORANGE 6 | 颜色: 橙 | 使用范围: 使用范围 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: ACID ORANGE 6 | 颜色: 橙 | 使用范围: 各种化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13013,9 +13025,9 @@
           "ci_number": "CI 14700",
           "ci_generic_name": "FOOD RED 1",
           "color": "红",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "5- 氨 基 -2,4- 二 甲 基 -1- 苯 磺 酸 及 其 钠 盐(5-Amino-2,4-dimethyl-1-benzenesulfonic acid and its sodium salt)不超过 0.2%; 4-羟基-1-萘磺酸及其钠盐(4-Hydroxy-1-naphthalenesulfonic acid and its sodium salt)不超过0.2%；禁用于染发产品",
-          "conditions": "C.I. generic name: FOOD RED 1 | 颜色: 红 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 5- 氨 基 -2,4- 二 甲 基 -1- 苯 磺 酸 及 其 钠 盐(5-Amino-2,4-dimethyl-1-benzenesulfonic acid and its sodium salt)不超过 0.2%; 4-羟基-1-萘磺酸及其钠盐(4-Hydroxy-1-naphthalenesulfonic acid and its sodium salt)不超过0.2%；禁用于染发产品",
+          "conditions": "C.I. generic name: FOOD RED 1 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 5- 氨 基 -2,4- 二 甲 基 -1- 苯 磺 酸 及 其 钠 盐(5-Amino-2,4-dimethyl-1-benzenesulfonic acid and its sodium salt)不超过 0.2%; 4-羟基-1-萘磺酸及其钠盐(4-Hydroxy-1-naphthalenesulfonic acid and its sodium salt)不超过0.2%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13027,9 +13039,9 @@
           "ci_number": "CI 14720",
           "ci_generic_name": "FOOD RED 3",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)和4-羟基萘-1-磺酸(4-Hydroxynaphthalene-1-sulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD RED 3 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)和4-羟基萘-1-磺酸(4-Hydroxynaphthalene-1-sulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD RED 3 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)和4-羟基萘-1-磺酸(4-Hydroxynaphthalene-1-sulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13041,8 +13053,8 @@
           "ci_number": "CI 14815",
           "ci_generic_name": "FOOD RED 2",
           "color": "红",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD RED 2 | 颜色: 红 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD RED 2 | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13054,8 +13066,9 @@
           "ci_number": "CI 15510",
           "ci_generic_name": "ACID ORANGE 7",
           "color": "橙",
+          "scope": "除眼部化妆品之外的其他化妆品",
           "other_restrictions": "2-萘酚(2-Naphthol)不超过0.4%; 磺胺酸钠(Sulfanilic acid, sodium salt)不超过 0.2%; 4,4’-(二偶氮氨基)-二苯磺酸(4,4’-(Diazoamino)-dibenzenesulfonic acid)不超过0.1%",
-          "conditions": "C.I. generic name: ACID ORANGE 7 | 颜色: 橙 | 其他限制和要求: 2-萘酚(2-Naphthol)不超过0.4%; 磺胺酸钠(Sulfanilic acid, sodium salt)不超过 0.2%; 4,4’-(二偶氮氨基)-二苯磺酸(4,4’-(Diazoamino)-dibenzenesulfonic acid)不超过0.1%",
+          "conditions": "C.I. generic name: ACID ORANGE 7 | 颜色: 橙 | 使用范围: 除眼部化妆品之外的其他化妆品 | 其他限制和要求: 2-萘酚(2-Naphthol)不超过0.4%; 磺胺酸钠(Sulfanilic acid, sodium salt)不超过 0.2%; 4,4’-(二偶氮氨基)-二苯磺酸(4,4’-(Diazoamino)-dibenzenesulfonic acid)不超过0.1%",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13067,8 +13080,8 @@
           "ci_number": "CI 15525",
           "ci_generic_name": "PIGMENT RED 68",
           "color": "红",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT RED 68 | 颜色: 红 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT RED 68 | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13080,8 +13093,8 @@
           "ci_number": "CI 15580",
           "ci_generic_name": "PIGMENT RED 51",
           "color": "红",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT RED 51 | 颜色: 红 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT RED 51 | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13093,7 +13106,8 @@
           "ci_number": "CI 15620",
           "ci_generic_name": "ACID RED 88",
           "color": "红",
-          "conditions": "C.I. generic name: ACID RED 88 | 颜色: 红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID RED 88 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13105,9 +13119,9 @@
           "ci_number": "CI 15630",
           "ci_generic_name": "PIGMENT RED 49",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "化妆品中最大浓度3%",
-          "conditions": "C.I. generic name: PIGMENT RED 49 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 化妆品中最大浓度3%",
+          "conditions": "C.I. generic name: PIGMENT RED 49 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 化妆品中最大浓度3%",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13119,8 +13133,9 @@
           "ci_number": "CI 15800",
           "ci_generic_name": "PIGMENT RED 64",
           "color": "红",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "苯胺(Aniline)不超过 0.2%; 3-羟基-2-萘甲酸钙(3-Hydroxy-2-naphthoic acid, calcium salt)不超过0.4%；禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT RED 64 | 颜色: 红 | 其他限制和要求: 苯胺(Aniline)不超过 0.2%; 3-羟基-2-萘甲酸钙(3-Hydroxy-2-naphthoic acid, calcium salt)不超过0.4%；禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT RED 64 | 颜色: 红 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 苯胺(Aniline)不超过 0.2%; 3-羟基-2-萘甲酸钙(3-Hydroxy-2-naphthoic acid, calcium salt)不超过0.4%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13132,9 +13147,9 @@
           "ci_number": "CI 15850",
           "ci_generic_name": "PIGMENT RED 57",
           "color": "红",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "2- 氨 基 -5- 甲 基 苯 磺 酸 钙 盐 (2-Amino-5-methylbenzensulfonic acid, calcium salt)不超过0.2%; 3-羟基-2-萘基羰酸钙盐(3-Hydroxy-2-naphthalene carboxylic acid, calcium salt)不超过 0.4%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: PIGMENT RED 57 | 颜色: 红 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 2- 氨 基 -5- 甲 基 苯 磺 酸 钙 盐 (2-Amino-5-methylbenzensulfonic acid, calcium salt)不超过0.2%; 3-羟基-2-萘基羰酸钙盐(3-Hydroxy-2-naphthalene carboxylic acid, calcium salt)不超过 0.4%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: PIGMENT RED 57 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 2- 氨 基 -5- 甲 基 苯 磺 酸 钙 盐 (2-Amino-5-methylbenzensulfonic acid, calcium salt)不超过0.2%; 3-羟基-2-萘基羰酸钙盐(3-Hydroxy-2-naphthalene carboxylic acid, calcium salt)不超过 0.4%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13146,9 +13161,9 @@
           "ci_number": "CI 15865",
           "ci_generic_name": "PIGMENT RED 48",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT RED 48 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT RED 48 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13160,9 +13175,9 @@
           "ci_number": "CI 15880",
           "ci_generic_name": "PIGMENT RED 63",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "2-氨基-1-萘磺酸钙(2-Amino-1- naphthalenesulfonic acid, calcium salt)不超过0.2%; 3-羟基-2-萘甲酸(3-Hydroxy-2-naphthoic acid)不超过0.4%；禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT RED 63 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 2-氨基-1-萘磺酸钙(2-Amino-1- naphthalenesulfonic acid, calcium salt)不超过0.2%; 3-羟基-2-萘甲酸(3-Hydroxy-2-naphthoic acid)不超过0.4%；禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT RED 63 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 2-氨基-1-萘磺酸钙(2-Amino-1- naphthalenesulfonic acid, calcium salt)不超过0.2%; 3-羟基-2-萘甲酸(3-Hydroxy-2-naphthoic acid)不超过0.4%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13174,8 +13189,8 @@
           "ci_number": "CI 15980",
           "ci_generic_name": "FOOD ORANGE 2",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD ORANGE 2 | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD ORANGE 2 | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13187,9 +13202,9 @@
           "ci_number": "CI 15985",
           "ci_generic_name": "FOOD YELLOW 3",
           "color": "黄",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "4-氨基苯-1-磺酸(4-Aminobenzene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene- 2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid)、7- 羟 基 萘 -1,3- 二 磺 酸 (7-Hydroxynaphthalene -1,3-disulfonic acid)和 4,4’-双偶氮氨基二苯磺酸(4,4’-diazoaminodi(benezene sulfonic acid))总量不超过0.5%; 6,6’- 羟 基 双 (2- 萘 磺 酸 ) 二 钠 盐(6,6’-Oxydi(2-naphthalene sulfonic acid) disodium salt)不超过1.0%; 未磺化芳香伯胺不超过0.01 %(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD YELLOW 3 | 颜色: 黄 | 使用范围: 使用范围 | 其他限制和要求: 4-氨基苯-1-磺酸(4-Aminobenzene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene- 2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid)、7- 羟 基 萘 -1,3- 二 磺 酸 (7-Hydroxynaphthalene -1,3-disulfonic acid)和 4,4’-双偶氮氨基二苯磺酸(4,4’-diazoaminodi(benezene sulfonic acid))总量不超过0.5%; 6,6’- 羟 基 双 (2- 萘 磺 酸 ) 二 钠 盐(6,6’-Oxydi(2-naphthalene sulfonic acid) disodium salt)不超过1.0%; 未磺化芳香伯胺不超过0.01 %(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD YELLOW 3 | 颜色: 黄 | 使用范围: 各种化妆品 | 其他限制和要求: 4-氨基苯-1-磺酸(4-Aminobenzene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene- 2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid)、7- 羟 基 萘 -1,3- 二 磺 酸 (7-Hydroxynaphthalene -1,3-disulfonic acid)和 4,4’-双偶氮氨基二苯磺酸(4,4’-diazoaminodi(benezene sulfonic acid))总量不超过0.5%; 6,6’- 羟 基 双 (2- 萘 磺 酸 ) 二 钠 盐(6,6’-Oxydi(2-naphthalene sulfonic acid) disodium salt)不超过1.0%; 未磺化芳香伯胺不超过0.01 %(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13201,9 +13216,9 @@
           "ci_number": "CI 16035",
           "ci_generic_name": "FOOD RED 17",
           "color": "红",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "6-羟基-2-萘磺酸钠(6-Hydroxy-2-naphthalene sulfonic acid, sodium salt )不超过0.3%; 4-氨基-5-甲氧基-2-甲苯基磺酸(4-Amino-5-methoxy-2-methylbenezene sulfonic acid)不超过 0.2%; 6,6’- 氧 代 双 (2- 萘 磺 酸 ) 二 钠 盐(6,6’-Oxydi(2-naphthalene sulfonic acid)disodium salt)不超过1.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD RED 17 | 颜色: 红 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 6-羟基-2-萘磺酸钠(6-Hydroxy-2-naphthalene sulfonic acid, sodium salt )不超过0.3%; 4-氨基-5-甲氧基-2-甲苯基磺酸(4-Amino-5-methoxy-2-methylbenezene sulfonic acid)不超过 0.2%; 6,6’- 氧 代 双 (2- 萘 磺 酸 ) 二 钠 盐(6,6’-Oxydi(2-naphthalene sulfonic acid)disodium salt)不超过1.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD RED 17 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 6-羟基-2-萘磺酸钠(6-Hydroxy-2-naphthalene sulfonic acid, sodium salt )不超过0.3%; 4-氨基-5-甲氧基-2-甲苯基磺酸(4-Amino-5-methoxy-2-methylbenezene sulfonic acid)不超过 0.2%; 6,6’- 氧 代 双 (2- 萘 磺 酸 ) 二 钠 盐(6,6’-Oxydi(2-naphthalene sulfonic acid)disodium salt)不超过1.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13215,9 +13230,9 @@
           "ci_number": "CI 16185",
           "ci_generic_name": "FOOD RED 9",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene-2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid) 、 7- 羟 基 萘 -1,3- 二 磺 酸 (7-Hydroxynaphthalene-1,3-disulfonic acid)和7-羟基萘-1,3,6-三磺酸(7-Hydroxy naphthalene-1,3,6- trisulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)；禁用于染发产品",
-          "conditions": "C.I. generic name: FOOD RED 9 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene-2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid) 、 7- 羟 基 萘 -1,3- 二 磺 酸 (7-Hydroxynaphthalene-1,3-disulfonic acid)和7-羟基萘-1,3,6-三磺酸(7-Hydroxy naphthalene-1,3,6- trisulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)；禁用于染发产品",
+          "conditions": "C.I. generic name: FOOD RED 9 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene-2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid) 、 7- 羟 基 萘 -1,3- 二 磺 酸 (7-Hydroxynaphthalene-1,3-disulfonic acid)和7-羟基萘-1,3,6-三磺酸(7-Hydroxy naphthalene-1,3,6- trisulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13229,7 +13244,8 @@
           "ci_number": "CI 16230",
           "ci_generic_name": "ACID ORANGE 10",
           "color": "橙",
-          "conditions": "C.I. generic name: ACID ORANGE 10 | 颜色: 橙",
+          "scope": "专用于不与粘膜接触的化妆品",
+          "conditions": "C.I. generic name: ACID ORANGE 10 | 颜色: 橙 | 使用范围: 专用于不与粘膜接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13241,9 +13257,9 @@
           "ci_number": "CI 16255",
           "ci_generic_name": "FOOD RED 7",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3- Hydroxynaphthalene-2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid)、7-羟基萘-1,3-二磺酸(7-Hydroxynaphthalene -1,3-disulfonic acid)和 7-羟基萘-1,3,6-三磺酸(7-Hydroxy naphthalene-1,3,6- trisulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD RED 7 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3- Hydroxynaphthalene-2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid)、7-羟基萘-1,3-二磺酸(7-Hydroxynaphthalene -1,3-disulfonic acid)和 7-羟基萘-1,3,6-三磺酸(7-Hydroxy naphthalene-1,3,6- trisulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD RED 7 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 4-氨基萘-1-磺酸(4-Aminonaphthalene-1-sulfonic acid)、3-羟基萘-2,7-二磺酸(3- Hydroxynaphthalene-2,7-disulfonic acid)、6-羟基萘-2-磺酸(6-Hydroxynaphthalene-2-sulfonic acid)、7-羟基萘-1,3-二磺酸(7-Hydroxynaphthalene -1,3-disulfonic acid)和 7-羟基萘-1,3,6-三磺酸(7-Hydroxy naphthalene-1,3,6- trisulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13255,8 +13271,8 @@
           "ci_number": "CI 16290",
           "ci_generic_name": "FOOD RED 8",
           "color": "红",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
-          "conditions": "C.I. generic name: FOOD RED 8 | 颜色: 红 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD RED 8 | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13268,9 +13284,9 @@
           "ci_number": "CI 17200",
           "ci_generic_name": "FOOD RED 12",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "4-氨基-5-羟基-2,7-萘二磺酸二钠(4-Amino-5-hydroxy-2,7-naphthalenedisulfonic acid, disodium salt)不超过0.3%; 4,5- 二 羟 基 -3-( 苯 基 偶 氮 )-2,7- 萘 二 磺 酸 二 钠(4,5-Dihydroxy-3-(phenylazo)-2,7-naphthalenedisulfonic acid, disodium salt)不超过 3%; 苯胺(Aniline)不超过25mg/kg; 4-氨基偶氮苯(4-Aminoazobenzene)不超过100g/kg; 1,3-二苯基三嗪(1,3- Diphenyltriazene)不超过125g/kg; 4-氨基联苯(4-Aminobiphenyl)不超过275g/kg;偶氮苯(Azobenzene)不超过1mg/kg; 联苯胺(Benzidine)不超过20g/kg",
-          "conditions": "C.I. generic name: FOOD RED 12 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 4-氨基-5-羟基-2,7-萘二磺酸二钠(4-Amino-5-hydroxy-2,7-naphthalenedisulfonic acid, disodium salt)不超过0.3%; 4,5- 二 羟 基 -3-( 苯 基 偶 氮 )-2,7- 萘 二 磺 酸 二 钠(4,5-Dihydroxy-3-(phenylazo)-2,7-naphthalenedisulfonic acid, disodium salt)不超过 3%; 苯胺(Aniline)不超过25mg/kg; 4-氨基偶氮苯(4-Aminoazobenzene)不超过100g/kg; 1,3-二苯基三嗪(1,3- Diphenyltriazene)不超过125g/kg; 4-氨基联苯(4-Aminobiphenyl)不超过275g/kg;偶氮苯(Azobenzene)不超过1mg/kg; 联苯胺(Benzidine)不超过20g/kg",
+          "conditions": "C.I. generic name: FOOD RED 12 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 4-氨基-5-羟基-2,7-萘二磺酸二钠(4-Amino-5-hydroxy-2,7-naphthalenedisulfonic acid, disodium salt)不超过0.3%; 4,5- 二 羟 基 -3-( 苯 基 偶 氮 )-2,7- 萘 二 磺 酸 二 钠(4,5-Dihydroxy-3-(phenylazo)-2,7-naphthalenedisulfonic acid, disodium salt)不超过 3%; 苯胺(Aniline)不超过25mg/kg; 4-氨基偶氮苯(4-Aminoazobenzene)不超过100g/kg; 1,3-二苯基三嗪(1,3- Diphenyltriazene)不超过125g/kg; 4-氨基联苯(4-Aminobiphenyl)不超过275g/kg;偶氮苯(Azobenzene)不超过1mg/kg; 联苯胺(Benzidine)不超过20g/kg",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13282,8 +13298,9 @@
           "ci_number": "CI 18050",
           "ci_generic_name": "FOOD RED 10",
           "color": "红",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "5- 乙 酰 胺 -4- 羟 基 萘 -2,7- 二 磺 酸(5-Acetamido-4-hydroxynaphthalene-2,7-disulfonic acid)和5- 氨 基 -4-- 羟 基 萘 -2,7- 二 磺 酸(5-Amino-4-hydroxynaphthalene-2,7-disulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD RED 10 | 颜色: 红 | 其他限制和要求: 5- 乙 酰 胺 -4- 羟 基 萘 -2,7- 二 磺 酸(5-Acetamido-4-hydroxynaphthalene-2,7-disulfonic acid)和5- 氨 基 -4-- 羟 基 萘 -2,7- 二 磺 酸(5-Amino-4-hydroxynaphthalene-2,7-disulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD RED 10 | 颜色: 红 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 5- 乙 酰 胺 -4- 羟 基 萘 -2,7- 二 磺 酸(5-Acetamido-4-hydroxynaphthalene-2,7-disulfonic acid)和5- 氨 基 -4-- 羟 基 萘 -2,7- 二 磺 酸(5-Amino-4-hydroxynaphthalene-2,7-disulfonic acid)总量不超过0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13295,7 +13312,8 @@
           "ci_number": "CI 18130",
           "ci_generic_name": "ACID RED 155",
           "color": "红",
-          "conditions": "C.I. generic name: ACID RED 155 | 颜色: 红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID RED 155 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13307,7 +13325,8 @@
           "ci_number": "CI 18690",
           "ci_generic_name": "ACID YELLOW 121",
           "color": "黄",
-          "conditions": "C.I. generic name: ACID YELLOW 121 | 颜色: 黄",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID YELLOW 121 | 颜色: 黄 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13319,7 +13338,8 @@
           "ci_number": "CI 18736",
           "ci_generic_name": "ACID RED 180",
           "color": "红",
-          "conditions": "C.I. generic name: ACID RED 180 | 颜色: 红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID RED 180 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13331,8 +13351,8 @@
           "ci_number": "CI 18820",
           "ci_generic_name": "ACID YELLOW 11",
           "color": "黄",
-          "scope": "使用范围: 各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; ＋专用于仅和皮肤暂时接触的化妆品",
-          "conditions": "C.I. generic name: ACID YELLOW 11 | 颜色: 黄 | 使用范围: 使用范围: 各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; ＋专用于仅和皮肤暂时接触的化妆品",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID YELLOW 11 | 颜色: 黄 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13344,8 +13364,8 @@
           "ci_number": "CI 18965",
           "ci_generic_name": "FOOD YELLOW 5",
           "color": "黄",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD YELLOW 5 | 颜色: 黄 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD YELLOW 5 | 颜色: 黄 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13357,9 +13377,9 @@
           "ci_number": "CI 19140",
           "ci_generic_name": "FOOD YELLOW 4",
           "color": "黄",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "4-苯肼磺酸(4-Hydrazinobenzene sulfonic acid)、4-氨基苯-1-磺酸(4-Aminobenzene-1-sulfonic acid)、5-羰基-1-(4-磺苯 基 )-2- 吡 唑 啉 -3- 羧 酸 (5-Oxo-1-(4-sulfophenyl)-2-pyrazoline-3-carboxylic acid)、4,4’-二偶氮氨基二苯磺酸(4,4’-Diazoaminodi(benzene sulfonic acid))和四羟基丁二酸(Tetrahydroxy succinic acid)总量不超过 0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD YELLOW 4 | 颜色: 黄 | 使用范围: 使用范围 | 其他限制和要求: 4-苯肼磺酸(4-Hydrazinobenzene sulfonic acid)、4-氨基苯-1-磺酸(4-Aminobenzene-1-sulfonic acid)、5-羰基-1-(4-磺苯 基 )-2- 吡 唑 啉 -3- 羧 酸 (5-Oxo-1-(4-sulfophenyl)-2-pyrazoline-3-carboxylic acid)、4,4’-二偶氮氨基二苯磺酸(4,4’-Diazoaminodi(benzene sulfonic acid))和四羟基丁二酸(Tetrahydroxy succinic acid)总量不超过 0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD YELLOW 4 | 颜色: 黄 | 使用范围: 各种化妆品 | 其他限制和要求: 4-苯肼磺酸(4-Hydrazinobenzene sulfonic acid)、4-氨基苯-1-磺酸(4-Aminobenzene-1-sulfonic acid)、5-羰基-1-(4-磺苯 基 )-2- 吡 唑 啉 -3- 羧 酸 (5-Oxo-1-(4-sulfophenyl)-2-pyrazoline-3-carboxylic acid)、4,4’-二偶氮氨基二苯磺酸(4,4’-Diazoaminodi(benzene sulfonic acid))和四羟基丁二酸(Tetrahydroxy succinic acid)总量不超过 0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13369,10 +13389,11 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 20040",
-          "ci_generic_name": "PIGMENT YELLOW16",
+          "ci_generic_name": "PIGMENT YELLOW 16",
           "color": "黄",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg",
-          "conditions": "C.I. generic name: PIGMENT YELLOW16 | 颜色: 黄 | 其他限制和要求: 该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg",
+          "conditions": "C.I. generic name: PIGMENT YELLOW 16 | 颜色: 黄 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13384,7 +13405,8 @@
           "ci_number": "CI 20470",
           "ci_generic_name": "ACID BLACK 1",
           "color": "黑",
-          "conditions": "C.I. generic name: ACID BLACK 1 | 颜色: 黑",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID BLACK 1 | 颜色: 黑 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13394,10 +13416,11 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 21100",
-          "ci_generic_name": "PIGMENT YELLOW13",
+          "ci_generic_name": "PIGMENT YELLOW 13",
           "color": "黄",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg；禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT YELLOW13 | 颜色: 黄 | 其他限制和要求: 该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg；禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT YELLOW 13 | 颜色: 黄 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13407,10 +13430,11 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 21108",
-          "ci_generic_name": "PIGMENT YELLOW83",
+          "ci_generic_name": "PIGMENT YELLOW 83",
           "color": "黄",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg",
-          "conditions": "C.I. generic name: PIGMENT YELLOW83 | 颜色: 黄 | 其他限制和要求: 该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg",
+          "conditions": "C.I. generic name: PIGMENT YELLOW 83 | 颜色: 黄 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 该着色剂中3,3’-二甲基联苯胺(3,3’- dimethylbenzidine)的最大浓度: 5mg/kg",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13420,10 +13444,11 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 21230",
-          "ci_generic_name": "SOLVENT YELLOW29",
+          "ci_generic_name": "SOLVENT YELLOW 29",
           "color": "黄",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: SOLVENT YELLOW29 | 颜色: 黄 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: SOLVENT YELLOW 29 | 颜色: 黄 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13435,7 +13460,8 @@
           "ci_number": "CI 24790",
           "ci_generic_name": "ACID RED 163",
           "color": "红",
-          "conditions": "C.I. generic name: ACID RED 163 | 颜色: 红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID RED 163 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13447,9 +13473,9 @@
           "ci_number": "CI 27755",
           "ci_generic_name": "FOOD BLACK 2",
           "color": "黑",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: FOOD BLACK 2 | 颜色: 黑 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: FOOD BLACK 2 | 颜色: 黑 | 使用范围: 各种化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13461,9 +13487,9 @@
           "ci_number": "CI 28440",
           "ci_generic_name": "FOOD BLACK 1",
           "color": "黑",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "4-乙酰氨基-5-羟基萘-1,7-二磺酸(4-Acetamido-5-hydroxy naphthalene-1,7-disulfonic acid)、4-氨基-5-羟基萘-1,7-二磺酸(4-Amino-5- hydroxy naphthalene-1,7-disulfonic acid)、8-氨基萘-2-磺酸(8-Aminonaphthalene-2-sulfonic acid)和4,4’- 双 偶 氮 氨 基 二 苯 磺 酸 (4,4’-diazoaminodi-(benzenesulfonic acid))总量不超过0.8%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD BLACK 1 | 颜色: 黑 | 使用范围: 使用范围 | 其他限制和要求: 4-乙酰氨基-5-羟基萘-1,7-二磺酸(4-Acetamido-5-hydroxy naphthalene-1,7-disulfonic acid)、4-氨基-5-羟基萘-1,7-二磺酸(4-Amino-5- hydroxy naphthalene-1,7-disulfonic acid)、8-氨基萘-2-磺酸(8-Aminonaphthalene-2-sulfonic acid)和4,4’- 双 偶 氮 氨 基 二 苯 磺 酸 (4,4’-diazoaminodi-(benzenesulfonic acid))总量不超过0.8%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD BLACK 1 | 颜色: 黑 | 使用范围: 各种化妆品 | 其他限制和要求: 4-乙酰氨基-5-羟基萘-1,7-二磺酸(4-Acetamido-5-hydroxy naphthalene-1,7-disulfonic acid)、4-氨基-5-羟基萘-1,7-二磺酸(4-Amino-5- hydroxy naphthalene-1,7-disulfonic acid)、8-氨基萘-2-磺酸(8-Aminonaphthalene-2-sulfonic acid)和4,4’- 双 偶 氮 氨 基 二 苯 磺 酸 (4,4’-diazoaminodi-(benzenesulfonic acid))总量不超过0.8%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13475,7 +13501,8 @@
           "ci_number": "CI 40215",
           "ci_generic_name": "DIRECT ORANGE 39",
           "color": "橙",
-          "conditions": "C.I. generic name: DIRECT ORANGE 39 | 颜色: 橙",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: DIRECT ORANGE 39 | 颜色: 橙 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13487,8 +13514,8 @@
           "ci_number": "CI 40800",
           "ci_generic_name": "FOOD ORANGE 5",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD ORANGE 5 | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD ORANGE 5 | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13500,8 +13527,8 @@
           "ci_number": "CI 40820",
           "ci_generic_name": "FOOD ORANGE 6",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD ORANGE 6 | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD ORANGE 6 | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13513,8 +13540,8 @@
           "ci_number": "CI 40825",
           "ci_generic_name": "FOOD ORANGE 7",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD ORANGE 7 | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD ORANGE 7 | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13526,8 +13553,8 @@
           "ci_number": "CI 40850",
           "ci_generic_name": "FOOD ORANGE 8",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD ORANGE 8 | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD ORANGE 8 | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13539,9 +13566,9 @@
           "ci_number": "CI 42045",
           "ci_generic_name": "ACID BLUE 1",
           "color": "蓝",
-          "scope": "使用范围: 各种化妆品; 除眼部化妆品之外的其他化妆品; ＋专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: ACID BLUE 1 | 颜色: 蓝 | 使用范围: 使用范围: 各种化妆品; 除眼部化妆品之外的其他化妆品; ＋专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: ACID BLUE 1 | 颜色: 蓝 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13553,9 +13580,9 @@
           "ci_number": "CI 42051",
           "ci_generic_name": "FOOD BLUE 5",
           "color": "蓝",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "3-羟基苯乙醛(3-Hydroxy benzaldehyde)、3-羟基苯甲酸(3-Hydroxy benzoic acid)、3-羟基对磺基苯甲酸(3-Hydroxy-4-sulfobenzoic acid)和 N,N-二乙氨基苯磺酸(N,N-diethylamino benzenesulfonic acid)总量不超过0.5%;无色母体(Leuco base)不超过4.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)；禁用于染发产品",
-          "conditions": "C.I. generic name: FOOD BLUE 5 | 颜色: 蓝 | 使用范围: 使用范围 | 其他限制和要求: 3-羟基苯乙醛(3-Hydroxy benzaldehyde)、3-羟基苯甲酸(3-Hydroxy benzoic acid)、3-羟基对磺基苯甲酸(3-Hydroxy-4-sulfobenzoic acid)和 N,N-二乙氨基苯磺酸(N,N-diethylamino benzenesulfonic acid)总量不超过0.5%;无色母体(Leuco base)不超过4.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)；禁用于染发产品",
+          "conditions": "C.I. generic name: FOOD BLUE 5 | 颜色: 蓝 | 使用范围: 各种化妆品 | 其他限制和要求: 3-羟基苯乙醛(3-Hydroxy benzaldehyde)、3-羟基苯甲酸(3-Hydroxy benzoic acid)、3-羟基对磺基苯甲酸(3-Hydroxy-4-sulfobenzoic acid)和 N,N-二乙氨基苯磺酸(N,N-diethylamino benzenesulfonic acid)总量不超过0.5%;无色母体(Leuco base)不超过4.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13567,9 +13594,9 @@
           "ci_number": "CI 42053",
           "ci_generic_name": "FOOD GREEN 3",
           "color": "绿",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "无色母体(Leuco base)不超过5%; 2-,3-,4-甲酰基苯磺酸及其钠盐(2-,3-,4-Formylbenzenesulfonic acids and their sodium salts)总量不超过0.5%; 3-和4-[乙基(4-磺苯基)氨基]甲基苯磺酸及其二钠盐(3- and 4-[(Ethyl(4-sulfophenyl) amino)methyl]benzenesulfonic acid and its disodium salts)总量不超过 0.3%; 2-甲酰基-5-羟基苯磺酸及其钠盐(2-Formyl-5- hydroxybenzenesulfonic acid and its sodium salt)不超过0.5%；禁用于染发产品",
-          "conditions": "C.I. generic name: FOOD GREEN 3 | 颜色: 绿 | 使用范围: 使用范围 | 其他限制和要求: 无色母体(Leuco base)不超过5%; 2-,3-,4-甲酰基苯磺酸及其钠盐(2-,3-,4-Formylbenzenesulfonic acids and their sodium salts)总量不超过0.5%; 3-和4-[乙基(4-磺苯基)氨基]甲基苯磺酸及其二钠盐(3- and 4-[(Ethyl(4-sulfophenyl) amino)methyl]benzenesulfonic acid and its disodium salts)总量不超过 0.3%; 2-甲酰基-5-羟基苯磺酸及其钠盐(2-Formyl-5- hydroxybenzenesulfonic acid and its sodium salt)不超过0.5%；禁用于染发产品",
+          "conditions": "C.I. generic name: FOOD GREEN 3 | 颜色: 绿 | 使用范围: 各种化妆品 | 其他限制和要求: 无色母体(Leuco base)不超过5%; 2-,3-,4-甲酰基苯磺酸及其钠盐(2-,3-,4-Formylbenzenesulfonic acids and their sodium salts)总量不超过0.5%; 3-和4-[乙基(4-磺苯基)氨基]甲基苯磺酸及其二钠盐(3- and 4-[(Ethyl(4-sulfophenyl) amino)methyl]benzenesulfonic acid and its disodium salts)总量不超过 0.3%; 2-甲酰基-5-羟基苯磺酸及其钠盐(2-Formyl-5- hydroxybenzenesulfonic acid and its sodium salt)不超过0.5%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13581,7 +13608,8 @@
           "ci_number": "CI 42080",
           "ci_generic_name": "ACID BLUE 7",
           "color": "蓝",
-          "conditions": "C.I. generic name: ACID BLUE 7 | 颜色: 蓝",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID BLUE 7 | 颜色: 蓝 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13593,9 +13621,9 @@
           "ci_number": "CI 42090",
           "ci_generic_name": "FOOD BLUE 2",
           "color": "蓝",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "2-,3-和 4-甲酰基苯磺酸(2-,3- and 4-Formyl benzene sulfonic acids)总量不超过 1.5%; 3-(乙基(4-磺苯基)氨基)甲基苯磺酸(3-(Ethyl(4-sulfophenyl)amino)methyl benzene sulfonic acid)不超过 0.3%; 无色母体(Leuco base)不超过5.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD BLUE 2 | 颜色: 蓝 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 2-,3-和 4-甲酰基苯磺酸(2-,3- and 4-Formyl benzene sulfonic acids)总量不超过 1.5%; 3-(乙基(4-磺苯基)氨基)甲基苯磺酸(3-(Ethyl(4-sulfophenyl)amino)methyl benzene sulfonic acid)不超过 0.3%; 无色母体(Leuco base)不超过5.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD BLUE 2 | 颜色: 蓝 | 使用范围: 各种化妆品 | 其他限制和要求: 2-,3-和 4-甲酰基苯磺酸(2-,3- and 4-Formyl benzene sulfonic acids)总量不超过 1.5%; 3-(乙基(4-磺苯基)氨基)甲基苯磺酸(3-(Ethyl(4-sulfophenyl)amino)methyl benzene sulfonic acid)不超过 0.3%; 无色母体(Leuco base)不超过5.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13607,7 +13635,8 @@
           "ci_number": "CI 42100",
           "ci_generic_name": "ACID GREEN 9",
           "color": "绿",
-          "conditions": "C.I. generic name: ACID GREEN 9 | 颜色: 绿",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID GREEN 9 | 颜色: 绿 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13619,7 +13648,8 @@
           "ci_number": "CI 42170",
           "ci_generic_name": "ACID GREEN 22",
           "color": "绿",
-          "conditions": "C.I. generic name: ACID GREEN 22 | 颜色: 绿",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID GREEN 22 | 颜色: 绿 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13631,8 +13661,9 @@
           "ci_number": "CI 42510",
           "ci_generic_name": "BASIC VIOLET 14",
           "color": "紫",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: BASIC VIOLET 14 | 颜色: 紫 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: BASIC VIOLET 14 | 颜色: 紫 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13644,8 +13675,9 @@
           "ci_number": "CI 42520",
           "ci_generic_name": "BASIC VIOLET 2",
           "color": "紫",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "化妆品中最大浓度5mg/kg",
-          "conditions": "C.I. generic name: BASIC VIOLET 2 | 颜色: 紫 | 其他限制和要求: 化妆品中最大浓度5mg/kg",
+          "conditions": "C.I. generic name: BASIC VIOLET 2 | 颜色: 紫 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 化妆品中最大浓度5mg/kg",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13657,7 +13689,8 @@
           "ci_number": "CI 42735",
           "ci_generic_name": "ACID BLUE 104",
           "color": "蓝",
-          "conditions": "C.I. generic name: ACID BLUE 104 | 颜色: 蓝",
+          "scope": "专用于不与粘膜接触的化妆品",
+          "conditions": "C.I. generic name: ACID BLUE 104 | 颜色: 蓝 | 使用范围: 专用于不与粘膜接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13669,8 +13702,9 @@
           "ci_number": "CI 44045",
           "ci_generic_name": "BASIC BLUE 26",
           "color": "蓝",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: BASIC BLUE 26 | 颜色: 蓝 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: BASIC BLUE 26 | 颜色: 蓝 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13682,9 +13716,9 @@
           "ci_number": "CI 44090",
           "ci_generic_name": "FOOD GREEN 4",
           "color": "绿",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "4,4’-双(二甲氨基)二苯甲基醇(4,4’-Bis(dimethylamino) benzhydryl alcohol)不超过0.1%; 4,4’-双(二甲氨基)二苯酮(4,4’-Bis(dimethylamino) benzophenone)不超过0.1%; 3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene-2,7- disulfonic acid)不超过0.2%; 无色母体(Leuco base)不超过5.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD GREEN 4 | 颜色: 绿 | 使用范围: 使用范围 | 其他限制和要求: 4,4’-双(二甲氨基)二苯甲基醇(4,4’-Bis(dimethylamino) benzhydryl alcohol)不超过0.1%; 4,4’-双(二甲氨基)二苯酮(4,4’-Bis(dimethylamino) benzophenone)不超过0.1%; 3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene-2,7- disulfonic acid)不超过0.2%; 无色母体(Leuco base)不超过5.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD GREEN 4 | 颜色: 绿 | 使用范围: 各种化妆品 | 其他限制和要求: 4,4’-双(二甲氨基)二苯甲基醇(4,4’-Bis(dimethylamino) benzhydryl alcohol)不超过0.1%; 4,4’-双(二甲氨基)二苯酮(4,4’-Bis(dimethylamino) benzophenone)不超过0.1%; 3-羟基萘-2,7-二磺酸(3-Hydroxynaphthalene-2,7- disulfonic acid)不超过0.2%; 无色母体(Leuco base)不超过5.0%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13696,7 +13730,8 @@
           "ci_number": "CI 45100",
           "ci_generic_name": "ACID RED 52",
           "color": "红",
-          "conditions": "C.I. generic name: ACID RED 52 | 颜色: 红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID RED 52 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13708,8 +13743,9 @@
           "ci_number": "CI 45190",
           "ci_generic_name": "ACID VIOLET 9",
           "color": "紫",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: ACID VIOLET 9 | 颜色: 紫 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: ACID VIOLET 9 | 颜色: 紫 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13721,7 +13757,8 @@
           "ci_number": "CI 45220",
           "ci_generic_name": "ACID RED 50",
           "color": "红",
-          "conditions": "C.I. generic name: ACID RED 50 | 颜色: 红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID RED 50 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13733,9 +13770,9 @@
           "ci_number": "CI 45350",
           "ci_generic_name": "ACID YELLOW 73",
           "color": "黄",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "化妆品中最大浓度 6%; 间苯二酚(Resorcinol)不超过0.5%; 邻苯二甲酸(Phthalic acid)不超过 1%; 2-(2,4-二羟基苯酰基)苯甲酸(2-(2,4-Dihydroxybenzoyl) benzoic acid)不超过0.5%；禁用于染发产品",
-          "conditions": "C.I. generic name: ACID YELLOW 73 | 颜色: 黄 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 化妆品中最大浓度 6%; 间苯二酚(Resorcinol)不超过0.5%; 邻苯二甲酸(Phthalic acid)不超过 1%; 2-(2,4-二羟基苯酰基)苯甲酸(2-(2,4-Dihydroxybenzoyl) benzoic acid)不超过0.5%；禁用于染发产品",
+          "conditions": "C.I. generic name: ACID YELLOW 73 | 颜色: 黄 | 使用范围: 各种化妆品 | 其他限制和要求: 化妆品中最大浓度 6%; 间苯二酚(Resorcinol)不超过0.5%; 邻苯二甲酸(Phthalic acid)不超过 1%; 2-(2,4-二羟基苯酰基)苯甲酸(2-(2,4-Dihydroxybenzoyl) benzoic acid)不超过0.5%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13747,9 +13784,9 @@
           "ci_number": "CI 45370",
           "ci_generic_name": "ACID ORANGE 11",
           "color": "橙",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%；禁用于染发产品",
-          "conditions": "C.I. generic name: ACID ORANGE 11 | 颜色: 橙 | 使用范围: 使用范围 | 其他限制和要求: 2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%；禁用于染发产品",
+          "conditions": "C.I. generic name: ACID ORANGE 11 | 颜色: 橙 | 使用范围: 各种化妆品 | 其他限制和要求: 2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13761,9 +13798,9 @@
           "ci_number": "CI 45380",
           "ci_generic_name": "ACID RED 87",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过 1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%；禁用于染发产品",
-          "conditions": "C.I. generic name: ACID RED 87 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过 1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%；禁用于染发产品",
+          "conditions": "C.I. generic name: ACID RED 87 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过 1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13773,11 +13810,11 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 45396",
-          "ci_generic_name": "SOLVENT ORANGE16",
+          "ci_generic_name": "SOLVENT ORANGE 16",
           "color": "橙",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "用于唇膏时, 仅许可着色剂以游离(酸的)形式, 并且最大浓度为1%",
-          "conditions": "C.I. generic name: SOLVENT ORANGE16 | 颜色: 橙 | 使用范围: 使用范围 | 其他限制和要求: 用于唇膏时, 仅许可着色剂以游离(酸的)形式, 并且最大浓度为1%",
+          "conditions": "C.I. generic name: SOLVENT ORANGE 16 | 颜色: 橙 | 使用范围: 各种化妆品 | 其他限制和要求: 用于唇膏时, 仅许可着色剂以游离(酸的)形式, 并且最大浓度为1%",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13789,8 +13826,9 @@
           "ci_number": "CI 45405",
           "ci_generic_name": "ACID RED 98",
           "color": "红",
+          "scope": "除眼部化妆品之外的其他化妆品",
           "other_restrictions": "2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过 1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%",
-          "conditions": "C.I. generic name: ACID RED 98 | 颜色: 红 | 其他限制和要求: 2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过 1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%",
+          "conditions": "C.I. generic name: ACID RED 98 | 颜色: 红 | 使用范围: 除眼部化妆品之外的其他化妆品 | 其他限制和要求: 2-(6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过 1%; 2-(溴-6-羟基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸 (2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13802,9 +13840,9 @@
           "ci_number": "CI 45410",
           "ci_generic_name": "ACID RED 92",
           "color": "红",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "2-(6- 羟 基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过1%; 2-(溴-6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%",
-          "conditions": "C.I. generic name: ACID RED 92 | 颜色: 红 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 2-(6- 羟 基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过1%; 2-(溴-6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%",
+          "conditions": "C.I. generic name: ACID RED 92 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 2-(6- 羟 基 -3- 氧 -3H- 占 吨 -9- 基 ) 苯 甲 酸(2-(6-Hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过1%; 2-(溴-6-羟基-3-氧-3H-占吨-9-基)苯甲酸(2-(Bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid)不超过2%",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13816,9 +13854,9 @@
           "ci_number": "CI 45425",
           "ci_generic_name": "ACID RED 95",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "三碘间苯二酚(Triiodoresorcinol)不超过0.2%; 2-(2,4-二羟基 -3,5- 二羰基苯甲酰 ) 苯甲酸 (2-(2,4-dihydroxy-3,5 -dioxobenzoyl) benzoic acid)不超过0.2%；禁用于染发产品",
-          "conditions": "C.I. generic name: ACID RED 95 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 三碘间苯二酚(Triiodoresorcinol)不超过0.2%; 2-(2,4-二羟基 -3,5- 二羰基苯甲酰 ) 苯甲酸 (2-(2,4-dihydroxy-3,5 -dioxobenzoyl) benzoic acid)不超过0.2%；禁用于染发产品",
+          "conditions": "C.I. generic name: ACID RED 95 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 三碘间苯二酚(Triiodoresorcinol)不超过0.2%; 2-(2,4-二羟基 -3,5- 二羰基苯甲酰 ) 苯甲酸 (2-(2,4-dihydroxy-3,5 -dioxobenzoyl) benzoic acid)不超过0.2%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13830,9 +13868,9 @@
           "ci_number": "CI 45430",
           "ci_generic_name": "FOOD RED 14",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "三碘间苯二酚(Triiodoresorcinol)不超过0.2%; 2-(2,4-二羟基 -3,5- 二 羰 基 苯 甲 酰 ) 苯 甲 酸 (2-(2,4-dihydroxy-3,5-dioxobenzoyl) benzoic acid)不超过0.2%；禁用于染发产品",
-          "conditions": "C.I. generic name: FOOD RED 14 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 三碘间苯二酚(Triiodoresorcinol)不超过0.2%; 2-(2,4-二羟基 -3,5- 二 羰 基 苯 甲 酰 ) 苯 甲 酸 (2-(2,4-dihydroxy-3,5-dioxobenzoyl) benzoic acid)不超过0.2%；禁用于染发产品",
+          "conditions": "C.I. generic name: FOOD RED 14 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 三碘间苯二酚(Triiodoresorcinol)不超过0.2%; 2-(2,4-二羟基 -3,5- 二 羰 基 苯 甲 酰 ) 苯 甲 酸 (2-(2,4-dihydroxy-3,5-dioxobenzoyl) benzoic acid)不超过0.2%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13842,10 +13880,11 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 47000",
-          "ci_generic_name": "SOLVENT YELLOW33",
+          "ci_generic_name": "SOLVENT YELLOW 33",
           "color": "黄",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "邻苯二甲酸(Phthalic acid)不超过 0.3%; 2-甲基喹啉(2-Methylquinoline )不超过0.2%；禁用于染发产品",
-          "conditions": "C.I. generic name: SOLVENT YELLOW33 | 颜色: 黄 | 其他限制和要求: 邻苯二甲酸(Phthalic acid)不超过 0.3%; 2-甲基喹啉(2-Methylquinoline )不超过0.2%；禁用于染发产品",
+          "conditions": "C.I. generic name: SOLVENT YELLOW 33 | 颜色: 黄 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 邻苯二甲酸(Phthalic acid)不超过 0.3%; 2-甲基喹啉(2-Methylquinoline )不超过0.2%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13857,9 +13896,9 @@
           "ci_number": "CI 47005",
           "ci_generic_name": "FOOD YELLOW 13",
           "color": "黄",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "2-甲基喹啉(2-methylquinoline)、2-甲基喹啉磺酸(2-methylquinoline sulfonic acid)、邻苯二甲酸(Phthalic acid)、2,6-二甲基喹啉(2,6-dimethyl quinoline)和2,6-二甲基喹啉磺酸(2,6-dimethyl quinoline sulfonic acid)总量不超过 0.5%; 2-(2- 喹 啉 基 )2,3- 二 氢 -1,3- 茚 二 酮(2-(2-quinolyl)indan -1,3-dione)不超过 4mg/kg; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD YELLOW 13 | 颜色: 黄 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 2-甲基喹啉(2-methylquinoline)、2-甲基喹啉磺酸(2-methylquinoline sulfonic acid)、邻苯二甲酸(Phthalic acid)、2,6-二甲基喹啉(2,6-dimethyl quinoline)和2,6-二甲基喹啉磺酸(2,6-dimethyl quinoline sulfonic acid)总量不超过 0.5%; 2-(2- 喹 啉 基 )2,3- 二 氢 -1,3- 茚 二 酮(2-(2-quinolyl)indan -1,3-dione)不超过 4mg/kg; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD YELLOW 13 | 颜色: 黄 | 使用范围: 各种化妆品 | 其他限制和要求: 2-甲基喹啉(2-methylquinoline)、2-甲基喹啉磺酸(2-methylquinoline sulfonic acid)、邻苯二甲酸(Phthalic acid)、2,6-二甲基喹啉(2,6-dimethyl quinoline)和2,6-二甲基喹啉磺酸(2,6-dimethyl quinoline sulfonic acid)总量不超过 0.5%; 2-(2- 喹 啉 基 )2,3- 二 氢 -1,3- 茚 二 酮(2-(2-quinolyl)indan -1,3-dione)不超过 4mg/kg; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13871,7 +13910,8 @@
           "ci_number": "CI 50325",
           "ci_generic_name": "ACID VIOLET 50",
           "color": "紫",
-          "conditions": "C.I. generic name: ACID VIOLET 50 | 颜色: 紫",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID VIOLET 50 | 颜色: 紫 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13883,8 +13923,9 @@
           "ci_number": "CI 50420",
           "ci_generic_name": "ACID BLACK 2",
           "color": "黑",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: ACID BLACK 2 | 颜色: 黑 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: ACID BLACK 2 | 颜色: 黑 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13896,8 +13937,9 @@
           "ci_number": "CI 51319",
           "ci_generic_name": "PIGMENT VIOLET 23",
           "color": "紫",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT VIOLET 23 | 颜色: 紫 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT VIOLET 23 | 颜色: 紫 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13909,9 +13951,9 @@
           "ci_number": "CI 58000",
           "ci_generic_name": "PIGMENT RED 83",
           "color": "红",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT RED 83 | 颜色: 红 | 使用范围: 使用范围 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT RED 83 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13923,8 +13965,9 @@
           "ci_number": "CI 59040",
           "ci_generic_name": "SOLVENT GREEN 7",
           "color": "绿",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "1,3,6-芘三磺酸三钠(Trisodium salt of 1,3,6-pyrene trisulfonic acid)不超过 6%; 1,3,6,8-芘四磺酸四钠(Tetrasodium salt of 1,3,6,8-pyrene tetrasulfonic acid)不超过1%; 芘(Pyrene)不超过0.2%；禁用于染发产品",
-          "conditions": "C.I. generic name: SOLVENT GREEN 7 | 颜色: 绿 | 其他限制和要求: 1,3,6-芘三磺酸三钠(Trisodium salt of 1,3,6-pyrene trisulfonic acid)不超过 6%; 1,3,6,8-芘四磺酸四钠(Tetrasodium salt of 1,3,6,8-pyrene tetrasulfonic acid)不超过1%; 芘(Pyrene)不超过0.2%；禁用于染发产品",
+          "conditions": "C.I. generic name: SOLVENT GREEN 7 | 颜色: 绿 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 1,3,6-芘三磺酸三钠(Trisodium salt of 1,3,6-pyrene trisulfonic acid)不超过 6%; 1,3,6,8-芘四磺酸四钠(Tetrasodium salt of 1,3,6,8-pyrene tetrasulfonic acid)不超过1%; 芘(Pyrene)不超过0.2%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13936,7 +13979,8 @@
           "ci_number": "CI 60724",
           "ci_generic_name": "DISPERSE VIOLET 27",
           "color": "紫",
-          "conditions": "C.I. generic name: DISPERSE VIOLET 27 | 颜色: 紫",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: DISPERSE VIOLET 27 | 颜色: 紫 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13948,9 +13992,9 @@
           "ci_number": "CI 60725",
           "ci_generic_name": "SOLVENT VIOLET 13",
           "color": "紫",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "对甲苯胺(p-Toluidine)不超过 0.2%; 1-羟基-9,10-蒽二酮(1-Hydroxy-9,10- anthracenedione)不超过 0.5%; 1,4-二羟基-9,10-蒽二酮(1,4-Dihydroxy-9,10-anthracenedione)不超过0.5%；禁用于染发产品",
-          "conditions": "C.I. generic name: SOLVENT VIOLET 13 | 颜色: 紫 | 使用范围: 使用范围 | 其他限制和要求: 对甲苯胺(p-Toluidine)不超过 0.2%; 1-羟基-9,10-蒽二酮(1-Hydroxy-9,10- anthracenedione)不超过 0.5%; 1,4-二羟基-9,10-蒽二酮(1,4-Dihydroxy-9,10-anthracenedione)不超过0.5%；禁用于染发产品",
+          "conditions": "C.I. generic name: SOLVENT VIOLET 13 | 颜色: 紫 | 使用范围: 各种化妆品 | 其他限制和要求: 对甲苯胺(p-Toluidine)不超过 0.2%; 1-羟基-9,10-蒽二酮(1-Hydroxy-9,10- anthracenedione)不超过 0.5%; 1,4-二羟基-9,10-蒽二酮(1,4-Dihydroxy-9,10-anthracenedione)不超过0.5%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13962,8 +14006,9 @@
           "ci_number": "CI 60730",
           "ci_generic_name": "ACID VIOLET 43",
           "color": "紫",
+          "scope": "专用于不与粘膜接触的化妆品",
           "other_restrictions": "1-羟基-9,10-蒽二酮(1-Hydroxy-9,10- anthracenedione)不超过 0.2%; 1,4-二羟基-9,10-蒽二酮(1,4-Dihydroxy-9,10-anthracenedione)不超过 0.2%; 对甲苯胺(p-Toluidine)不超过 0.1%; 对甲苯胺磺酸钠(p-Toluidine sulfonic acids, sodium salts)不超过0.2%",
-          "conditions": "C.I. generic name: ACID VIOLET 43 | 颜色: 紫 | 其他限制和要求: 1-羟基-9,10-蒽二酮(1-Hydroxy-9,10- anthracenedione)不超过 0.2%; 1,4-二羟基-9,10-蒽二酮(1,4-Dihydroxy-9,10-anthracenedione)不超过 0.2%; 对甲苯胺(p-Toluidine)不超过 0.1%; 对甲苯胺磺酸钠(p-Toluidine sulfonic acids, sodium salts)不超过0.2%",
+          "conditions": "C.I. generic name: ACID VIOLET 43 | 颜色: 紫 | 使用范围: 专用于不与粘膜接触的化妆品 | 其他限制和要求: 1-羟基-9,10-蒽二酮(1-Hydroxy-9,10- anthracenedione)不超过 0.2%; 1,4-二羟基-9,10-蒽二酮(1,4-Dihydroxy-9,10-anthracenedione)不超过 0.2%; 对甲苯胺(p-Toluidine)不超过 0.1%; 对甲苯胺磺酸钠(p-Toluidine sulfonic acids, sodium salts)不超过0.2%",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13975,9 +14020,9 @@
           "ci_number": "CI 61565",
           "ci_generic_name": "SOLVENT GREEN 3",
           "color": "绿",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "对甲苯胺(p-Toluidine)不超过 0.1%; 1,4-二羟基蒽醌(1,4-Dihydroxyanthraquinone)不超过 0.2%; 1-羟基-4-[(4-甲基苯基)氨基]-9,10-蒽二酮(1-Hydroxy-4-[(4-methyl phenyl)amino]-9,10-anthracenedione)不超过5%；禁用于染发产品",
-          "conditions": "C.I. generic name: SOLVENT GREEN 3 | 颜色: 绿 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 对甲苯胺(p-Toluidine)不超过 0.1%; 1,4-二羟基蒽醌(1,4-Dihydroxyanthraquinone)不超过 0.2%; 1-羟基-4-[(4-甲基苯基)氨基]-9,10-蒽二酮(1-Hydroxy-4-[(4-methyl phenyl)amino]-9,10-anthracenedione)不超过5%；禁用于染发产品",
+          "conditions": "C.I. generic name: SOLVENT GREEN 3 | 颜色: 绿 | 使用范围: 各种化妆品 | 其他限制和要求: 对甲苯胺(p-Toluidine)不超过 0.1%; 1,4-二羟基蒽醌(1,4-Dihydroxyanthraquinone)不超过 0.2%; 1-羟基-4-[(4-甲基苯基)氨基]-9,10-蒽二酮(1-Hydroxy-4-[(4-methyl phenyl)amino]-9,10-anthracenedione)不超过5%；禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -13989,9 +14034,9 @@
           "ci_number": "CI 61570",
           "ci_generic_name": "ACID GREEN 25",
           "color": "绿",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "1,4-二羟基蒽醌(1,4-Dihydroxy anthraquinone)不超过0.2%; 2-氨基间甲苯磺酸(2-Amino-m-toluene sulfonic acid)不超过0.2%",
-          "conditions": "C.I. generic name: ACID GREEN 25 | 颜色: 绿 | 使用范围: 使用范围 | 其他限制和要求: 1,4-二羟基蒽醌(1,4-Dihydroxy anthraquinone)不超过0.2%; 2-氨基间甲苯磺酸(2-Amino-m-toluene sulfonic acid)不超过0.2%",
+          "conditions": "C.I. generic name: ACID GREEN 25 | 颜色: 绿 | 使用范围: 各种化妆品 | 其他限制和要求: 1,4-二羟基蒽醌(1,4-Dihydroxy anthraquinone)不超过0.2%; 2-氨基间甲苯磺酸(2-Amino-m-toluene sulfonic acid)不超过0.2%",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14003,7 +14048,8 @@
           "ci_number": "CI 61585",
           "ci_generic_name": "ACID BLUE 80",
           "color": "蓝",
-          "conditions": "C.I. generic name: ACID BLUE 80 | 颜色: 蓝",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID BLUE 80 | 颜色: 蓝 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14015,7 +14061,8 @@
           "ci_number": "CI 62045",
           "ci_generic_name": "ACID BLUE 62",
           "color": "蓝",
-          "conditions": "C.I. generic name: ACID BLUE 62 | 颜色: 蓝",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: ACID BLUE 62 | 颜色: 蓝 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14027,8 +14074,8 @@
           "ci_number": "CI 69800",
           "ci_generic_name": "FOOD BLUE 4",
           "color": "蓝",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD BLUE 4 | 颜色: 蓝 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD BLUE 4 | 颜色: 蓝 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14040,8 +14087,8 @@
           "ci_number": "CI 69825",
           "ci_generic_name": "VAT BLUE 6",
           "color": "蓝",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: VAT BLUE 6 | 颜色: 蓝 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: VAT BLUE 6 | 颜色: 蓝 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14053,7 +14100,8 @@
           "ci_number": "CI 71105",
           "ci_generic_name": "VAT ORANGE 7",
           "color": "橙",
-          "conditions": "C.I. generic name: VAT ORANGE 7 | 颜色: 橙",
+          "scope": "专用于不与粘膜接触的化妆品",
+          "conditions": "C.I. generic name: VAT ORANGE 7 | 颜色: 橙 | 使用范围: 专用于不与粘膜接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14065,8 +14113,8 @@
           "ci_number": "CI 73000",
           "ci_generic_name": "VAT BLUE 1",
           "color": "蓝",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: VAT BLUE 1 | 颜色: 蓝 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: VAT BLUE 1 | 颜色: 蓝 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14078,9 +14126,9 @@
           "ci_number": "CI 73015",
           "ci_generic_name": "FOOD BLUE 1",
           "color": "蓝",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "靛红-5-磺酸(Isatin-5-sulfonic acid)、5-磺基邻氨基苯甲酸(5-Sulfoanthranilic acid)和邻氨基苯甲酸(Anthranilic acid)总量不超过 0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
-          "conditions": "C.I. generic name: FOOD BLUE 1 | 颜色: 蓝 | 使用范围: 使用范围 | 其他限制和要求: 靛红-5-磺酸(Isatin-5-sulfonic acid)、5-磺基邻氨基苯甲酸(5-Sulfoanthranilic acid)和邻氨基苯甲酸(Anthranilic acid)总量不超过 0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
+          "conditions": "C.I. generic name: FOOD BLUE 1 | 颜色: 蓝 | 使用范围: 各种化妆品 | 其他限制和要求: 靛红-5-磺酸(Isatin-5-sulfonic acid)、5-磺基邻氨基苯甲酸(5-Sulfoanthranilic acid)和邻氨基苯甲酸(Anthranilic acid)总量不超过 0.5%; 未磺化芳香伯胺不超过0.01%(以苯胺计)",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14092,9 +14140,9 @@
           "ci_number": "CI 73360",
           "ci_generic_name": "VAT RED 1",
           "color": "红",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: VAT RED 1 | 颜色: 红 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: VAT RED 1 | 颜色: 红 | 使用范围: 各种化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14106,8 +14154,8 @@
           "ci_number": "CI 73385",
           "ci_generic_name": "VAT VIOLET 2",
           "color": "紫",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: VAT VIOLET 2 | 颜色: 紫 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: VAT VIOLET 2 | 颜色: 紫 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14119,8 +14167,9 @@
           "ci_number": "CI 73900",
           "ci_generic_name": "PIGMENT VIOLET 19",
           "color": "紫",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT VIOLET 19 | 颜色: 紫 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT VIOLET 19 | 颜色: 紫 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14132,7 +14181,8 @@
           "ci_number": "CI 73915",
           "ci_generic_name": "PIGMENT RED 122",
           "color": "红",
-          "conditions": "C.I. generic name: PIGMENT RED 122 | 颜色: 红",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: PIGMENT RED 122 | 颜色: 红 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14144,7 +14194,8 @@
           "ci_number": "CI 74100",
           "ci_generic_name": "PIGMENT BLUE 16",
           "color": "蓝",
-          "conditions": "C.I. generic name: PIGMENT BLUE 16 | 颜色: 蓝",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: PIGMENT BLUE 16 | 颜色: 蓝 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14156,9 +14207,9 @@
           "ci_number": "CI 74160",
           "ci_generic_name": "PIGMENT BLUE 15",
           "color": "蓝",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT BLUE 15 | 颜色: 蓝 | 使用范围: 使用范围 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT BLUE 15 | 颜色: 蓝 | 使用范围: 各种化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14170,8 +14221,9 @@
           "ci_number": "CI 74180",
           "ci_generic_name": "DIRECT BLUE 86",
           "color": "蓝",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: DIRECT BLUE 86 | 颜色: 蓝 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: DIRECT BLUE 86 | 颜色: 蓝 | 使用范围: 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14183,21 +14235,22 @@
           "ci_number": "CI 74260",
           "ci_generic_name": "PIGMENT GREEN 7",
           "color": "绿",
+          "scope": "除眼部化妆品之外的其他化妆品",
           "other_restrictions": "禁用于染发产品",
-          "conditions": "C.I. generic name: PIGMENT GREEN 7 | 颜色: 绿 | 其他限制和要求: 禁用于染发产品",
+          "conditions": "C.I. generic name: PIGMENT GREEN 7 | 颜色: 绿 | 使用范围: 除眼部化妆品之外的其他化妆品 | 其他限制和要求: 禁用于染发产品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "108",
-          "ingredient_name_cn": "天 然 黄 6（8,8’-diapo,psi,p si-胡萝卜二酸）",
+          "ingredient_name_cn": "天 然 黄 6（8,8’-diapo,psi,psi-胡萝卜二酸）",
           "ingredient_name_en": "CI 75100",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 75100",
           "ci_generic_name": "NATURAL YELLOW 6",
           "color": "黄",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: NATURAL YELLOW 6 | 颜色: 黄 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: NATURAL YELLOW 6 | 颜色: 黄 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14209,8 +14262,8 @@
           "ci_number": "CI 75120",
           "ci_generic_name": "NATURAL ORANGE 4",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: NATURAL ORANGE 4 | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: NATURAL ORANGE 4 | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14220,10 +14273,10 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 75125",
-          "ci_generic_name": "NATURAL YELLOW27",
+          "ci_generic_name": "NATURAL YELLOW 27",
           "color": "黄",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: NATURAL YELLOW27 | 颜色: 黄 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: NATURAL YELLOW 27 | 颜色: 黄 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14233,10 +14286,10 @@
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 75130",
-          "ci_generic_name": "NATURAL YELLOW26",
+          "ci_generic_name": "NATURAL YELLOW 26",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: NATURAL YELLOW26 | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: NATURAL YELLOW 26 | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14248,8 +14301,8 @@
           "ci_number": "CI 75135",
           "ci_generic_name": "RUBIXANTHIN",
           "color": "黄",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
-          "conditions": "C.I. generic name: RUBIXANTHIN | 颜色: 黄 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: RUBIXANTHIN | 颜色: 黄 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14261,8 +14314,8 @@
           "ci_number": "CI 75170",
           "ci_generic_name": "NATURAL WHITE 1",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: NATURAL WHITE 1 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: NATURAL WHITE 1 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14274,8 +14327,8 @@
           "ci_number": "CI 75300",
           "ci_generic_name": "NATURAL YELLOW 3",
           "color": "黄",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: NATURAL YELLOW 3 | 颜色: 黄 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: NATURAL YELLOW 3 | 颜色: 黄 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14287,8 +14340,8 @@
           "ci_number": "CI 75470",
           "ci_generic_name": "NATURAL RED 4",
           "color": "红",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: NATURAL RED 4 | 颜色: 红 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: NATURAL RED 4 | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14300,8 +14353,8 @@
           "ci_number": "CI 75810",
           "ci_generic_name": "NATURAL GREEN 3",
           "color": "绿",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: NATURAL GREEN 3 | 颜色: 绿 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: NATURAL GREEN 3 | 颜色: 绿 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14313,8 +14366,8 @@
           "ci_number": "CI 77000",
           "ci_generic_name": "PIGMENT METAL 1",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT METAL 1 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT METAL 1 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14326,21 +14379,21 @@
           "ci_number": "CI 77002",
           "ci_generic_name": "PIGMENT WHITE 24",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 24 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 24 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "119",
-          "ingredient_name_cn": "颜料白 19天然水合硅酸铝，A1 O.2SiO .2H 2 3 2 2 O（所含的钙，镁或铁碳酸盐类，氢氧化铁，石英砂，云母等等.属于杂质）",
+          "ingredient_name_cn": "颜料白 19天然水合硅酸铝，A12O3.2SiO2.2H2 O（所含的钙，镁或铁碳酸盐类，氢氧化铁，石英砂，云母等等.属于杂质）",
           "ingredient_name_en": "CI 77004",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77004",
           "ci_generic_name": "PIGMENT WHITE 19",
           "color": "白",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
-          "conditions": "C.I. generic name: PIGMENT WHITE 19 | 颜色: 白 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 19 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14352,8 +14405,8 @@
           "ci_number": "CI 77007",
           "ci_generic_name": "PIGMENT BLUE 29",
           "color": "蓝",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT BLUE 29 | 颜色: 蓝 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT BLUE 29 | 颜色: 蓝 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14365,8 +14418,8 @@
           "ci_number": "CI 77015",
           "ci_generic_name": "PIGMENT RED 101, 102",
           "color": "红",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT RED 101, 102 | 颜色: 红 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT RED 101, 102 | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14378,8 +14431,8 @@
           "ci_number": "CI 77019",
           "ci_generic_name": "PIGMENT WHITE 20",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 20 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 20 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14391,8 +14444,8 @@
           "ci_number": "CI 77120",
           "ci_generic_name": "PIGMENT WHITE 21, 22",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 21, 22 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 21, 22 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14404,21 +14457,21 @@
           "ci_number": "CI 77163",
           "ci_generic_name": "PIGMENT WHITE 14",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 14 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 14 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "125",
-          "ingredient_name_cn": "颜料白 18 (碳酸钙, CaCO) 3",
+          "ingredient_name_cn": "颜料白 18 (碳酸钙, CaCO3)",
           "ingredient_name_en": "CI 77220",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77220",
           "ci_generic_name": "PIGMENT WHITE 18",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 18 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 18 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14430,8 +14483,8 @@
           "ci_number": "CI 77231",
           "ci_generic_name": "PIGMENT WHITE 25",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 25 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 25 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14443,9 +14496,9 @@
           "ci_number": "CI 77266",
           "ci_generic_name": "PIGMENT BLACK 6,7",
           "color": "黑",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
           "other_restrictions": "多环芳烃限量: 1g着色剂样品加10g环己烷, 经连续提取仪提取的提取液应无色, 其紫外线下荧光强度不应超过硫酸奎宁(quinine sulfate)对照溶液(0.1mg 硫酸奎宁溶于1000mL 0.01mol/L硫酸溶液)的荧光强度",
-          "conditions": "C.I. generic name: PIGMENT BLACK 6,7 | 颜色: 黑 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品 | 其他限制和要求: 多环芳烃限量: 1g着色剂样品加10g环己烷, 经连续提取仪提取的提取液应无色, 其紫外线下荧光强度不应超过硫酸奎宁(quinine sulfate)对照溶液(0.1mg 硫酸奎宁溶于1000mL 0.01mol/L硫酸溶液)的荧光强度",
+          "conditions": "C.I. generic name: PIGMENT BLACK 6,7 | 颜色: 黑 | 使用范围: 各种化妆品 | 其他限制和要求: 多环芳烃限量: 1g着色剂样品加10g环己烷, 经连续提取仪提取的提取液应无色, 其紫外线下荧光强度不应超过硫酸奎宁(quinine sulfate)对照溶液(0.1mg 硫酸奎宁溶于1000mL 0.01mol/L硫酸溶液)的荧光强度",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14457,8 +14510,8 @@
           "ci_number": "CI 77267",
           "ci_generic_name": "PIGMENT BLACK 9",
           "color": "黑",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT BLACK 9 | 颜色: 黑 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT BLACK 9 | 颜色: 黑 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14470,36 +14523,36 @@
           "ci_number": "CI 77268:1",
           "ci_generic_name": "FOOD BLACK 3",
           "color": "黑",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FOOD BLACK 3 | 颜色: 黑 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FOOD BLACK 3 | 颜色: 黑 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "130",
-          "ingredient_name_cn": "颜料绿 17 (三氧化二铬, Cr O) 2 3",
+          "ingredient_name_cn": "颜料绿 17 (三氧化二铬, Cr2O3)",
           "ingredient_name_en": "CI 77288",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77288",
           "ci_generic_name": "PIGMENT GREEN 17",
           "color": "绿",
-          "scope": "使用范围",
-          "other_restrictions": "以Cr O 计，铬在2%氢氧化钠提取液中不超过0.075%。2 3",
-          "conditions": "C.I. generic name: PIGMENT GREEN 17 | 颜色: 绿 | 使用范围: 使用范围 | 其他限制和要求: 以Cr O 计，铬在2%氢氧化钠提取液中不超过0.075%。2 3",
+          "scope": "各种化妆品",
+          "other_restrictions": "以Cr2O3计，铬在2%氢氧化钠提取液中不超过0.075%。",
+          "conditions": "C.I. generic name: PIGMENT GREEN 17 | 颜色: 绿 | 使用范围: 各种化妆品 | 其他限制和要求: 以Cr2O3计，铬在2%氢氧化钠提取液中不超过0.075%。",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "131",
-          "ingredient_name_cn": "颜料绿 18 (CrO(OH)) 2 4",
+          "ingredient_name_cn": "颜料绿 18 (Cr2O(OH)4)",
           "ingredient_name_en": "CI 77289",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77289",
           "ci_generic_name": "PIGMENT GREEN 18",
           "color": "绿",
-          "scope": "使用范围",
-          "other_restrictions": "以Cr O 计，铬在2%氢氧化钠提取液中不超过0.1%。2 3",
-          "conditions": "C.I. generic name: PIGMENT GREEN 18 | 颜色: 绿 | 使用范围: 使用范围 | 其他限制和要求: 以Cr O 计，铬在2%氢氧化钠提取液中不超过0.1%。2 3",
+          "scope": "各种化妆品",
+          "other_restrictions": "以Cr2O3计，铬在2%氢氧化钠提取液中不超过0.1%。",
+          "conditions": "C.I. generic name: PIGMENT GREEN 18 | 颜色: 绿 | 使用范围: 各种化妆品 | 其他限制和要求: 以Cr2O3计，铬在2%氢氧化钠提取液中不超过0.1%。",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14511,8 +14564,8 @@
           "ci_number": "CI 77346",
           "ci_generic_name": "PIGMENT BLUE 28",
           "color": "蓝",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT BLUE 28 | 颜色: 蓝 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT BLUE 28 | 颜色: 蓝 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14524,8 +14577,8 @@
           "ci_number": "CI 77400",
           "ci_generic_name": "PIGMENT METAL 2",
           "color": "棕",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
-          "conditions": "C.I. generic name: PIGMENT METAL 2 | 颜色: 棕 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT METAL 2 | 颜色: 棕 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14537,8 +14590,8 @@
           "ci_number": "CI 77480",
           "ci_generic_name": "PIGMENT METAL 3",
           "color": "棕",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT METAL 3 | 颜色: 棕 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT METAL 3 | 颜色: 棕 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14550,61 +14603,61 @@
           "ci_number": "CI 77489",
           "ci_generic_name": "FERROUS OXIDE",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: FERROUS OXIDE | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: FERROUS OXIDE | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "136",
-          "ingredient_name_cn": "颜料红101, 102 (氧化铁, FeO) 2 3",
+          "ingredient_name_cn": "颜料红101, 102 (氧化铁, Fe2O3)",
           "ingredient_name_en": "CI 77491",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77491",
           "ci_generic_name": "PIGMENT RED 101, 102",
           "color": "红",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT RED 101, 102 | 颜色: 红 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT RED 101, 102 | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "137",
-          "ingredient_name_cn": "颜料黄42, 43 (FeO(OH).nH O) 2",
+          "ingredient_name_cn": "颜料黄42, 43 (FeO(OH).nH2O)",
           "ingredient_name_en": "CI 77492",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77492",
           "ci_generic_name": "PIGMRNT YELLOW 42, 43",
           "color": "黄",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMRNT YELLOW 42, 43 | 颜色: 黄 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMRNT YELLOW 42, 43 | 颜色: 黄 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "138",
-          "ingredient_name_cn": "颜料黑 11 (FeO+FeO) 2 3",
+          "ingredient_name_cn": "颜料黑 11 (FeO+Fe2O3)",
           "ingredient_name_en": "CI 77499",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77499",
           "ci_generic_name": "PIGMENT BLACK 11",
           "color": "黑",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT BLACK 11 | 颜色: 黑 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT BLACK 11 | 颜色: 黑 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "139",
-          "ingredient_name_cn": "颜 料 蓝 27 (Fe(Fe(CN)) +F 4 63 eNHFe(CN)) 4 6",
+          "ingredient_name_cn": "颜 料 蓝 27 (Fe4(Fe(CN)6)3+FeNH4Fe(CN)6)",
           "ingredient_name_en": "CI 77510",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77510",
           "ci_generic_name": "PIGMENT BLUE 27",
           "color": "蓝",
-          "scope": "使用范围",
+          "scope": "各种化妆品",
           "other_restrictions": "水溶氰化物不超过10mg/kg。",
-          "conditions": "C.I. generic name: PIGMENT BLUE 27 | 颜色: 蓝 | 使用范围: 使用范围 | 其他限制和要求: 水溶氰化物不超过10mg/kg。",
+          "conditions": "C.I. generic name: PIGMENT BLUE 27 | 颜色: 蓝 | 使用范围: 各种化妆品 | 其他限制和要求: 水溶氰化物不超过10mg/kg。",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14616,8 +14669,8 @@
           "ci_number": "CI 77713",
           "ci_generic_name": "PIGMENT WHITE 18",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 18 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 18 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14629,34 +14682,34 @@
           "ci_number": "CI 77718",
           "ci_generic_name": "PIGMENT WHITE 26",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 26 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 26 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "142",
-          "ingredient_name_cn": "颜 料 紫 16 (NHMnP O) 4 2 7",
+          "ingredient_name_cn": "颜 料 紫 16 (NH4MnP2O7)",
           "ingredient_name_en": "CI 77742",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77742",
           "ci_generic_name": "PIGMENT VIOLET 16",
           "color": "紫",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT VIOLET 16 | 颜色: 紫 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT VIOLET 16 | 颜色: 紫 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
           "serial_number": "143",
-          "ingredient_name_cn": "磷 酸 锰 , Mn (PO) .7HO 3 42 2",
+          "ingredient_name_cn": "磷 酸 锰 , Mn3(PO4)2.7H2O",
           "ingredient_name_en": "CI 77745",
           "cas_no": null,
           "table": "colorants",
           "ci_number": "CI 77745",
           "ci_generic_name": "MANGANESE PHOSPHATE",
           "color": "红",
-          "scope": "使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
-          "conditions": "C.I. generic name: MANGANESE PHOSPHATE | 颜色: 红 | 使用范围: 使用范围: ＋各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; 专用于仅和皮肤暂时接触的化妆品",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: MANGANESE PHOSPHATE | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14668,8 +14721,8 @@
           "ci_number": "CI 77820",
           "ci_generic_name": "SILVER",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: SILVER | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: SILVER | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14681,8 +14734,8 @@
           "ci_number": "CI 77891",
           "ci_generic_name": "PIGMENT WHITE 6",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 6 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 6 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14694,8 +14747,8 @@
           "ci_number": "CI 77947",
           "ci_generic_name": "PIGMENT WHITE 4",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: PIGMENT WHITE 4 | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: PIGMENT WHITE 4 | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14706,7 +14759,8 @@
           "table": "colorants",
           "ci_generic_name": "ACID RED 195",
           "color": "红",
-          "conditions": "C.I. generic name: ACID RED 195 | 颜色: 红",
+          "scope": "专用于不与粘膜接触的化妆品",
+          "conditions": "C.I. generic name: ACID RED 195 | 颜色: 红 | 使用范围: 专用于不与粘膜接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14717,8 +14771,8 @@
           "table": "colorants",
           "ci_generic_name": "ALUMINUM, ZINC, MAGNESINM AND CALCIUM STEARATE",
           "color": "白",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: ALUMINUM, ZINC, MAGNESINM AND CALCIUM STEARATE | 颜色: 白 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: ALUMINUM, ZINC, MAGNESINM AND CALCIUM STEARATE | 颜色: 白 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14729,8 +14783,8 @@
           "table": "colorants",
           "ci_generic_name": "ANTHOCYANINS",
           "color": "红",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: ANTHOCYANINS | 颜色: 红 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: ANTHOCYANINS | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14741,8 +14795,8 @@
           "table": "colorants",
           "ci_generic_name": "BEET ROOT RED",
           "color": "红",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: BEET ROOT RED | 颜色: 红 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: BEET ROOT RED | 颜色: 红 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14753,8 +14807,8 @@
           "table": "colorants",
           "ci_generic_name": "BROMOCRESOL GREEN",
           "color": "绿",
-          "scope": "使用范围: 各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; ＋专用于仅和皮肤暂时接触的化妆品",
-          "conditions": "C.I. generic name: BROMOCRESOL GREEN | 颜色: 绿 | 使用范围: 使用范围: 各种化妆品; 除眼部化妆品之外的其他化妆品; 专用于不与粘膜接触的化妆品; ＋专用于仅和皮肤暂时接触的化妆品",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: BROMOCRESOL GREEN | 颜色: 绿 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14765,7 +14819,8 @@
           "table": "colorants",
           "ci_generic_name": "BROMOTHYMOL BLUE",
           "color": "蓝",
-          "conditions": "C.I. generic name: BROMOTHYMOL BLUE | 颜色: 蓝",
+          "scope": "专用于仅和皮肤暂时接触的化妆品",
+          "conditions": "C.I. generic name: BROMOTHYMOL BLUE | 颜色: 蓝 | 使用范围: 专用于仅和皮肤暂时接触的化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14776,8 +14831,8 @@
           "table": "colorants",
           "ci_generic_name": "CAPSANTHIN/CAPSORUBIN",
           "color": "橙",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: CAPSANTHIN/CAPSORUBIN | 颜色: 橙 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: CAPSANTHIN/CAPSORUBIN | 颜色: 橙 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14788,8 +14843,8 @@
           "table": "colorants",
           "ci_generic_name": "CARAMEL",
           "color": "棕",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: CARAMEL | 颜色: 棕 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: CARAMEL | 颜色: 棕 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14800,8 +14855,8 @@
           "table": "colorants",
           "ci_generic_name": "LACTOFLAVIN",
           "color": "黄",
-          "scope": "使用范围",
-          "conditions": "C.I. generic name: LACTOFLAVIN | 颜色: 黄 | 使用范围: 使用范围",
+          "scope": "各种化妆品",
+          "conditions": "C.I. generic name: LACTOFLAVIN | 颜色: 黄 | 使用范围: 各种化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -14812,7 +14867,8 @@
           "table": "colorants",
           "ci_generic_name": "SORGHUM RED",
           "color": "咖啡",
-          "conditions": "C.I. generic name: SORGHUM RED | 颜色: 咖啡",
+          "scope": "除眼部化妆品之外的其他化妆品",
+          "conditions": "C.I. generic name: SORGHUM RED | 颜色: 咖啡 | 使用范围: 除眼部化妆品之外的其他化妆品",
           "source_table": "表6 化妝品準用著色劑"
         },
         {
@@ -15281,10 +15337,10 @@
         {
           "serial_number": "36",
           "ingredient_name_cn": "6-甲氧基-2-甲氨基-3-氨基吡啶盐酸盐 (HC蓝7号)",
-          "ingredient_name_en": "6-Methoxy-2-methylamino-3-aminopyri dine HCl",
+          "ingredient_name_en": "6-Methoxy-2-methylamino-3-aminopyridine HCl",
           "cas_no": null,
           "table": "hair_dyes",
-          "inci_name_listed": "6-Methoxy-2-methylamino-3-aminopyri dine HCl",
+          "inci_name_listed": "6-Methoxy-2-methylamino-3-aminopyridine HCl",
           "max_concentration": "氧化型染发产品: 0.68(以游离基计); 非氧化型染发产品: 0.68 (以游离基计)",
           "max_conc_percent": null,
           "other_restrictions": "不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",
@@ -15300,8 +15356,8 @@
           "inci_name_listed": "Acid Violet 43",
           "max_concentration": "非氧化型染发产品: 1.0%",
           "max_conc_percent": 1.0,
-          "other_restrictions": "所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedio ne) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
-          "conditions": "最大允许浓度: 非氧化型染发产品: 1.0% | 其他限制和要求: 所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedio ne) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
+          "other_restrictions": "所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedione) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
+          "conditions": "最大允许浓度: 非氧化型染发产品: 1.0% | 其他限制和要求: 所用染料纯度不得<80%, 其杂质含量必须符合以下要求:挥发性成分(135℃)及氯化物和硫酸盐(以钠盐计)小于18%,水不溶物不得小于0.4%, 1-羟基 -9,10- 蒽 二 酮(1-hydroxy-9,10-anthracenedione) 小 于 0.2%, 对甲 苯 胺(p-toluidine)小于0.1%, 对甲苯胺磺酸钠(p-tolluidine sulfonic acids, sodium salts)小于0.2%,其他染料(subsidiary colors)小于1%, 铅小于20mg/kg, 砷小于3mg/kg, 汞小于1mg/kg",
           "source_table": "表7 化妝品準用染髮劑"
         },
         {
@@ -15546,10 +15602,10 @@
         {
           "serial_number": "57",
           "ingredient_name_cn": "N,N-双(2-羟乙基)对苯二胺硫酸盐",
-          "ingredient_name_en": "N,N-bis(2-hydroxyethyl)-p-phenylenedi amine sulfate",
+          "ingredient_name_en": "N,N-bis(2-hydroxyethyl)-p-phenylenediamine sulfate",
           "cas_no": null,
           "table": "hair_dyes",
-          "inci_name_listed": "N,N-bis(2-hydroxyethyl)-p-phenylenedi amine sulfate",
+          "inci_name_listed": "N,N-bis(2-hydroxyethyl)-p-phenylenediamine sulfate",
           "max_concentration": "氧化型染发产品: 2.5%（以硫酸盐计）",
           "max_conc_percent": 2.5,
           "other_restrictions": "不和亚硝基化体系一起使用;亚硝胺最大含量 50g/kg; 存放于无亚硝酸盐的容器内",

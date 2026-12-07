@@ -2,7 +2,7 @@
   "jurisdiction": "ASEAN",
   "table_type": "colorants",
   "version": "20261207",
-  "generated_at": "2026-12-07T06:14:05.965428+00:00",
+  "generated_at": "2026-12-07T08:07:03.722593+00:00",
   "total_records": 157,
   "records": [
     {
@@ -663,7 +663,7 @@
       "CN_Name": "",
       "Status": "ALLOWED",
       "Table_Type": "colorants",
-      "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes); Other limitations: Purity criteria: aniline  0.2% 2-naphtol  0.2% 4-aminoazobenzene  0.1% 1-(phenylazo)-2-naphtol  3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol  2%",
+      "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes); Other limitations: Purity criteria: aniline ≤ 0.2% 2-naphtol ≤ 0.2% 4-aminoazobenzene ≤ 0.1% 1-(phenylazo)-2-naphtol ≤ 3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol ≤ 2%",
       "Legal_Basis": "Annex IV",
       "_original": {
         "reference_number": "26100",

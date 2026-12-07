@@ -6,7 +6,7 @@
   "pdf_path": "data/raw/ASEAN/pdfs/ASEAN_Cosmetic_Directive_Annexes_2026-1.pdf",
   "metadata": {
     "jurisdiction": "ASEAN",
-    "extracted_at": "2026-12-07T09:01:33.881304Z",
+    "extracted_at": "2026-12-07T08:02:11.535814Z",
     "total_ingredients": 2194,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
@@ -3565,8 +3565,8 @@
           "cas_text": "528-92-7"
         },
         {
-          "INCI_Name": "-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
-          "ingredient_name": "-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
+          "INCI_Name": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
+          "ingredient_name": "α-Santonin [(3S,5aR,9bS)-3,3a,4,5,5a,9b-hexahydro-3,5a,9-trimethylnaphto [1,2-b] furan-2,8-dione]",
           "CAS_No": "481-06-1",
           "cas_no": "481-06-1",
           "cas_all": [
@@ -27100,15 +27100,16 @@
             "615-50-9"
           ],
           "Synonyms": [
-            "1,4-Benzenediamine, 2- methyl-2,5-Diaminotoluene sulphate",
+            "1,4-Benzenediamine, 2- methyl-",
+            "2,5-Diaminotoluene sulphate",
             "Toluene-2,5-Diamine"
           ],
           "reference_number": "9a",
           "source_table": "Annex III",
           "table": "restricted",
           "page": 110,
-          "Conditions": "Chemical name: 1,4-Benzenediamine, 2- methyl-2,5-Diaminotoluene sulphate; Toluene-2,5-Diamine; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2% (calculated as free base) or 3.6% (calculated as sulfate salt) The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: To be printed on the label: The mixing ratio Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary \"black henna\" tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary \"black henna\" tattoo in the past. Contains phenylenediamines (toluenediamines). Do not use to dye eyelashes or eyebrows.",
-          "conditions": "Chemical name: 1,4-Benzenediamine, 2- methyl-2,5-Diaminotoluene sulphate; Toluene-2,5-Diamine; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2% (calculated as free base) or 3.6% (calculated as sulfate salt) The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: To be printed on the label: The mixing ratio Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary \"black henna\" tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary \"black henna\" tattoo in the past. Contains phenylenediamines (toluenediamines). Do not use to dye eyelashes or eyebrows.",
+          "Conditions": "Chemical name: 1,4-Benzenediamine, 2- methyl-; 2,5-Diaminotoluene sulphate; Toluene-2,5-Diamine; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2% (calculated as free base) or 3.6% (calculated as sulfate salt) The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: To be printed on the label: The mixing ratio Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary \"black henna\" tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary \"black henna\" tattoo in the past. Contains phenylenediamines (toluenediamines). Do not use to dye eyelashes or eyebrows.",
+          "conditions": "Chemical name: 1,4-Benzenediamine, 2- methyl-; 2,5-Diaminotoluene sulphate; Toluene-2,5-Diamine; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2% (calculated as free base) or 3.6% (calculated as sulfate salt) The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: To be printed on the label: The mixing ratio Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary \"black henna\" tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary \"black henna\" tattoo in the past. Contains phenylenediamines (toluenediamines). Do not use to dye eyelashes or eyebrows.",
           "max_conc_percent": 2.0,
           "max_concentration_text": "",
           "field_of_application": "Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.",
@@ -28012,6 +28013,7 @@
           "Conditions": "Field of application: Anti-perspirants; Maximum concentration: ▪ 20% as anhydrous aluminium zirconium chloride hydroxide ▪ 5.4% as zirconium; Other limitations: 1. The ratio of the number of aluminium atoms to that of zirconium atoms must be between 2 and 10 2. The ratio of the number of (Al + Zr) atoms to that of chlorine atoms must be between 0.9 and 2.1 3. Prohibited in aerosol dispensers (sprays); Label: Do not apply to irritated or damaged skin",
           "conditions": "Field of application: Anti-perspirants; Maximum concentration: ▪ 20% as anhydrous aluminium zirconium chloride hydroxide ▪ 5.4% as zirconium; Other limitations: 1. The ratio of the number of aluminium atoms to that of zirconium atoms must be between 2 and 10 2. The ratio of the number of (Al + Zr) atoms to that of chlorine atoms must be between 0.9 and 2.1 3. Prohibited in aerosol dispensers (sprays); Label: Do not apply to irritated or damaged skin",
           "max_conc_percent": 20.0,
+          "min_conc_percent": 5.4,
           "max_concentration_text": "▪ 20% as anhydrous aluminium zirconium chloride hydroxide ▪ 5.4% as zirconium",
           "field_of_application": "Anti-perspirants",
           "other_limitations": "1. The ratio of the number of aluminium atoms to that of zirconium atoms must be between 2 and 10 2. The ratio of the number of (Al + Zr) atoms to that of chlorine atoms must be between 0.9 and 2.1 3. Prohibited in aerosol dispensers (sprays)",
@@ -28213,12 +28215,12 @@
           "source_table": "Annex III",
           "table": "restricted",
           "page": 135,
-          "Conditions": "Maximum concentration: Maximum secondary amine content: 0.5%; Other limitations: • Do not use with nitrosating systems • Maximum secondary amine content : 5% (applies to raw materials) • Maximum nitrosamine content : 50 g/kg • Keep in nitrite-free containers",
-          "conditions": "Maximum concentration: Maximum secondary amine content: 0.5%; Other limitations: • Do not use with nitrosating systems • Maximum secondary amine content : 5% (applies to raw materials) • Maximum nitrosamine content : 50 g/kg • Keep in nitrite-free containers",
+          "Conditions": "Maximum concentration: Maximum secondary amine content: 0.5%; Other limitations: • Do not use with nitrosating systems • Maximum secondary amine content : 5% (applies to raw materials) • Maximum nitrosamine content : 50 μg/kg • Keep in nitrite-free containers",
+          "conditions": "Maximum concentration: Maximum secondary amine content: 0.5%; Other limitations: • Do not use with nitrosating systems • Maximum secondary amine content : 5% (applies to raw materials) • Maximum nitrosamine content : 50 μg/kg • Keep in nitrite-free containers",
           "max_conc_percent": 0.5,
           "max_concentration_text": "Maximum secondary amine content: 0.5%",
           "field_of_application": "",
-          "other_limitations": "• Do not use with nitrosating systems • Maximum secondary amine content : 5% (applies to raw materials) • Maximum nitrosamine content : 50 g/kg • Keep in nitrite-free containers",
+          "other_limitations": "• Do not use with nitrosating systems • Maximum secondary amine content : 5% (applies to raw materials) • Maximum nitrosamine content : 50 μg/kg • Keep in nitrite-free containers",
           "label_warnings": ""
         },
         {
@@ -28232,12 +28234,12 @@
           "source_table": "Annex III",
           "table": "restricted",
           "page": 135,
-          "Conditions": "Maximum concentration: Maximum secondary amine content: 0.5%; Other limitations: • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content : 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 g/kg • Keep in nitrite-free containers",
-          "conditions": "Maximum concentration: Maximum secondary amine content: 0.5%; Other limitations: • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content : 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 g/kg • Keep in nitrite-free containers",
+          "Conditions": "Maximum concentration: Maximum secondary amine content: 0.5%; Other limitations: • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content : 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers",
+          "conditions": "Maximum concentration: Maximum secondary amine content: 0.5%; Other limitations: • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content : 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers",
           "max_conc_percent": 0.5,
           "max_concentration_text": "Maximum secondary amine content: 0.5%",
           "field_of_application": "",
-          "other_limitations": "• Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content : 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 g/kg • Keep in nitrite-free containers",
+          "other_limitations": "• Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content : 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers",
           "label_warnings": ""
         },
         {
@@ -28251,12 +28253,12 @@
           "source_table": "Annex III",
           "table": "restricted",
           "page": 136,
-          "Conditions": "Field of application: (a) Leave-on products (b) Rinse-off products; Maximum concentration: (a) 2.5%; Other limitations: (a) and (b) • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content: 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 g/kg • Keep in nitrite-free containers",
-          "conditions": "Field of application: (a) Leave-on products (b) Rinse-off products; Maximum concentration: (a) 2.5%; Other limitations: (a) and (b) • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content: 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 g/kg • Keep in nitrite-free containers",
+          "Conditions": "Field of application: (a) Leave-on products (b) Rinse-off products; Maximum concentration: (a) 2.5%; Other limitations: (a) and (b) • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content: 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers",
+          "conditions": "Field of application: (a) Leave-on products (b) Rinse-off products; Maximum concentration: (a) 2.5%; Other limitations: (a) and (b) • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content: 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers",
           "max_conc_percent": 2.5,
           "max_concentration_text": "(a) 2.5%",
           "field_of_application": "(a) Leave-on products (b) Rinse-off products",
-          "other_limitations": "(a) and (b) • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content: 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 g/kg • Keep in nitrite-free containers",
+          "other_limitations": "(a) and (b) • Do not use with nitrosating systems • Minimum purity: 99% • Maximum secondary amine content: 0.5% (applies to raw materials) • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers",
           "label_warnings": ""
         },
         {
@@ -28933,20 +28935,22 @@
           "label_warnings": "Can cause allergic reaction Do not use to dye eyelashes or eyebrows"
         },
         {
-          "INCI_Name": "Phenol, 2-Chloro-6-(ethylamino)-4-nitro-2-Chloro-6-ethylamino-4-nitrophenol",
-          "ingredient_name": "Phenol, 2-Chloro-6-(ethylamino)-4-nitro-2-Chloro-6-ethylamino-4-nitrophenol",
+          "INCI_Name": "2-Chloro-6-ethylamino-4-nitrophenol",
+          "ingredient_name": "2-Chloro-6-ethylamino-4-nitrophenol",
           "CAS_No": "131657-78-8",
           "cas_no": "131657-78-8",
           "cas_all": [
             "131657-78-8"
           ],
-          "Synonyms": [],
+          "Synonyms": [
+            "Phenol, 2-Chloro-6-(ethylamino)-4-nitro-"
+          ],
           "reference_number": "201",
           "source_table": "Annex III",
           "table": "restricted",
           "page": 149,
-          "Conditions": "Field of application: (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Maximum concentration: (b) 3.0 %; Other limitations: (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1.5 % For (a) and (b): • Do not use with nitrosating agents • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use. The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: (a)The mixing ratio must be printed on the label. .Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary “black henna” tattoo in the past (a) and (b) Do not use to dye eyelashes or eyebrows",
-          "conditions": "Field of application: (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Maximum concentration: (b) 3.0 %; Other limitations: (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1.5 % For (a) and (b): • Do not use with nitrosating agents • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use. The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: (a)The mixing ratio must be printed on the label. .Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary “black henna” tattoo in the past (a) and (b) Do not use to dye eyelashes or eyebrows",
+          "Conditions": "Chemical name: Phenol, 2-Chloro-6-(ethylamino)-4-nitro-; Field of application: (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Maximum concentration: (b) 3.0 %; Other limitations: (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1.5 % For (a) and (b): • Do not use with nitrosating agents • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use. The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: (a)The mixing ratio must be printed on the label. .Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary “black henna” tattoo in the past (a) and (b) Do not use to dye eyelashes or eyebrows",
+          "conditions": "Chemical name: Phenol, 2-Chloro-6-(ethylamino)-4-nitro-; Field of application: (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Maximum concentration: (b) 3.0 %; Other limitations: (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1.5 % For (a) and (b): • Do not use with nitrosating agents • Maximum nitrosamine content: 50 μg/kg • Keep in nitrite-free containers The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use. The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: (a)The mixing ratio must be printed on the label. .Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary “black henna” tattoo in the past (a) and (b) Do not use to dye eyelashes or eyebrows",
           "max_conc_percent": 3.0,
           "max_concentration_text": "(b) 3.0 %",
           "field_of_application": "(a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.",
@@ -28972,7 +28976,8 @@
           "page": 150,
           "Conditions": "Chemical name: 4,4′-[1,3- Propanediylbis(oxy)]bisbenzene-1,3-diamine and its tetrahydrochloride salt; 1,3-bis-(2,4-Diaminophenoxy) propane; Field of application: (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Maximum concentration: (b) 1.2% as free base (1.8% as tetrahydro chloride salt); Other limitations: (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1.2% calculated as free base (1.8% as tetrahydrochloride salt). The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use. The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: (a) The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past. Do not use to dye eyelashes or eyebrows (b) Can cause allergic reaction Do not use to dye eyelashes or eyebrows; EU ref: (226)",
           "conditions": "Chemical name: 4,4′-[1,3- Propanediylbis(oxy)]bisbenzene-1,3-diamine and its tetrahydrochloride salt; 1,3-bis-(2,4-Diaminophenoxy) propane; Field of application: (a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Maximum concentration: (b) 1.2% as free base (1.8% as tetrahydro chloride salt); Other limitations: (a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1.2% calculated as free base (1.8% as tetrahydrochloride salt). The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use. The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: (a) The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past. Do not use to dye eyelashes or eyebrows (b) Can cause allergic reaction Do not use to dye eyelashes or eyebrows; EU ref: (226)",
-          "max_conc_percent": 1.2,
+          "max_conc_percent": 1.8,
+          "min_conc_percent": 1.2,
           "max_concentration_text": "(b) 1.2% as free base (1.8% as tetrahydro chloride salt)",
           "field_of_application": "(a) Hair dye substance in oxidative hair dye products (b) Hair dye substance in non-oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.",
           "other_limitations": "(a) After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 1.2% calculated as free base (1.8% as tetrahydrochloride salt). The free base and salts of this hair colouring ingredient, unless prohibited under Annex II, are permitted for use. The direction for use “wear suitable gloves” must be included in label or leaflet text.",
@@ -29757,20 +29762,22 @@
           "label_warnings": "The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows Indonesia only: \"Rinse the eyes immediately if product comes into contact with them because it can cause irritation”."
         },
         {
-          "INCI_Name": "1,3-Benzenediol, 4-chloro-4-Chlororesorcinol",
-          "ingredient_name": "1,3-Benzenediol, 4-chloro-4-Chlororesorcinol",
+          "INCI_Name": "4-Chlororesorcinol",
+          "ingredient_name": "4-Chlororesorcinol",
           "CAS_No": "95-88-5",
           "cas_no": "95-88-5",
           "cas_all": [
             "95-88-5"
           ],
-          "Synonyms": [],
+          "Synonyms": [
+            "1,3-Benzenediol, 4-chloro-"
+          ],
           "reference_number": "254",
           "source_table": "Annex III",
           "table": "restricted",
           "page": 187,
-          "Conditions": "Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2.5% The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows; EU ref: (199)",
-          "conditions": "Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2.5% The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows; EU ref: (199)",
+          "Conditions": "Chemical name: 1,3-Benzenediol, 4-chloro-; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2.5% The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows; EU ref: (199)",
+          "conditions": "Chemical name: 1,3-Benzenediol, 4-chloro-; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2.5% The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows; EU ref: (199)",
           "max_conc_percent": 2.5,
           "max_concentration_text": "",
           "field_of_application": "Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.",
@@ -29818,7 +29825,6 @@
           "Conditions": "Chemical name: 3-(2-Hydroxyethyl)-p- phenylene diammonium sulphate; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2.0% (calculated as sulphate) Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% (calculated as sulphate). The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows Indonesia only: Rinse immediately if product comes into contact with eyes.; EU ref: (206)",
           "conditions": "Chemical name: 3-(2-Hydroxyethyl)-p- phenylene diammonium sulphate; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2.0% (calculated as sulphate) Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% (calculated as sulphate). The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: - you have a rash on your face or sensitive, irritated and damaged scalp, - you have ever experienced any reaction after colouring your hair, - you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows Indonesia only: Rinse immediately if product comes into contact with eyes.; EU ref: (206)",
           "max_conc_percent": 2.0,
-          "min_conc_percent": 0.5,
           "max_concentration_text": "",
           "field_of_application": "Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.",
           "other_limitations": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 2.0% (calculated as sulphate) Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% (calculated as sulphate). The direction for use “wear suitable gloves” must be included in label or leaflet text.",
@@ -29888,7 +29894,6 @@
           "Conditions": "Chemical name: 1H-Indol-6-ol; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.1% The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows; EU ref: (209)",
           "conditions": "Chemical name: 1H-Indol-6-ol; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.1% The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows; EU ref: (209)",
           "max_conc_percent": 0.5,
-          "min_conc_percent": 0.1,
           "max_concentration_text": "",
           "field_of_application": "Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.",
           "other_limitations": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.1% The direction for use “wear suitable gloves” must be included in label or leaflet text.",
@@ -30027,7 +30032,6 @@
           "Conditions": "Chemical name: 4-Nitro-1,2-phenylenediamine; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.1% The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows; EU ref: (240)",
           "conditions": "Chemical name: 4-Nitro-1,2-phenylenediamine; Field of application: Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.; Other limitations: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.1% The direction for use “wear suitable gloves” must be included in label or leaflet text.; Label: The mixing ratio must be printed on the label. Hair colorants can cause severe allergic reactions. Read and follow instructions. This product is not intended for use on persons under the age of 16. Temporary “black henna” tattoos may increase your risk of allergy. Do not colour your hair if: • you have a rash on your face or sensitive, irritated and damaged scalp, • you have ever experienced any reaction after colouring your hair, • you have experienced a reaction to a temporary “black henna” tattoo in the past Do not use to dye eyelashes or eyebrows; EU ref: (240)",
           "max_conc_percent": 0.5,
-          "min_conc_percent": 0.1,
           "max_concentration_text": "",
           "field_of_application": "Hair dye substance in oxidative hair dye products Use for dyeing eyelashes and eyebrows is not permitted.",
           "other_limitations": "After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.5% Indonesia only: After mixing under oxidative conditions the maximum concentration applied to hair must not exceed 0.1% The direction for use “wear suitable gloves” must be included in label or leaflet text.",
@@ -32945,11 +32949,11 @@
           "source_table": "Annex IV",
           "table": "colorants",
           "page": 261,
-          "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes); Other limitations: Purity criteria: aniline  0.2% 2-naphtol  0.2% 4-aminoazobenzene  0.1% 1-(phenylazo)-2-naphtol  3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol  2%",
-          "conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes); Other limitations: Purity criteria: aniline  0.2% 2-naphtol  0.2% 4-aminoazobenzene  0.1% 1-(phenylazo)-2-naphtol  3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol  2%",
+          "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes); Other limitations: Purity criteria: aniline ≤ 0.2% 2-naphtol ≤ 0.2% 4-aminoazobenzene ≤ 0.1% 1-(phenylazo)-2-naphtol ≤ 3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol ≤ 2%",
+          "conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes); Other limitations: Purity criteria: aniline ≤ 0.2% 2-naphtol ≤ 0.2% 4-aminoazobenzene ≤ 0.1% 1-(phenylazo)-2-naphtol ≤ 3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol ≤ 2%",
           "colour": "Red",
           "field_of_application": "column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
-          "other_limitations": "Purity criteria: aniline  0.2% 2-naphtol  0.2% 4-aminoazobenzene  0.1% 1-(phenylazo)-2-naphtol  3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol  2%"
+          "other_limitations": "Purity criteria: aniline ≤ 0.2% 2-naphtol ≤ 0.2% 4-aminoazobenzene ≤ 0.1% 1-(phenylazo)-2-naphtol ≤ 3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol ≤ 2%"
         },
         {
           "INCI_Name": "CI 27755",
@@ -35049,7 +35053,8 @@
           "page": 270,
           "Conditions": "Chemical name: 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts; Methylparaben potassium ethylparaben potassium paraben sodium methylparaben sodium ethylparaben; ethylparaben sodium paraben potassium methylparaben; calcium paraben; Maximum concentration: 0.4% (as acid) for single ester 0.8% (as acid) for mixtures of esters",
           "conditions": "Chemical name: 4-Hydroxybenzoic acid and its Methyl- and Ethyl- esters, and their salts; Methylparaben potassium ethylparaben potassium paraben sodium methylparaben sodium ethylparaben; ethylparaben sodium paraben potassium methylparaben; calcium paraben; Maximum concentration: 0.4% (as acid) for single ester 0.8% (as acid) for mixtures of esters",
-          "max_conc_percent": 0.4,
+          "max_conc_percent": 0.8,
+          "min_conc_percent": 0.4,
           "max_concentration_text": "0.4% (as acid) for single ester 0.8% (as acid) for mixtures of esters",
           "other_limitations": "",
           "label_warnings": ""
@@ -35078,7 +35083,8 @@
           "page": 271,
           "Conditions": "Chemical name: Butyl 4-hydroxybenzoate and its salts; Propyl 4- hydroxybenzoate and its salts Butylparaben; sodium butylparaben potassium butylparaben potassium propylparaben; Maximum concentration: 0.14 % (as acid) for the sum of the individual concentrations 0.8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0.14 %; Limitations: Not to be used in leave-on products designed for application on the nappy area of children under three years of age.; Label: For leave-on products designed for children under three years of age: “Do not use on the nappy area”’",
           "conditions": "Chemical name: Butyl 4-hydroxybenzoate and its salts; Propyl 4- hydroxybenzoate and its salts Butylparaben; sodium butylparaben potassium butylparaben potassium propylparaben; Maximum concentration: 0.14 % (as acid) for the sum of the individual concentrations 0.8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0.14 %; Limitations: Not to be used in leave-on products designed for application on the nappy area of children under three years of age.; Label: For leave-on products designed for children under three years of age: “Do not use on the nappy area”’",
-          "max_conc_percent": 0.14,
+          "max_conc_percent": 0.8,
+          "min_conc_percent": 0.14,
           "max_concentration_text": "0.14 % (as acid) for the sum of the individual concentrations 0.8 % (as acid) for mixtures of substances mentioned in entry 12 and 12a, where the sum of the individual concentrations of butyl- and propylparaben and their salts does not exceed 0.14 %",
           "other_limitations": "Not to be used in leave-on products designed for application on the nappy area of children under three years of age.",
           "label_warnings": "For leave-on products designed for children under three years of age: “Do not use on the nappy area”’"
@@ -35963,6 +35969,7 @@
           "Conditions": "Chemical name: 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate; Maximum concentration: 0.2 %, corresponding to 0.0024 % of silver; Limitations: Not to be used in oral products and eye products",
           "conditions": "Chemical name: 1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-,silver(1+) salt, monohydrate; Maximum concentration: 0.2 %, corresponding to 0.0024 % of silver; Limitations: Not to be used in oral products and eye products",
           "max_conc_percent": 0.2,
+          "min_conc_percent": 0.0024,
           "max_concentration_text": "0.2 %, corresponding to 0.0024 % of silver",
           "other_limitations": "Not to be used in oral products and eye products",
           "label_warnings": ""
