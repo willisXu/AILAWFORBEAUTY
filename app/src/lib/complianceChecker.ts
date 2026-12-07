@@ -187,25 +187,87 @@ function addToIndex(map: Map<string, Clause[]>, key: string, clause: Clause): vo
   else map.set(key, [clause])
 }
 
+interface IndexEntry {
+  clause: Clause
+  nameKeys: Set<string>
+}
+
+/**
+ * Fold a hand-written legacy clause into the regenerated parsed row for the
+ * same substance and category. The row's limits win (they carry the ceiling
+ * and the floor); the legacy clause only contributes what the row lacks: a
+ * product-type list, a limit when the row has none, notes and warnings.
+ */
+function mergeLegacyIntoParsed(target: Clause, legacy: Clause): void {
+  const parsed = target.conditions
+  const old = legacy.conditions
+  if ((parsed.max_pct === null || parsed.max_pct === undefined) && old.max_pct !== null && old.max_pct !== undefined) {
+    parsed.max_pct = old.max_pct
+    parsed.min_pct = old.min_pct
+  }
+  if (!(parsed.product_type || []).length && (old.product_type || []).length) {
+    parsed.product_type = old.product_type
+  }
+  if (legacy.notes && !target.notes.includes(legacy.notes)) {
+    target.notes = target.notes ? `${target.notes} | ${legacy.notes}` : legacy.notes
+  }
+  if (legacy.warnings && !target.warnings.includes(legacy.warnings)) {
+    target.warnings = target.warnings ? `${target.warnings} ${legacy.warnings}` : legacy.warnings
+  }
+}
+
 function buildIndex(clauses: Clause[], loadedSources: number): JurisdictionIndex {
   const byName = new Map<string, Clause[]>()
   const byCas = new Map<string, Clause[]>()
   // one clause per (category, name, CAS); the name keys already indexed for it
-  const kept = new Map<string, { clause: Clause; nameKeys: Set<string> }>()
+  const kept = new Map<string, IndexEntry>()
+  // parsed rows by (category, CAS) and (category, name/alias), to absorb legacy clauses
+  const parsedByCas = new Map<string, IndexEntry>()
+  const parsedByName = new Map<string, IndexEntry>()
   const unique: Clause[] = []
 
-  const indexAlias = (entry: { clause: Clause; nameKeys: Set<string> }, alias: string) => {
+  const indexAlias = (entry: IndexEntry, alias: string) => {
     const key = normalizeInciName(alias)
     if (key.length < MIN_ALIAS_LENGTH || HEADER_LIKE_NAMES.has(key) || entry.nameKeys.has(key)) return
     entry.nameKeys.add(key)
     addToIndex(byName, key, entry.clause)
+    if (entry.clause.source === 'parsed') {
+      const parsedKey = `${entry.clause.category}|${key}`
+      if (!parsedByName.has(parsedKey)) parsedByName.set(parsedKey, entry)
+    }
   }
 
-  for (const clause of clauses) {
+  // Parsed rows first: they are the regenerated, authoritative source, and a
+  // legacy clause must never hide one (it used to win the dedupe below).
+  const ordered = [
+    ...clauses.filter(clause => clause.source === 'parsed'),
+    ...clauses.filter(clause => clause.source !== 'parsed'),
+  ]
+
+  for (const clause of ordered) {
     const nameKey = normalizeInciName(clause.ingredient_ref)
     const inciKey = normalizeInciName(clause.inci)
-    const dedupeKey = `${clause.category}|${nameKey}|${clause.cas}`
 
+    if (clause.source !== 'parsed') {
+      const host =
+        (clause.cas ? parsedByCas.get(`${clause.category}|${clause.cas}`) : undefined) ||
+        parsedByName.get(`${clause.category}|${nameKey}`) ||
+        parsedByName.get(`${clause.category}|${inciKey}`)
+      if (host) {
+        mergeLegacyIntoParsed(host.clause, clause)
+        for (const alias of [clause.ingredient_ref, clause.inci, ...clause.aliases]) {
+          const key = normalizeInciName(alias)
+          if (key && key !== normalizeInciName(host.clause.ingredient_ref) && !host.clause.aliases.includes(alias)) {
+            host.clause.aliases.push(alias)
+          }
+          indexAlias(host, alias)
+        }
+        if (clause.cas && clause.cas !== host.clause.cas) addToIndex(byCas, clause.cas, host.clause)
+        continue
+      }
+    }
+
+    const dedupeKey = `${clause.category}|${nameKey}|${clause.cas}`
     const existing = kept.get(dedupeKey)
     if (existing) {
       // the same rule listed twice: keep one clause, but do not lose aliases only the copy carries
@@ -216,7 +278,7 @@ function buildIndex(clauses: Clause[], loadedSources: number): JurisdictionIndex
       continue
     }
 
-    const entry = { clause, nameKeys: new Set<string>() }
+    const entry: IndexEntry = { clause, nameKeys: new Set<string>() }
     kept.set(dedupeKey, entry)
     unique.push(clause)
 
@@ -224,9 +286,17 @@ function buildIndex(clauses: Clause[], loadedSources: number): JurisdictionIndex
       if (!key || entry.nameKeys.has(key)) continue
       entry.nameKeys.add(key)
       addToIndex(byName, key, clause)
+      if (clause.source === 'parsed') {
+        const parsedKey = `${clause.category}|${key}`
+        if (!parsedByName.has(parsedKey)) parsedByName.set(parsedKey, entry)
+      }
     }
     for (const alias of clause.aliases) indexAlias(entry, alias)
     addToIndex(byCas, clause.cas, clause)
+    if (clause.source === 'parsed' && clause.cas) {
+      const casKey = `${clause.category}|${clause.cas}`
+      if (!parsedByCas.has(casKey)) parsedByCas.set(casKey, entry)
+    }
   }
 
   return { clauses: unique, byName, byCas, loadedSources }
@@ -337,15 +407,49 @@ export async function checkIngredient(
   }
 
   const restrictedClauses = matchedClauses.filter(c => c.category === 'restricted')
-  if (restrictedClauses.length > 0) {
-    return evaluateRestrictions(ingredient, jurisdiction, restrictedClauses, productInfo)
-  }
-
   const allowedClauses = matchedClauses.filter(c =>
     ['colorant', 'preservative', 'uv_filter', 'allowed'].includes(c.category)
   )
+
+  const results: ComplianceResult[] = []
+  if (restrictedClauses.length > 0) {
+    results.push(evaluateRestrictions(ingredient, jurisdiction, restrictedClauses, productInfo))
+  }
   if (allowedClauses.length > 0) {
-    return evaluateAllowed(ingredient, jurisdiction, allowedClauses)
+    results.push(evaluateAllowed(ingredient, jurisdiction, allowedClauses))
+  }
+  if (results.length === 1) return results[0]
+  if (results.length === 2) {
+    // Listed in two tables: a restricted row (e.g. Annex III) and a permitted-use
+    // row (e.g. Annex V as a preservative). Both rows are reported.
+    const [first, second] = results
+    const matched = uniqueClauses([...first.matched_clauses, ...second.matched_clauses])
+    const warnings = unique([...(first.warnings || []), ...(second.warnings || [])])
+    const requiredFields = unique([...(first.required_fields || []), ...(second.required_fields || [])])
+    const failing = results.filter(r => r.status === 'non_compliant')
+
+    if (failing.length === 1) {
+      // Only one table's limit is exceeded: which one applies depends on the
+      // function the ingredient serves, which the formulation does not state.
+      const passing = failing[0] === first ? second : first
+      return {
+        ingredient_name: ingredient.name,
+        jurisdiction,
+        status: 'insufficient_info',
+        matched_clauses: matched,
+        rationale: `同時列於限用清單與特定用途准用清單，適用限量取決於成分用途，請核對 Listed as restricted and as permitted for a specific function; which limit applies depends on the ingredient's function. ${failing[0].rationale} | ${passing.rationale}`,
+        required_fields: unique(['verify_function_limit', ...requiredFields]),
+        warnings,
+      }
+    }
+
+    const stricter = STATUS_RANK[first.status] >= STATUS_RANK[second.status] ? first : second
+    return {
+      ...stricter,
+      matched_clauses: matched,
+      warnings,
+      ...(requiredFields.length > 0 ? { required_fields: requiredFields } : {}),
+    }
   }
 
   return {
@@ -363,6 +467,24 @@ function hasConcentration(ingredient: Ingredient): boolean {
 
 function unique(values: string[]): string[] {
   return Array.from(new Set(values))
+}
+
+function uniqueClauses(clauses: Clause[]): Clause[] {
+  const seen = new Set<string>()
+  return clauses.filter(clause => {
+    if (seen.has(clause.id)) return false
+    seen.add(clause.id)
+    return true
+  })
+}
+
+// Severity order of verdicts; an unresolved verdict outranks a conditional pass
+const STATUS_RANK: Record<ComplianceResult['status'], number> = {
+  compliant: 0,
+  restricted_compliant: 1,
+  insufficient_info: 2,
+  non_compliant: 3,
+  banned: 4,
 }
 
 /**
@@ -580,10 +702,12 @@ function unavailableResult(ingredient: Ingredient, jurisdiction: string, message
   }
 }
 
+// An ingredient that still needs verification keeps the jurisdiction unresolved:
+// a summary of "restricted-compliant" would read as a completed check.
 function summarize(statuses: ComplianceResult['status'][]): string {
   if (statuses.includes('banned') || statuses.includes('non_compliant')) return 'non_compliant'
-  if (statuses.includes('restricted_compliant')) return 'restricted_compliant'
   if (statuses.includes('insufficient_info')) return 'insufficient_info'
+  if (statuses.includes('restricted_compliant')) return 'restricted_compliant'
   return 'compliant'
 }
 

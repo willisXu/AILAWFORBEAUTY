@@ -285,7 +285,7 @@ test.describe('cross-market comparison', () => {
     expect(await rows.count()).toBe(Number(await count.textContent()))
 
     // Narrowing to one ingredient keeps the row and shows per-market statuses
-    await page.getByPlaceholder('INCI Name, CAS No, CN Name...').fill('salicylic acid')
+    await page.getByPlaceholder(/INCI Name, CAS No/).fill('salicylic acid')
     await expect(rows.first()).toContainText(/salicylic acid/i)
     await expect(rows.first().locator('td')).toHaveCount(2 + MARKETS.length)
     await expect(rows.first()).toContainText(/限用|禁用|允许|收录/)

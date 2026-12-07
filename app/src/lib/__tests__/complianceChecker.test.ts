@@ -64,6 +64,21 @@ const SYNTH_FILES: Record<string, unknown> = {
         id: 'synth-r2', ingredient_ref: 'Nastyol', inci: 'Nastyol', cas: '',
         category: 'restricted', conditions: { max_pct: 1 }, source_ref: 'SYNTH Annex III/2',
       },
+      // legacy clause without a limit for a substance whose parsed row carries one
+      {
+        id: 'synth-r3', ingredient_ref: 'Shadowol', inci: 'Shadowol', cas: '9000-00-3',
+        category: 'restricted', conditions: {}, notes: 'Legacy note', warnings: '', source_ref: 'SYNTH legacy III/7',
+      },
+      // legacy clause with a stale, higher limit than the regenerated row
+      {
+        id: 'synth-u1', ingredient_ref: 'Staleol', inci: 'Staleol', cas: '9100-00-2',
+        category: 'uv_filter', conditions: { max_pct: 10 }, source_ref: 'SYNTH legacy VI/1',
+      },
+      // legacy clause (no CAS) carrying the product-type list the parsed row lacks
+      {
+        id: 'synth-r4', ingredient_ref: 'Typeol', inci: 'Typeol', cas: '',
+        category: 'restricted', conditions: { max_pct: 1, product_type: ['rinse-off'] }, source_ref: 'SYNTH legacy III/8',
+      },
     ],
   },
   '/data/parsed/SYNTH/prohibited_latest.json': {
@@ -97,6 +112,21 @@ const SYNTH_FILES: Record<string, unknown> = {
         Max_Conc_Percent: 3, Min_Conc_Percent: 0.5,
         Conditions: 'Maximum concentration: a) rinse-off 3 % b) leave-on 0.5 %', Legal_Basis: 'SYNTH Annex III/5',
       },
+      // regenerated rows that a legacy clause of the same substance must not hide
+      {
+        INCI_Name: 'Shadowol', CAS_No: '9000-00-3', Status: 'RESTRICTED', Table_Type: 'restricted',
+        Max_Conc_Percent: 2, Legal_Basis: 'SYNTH Annex III/7',
+      },
+      {
+        INCI_Name: 'Typeol', CAS_No: '', Status: 'RESTRICTED', Table_Type: 'restricted',
+        Max_Conc_Percent: 3, Min_Conc_Percent: 0.5, Conditions: 'a) rinse-off 3 % b) leave-on 0.5 %',
+        Legal_Basis: 'SYNTH Annex III/8',
+      },
+      // listed in two tables (also a preservative row with a stricter limit)
+      {
+        INCI_Name: 'Dualol', CAS_No: '9200-00-1', Status: 'RESTRICTED', Table_Type: 'restricted',
+        Max_Conc_Percent: 2, Legal_Basis: 'SYNTH Annex III/9',
+      },
     ],
   },
   '/data/parsed/SYNTH/preservatives_latest.json': {
@@ -125,9 +155,20 @@ const SYNTH_FILES: Record<string, unknown> = {
         INCI_Name: 'Flatol', CAS_No: '', Status: 'ALLOWED', Table_Type: 'preservatives',
         Max_Conc_Percent: 1, Min_Conc_Percent: 1, Legal_Basis: 'SYNTH Annex V/4',
       },
+      {
+        INCI_Name: 'Dualol', CAS_No: '9200-00-1', Status: 'ALLOWED', Table_Type: 'preservatives',
+        Max_Conc_Percent: 1, Legal_Basis: 'SYNTH Annex V/5',
+      },
     ],
   },
-  '/data/parsed/SYNTH/uv_filters_latest.json': { records: [] },
+  '/data/parsed/SYNTH/uv_filters_latest.json': {
+    records: [
+      {
+        INCI_Name: 'Staleol', CAS_No: '9100-00-2', Status: 'ALLOWED', Table_Type: 'uv_filters',
+        Max_Conc_Percent: 7.34, Legal_Basis: 'SYNTH Annex VI/1',
+      },
+    ],
+  },
   // colorants file deliberately missing: a partial load must still work
 }
 
@@ -457,6 +498,51 @@ describe('aliases', () => {
 })
 
 // ---------------------------------------------------------------------------
+describe('legacy clauses and parsed rows', () => {
+  test('a legacy clause without a limit does not hide the parsed row that carries one', async () => {
+    const result = await checkIngredient({ name: 'Shadowol', cas_no: '9000-00-3', concentration: 1 }, 'SYNTH', PRODUCT)
+    assert.equal(result.status, 'restricted_compliant')
+    assert.ok(result.matched_clauses.some(c => c.source === 'parsed'))
+    assert.ok(result.warnings?.includes('Legacy note'), 'the legacy note is carried over')
+
+    const over = await checkIngredient({ name: 'Shadowol', concentration: 2.5 }, 'SYNTH', PRODUCT)
+    assert.equal(over.status, 'non_compliant')
+  })
+
+  test('a stale legacy limit yields to the regenerated row', async () => {
+    const result = await checkIngredient({ name: 'Staleol', cas_no: '9100-00-2', concentration: 9 }, 'SYNTH', PRODUCT)
+    assert.equal(result.status, 'non_compliant')
+    assert.match(result.rationale, /7\.34%/)
+  })
+
+  test('a legacy product-type list is kept on the parsed row matched by name', async () => {
+    const wrongType = await checkIngredient({ name: 'Typeol', concentration: 0.3 }, 'SYNTH', { product_type: 'leave-on' })
+    assert.equal(wrongType.status, 'non_compliant')
+    assert.match(wrongType.rationale, /Product type not allowed/)
+
+    const band = await checkIngredient({ name: 'Typeol', concentration: 2 }, 'SYNTH', { product_type: 'rinse-off' })
+    assert.equal(band.status, 'insufficient_info')
+    assert.deepEqual(band.required_fields, ['verify_product_type_limit'])
+  })
+
+  test('listed in two tables: both rows are reported; exceeding only one depends on the function', async () => {
+    // restricted row 2 % (general use) and preservative row 1 % (as a preservative)
+    const oneExceeded = await checkIngredient({ name: 'Dualol', cas_no: '9200-00-1', concentration: 1.5 }, 'SYNTH', PRODUCT)
+    assert.equal(oneExceeded.status, 'insufficient_info')
+    assert.ok(oneExceeded.required_fields?.includes('verify_function_limit'))
+    assert.deepEqual(oneExceeded.matched_clauses.map(c => c.category).sort(), ['preservative', 'restricted'])
+    assert.match(oneExceeded.rationale, /SYNTH Annex V\/5/)
+
+    const bothExceeded = await checkIngredient({ name: 'Dualol', concentration: 2.5 }, 'SYNTH', PRODUCT)
+    assert.equal(bothExceeded.status, 'non_compliant')
+
+    const ok = await checkIngredient({ name: 'Dualol', concentration: 0.5 }, 'SYNTH', PRODUCT)
+    assert.equal(ok.status, 'restricted_compliant')
+    assert.equal(ok.matched_clauses.length, 2)
+  })
+})
+
+// ---------------------------------------------------------------------------
 describe('real data files', () => {
   test('EU hydroquinone is banned via CAS 123-31-9 alone', async () => {
     const result = await checkIngredient({ name: 'Unknown bleaching agent', cas_no: '123-31-9', concentration: 1 }, 'EU', PRODUCT)
@@ -468,9 +554,16 @@ describe('real data files', () => {
     assert.equal(result.status, 'banned')
   })
 
-  test('EU salicylic acid: 2% -> restricted_compliant, 5% -> non_compliant, unknown -> concentration required', async () => {
-    const ok = await checkIngredient({ name: 'Salicylic Acid', cas_no: '69-72-7', concentration: 2 }, 'EU', PRODUCT)
+  test('EU salicylic acid (Annex III: 3 % / 2 % / 0.5 % by product type): 0.5% ok, 2% verify, 5% over, unknown -> concentration required', async () => {
+    const ok = await checkIngredient({ name: 'Salicylic Acid', cas_no: '69-72-7', concentration: 0.5 }, 'EU', PRODUCT)
     assert.equal(ok.status, 'restricted_compliant')
+
+    // the legacy single-limit clause is folded into the regenerated row, so the band is
+    // reachable; the Annex V entry (0.5 % as a preservative) makes the verdict function-dependent
+    const between = await checkIngredient({ name: 'Salicylic Acid', cas_no: '69-72-7', concentration: 2 }, 'EU', PRODUCT)
+    assert.equal(between.status, 'insufficient_info')
+    assert.ok(between.required_fields?.includes('verify_product_type_limit'))
+    assert.ok(between.matched_clauses.some(c => c.source === 'parsed' && c.category === 'restricted'))
 
     const over = await checkIngredient({ name: 'Salicylic Acid', cas_no: '69-72-7', concentration: 5 }, 'EU', PRODUCT)
     assert.equal(over.status, 'non_compliant')
@@ -578,6 +671,7 @@ describe('PDF font subset covers the data and the checker output', () => {
       checkIngredient({ name: 'Keepol', concentration: 0.1 }, 'SYNTH', PRODUCT),
       checkIngredient({ name: 'Bandol', concentration: 1 }, 'SYNTH', PRODUCT),
       checkIngredient({ name: 'Rangeol', concentration: 0.1 }, 'SYNTH', PRODUCT),
+      checkIngredient({ name: 'Dualol', concentration: 1.5 }, 'SYNTH', PRODUCT),
       checkIngredient({ name: 'Aqua' }, 'SYNTH', PRODUCT),
     ]
     const results = await Promise.all(cases)
@@ -606,12 +700,21 @@ describe('checkFormulation', () => {
     assert.equal(synth.ingredient_results[1].jurisdiction, 'SYNTH')
   })
 
-  test('banned anywhere -> overall non_compliant; insufficient_info ranks below restricted', async () => {
+  test('banned anywhere -> overall non_compliant; an unresolved ingredient outranks restricted-compliant', async () => {
     const banned = await checkFormulation([{ name: 'Nastyol' }, { name: 'Aqua' }], ['SYNTH'], PRODUCT)
     assert.equal(banned.SYNTH.overall_status, 'non_compliant')
 
     const unsure = await checkFormulation([{ name: 'Keepol', concentration: 0.1 }, { name: 'Aqua' }], ['SYNTH'], PRODUCT)
     assert.equal(unsure.SYNTH.overall_status, 'insufficient_info')
+
+    // a verification band next to a conditional pass must not read as a completed check
+    const mixed = await checkFormulation(
+      [{ name: 'Bandol', concentration: 1 }, { name: 'Limitol', concentration: 1 }],
+      ['SYNTH'],
+      { product_type: 'rinse-off' }
+    )
+    assert.equal(mixed.SYNTH.ingredient_results[1].status, 'restricted_compliant')
+    assert.equal(mixed.SYNTH.overall_status, 'insufficient_info')
 
     const clean = await checkFormulation([{ name: 'Aqua' }], ['SYNTH'], PRODUCT)
     assert.equal(clean.SYNTH.overall_status, 'compliant')
