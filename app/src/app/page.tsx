@@ -20,6 +20,8 @@ export default function Home() {
         {/* Tab Navigation */}
         <div className="flex flex-wrap space-x-2 md:space-x-4 mb-8 border-b border-gray-200 dark:border-gray-700">
           <button
+            data-testid="tab-ingredient"
+            data-active={activeTab === 'ingredient'}
             onClick={() => setActiveTab('ingredient')}
             className={`px-4 md:px-6 py-3 font-medium transition-colors ${
               activeTab === 'ingredient'
@@ -30,6 +32,8 @@ export default function Home() {
             成分比對 Ingredient Check
           </button>
           <button
+            data-testid="tab-regulation"
+            data-active={activeTab === 'regulation'}
             onClick={() => setActiveTab('regulation')}
             className={`px-4 md:px-6 py-3 font-medium transition-colors ${
               activeTab === 'regulation'
@@ -40,6 +44,8 @@ export default function Home() {
             上傳法規 Upload Regulation
           </button>
           <button
+            data-testid="tab-browser"
+            data-active={activeTab === 'browser'}
             onClick={() => setActiveTab('browser')}
             className={`px-4 md:px-6 py-3 font-medium transition-colors ${
               activeTab === 'browser'
@@ -50,6 +56,8 @@ export default function Home() {
             法規瀏覽 Regulations Browser
           </button>
           <button
+            data-testid="tab-comparison"
+            data-active={activeTab === 'comparison'}
             onClick={() => setActiveTab('comparison')}
             className={`px-4 md:px-6 py-3 font-medium transition-colors ${
               activeTab === 'comparison'

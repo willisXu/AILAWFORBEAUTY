@@ -157,7 +157,7 @@ export default function MultiTableDisplay({
 
   if (error) {
     return (
-      <div className="p-6 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg">
+      <div data-testid="parsed-table-error" className="p-6 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-lg">
         <div className="flex items-start space-x-3">
           <span className="text-2xl">❌</span>
           <div className="flex-1">
@@ -302,7 +302,7 @@ export default function MultiTableDisplay({
 
           {/* Table Content */}
           <div className="overflow-x-auto">
-            <table className="w-full">
+            <table data-testid="parsed-table" data-table-type={activeTable} className="w-full">
               <thead className="bg-gray-50 dark:bg-gray-900">
                 <tr>
                   <th className="px-4 py-3 text-left text-xs font-medium text-gray-500 dark:text-gray-400 uppercase tracking-wider">
@@ -323,6 +323,7 @@ export default function MultiTableDisplay({
                   filteredRecords.map((record, index) => (
                     <tr
                       key={index}
+                      data-testid="parsed-record"
                       className="hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors"
                     >
                       <td className="px-4 py-3 text-sm text-gray-500 dark:text-gray-400">

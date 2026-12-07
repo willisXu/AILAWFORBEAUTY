@@ -292,7 +292,7 @@ export default function CrossMarketComparison() {
                   {TABLE_TYPES.find(t => t.key === selectedTableType)?.name}
                 </span>
               )}
-              顯示 <span className="font-bold text-primary-600 dark:text-primary-400">{filteredData.length}</span> 個成分
+              顯示 <span data-testid="comparison-count" className="font-bold text-primary-600 dark:text-primary-400">{filteredData.length}</span> 個成分
               {selectedTableType !== 'all' && (
                 <span className="ml-1 text-xs">
                   （總共 <span className="font-semibold">{comparisonData.length}</span> 個）
@@ -314,7 +314,7 @@ export default function CrossMarketComparison() {
       {/* Comparison Table */}
       <div className="bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full border-collapse">
+          <table data-testid="comparison-table" className="w-full border-collapse">
             <thead className="bg-gray-100 dark:bg-gray-900">
               <tr>
                 <th className="border border-gray-300 dark:border-gray-700 px-4 py-3 text-left font-semibold text-gray-900 dark:text-white sticky left-0 bg-gray-100 dark:bg-gray-900 z-20 min-w-[200px]">
@@ -349,6 +349,7 @@ export default function CrossMarketComparison() {
                 filteredData.map((item, idx) => (
                   <tr
                     key={`${item.INCI_Name}-${item.CAS_No}`}
+                    data-testid="comparison-row"
                     className={idx % 2 === 0 ? 'bg-white dark:bg-gray-800' : 'bg-gray-50 dark:bg-gray-750'}
                   >
                     <td className="border border-gray-300 dark:border-gray-700 px-4 py-3 font-medium text-gray-900 dark:text-white sticky left-0 bg-inherit z-10">

@@ -141,7 +141,7 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
   }
 
   return (
-    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+    <div data-testid="compliance-matrix" className="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
       <div className="flex items-center justify-between mb-6">
         <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
           多市場合規矩陣 Multi-Market Compliance Matrix
@@ -149,12 +149,14 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
 
         <div className="flex space-x-2">
           <button
+            data-testid="export-csv"
             onClick={exportToCSV}
             className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors"
           >
             匯出 CSV Export CSV
           </button>
           <button
+            data-testid="export-pdf"
             onClick={exportToPDF}
             disabled={exportingPDF}
             className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors disabled:opacity-60 disabled:cursor-wait"
@@ -173,6 +175,9 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
           return (
             <div
               key={jurisdiction}
+              data-testid="market-summary"
+              data-market={jurisdiction}
+              data-status={jurisdictionResult.overall_status}
               className={`p-4 rounded-lg border-2 ${statusClass}`}
             >
               <div className="text-lg font-bold mb-1">{jurisdiction}</div>
@@ -224,6 +229,10 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
                     return (
                       <td
                         key={jurisdiction}
+                        data-testid="verdict-cell"
+                        data-market={jurisdiction}
+                        data-ingredient={ingredient}
+                        data-status="N/A"
                         className="border border-gray-300 dark:border-gray-600 px-4 py-3 text-center"
                       >
                         N/A
@@ -236,6 +245,10 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
                   return (
                     <td
                       key={jurisdiction}
+                      data-testid="verdict-cell"
+                      data-market={jurisdiction}
+                      data-ingredient={ingredient}
+                      data-status={ingredientResult.status}
                       className="border border-gray-300 dark:border-gray-600 px-2 py-2"
                     >
                       <div className={`p-2 rounded text-xs ${statusClass}`}>

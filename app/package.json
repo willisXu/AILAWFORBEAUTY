@@ -9,6 +9,7 @@
     "lint": "next lint",
     "export": "next build && next export",
     "test": "tsc -p tsconfig.test.json && node --test .test-dist/src/lib/__tests__/*.test.js",
+    "test:e2e": "node e2e/static-server.mjs --check && tsc -p e2e/tsconfig.json && playwright test --config e2e/playwright.config.ts",
     "audit:prod": "node tools/audit-gate.mjs"
   },
   "overrides": {
@@ -26,6 +27,7 @@
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "devDependencies": {
+    "@playwright/test": "1.63.0",
     "@types/node": "^20",
     "@types/papaparse": "^5.3.14",
     "@types/react": "^18",

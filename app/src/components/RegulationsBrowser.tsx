@@ -35,6 +35,7 @@ export default function RegulationsBrowser() {
           {JURISDICTIONS.map(j => (
             <button
               key={j.code}
+              data-testid={`browser-jurisdiction-${j.code}`}
               onClick={() => setSelectedJurisdiction(j.code)}
               className={`px-4 py-3 rounded-lg font-medium transition-all ${
                 selectedJurisdiction === j.code
