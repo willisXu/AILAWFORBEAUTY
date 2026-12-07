@@ -14,13 +14,13 @@ All ingredient matching runs in the browser.
 
 ## 功能特點 Features
 
-- ✅ 成分表（CSV / Excel）上傳與即時合規比對，依 INCI 名稱與 CAS 號比對 (Ingredient upload and real-time check by INCI name and CAS number)
+- ✅ 成分表（CSV / Excel）上傳與即時合規比對，依 INCI 名稱、別名與 CAS 號比對 (Ingredient upload and real-time check by INCI name, aliases and CAS number)
 - ✅ 多市場合規矩陣，可匯出 CSV / PDF (Multi-market compliance matrix with CSV / PDF export)
 - ✅ 法規瀏覽：各市場的禁用／限用／准用防腐劑／防曬劑／著色劑清單 (Regulations Browser: prohibited / restricted / preservatives / UV filters / colorants per market)
 - ✅ 跨市場比較 (Cross-market comparison)
 - ✅ 官方 PDF 擷取管線，結果版本化並提交到倉庫 (PDF extraction pipeline with versioned, committed output)
 - ✅ PDF 匯出內嵌 Noto Sans TC 子集，中文與希臘字母正確顯示 (PDF export embeds a Noto Sans TC subset so Chinese and Greek letters render correctly)
-- ✅ CI 守門：型別檢查、單元測試、生產依賴稽核與 Python 測試通過後才部署 (CI gate: type check, unit tests, production dependency audit and Python tests must pass before deploy)
+- ✅ CI 守門：型別檢查、單元測試、生產依賴稽核、瀏覽器端對端測試與 Python 測試通過後才部署 (CI gate: type check, unit tests, production dependency audit, browser end-to-end tests and Python tests must pass before deploy)
 - ✅ 瀏覽器端處理，成分表不離開使用者裝置 (Browser-side processing; ingredient lists never leave the device)
 
 ## 合規判定 Compliance verdicts
@@ -45,7 +45,17 @@ The checker never turns missing information into a pass: blank concentrations, l
 - 濃度不高於最嚴格值 → `compliant` / `restricted_compliant`
 - 介於兩者之間 → `insufficient_info`（`verify_product_type_limit`），並顯示各情況的條文供人工核對
 
-Official lists often give several limits for one substance (EU Annex V benzoic acid: 2.5 % rinse-off, 1.7 % oral, 0.5 % leave-on). Tables store the ceiling in `Max_Conc_Percent` and the strictest case in `Min_Conc_Percent`: above the ceiling → `non_compliant`; at or below the strictest case → compliant; in between → `insufficient_info` (`verify_product_type_limit`) with the per-case text shown for review. Legacy clauses in `data/rules` carry a single limit each; when one reports an exceedance it takes precedence.
+Official lists often give several limits for one substance (EU Annex V benzoic acid: 2.5 % rinse-off, 1.7 % oral, 0.5 % leave-on). Tables store the ceiling in `Max_Conc_Percent` and the strictest case in `Min_Conc_Percent`: above the ceiling → `non_compliant`; at or below the strictest case → compliant; in between → `insufficient_info` (`verify_product_type_limit`) with the per-case text shown for review. A product type in which the substance is not permitted at all (JP 附表、CA Hotlist 的 "Not permitted in …") makes the floor 0 %, so any concentration asks for verification. A limit restated on another basis ("5.4 % as zirconium") or for a mixture total is not a separate case.
+
+`data/rules` 的舊版條款會併入同一物質的解析表列（以 CAS 或名稱對應）：表列的上下限為準，舊版條款只補充產品類型清單、備註與別名。
+
+Legacy clauses in `data/rules` are folded into the parsed row for the same substance (matched by CAS or name): the row's limits govern, the legacy clause only adds a product-type list, notes and names.
+
+### 同時列於兩張表 Listed in two tables
+
+同一成分可能同時列於限用清單（如 EU Annex III）與特定用途的准用清單（如 Annex V 防腐劑）。檢查器會比對兩列：只超過其中一列的限量時，適用哪一列取決於成分用途，回報 `insufficient_info`（`verify_function_limit`）並列出兩列；兩列都超過 → `non_compliant`；都未超過 → 取較嚴格的結果。
+
+A substance can be listed both as restricted (EU Annex III) and as permitted for a specific function (Annex V preservatives). Both rows are evaluated: exceeding only one of them depends on the ingredient's function and is reported as `insufficient_info` (`verify_function_limit`) with both rows; exceeding both → `non_compliant`; otherwise the stricter conditional verdict stands. A jurisdiction's overall status is `insufficient_info` whenever any ingredient still needs verification.
 
 ## 系統架構 Architecture
 
@@ -65,7 +75,8 @@ Official lists often give several limits for one substance (EU Annex V benzoic a
 
 - **前端 Frontend**：Next.js 14 靜態匯出（`app/`），`basePath` 為 `/AILAWFORBEAUTY`。合規邏輯在 `app/src/lib/complianceChecker.ts`；jsPDF、字型與 xlsx 皆延遲載入。
 - **擷取 Extraction**：`scripts/extractors/<j>_extractor.py`（pdfplumber），每個市場一個擷取器（EU、JP、CN、CA、ASEAN）。
-- **測試與 CI Tests and CI**：`app/src/lib/__tests__`（node:test，`npm test`）與 `scripts/tests`（pytest）。`.github/workflows/ci.yml` 在每次 Pages 部署前執行型別檢查、單元測試、建置、`npm run audit:prod` 與 Python 測試；任一失敗即不部署。
+- **測試與 CI Tests and CI**：`app/src/lib/__tests__`（node:test，`npm test`）、`app/e2e`（Playwright，`npm run test:e2e`，驅動實際的靜態匯出：上傳成分表 → 合規矩陣 → CSV／PDF 匯出、法規瀏覽、跨市場比較）與 `scripts/tests`（pytest）。`.github/workflows/ci.yml` 在每次 Pages 部署前執行型別檢查、單元測試、建置、`npm run audit:prod`、端對端測試與 Python 測試；任一失敗即不部署，端對端失敗時上傳 Playwright 報告。
+- **資料更新 Data updates**：擷取器與轉換器只在內容改變時改寫輸出檔（時間戳不算變更），排程擷取沒有新資料時不會產生提交；`data/rules/<J>/<版本>.json` 快照供 `generate-diff.yml` 產生版本間差異。
 - **上傳 API Upload API（選用 Optional）**：`api/upload-regulation.js`，部署於 Vercel；需要 `UPLOAD_TOKEN`，見 `docs/REGULATION_FILE_UPLOAD.md`。
 
 ## 快速開始 Quick Start
@@ -78,7 +89,12 @@ npm ci
 npm run dev           # http://localhost:3000/AILAWFORBEAUTY/
 npm test              # 合規檢查器單元測試 checker unit tests
 npm run audit:prod    # 生產依賴稽核 production dependency audit
+npm run build && npm run test:e2e   # 瀏覽器端對端測試（需先建置；本機需 Playwright 的 Chromium）
 ```
+
+端對端測試在本機需要與 `@playwright/test` 版本相符的 Chromium：執行一次 `npx playwright install chromium`，或以 `PLAYWRIGHT_BROWSERS_PATH` 指向既有的瀏覽器目錄。報告在 `app/playwright-report/`。
+
+The end-to-end suite needs the Chromium build matching `@playwright/test`: run `npx playwright install chromium` once, or point `PLAYWRIGHT_BROWSERS_PATH` at an existing browser directory. The report lands in `app/playwright-report/`.
 
 `npm audit --omit=dev` 剩下的只有 next@14.2.x 的伺服器端公告（本站為靜態匯出，不執行 Next.js 伺服器），它們列於 `app/audit-allowlist.json`（到期日 2027-06-30）；任何其他 high／critical 公告都會讓 `audit:prod` 與 CI 失敗。
 
@@ -161,11 +177,11 @@ Updates are driven by uploading a new official document, not by scheduled scrapi
 
 ### 比對注意事項 Matching notes
 
-- CN 表 3–7 與 JP 附表不印 CAS 號，只能以名稱比對。CN 以「英文名稱」欄為名（如 `2-Phenoxyethanol`），「INCI 名稱」欄（`Phenoxyethanol`）記於 `Conditions`；CN 與 EU 的著色劑以 Colour Index 編號（`CI 12085`）為名。
-- EU 多名稱條目（`BENZOIC ACID; SODIUM BENZOATE`、對羥基苯甲酸酯群組）只能以 CAS 比對。成分表請盡量附 CAS 號。
+- CN 表 3–7 與 JP 附表不印 CAS 號，只能以名稱比對。CN 以「英文名稱」欄為名（如 `2-Phenoxyethanol`），「INCI 名稱」欄（`Phenoxyethanol`）作為別名；CN 與 EU 的著色劑以 Colour Index 編號（`CI 12085`）為名，通用名（`PIGMENT GREEN 8`）作為別名。
+- EU 多名稱條目（`BENZOIC ACID; SODIUM BENZOATE`、對羥基苯甲酸酯群組）的每個名稱都是別名，也可用 CAS 比對。成分表仍建議附 CAS 號。
 - ASEAN 2026-1 版 Homosalate（Annex VII）上限為 7.34%；Annex III 第二部分（暫准物質）在該 PDF 中沒有表格。
-- CN tables 3–7 and the JP appendices print no CAS numbers, so they match by name only. CN rows are named by the English-name column (`2-Phenoxyethanol`); the INCI column (`Phenoxyethanol`) is kept in `Conditions`. CN and EU colorants are named by Colour Index number (`CI 12085`).
-- EU multi-name rows (`BENZOIC ACID; SODIUM BENZOATE`, paraben groups) match by CAS only, so include CAS numbers in ingredient lists.
+- CN tables 3–7 and the JP appendices print no CAS numbers, so they match by name only. CN rows are named by the English-name column (`2-Phenoxyethanol`) with the INCI column (`Phenoxyethanol`) as an alias; CN and EU colorants are named by Colour Index number (`CI 12085`) with the generic name (`PIGMENT GREEN 8`) as an alias.
+- Every name of an EU multi-name row (`BENZOIC ACID; SODIUM BENZOATE`, paraben groups) is an alias; CAS numbers still match and remain the safest key.
 - In ACD 2026-1 the Homosalate (Annex VII) limit is 7.34 %; Annex III Part 2 (provisionally allowed substances) has no table in that PDF.
 
 ## 資料模型 Data Model
@@ -182,13 +198,14 @@ Updates are driven by uploading a new official document, not by scheduled scrapi
   "Max_Conc_Percent": 3.0,
   "Min_Conc_Percent": 0.5,
   "Conditions": "Maximum concentration: (a) 3.0% (b) 2.0% (c) 0.5% | Other: ...",
-  "Legal_Basis": "Annex III - Restricted Substances"
+  "Legal_Basis": "Annex III - Restricted Substances",
+  "Aliases": ["Benzoic acid, 2-hydroxy-"]
 }
 ```
 
-`table` ∈ `prohibited | restricted | preservatives | uv_filters | colorants`。`Max_Conc_Percent` 為上限（最寬鬆情況）；只有限量依產品類型而異時才有 `Min_Conc_Percent`（最嚴格情況）。
+`table` ∈ `prohibited | restricted | preservatives | uv_filters | colorants`。`Max_Conc_Percent` 為上限（最寬鬆情況）；只有限量依產品類型而異時才有 `Min_Conc_Percent`（最嚴格情況）。`Aliases`（選用，最多 20 個）是官方表列為同一物質印出的其他名稱：EU 同一格的多個名稱與化學名、CN 的 INCI 名稱欄與 Colour Index 通用名、ASEAN／CA 的 synonyms；別名比對與 INCI_Name 比對完全等價。
 
-`Max_Conc_Percent` is the ceiling (most permissive case); `Min_Conc_Percent` (strictest case) is present only when the limit differs by product type.
+`Max_Conc_Percent` is the ceiling (most permissive case); `Min_Conc_Percent` (strictest case) is present only when the limit differs by product type. `Aliases` (optional, at most 20) are the other names the official row prints for the same substance (EU multi-name cells and chemical names, the CN INCI column and Colour Index generic names, ASEAN/CA synonyms); a match through an alias is the same match as through `INCI_Name`.
 
 ### 舊版條款 Legacy clause（`data/rules/<J>/latest.json`）
 

@@ -239,6 +239,34 @@ source until this branch's first push; it is now merged here so the site has bot
 - ASEAN Annex III 頁首的「Release Version」未被版本正則識別 → 放寬
 - 字型子集缺希臘字母（上傳成分名如 α-Tocopherol 會印成 □）→ 加入 U+0370–03FF 與 ▪
 
+### 9. 別名比對、端對端測試、管線清理與審查修正 Aliases, End-to-End Tests, Pipeline Hygiene and Review Fixes (Phase 6)
+
+第二輪三個工作包（各自獨立驗證後合併），加上對第 8 節合併時變更的對抗式審查所確認的缺陷修正。
+
+**別名比對 Alias matching**：官方表列常把多個名稱寫在同一格，且 CN 表 3–7 與 JP 不印 CAS，只按 INCI_Name 比對會漏掉它們。轉換器現在為每筆記錄產生 `Aliases`（EU 同格多名稱與化學名、CN INCI 名稱欄／CI 編號／通用名、ASEAN Synonyms、CA synonyms；命名標記 (INN)/(ISO) 去除、`(nano)` 條目不接受非 nano 別名、每筆最多 20 個），檢查器把每個別名加入名稱索引。結果：3,288 筆記錄帶 5,220 個別名；`Phenoxyethanol`（CN INCI 欄）、`Sodium Benzoate`（EU Annex V 多名稱列）、`Isopropylparaben`（ASEAN Annex II synonyms）、`DDT`（EU `Clofenotane (INN); DDT (ISO)`）等純名稱輸入從「無匹配→合規」變成正確判定。法規瀏覽與跨市場比較的搜尋也涵蓋別名。
+
+**端對端測試 End-to-end tests**：`app/e2e`（Playwright 1.63，6 項，約 10 秒）驅動實際的靜態匯出：頁面載入無 console 錯誤、上傳 CSV → 各市場判定（禁用／限用合規／產品類型區間／合規／空白濃度）、CSV 匯出（欄位加引號）、PDF 匯出（%PDF）、法規瀏覽、跨市場比較。`ci.yml` 的 web 工作在建置後安裝 Chromium 執行，失敗時上傳 Playwright 報告。
+
+**管線清理 Pipeline hygiene**：`parse-regulations.yml`（舊版 JSON 解析器，讀 2024-2 的 scrape）改為只能手動觸發且不再自動開 issue；刪除 `MultiTableDisplay.tsx.backup`；CN 著色劑 `使用范围` 標籤漏入 Conditions（100/157）修正；pdfplumber 改以保留行尾空白字元與較寬的 y 容差擷取，修復 36 個 CN 名稱的下標與斷字（`Alkanes,C10-13 monochloro`、`...aminopyridine HCl`）、EU `BUTYLPARABEN/PROPYLPARABEN`、ASEAN 的 Symbol 字型希臘字母與兩個化學名／INCI 名黏連；新增 17 個文字處理單元測試。各表筆數與 CAS 數不變。
+
+**審查修正 Review fixes（第 8 節變更的對抗式審查，3 位審查者 + 每項發現 2 位獨立驗證）**
+
+| 發現 Finding | 修正 Fix |
+|---|---|
+| 索引去重讓舊版 `data/rules` 條款遮蔽同名同 CAS 的解析表列，區間與重新產生的上限永遠用不到（EU 水楊酸、過氧化氫、Homosalate；CA 對苯二酚、水楊酸、三氯沙） | 解析表列優先建立索引，舊版條款併入同一物質的表列（只補產品類型、備註、別名）；EU Homosalate 9% 由「合規（舊版 10%）」改為「超過 7.34%」 |
+| 舊版 EU 苯甲酸條款只寫駐留式 0.5%，沖洗式 1–2.5% 被判不合規 | 條款改為上限 2.5%／下限 0.5%；併入規則後以表列為準 |
+| JP 某產品類型「禁用」時下限未設，禁用類型中的濃度被判合規（39 筆） | 禁用類型視為最嚴格情況：下限 0%，任何濃度都需核對；CA Hotlist 的「Not permitted in …」子項同理（55 筆記錄下限為 0） |
+| 同一格以不同基準重述同一限量（`20% (as …) 5.4% (as zirconium)`、`0.2% corresponding to 0.0024% of silver`）或混合物總量（對羥基苯甲酸酯 0.14%／0.8%）被當成產品類型區間 | `BasePDFExtractor.case_limits`：依 (a)/(b)/(i)/1./①／產品類型關鍵字切分，每個情況只取第一個百分比；無標記時每個百分比各為一個情況，但「as／corresponding／mixture／sum／calculated／以…计」之後的重述不算；範圍取上界。五個轄區共用，21 個單元測試 |
+| ASEAN Annex III「must not exceed」備援只取第一個值（游離鹼／硫酸鹽、Indonesia only） | 全部取出作為上下限 |
+| 別名使同一成分同時命中限用列與准用列時，只評估限用列而漏掉較嚴格的准用限量 | 兩列都評估：只超過其中一列 → 取決於成分用途，`insufficient_info`（`verify_function_limit`）並列出兩列；兩列都超過 → `non_compliant` |
+| 轄區整體狀態把「限用-合規」排在「資訊不足」之上，仍待核對的成分讀起來像已完成檢查 | `summarize` 改為 non_compliant > insufficient_info > restricted_compliant > compliant |
+| `extract-pdf-regulations.yml` 的 `git pull --rebase` 因 ASEAN 擷取改寫 `data/rules/ASEAN/latest.json`（只有 fetched_at 變）而失敗；每次排程都提交只有時間戳的變更 | 擷取器與法規檔只在內容改變時改寫（時間戳不算）；工作流一併暫存 `data/rules` 並以 `--autostash` rebase。已在 GitHub Actions 實測：只提交 5 個真正變更的檔案 |
+| `generate-diff.yml` 只看最後一個提交，多提交推送會漏掉；通知對未改寫 diff 的轄區也開 issue；issue 內文超過 65,536 字元被拒 | 比對 `github.event.before..HEAD`；只通知本次寫入 diff 檔的轄區；內文截至 60,000 字元並連結完整檔；diff 產生器輸出排序且冪等 |
+| PDF 字型子集保留 Thin 的名稱表，匯出的 PDF 內嵌 `NotoSansTC-Thin` | `instantiateVariableFont(..., updateFontNames=True)`，現為 `NotoSansTC-Regular` |
+| JP 限用列的 Conditions 帶開發者備註（`Max_Conc_Percent = least restrictive type …`）顯示給使用者 | 移除 |
+
+驗證：`npm test` 48 項、`pytest` 113 項、端對端 6 項、參考 harness ALL OK、`npm run audit:prod` 通過；每次推送皆經 CI 守門後部署。
+
 ## 部署驗證 Deployment Verification
 
 - GitHub Pages 站點：<https://willisxu.github.io/AILAWFORBEAUTY/>
@@ -336,13 +364,16 @@ except Exception as e:
 ## 未來優化建議 Future Optimization Suggestions
 
 ### 短期 Short Term (1-2週)
-1. ~~添加單元測試覆蓋新增的驗證邏輯~~（已完成：`npm test` 33 項、pytest 40 項，CI 守門）
+1. ~~添加單元測試覆蓋新增的驗證邏輯~~（已完成：`npm test` 48 項、pytest 113 項、端對端 6 項，CI 守門）
 2. 為性能監控添加可視化儀表板
 3. 將 GitHub 預設分支改為 `claude/knowledge-base-onedrive-01GxfSqHywkuYBxiFwVUxszS`（或把它合併回 `main` 並改部署 `main`），簡化部署與 API 設定
 4. 在 Vercel 設定 `UPLOAD_TOKEN` 與 `GITHUB_BRANCH`，否則上傳 API 回 503
 5. 升級 Next.js ≥ 15.5.29（需 React 19），讓 `npm audit --omit=dev` 不再需要允許清單
-6. 檢查器以 `Synonyms`／多名稱欄位建立別名索引，讓 CN 的 INCI 名稱欄與 EU 多名稱條目可用名稱比對
-7. 退役 `scripts/parsers/asean_parser_v2.py`（仍讀取 2024-2 的舊原始檔），避免手動執行時覆寫新的 ASEAN 表
+6. ~~檢查器以 `Synonyms`／多名稱欄位建立別名索引~~（已完成：`Aliases`，見第 9 節）
+7. ~~退役自動執行的舊版 JSON 解析工作流~~（已完成：`parse-regulations.yml` 僅手動觸發）；`scripts/parsers/*_v2.py` 仍供 JSON 上傳使用
+8. 成分表可選填「用途／功能」欄位，讓同時列於限用與准用清單的成分（`verify_function_limit`）能自動判定
+9. 舊版 `data/rules/<J>/latest.json` 條款逐步改為由擷取管線產生（目前只有 ASEAN 如此），避免手寫條款與表列不一致
+10. 在 Playwright 工作加入瀏覽器快取（`~/.cache/ms-playwright`）縮短 CI 時間
 
 ### 中期 Medium Term (1-2月)
 1. 實現成分匹配結果緩存
@@ -375,4 +406,4 @@ except Exception as e:
 
 最後更新 Last Updated: 2026-12-07
 
-版本 Version: 1.3
+版本 Version: 1.4
