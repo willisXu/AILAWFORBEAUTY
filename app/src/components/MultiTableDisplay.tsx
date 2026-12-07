@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { fetchParsedTables, type ParsedTablesResponse } from '@/lib/dataFetcher'
 
 interface TableData {
@@ -52,17 +52,22 @@ export default function MultiTableDisplay({
   const [activeTable, setActiveTable] = useState<string>('prohibited')
   const [searchQuery, setSearchQuery] = useState<string>('')
   const [selectedVersion, setSelectedVersion] = useState(version)
+  // Only the newest request may write state: switching jurisdiction while a
+  // slower load is in flight must not show the previous jurisdiction's tables.
+  const requestIdRef = useRef(0)
 
   useEffect(() => {
     loadData()
   }, [jurisdiction, selectedVersion])
 
   const loadData = async () => {
+    const requestId = ++requestIdRef.current
     setLoading(true)
     setError('')
 
     try {
       const result = await fetchParsedTables(jurisdiction, selectedVersion)
+      if (requestId !== requestIdRef.current) return
       setData(result)
 
       // Set active table to first available table
@@ -73,11 +78,12 @@ export default function MultiTableDisplay({
         }
       }
     } catch (err) {
+      if (requestId !== requestIdRef.current) return
       console.error('Error loading parsed tables:', err)
       const errorMsg = err instanceof Error ? err.message : 'Failed to load data'
       setError(`${jurisdiction} - ${errorMsg}`)
     } finally {
-      setLoading(false)
+      if (requestId === requestIdRef.current) setLoading(false)
     }
   }
 

@@ -7,6 +7,8 @@
  *   - data/parsed/<J>/<table>_latest.json V2 multi-table lists extracted from the official texts
  */
 
+import { BASE_PATH } from './basePath'
+
 export interface Ingredient {
   name: string
   concentration?: number
@@ -43,9 +45,8 @@ interface JurisdictionIndex {
   clauses: Clause[]
   byName: Map<string, Clause[]>
   byCas: Map<string, Clause[]>
+  loadedSources: number
 }
-
-const BASE_PATH = '/AILAWFORBEAUTY'
 
 const PARSED_TABLES: Record<string, ClauseCategory> = {
   prohibited: 'banned',
@@ -93,7 +94,10 @@ function toNumber(value: unknown): number | null {
 async function fetchJson(path: string): Promise<any | null> {
   try {
     const response = await fetch(`${BASE_PATH}${path}`)
-    if (!response.ok) return null
+    if (!response.ok) {
+      console.warn(`Failed to load ${path}: HTTP ${response.status}`)
+      return null
+    }
     return await response.json()
   } catch (error) {
     console.warn(`Failed to load ${path}:`, error)
@@ -155,7 +159,7 @@ function addToIndex(map: Map<string, Clause[]>, key: string, clause: Clause): vo
   else map.set(key, [clause])
 }
 
-function buildIndex(clauses: Clause[]): JurisdictionIndex {
+function buildIndex(clauses: Clause[], loadedSources: number): JurisdictionIndex {
   const byName = new Map<string, Clause[]>()
   const byCas = new Map<string, Clause[]>()
   const seen = new Set<string>()
@@ -174,15 +178,23 @@ function buildIndex(clauses: Clause[]): JurisdictionIndex {
     addToIndex(byCas, clause.cas, clause)
   }
 
-  return { clauses: unique, byName, byCas }
+  return { clauses: unique, byName, byCas, loadedSources }
 }
 
 async function loadIndex(jurisdiction: string): Promise<JurisdictionIndex> {
   const tables = Object.keys(PARSED_TABLES)
-  const [rules, ...parsed] = await Promise.all([
+  const sources = await Promise.all([
     fetchJson(`/data/rules/${jurisdiction}/latest.json`),
     ...tables.map(table => fetchJson(`/data/parsed/${jurisdiction}/${table}_latest.json`)),
   ])
+  const [rules, ...parsed] = sources
+
+  const loadedSources = sources.filter(source => source !== null).length
+  if (loadedSources === 0) {
+    throw new Error(
+      `法規資料無法載入 Rules for ${jurisdiction} could not be loaded (${sources.length} files failed)`
+    )
+  }
 
   const clauses: Clause[] = []
 
@@ -204,7 +216,7 @@ async function loadIndex(jurisdiction: string): Promise<JurisdictionIndex> {
     console.warn(`No rules found for ${jurisdiction}`)
   }
 
-  return buildIndex(clauses)
+  return buildIndex(clauses, loadedSources)
 }
 
 function getIndex(jurisdiction: string): Promise<JurisdictionIndex> {
@@ -298,6 +310,10 @@ function hasConcentration(ingredient: Ingredient): boolean {
   return typeof ingredient.concentration === 'number' && Number.isFinite(ingredient.concentration)
 }
 
+function unique(values: string[]): string[] {
+  return Array.from(new Set(values))
+}
+
 /**
  * Evaluate restriction compliance
  */
@@ -356,8 +372,8 @@ function evaluateRestrictions(
       jurisdiction,
       status: 'insufficient_info',
       matched_clauses: clauses,
-      rationale: `需要額外資訊 Additional information required: ${Array.from(new Set(requiredFields)).join(', ')}`,
-      required_fields: Array.from(new Set(requiredFields)),
+      rationale: `需要額外資訊 Additional information required: ${unique(requiredFields).join(', ')}`,
+      required_fields: unique(requiredFields),
       warnings
     }
   }
@@ -396,11 +412,13 @@ function evaluateAllowed(
 ): ComplianceResult {
   const requiredFields: string[] = []
   const warnings: string[] = []
+  let limitKnown = false
 
   for (const clause of clauses) {
     const maxPct = clause.conditions.max_pct
 
     if (maxPct !== null && maxPct !== undefined) {
+      limitKnown = true
       if (!hasConcentration(ingredient)) {
         requiredFields.push('concentration')
       } else if ((ingredient.concentration as number) > maxPct) {
@@ -424,13 +442,28 @@ function evaluateAllowed(
       jurisdiction,
       status: 'insufficient_info',
       matched_clauses: clauses,
-      rationale: `需要額外資訊 Additional information required: ${Array.from(new Set(requiredFields)).join(', ')}`,
-      required_fields: Array.from(new Set(requiredFields)),
+      rationale: `需要額外資訊 Additional information required: ${unique(requiredFields).join(', ')}`,
+      required_fields: unique(requiredFields),
       warnings
     }
   }
 
   const category = clauses[0].category
+
+  // Positive lists (preservatives, UV filters, colorants) nearly always carry a
+  // maximum concentration; without it in the database nothing was actually checked.
+  if (!limitKnown) {
+    return {
+      ingredient_name: ingredient.name,
+      jurisdiction,
+      status: 'insufficient_info',
+      matched_clauses: clauses,
+      rationale: `成分列於 ${category} 准用清單，但資料庫無濃度上限或使用條件，請依原始法規核對 Listed as a permitted ${category}; no concentration limit or conditions in database, verify against the source. ${clauses[0].source_ref}`.trim(),
+      required_fields: ['verify_allowed_conditions'],
+      warnings
+    }
+  }
+
   return {
     ingredient_name: ingredient.name,
     jurisdiction,
@@ -441,36 +474,61 @@ function evaluateAllowed(
   }
 }
 
+function unavailableResult(ingredient: Ingredient, jurisdiction: string, message: string): ComplianceResult {
+  return {
+    ingredient_name: ingredient.name,
+    jurisdiction,
+    status: 'insufficient_info',
+    matched_clauses: [],
+    rationale: `法規資料無法載入，無法判定 Rules could not be loaded, compliance cannot be determined. ${message}`,
+    required_fields: ['rules_data'],
+  }
+}
+
+function summarize(statuses: ComplianceResult['status'][]): string {
+  if (statuses.includes('banned') || statuses.includes('non_compliant')) return 'non_compliant'
+  if (statuses.includes('restricted_compliant')) return 'restricted_compliant'
+  if (statuses.includes('insufficient_info')) return 'insufficient_info'
+  return 'compliant'
+}
+
 /**
- * Check entire formulation: all jurisdictions and ingredients concurrently
+ * Check entire formulation: all jurisdictions and ingredients concurrently.
+ * A jurisdiction whose rule files cannot be loaded is reported as
+ * insufficient_info rather than aborting the other markets or passing silently.
  */
 export async function checkFormulation(
   ingredients: Ingredient[],
   jurisdictions: string[],
   productInfo: any = {}
 ): Promise<Record<string, any>> {
-  await preloadRules(jurisdictions)
+  const loads = await Promise.allSettled(jurisdictions.map(j => getIndex(j)))
 
-  const jurisdictionResults = await Promise.all(jurisdictions.map(async (jurisdiction) => {
+  const jurisdictionResults = await Promise.all(jurisdictions.map(async (jurisdiction, i) => {
+    const load = loads[i]
+
+    if (load.status === 'rejected') {
+      const message = load.reason instanceof Error ? load.reason.message : String(load.reason)
+      const ingredientResults = ingredients.map(ingredient => unavailableResult(ingredient, jurisdiction, message))
+      return {
+        jurisdiction,
+        data: {
+          overall_status: 'insufficient_info',
+          total_ingredients: ingredients.length,
+          load_error: message,
+          ingredient_results: ingredientResults
+        }
+      }
+    }
+
     const ingredientResults = await Promise.all(
       ingredients.map(ingredient => checkIngredient(ingredient, jurisdiction, productInfo))
     )
 
-    const statuses = ingredientResults.map(r => r.status)
-    let overallStatus = 'compliant'
-
-    if (statuses.includes('banned') || statuses.includes('non_compliant')) {
-      overallStatus = 'non_compliant'
-    } else if (statuses.includes('restricted_compliant')) {
-      overallStatus = 'restricted_compliant'
-    } else if (statuses.includes('insufficient_info')) {
-      overallStatus = 'insufficient_info'
-    }
-
     return {
       jurisdiction,
       data: {
-        overall_status: overallStatus,
+        overall_status: summarize(ingredientResults.map(r => r.status)),
         total_ingredients: ingredients.length,
         ingredient_results: ingredientResults
       }

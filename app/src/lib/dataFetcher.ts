@@ -5,6 +5,8 @@
  * In dynamic mode (Vercel): uses API routes
  */
 
+import { BASE_PATH } from './basePath'
+
 export interface ParsedTablesResponse {
   success: boolean
   jurisdiction: string
@@ -37,18 +39,11 @@ const TABLE_NAMES = {
 }
 
 /**
- * Detect if running in static export mode
- */
-function isStaticMode(): boolean {
-  return typeof window !== 'undefined' && window.location.pathname.includes('/AILAWFORBEAUTY')
-}
-
-/**
- * Get base path for data files
+ * Base path for data files: the Next.js basePath applies in every mode,
+ * including `next dev`, so it must not depend on NODE_ENV.
  */
 function getBasePath(): string {
-  if (typeof window === 'undefined') return ''
-  return process.env.NODE_ENV === 'production' ? '/AILAWFORBEAUTY' : ''
+  return BASE_PATH
 }
 
 /**

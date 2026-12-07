@@ -40,6 +40,21 @@ export default function UploadSection({ onResultsChange }: UploadSectionProps) {
   const parseFile = async (file: File): Promise<any[]> => {
     const extension = file.name.split('.').pop()?.toLowerCase()
 
+    // A blank cell must stay unknown (undefined), never 0: the checker asks for
+    // the missing value, whereas 0 passes every concentration limit.
+    const CONCENTRATION_KEYS = ['%', 'percentage', 'concentration', 'Concentration']
+    const parseConcentration = (row: Record<string, unknown>): number | undefined => {
+      const key = CONCENTRATION_KEYS.find(k => row[k] !== undefined && row[k] !== null && String(row[k]).trim() !== '')
+      if (!key) return undefined
+      const raw = String(row[key]).trim()
+      const value = Number(raw.replace(/%$/, '').trim().replace(',', '.'))
+      if (!Number.isFinite(value)) {
+        console.warn(`Unreadable concentration "${raw}" for ${row['INCI NAME'] ?? row.name}`)
+        return undefined
+      }
+      return value
+    }
+
     if (extension === 'csv') {
       return new Promise((resolve, reject) => {
         Papa.parse(file, {
@@ -51,10 +66,7 @@ export default function UploadSection({ onResultsChange }: UploadSectionProps) {
               const name = row['INCI NAME'] || row['INCI name'] || row['INCI'] ||
                           row.ingredient_name || row.name || row.Ingredient
 
-              // 支持 % 符號的欄位名稱
-              const concentration = parseFloat(
-                row['%'] || row.percentage || row.concentration || row.Concentration || 0
-              )
+              const concentration = parseConcentration(row)
 
               // 支持 Function 欄位
               const role = row['Function'] || row.function || row.role || row.Role || ''
@@ -84,16 +96,16 @@ export default function UploadSection({ onResultsChange }: UploadSectionProps) {
       const workbook = XLSX.read(buffer)
       const sheetName = workbook.SheetNames[0]
       const sheet = workbook.Sheets[sheetName]
-      const data = XLSX.utils.sheet_to_json(sheet)
+      // raw:false yields the displayed text, so a cell formatted "2.00%" arrives as
+      // "2.00%" (parsed to 2) instead of the fraction 0.02
+      const data = XLSX.utils.sheet_to_json(sheet, { raw: false })
 
       const ingredients = data.map((row: any) => {
         // 支持多種欄位名稱格式
         const name = row['INCI NAME'] || row['INCI name'] || row['INCI'] ||
                     row.ingredient_name || row.name || row.Ingredient
 
-        const concentration = parseFloat(
-          row['%'] || row.percentage || row.concentration || row.Concentration || 0
-        )
+        const concentration = parseConcentration(row)
 
         const role = row['Function'] || row.function || row.role || row.Role || ''
         const casNo = row['CAS.No.'] || row['CAS No'] || row['CAS'] || row.cas_no || ''

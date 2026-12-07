@@ -86,7 +86,8 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
   }
 
   const exportToCSV = () => {
-    let csv = 'Ingredient,'+jurisdictions.join(',')+'\n'
+    const quote = (value: string) => `"${String(value).replace(/"/g, '""')}"`
+    let csv = ['Ingredient', ...jurisdictions].map(quote).join(',') + '\n'
 
     allIngredients.forEach(ingredient => {
       const row = [ingredient]
@@ -99,7 +100,7 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
         row.push(ingredientResult?.status || 'N/A')
       })
 
-      csv += row.join(',') + '\n'
+      csv += row.map(quote).join(',') + '\n'
     })
 
     const blob = new Blob([csv], { type: 'text/csv' })
