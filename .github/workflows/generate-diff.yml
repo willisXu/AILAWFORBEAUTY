@@ -44,12 +44,18 @@ jobs:
         id: diff
         env:
           REQUESTED: ${{ github.event.inputs.jurisdiction }}
+          BEFORE: ${{ github.event.before }}
         run: |
-          # Jurisdictions to diff: the dispatch input, or whatever the push changed under data/rules
+          # Jurisdictions to diff: the dispatch input, or whatever the push changed under
+          # data/rules. The paths filter looks at the whole push (before..sha), so compare
+          # the same range, not only the tip commit.
           if [ -n "$REQUESTED" ]; then
             JURISDICTIONS="$REQUESTED"
           else
-            CHANGED_FILES=$(git diff --name-only HEAD~1 HEAD -- 'data/rules/*/*.json' || true)
+            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] || ! git cat-file -e "$BEFORE" 2>/dev/null; then
+              BEFORE="HEAD~1"
+            fi
+            CHANGED_FILES=$(git diff --name-only "$BEFORE" HEAD -- 'data/rules/*/*.json' || true)
             JURISDICTIONS=$(echo "$CHANGED_FILES" | sed -n 's|data/rules/\([^/]*\)/.*|\1|p' | sort -u | tr '\n' ' ')
           fi
 
@@ -90,7 +96,11 @@ jobs:
           if git diff --staged --quiet; then
             echo "No diff changes to commit"
             echo "committed=false" >> "$GITHUB_OUTPUT"
+            echo "notified=" >> "$GITHUB_OUTPUT"
           else
+            # only jurisdictions whose diff files were actually (re)written get a notification
+            NOTIFIED=$(git diff --staged --name-only -- data/diff | sed -n 's|data/diff/\([^/]*\)/.*|\1|p' | sort -u | tr '\n' ' ')
+            echo "notified=$NOTIFIED" >> "$GITHUB_OUTPUT"
             git commit \
               -m "chore: Generate regulation diffs [skip ci]" \
               -m "Automated diff generation for regulation changes" \
@@ -105,13 +115,13 @@ jobs:
         if: steps.commit.outputs.committed == 'true'
         uses: actions/github-script@v7
         env:
-          JURISDICTIONS: ${{ steps.diff.outputs.jurisdictions }}
+          JURISDICTIONS: ${{ steps.commit.outputs.notified }}
         with:
           script: |
             const fs = require('fs');
             const path = require('path');
 
-            // Only the jurisdictions diffed in this run
+            // Only the jurisdictions whose diff files were written in this run
             const diffDir = path.join(process.cwd(), 'data', 'diff');
             const jurisdictions = (process.env.JURISDICTIONS || '').split(/\s+/).filter(Boolean)
               .filter(j => fs.existsSync(path.join(diffDir, j)));

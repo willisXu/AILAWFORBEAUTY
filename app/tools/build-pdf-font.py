@@ -103,7 +103,9 @@ def build(source: Path) -> None:
     font = TTFont(str(source))
     if "fvar" in font:
         # The default instance of the variable font is Thin (wght=100).
-        font = instancer.instantiateVariableFont(font, {"wght": 400}, inplace=True)
+        # updateFontNames: otherwise the instance keeps the default (Thin) name table and
+        # jsPDF writes /BaseFont /NotoSansTC-Thin into every exported PDF
+        font = instancer.instantiateVariableFont(font, {"wght": 400}, inplace=True, updateFontNames=True)
 
     codepoints = wanted_codepoints()
     cmap = font.getBestCmap()

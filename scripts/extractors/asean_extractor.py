@@ -31,7 +31,7 @@ import re
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
-from .base_extractor import BasePDFExtractor
+from .base_extractor import BasePDFExtractor, json_equal_ignoring_timestamps
 
 SOURCE_URL = "https://file.go.gov.sg/annexes-of-the-asean-cosmetic-directive.pdf"
 
@@ -899,6 +899,11 @@ class ASEANExtractor(BasePDFExtractor):
         rules_dir = Path("data/rules") / self.jurisdiction
         rules_dir.mkdir(parents=True, exist_ok=True)
         rules_path = rules_dir / "latest.json"
+        # Keep an identical file (only fetched_at would move) so the extract workflow
+        # does not commit timestamp noise and its rebase stays clean
+        if rules_path.exists() and json_equal_ignoring_timestamps(rules_path, rules):
+            print(f"✓ 法規檔內容未變，保留: {rules_path} ({len(clauses)} banned clauses)")
+            return rules_path
         with open(rules_path, "w", encoding="utf-8") as handle:
             json.dump(rules, handle, ensure_ascii=False, indent=2)
         print(f"✓ 已重建法規檔: {rules_path} ({len(clauses)} banned clauses)")

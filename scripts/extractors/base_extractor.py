@@ -31,6 +31,30 @@ def _is_cjk(char: str) -> bool:
             or 0xFF00 <= code <= 0xFFEF)
 
 
+# Keys that only record when a file was produced; two files that differ in
+# nothing else carry the same data.
+TIMESTAMP_KEYS = frozenset({"extracted_at", "generated_at", "fetched_at", "timestamp", "run_at"})
+
+
+def strip_timestamps(value: Any) -> Any:
+    """A copy of a JSON value without its timestamp keys, at any depth."""
+    if isinstance(value, dict):
+        return {k: strip_timestamps(v) for k, v in value.items() if k not in TIMESTAMP_KEYS}
+    if isinstance(value, list):
+        return [strip_timestamps(v) for v in value]
+    return value
+
+
+def json_equal_ignoring_timestamps(path: Path, data: Any) -> bool:
+    """True when the JSON file at `path` holds `data` apart from timestamp keys."""
+    try:
+        with open(path, "r", encoding="utf-8") as handle:
+            existing = json.load(handle)
+    except (OSError, ValueError):
+        return False
+    return strip_timestamps(existing) == strip_timestamps(data)
+
+
 class BasePDFExtractor(ABC):
     """PDF提取器基類"""
 
@@ -468,6 +492,12 @@ class BasePDFExtractor(ABC):
             filename: 文件名
         """
         output_path = self.output_dir / filename
+
+        # The extract workflow commits whatever changed; a run that only moved the
+        # timestamps must not produce a commit, so an otherwise identical file is kept.
+        if output_path.exists() and json_equal_ignoring_timestamps(output_path, data):
+            print(f"✓ 內容未變，保留: {output_path}")
+            return
 
         with open(output_path, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=2)

@@ -71,10 +71,10 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          # 添加提取的數據
-          git add data/extracted/
+          # 添加提取的數據（ASEAN 擷取器同時重建 data/rules/ASEAN/latest.json）
+          git add data/extracted/ data/rules/
 
-          # 檢查是否有變更
+          # 檢查是否有變更（擷取器只在內容改變時才改寫檔案，時間戳不算變更）
           if git diff --staged --quiet; then
             echo "沒有新的數據變更"
           else
@@ -84,8 +84,9 @@ jobs:
               -m "觸發方式: $EVENT_NAME" \
               -m "轄區: $JURISDICTIONS"
 
-            # another workflow (generate-diff) may have pushed meanwhile
-            git pull --rebase origin "$GITHUB_REF_NAME"
+            # another workflow (generate-diff) may have pushed meanwhile; --autostash
+            # keeps any unstaged leftovers from blocking the rebase
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME"
             git push
             echo "✓ 數據已推送"
           fi
