@@ -6,7 +6,7 @@
   "pdf_path": "data/raw/CA/附件4_加拿大Cosmetic Ingredient Hotlist 250228.pdf",
   "metadata": {
     "jurisdiction": "CA",
-    "extracted_at": "2026-12-07T06:23:21.402201Z",
+    "extracted_at": "2026-12-07T09:01:10.015812Z",
     "total_ingredients": 583,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
@@ -4956,6 +4956,7 @@
           "conditions_of_use": "a) Not permitted in cosmetics that contain amines or amides. b) Other cosmetics",
           "max_concentration": "b) 0.1%",
           "max_conc_percent": 0.1,
+          "min_conc_percent": 0.0,
           "warnings": "",
           "restriction": "Conditions of use: a) Not permitted in cosmetics that contain amines or amides. b) Other cosmetics | Maximum concentration permitted: b) 0.1%"
         },
@@ -4970,6 +4971,7 @@
           "conditions_of_use": "a) Not permitted in cosmetics that contain amines or amides. b) Other cosmetics",
           "max_concentration": "b) 0.1%",
           "max_conc_percent": 0.1,
+          "min_conc_percent": 0.0,
           "warnings": "",
           "restriction": "Conditions of use: a) Not permitted in cosmetics that contain amines or amides. b) Other cosmetics | Maximum concentration permitted: b) 0.1%"
         },
@@ -5071,6 +5073,7 @@
           "conditions_of_use": "a) Deodorants and antiperspirants containing aluminum chloride are not permitted in aerosol dispensers. b) Not permitted in combination with aluminum chlorohydrate or its associated complexes or aluminum zirconium complexes c) Deodorants and antiperspirants containing aluminum chloride must be in the form of an aqueous solution.",
           "max_concentration": "c) 15% calculated as aluminum chloride hexahydrate",
           "max_conc_percent": 15.0,
+          "min_conc_percent": 0.0,
           "warnings": "c) “\"Discontinue use if rash or irritation occurs.\"” “\"Do not use on broken skin.\"”",
           "restriction": "Conditions of use: a) Deodorants and antiperspirants containing aluminum chloride are not permitted in aerosol dispensers. b) Not permitted in combination with aluminum chlorohydrate or its associated complexes or aluminum zirconium complexes c) Deodorants and antiperspirants containing aluminum chloride must be in the form of an aqueous solution. | Maximum concentration permitted: c) 15% calculated as aluminum chloride hexahydrate | Warnings: c) “\"Discontinue use if rash or irritation occurs.\"” “\"Do not use on broken skin.\"”"
         },
@@ -5096,6 +5099,7 @@
           "conditions_of_use": "a) Not permitted in combination with aluminum chloride, other aluminum chlorohydrate complexes or aluminum zirconium complexes. b) Deodorants and antiperspirants c) Deodorants and antiperspirants in aerosol dispensers",
           "max_concentration": "b,c) 25% (calculated as the anhydrous form).",
           "max_conc_percent": 25.0,
+          "min_conc_percent": 0.0,
           "warnings": "b) “\"Discontinue use if rash or irritation occurs.\"” “\"Do not use on broken skin.\"” broken skin.\"” “\"Keep away from face to avoid inhalation and spraying in the eyes.\"” “\"Keep out of reach of children.\"”",
           "restriction": "Conditions of use: a) Not permitted in combination with aluminum chloride, other aluminum chlorohydrate complexes or aluminum zirconium complexes. b) Deodorants and antiperspirants c) Deodorants and antiperspirants in aerosol dispensers | Maximum concentration permitted: b,c) 25% (calculated as the anhydrous form). | Warnings: b) “\"Discontinue use if rash or irritation occurs.\"” “\"Do not use on broken skin.\"” broken skin.\"” “\"Keep away from face to avoid inhalation and spraying in the eyes.\"” “\"Keep out of reach of children.\"”"
         },
@@ -5122,6 +5126,7 @@
           "conditions_of_use": "a) Not permitted in deodorants and antiperspirants in aerosol dispensers. b) Not permitted in combination with aluminum chloride, aluminum chlorohydrate or its associated complexes or other aluminum zirconium complexes. c) Other cosmetics",
           "max_concentration": "c) 20% (calculated as the anhydrous form)",
           "max_conc_percent": 20.0,
+          "min_conc_percent": 0.0,
           "warnings": "c) “\"Discontinue use if rash or irritation occurs.\"” “\"Do not use on broken skin.\"”",
           "restriction": "Conditions of use: a) Not permitted in deodorants and antiperspirants in aerosol dispensers. b) Not permitted in combination with aluminum chloride, aluminum chlorohydrate or its associated complexes or other aluminum zirconium complexes. c) Other cosmetics | Maximum concentration permitted: c) 20% (calculated as the anhydrous form) | Warnings: c) “\"Discontinue use if rash or irritation occurs.\"” “\"Do not use on broken skin.\"”"
         },
@@ -5187,7 +5192,7 @@
           "conditions_of_use": "a) Not permitted in products to be applied to mucous membranes. b) Leave-on products c) Rinse-off products",
           "max_concentration": "b) 0.2% c) 0.3%",
           "max_conc_percent": 0.3,
-          "min_conc_percent": 0.2,
+          "min_conc_percent": 0.0,
           "warnings": "",
           "restriction": "Conditions of use: a) Not permitted in products to be applied to mucous membranes. b) Leave-on products c) Rinse-off products | Maximum concentration permitted: b) 0.2% c) 0.3%"
         },
@@ -5574,7 +5579,7 @@
           "conditions_of_use": "a) Not permitted in aerosol products. b) Non-aerosol products that release formaldehyde vapours when used according to directions. c) Oral products d) Non-oral products as a preservative e) Nail hardeners, must be sold with nail shields and directions for use.",
           "max_concentration": "b) 0.01% c) 0.1% d) 0.2% e) 5.0%",
           "max_conc_percent": 5.0,
-          "min_conc_percent": 0.01,
+          "min_conc_percent": 0.0,
           "warnings": "e) “\"This product contains formaldehyde which has the potential to cause skin sensitivity.\"”",
           "restriction": "Conditions of use: a) Not permitted in aerosol products. b) Non-aerosol products that release formaldehyde vapours when used according to directions. c) Oral products d) Non-oral products as a preservative e) Nail hardeners, must be sold with nail shields and directions for use. | Maximum concentration permitted: b) 0.01% c) 0.1% d) 0.2% e) 5.0% | Warnings: e) “\"This product contains formaldehyde which has the potential to cause skin sensitivity.\"”"
         },
@@ -5729,6 +5734,7 @@
           "conditions_of_use": "a) Not permitted in cosmetics intended to be used on or around mucosal membranes such as eyes, mouth or nose b) Other cosmetics",
           "max_concentration": "0.1%",
           "max_conc_percent": 0.1,
+          "min_conc_percent": 0.0,
           "warnings": "\"Do not use in the area of the eye, mouth or nose\"",
           "restriction": "Conditions of use: a) Not permitted in cosmetics intended to be used on or around mucosal membranes such as eyes, mouth or nose b) Other cosmetics | Maximum concentration permitted: 0.1% | Warnings: \"Do not use in the area of the eye, mouth or nose\""
         },
@@ -5871,6 +5877,7 @@
           "conditions_of_use": "a) Not permitted in leave-on products. b) Rinse-off products Note: If MI is present in a formulation with Methylisothiazolinone /Methylchloroisothiazolinone (MI/MCI) in combination, the cumulative, total concentration of MI and MI/MCI may not exceed 0.0015%.",
           "max_concentration": "b) 0.0015%",
           "max_conc_percent": 0.0015,
+          "min_conc_percent": 0.0,
           "warnings": "",
           "restriction": "Conditions of use: a) Not permitted in leave-on products. b) Rinse-off products Note: If MI is present in a formulation with Methylisothiazolinone /Methylchloroisothiazolinone (MI/MCI) in combination, the cumulative, total concentration of MI and MI/MCI may not exceed 0.0015%. | Maximum concentration permitted: b) 0.0015%"
         },
@@ -5886,6 +5893,7 @@
           "conditions_of_use": "a) Not permitted in leave-on products. b) Rinse-off products Note: MCI is only permitted when present in combination with MI. If MI/MCI is present in a formulation with MI alone, the cumulative, total concentration of MI/MCI and MI may not exceed 0.0015%.",
           "max_concentration": "b) 0.0015%",
           "max_conc_percent": 0.0015,
+          "min_conc_percent": 0.0,
           "warnings": "",
           "restriction": "Conditions of use: a) Not permitted in leave-on products. b) Rinse-off products Note: MCI is only permitted when present in combination with MI. If MI/MCI is present in a formulation with MI alone, the cumulative, total concentration of MI/MCI and MI may not exceed 0.0015%. | Maximum concentration permitted: b) 0.0015%"
         },
@@ -5901,6 +5909,7 @@
           "conditions_of_use": "a) Not permitted in cosmetics intended to be used on or around mucosal membranes such as eyes, mouth or nose b) Other cosmetics",
           "max_concentration": "0.1%",
           "max_conc_percent": 0.1,
+          "min_conc_percent": 0.0,
           "warnings": "\"Do not use in the area of the eye, mouth or nose\"",
           "restriction": "Conditions of use: a) Not permitted in cosmetics intended to be used on or around mucosal membranes such as eyes, mouth or nose b) Other cosmetics | Maximum concentration permitted: 0.1% | Warnings: \"Do not use in the area of the eye, mouth or nose\""
         },
@@ -5915,6 +5924,7 @@
           "conditions_of_use": "a) Not permitted in cosmetics intended to be used on or around mucosal membranes such as eyes, mouth or nose b) Other cosmetics",
           "max_concentration": "0.1%",
           "max_conc_percent": 0.1,
+          "min_conc_percent": 0.0,
           "warnings": "\"Do not use in the area of the eye, mouth or nose\"",
           "restriction": "Conditions of use: a) Not permitted in cosmetics intended to be used on or around mucosal membranes such as eyes, mouth or nose b) Other cosmetics | Maximum concentration permitted: 0.1% | Warnings: \"Do not use in the area of the eye, mouth or nose\""
         },
@@ -5934,6 +5944,7 @@
           "conditions_of_use": "a) Not permitted for use in products intended for application to the genital area b) Oral products containing peroxides or peroxide-generating compounds Manufacturers should have the following information on hand as it may be requested by Health Canada: A laboratory report providing pH of the product as applied to tooth or teeth. Section 13 of the Cosmetic Regulations requires that the pH is greater than or equal to 4.0 Product labelling indicating the directions of use and cautionary statements. If an oral cosmetic contains more than 3% hydrogen peroxide (or equivalent), notifiers must submit a clinical study to demonstrate the salivary peroxide levels do not exceed 3% during the use of the product as per the directions of use. Note: Be aware of the conversion factor between hydrogen peroxide and other peroxide-generating compounds. For example, 10% carbamide (urea) peroxide is approximately equivalent to 3% hydrogen peroxide c) Products for use on eyelashes or eyebrows must be sold for professional use only d) Hair products e) Other cosmetics",
           "max_concentration": "c) 10% d) 10% (as applied)",
           "max_conc_percent": 10.0,
+          "min_conc_percent": 0.0,
           "warnings": "\"Avoid direct contact of the active surface of the tooth whitening product with the gums and/or salivary flow\" rinse immediately with plenty of water and seek medical attention\"",
           "restriction": "Conditions of use: a) Not permitted for use in products intended for application to the genital area b) Oral products containing peroxides or peroxide-generating compounds Manufacturers should have the following information on hand as it may be requested by Health Canada: A laboratory report providing pH of the product as applied to tooth or teeth. Section 13 of the Cosmetic Regulations requires that the pH is greater than or equal to 4.0 Product labelling indicating the directions of use and cautionary statements. If an oral cosmetic contains more than 3% hydrogen peroxide (or equivalent), notifiers must submit a clinical study to demonstrate the salivary peroxide levels do not exceed 3% during the use of the product as per the directions of use. Note: Be aware of the conversion factor between hydrogen peroxide and other peroxide-generating compounds. For example, 10% carbamide (urea) peroxide is approximately equivalent to 3% hydrogen peroxide c) Products for use on eyelashes or eyebrows must be sold for professional use only d) Hair products e) Other cosmetics | Maximum concentration permitted: c) 10% d) 10% (as applied) | Warnings: \"Avoid direct contact of the active surface of the tooth whitening product with the gums and/or salivary flow\" rinse immediately with plenty of water and seek medical attention\""
         },
@@ -5990,6 +6001,7 @@
           "conditions_of_use": "a) Not permitted in products intended for use on the skin. Additionally see \"Coal tar dye\". b) Oxidative hair dyes",
           "max_concentration": "b) 3% after dilution with an oxidizer",
           "max_conc_percent": 3.0,
+          "min_conc_percent": 0.0,
           "warnings": "dyeing eyebrows or eyelashes as severe inflammation of the eye or even blindness may result.",
           "restriction": "Conditions of use: a) Not permitted in products intended for use on the skin. Additionally see \"Coal tar dye\". b) Oxidative hair dyes | Maximum concentration permitted: b) 3% after dilution with an oxidizer | Warnings: dyeing eyebrows or eyelashes as severe inflammation of the eye or even blindness may result."
         },
@@ -6150,7 +6162,7 @@
           "conditions_of_use": "a) Not permitted in aerosol products. b) Depilatory products c) Other cosmetics",
           "max_concentration": "b) 3.5% strontium c) 6.6% in salt, or 2.1% elemental strontium, whichever represents the smallest amount of strontium (depending on the salt).",
           "max_conc_percent": 6.6,
-          "min_conc_percent": 2.1,
+          "min_conc_percent": 0.0,
           "warnings": "",
           "restriction": "Conditions of use: a) Not permitted in aerosol products. b) Depilatory products c) Other cosmetics | Maximum concentration permitted: b) 3.5% strontium c) 6.6% in salt, or 2.1% elemental strontium, whichever represents the smallest amount of strontium (depending on the salt)."
         },
@@ -6179,7 +6191,7 @@
           "conditions_of_use": "Note: Certain products may fall under more than 1 product category and may have multiple applicable conditions Read entire entry to determine all applicable conditions a) Not permitted in products intended solely for use in the genital area of those who have ovaries b) Products that could come in contact with the genital area (for example, diapering products, body powder, bath products) c) Products in loose powder form that may be used for diapering d) Other products in loose powder form intended for use on the face or body e) Other products in loose powder form (for example, dry shampoo, foot powder) f) Other cosmetics",
           "max_concentration": "c) 51% d) 77%",
           "max_conc_percent": 77.0,
-          "min_conc_percent": 51.0,
+          "min_conc_percent": 0.0,
           "warnings": "b) \"Do not use in the genital area of those who have ovaries\"",
           "restriction": "Conditions of use: Note: Certain products may fall under more than 1 product category and may have multiple applicable conditions Read entire entry to determine all applicable conditions a) Not permitted in products intended solely for use in the genital area of those who have ovaries b) Products that could come in contact with the genital area (for example, diapering products, body powder, bath products) c) Products in loose powder form that may be used for diapering d) Other products in loose powder form intended for use on the face or body e) Other products in loose powder form (for example, dry shampoo, foot powder) f) Other cosmetics | Maximum concentration permitted: c) 51% d) 77% | Warnings: b) \"Do not use in the genital area of those who have ovaries\""
         },

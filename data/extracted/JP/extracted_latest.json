@@ -6,7 +6,7 @@
   "pdf_path": "data/raw/JP/附件2-1_日本Standards for Cosmetic Products 010401.pdf",
   "metadata": {
     "jurisdiction": "JP",
-    "extracted_at": "2026-12-07T06:23:15.673234Z",
+    "extracted_at": "2026-12-07T09:01:06.991255Z",
     "total_ingredients": 130,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
@@ -229,7 +229,8 @@
           "max_amount": "0.01 / 0.01 / ",
           "max_conc_percent": 0.01,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.01 g/100 g; Cosmetics not used for mucosa, leave-on: 0.01 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "restricted"
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Ubidecarenone",
@@ -237,7 +238,8 @@
           "max_amount": "0.03 / 0.03 / ",
           "max_conc_percent": 0.03,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.03 g/100 g; Cosmetics not used for mucosa, leave-on: 0.03 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "restricted"
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Aluminum chlorhydroxy allantoinate",
@@ -284,7 +286,7 @@
           "cas_no": null,
           "max_amount": "0.50 g; 0.30g",
           "max_conc_percent": 0.5,
-          "conditions": "Cosmetics to be washed away immediately after use such as soap or shampoo: 0.50 g/100 g; Cosmetics other than those washed away immediately after use such as soap or shampoo: 0.30 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics to be washed away immediately after use such as soap or shampoo: 0.50 g/100 g; Cosmetics other than those washed away immediately after use such as soap or shampoo: 0.30 g/100 g",
           "list_type": "restricted",
           "min_conc_percent": 0.3
         },
@@ -318,7 +320,8 @@
           "max_amount": "Prohibited; 0.50 g",
           "max_conc_percent": 0.5,
           "conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: prohibited; Toothpaste: 0.50 g/100 g",
-          "list_type": "restricted"
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Cysteamine Hydrochloride",
@@ -326,7 +329,8 @@
           "max_amount": "8.63g; Prohibited",
           "max_conc_percent": 8.63,
           "conditions": "Hair setting agent to be washed away used in only hair.: 8.63 g/100 g; Cosmetics other than hair setting agent to be washed away used in only hair.: prohibited",
-          "list_type": "restricted"
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Estradiol, estrone and ethinylestradiol",
@@ -342,7 +346,8 @@
           "max_amount": "0.010 g; Prohibited",
           "max_conc_percent": 0.01,
           "conditions": "Cosmetics used in only cephalic part: 0.010 g/100 g; Cosmetics other than those used only in cephalic part: prohibited",
-          "list_type": "restricted"
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Diethylene glycol",
@@ -358,7 +363,8 @@
           "max_amount": "0.76 g ( limited not to greater than 1/2 amount of beewax and white beewax); Prohibited",
           "max_conc_percent": 0.76,
           "conditions": "Compounds to be used with the purpose of emulsifying beewax or white beewax: 0.76 g/100 g ( limited not to greater than 1/2 amount of beewax and white beewax); Compounds to be used for purposes other than emulsifying beewax or white beewax: prohibited",
-          "list_type": "restricted"
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
         }
       ],
       "extraction_status": "completed"
@@ -505,7 +511,8 @@
           "max_amount": "1.0 / 1.0 / ",
           "max_conc_percent": 1.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 1.0 g/100 g; Cosmetics not used for mucosa, leave-on: 1.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Pantothenyl ethylether benzoate",
@@ -528,7 +535,7 @@
           "cas_no": null,
           "max_amount": "5.0 / 1.0 / 0.010",
           "max_conc_percent": 5.0,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 5.0 g/100 g; Cosmetics not used for mucosa, leave-on: 1.0 g/100 g; Cosmetics that may be used for mucosa: 0.010 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 5.0 g/100 g; Cosmetics not used for mucosa, leave-on: 1.0 g/100 g; Cosmetics that may be used for mucosa: 0.010 g/100 g",
           "list_type": "preservative",
           "min_conc_percent": 0.01
         },
@@ -545,16 +552,16 @@
           "cas_no": null,
           "max_amount": "0.50 / 0.20 / ",
           "max_conc_percent": 0.5,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.50 g/100 g; Cosmetics not used for mucosa, leave-on: 0.20 g/100 g; Cosmetics that may be used for mucosa: prohibited (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.50 g/100 g; Cosmetics not used for mucosa, leave-on: 0.20 g/100 g; Cosmetics that may be used for mucosa: prohibited",
           "list_type": "preservative",
-          "min_conc_percent": 0.2
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Chlorhexidine hydrochloride",
           "cas_no": null,
           "max_amount": "0.10 / 0.10 / 0.0010",
           "max_conc_percent": 0.1,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.10 g/100 g; Cosmetics that may be used for mucosa: 0.0010 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.10 g/100 g; Cosmetics that may be used for mucosa: 0.0010 g/100 g",
           "list_type": "preservative",
           "min_conc_percent": 0.001
         },
@@ -572,7 +579,8 @@
           "max_amount": "0.15 / 0.15 / ",
           "max_conc_percent": 0.15,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.15 g/100 g; Cosmetics not used for mucosa, leave-on: 0.15 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Silver-Copper Zeolite",
@@ -580,7 +588,8 @@
           "max_amount": "0.5 / 0.5 / ",
           "max_conc_percent": 0.5,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.5 g/100 g; Cosmetics not used for mucosa, leave-on: 0.5 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Chlorhexidine gluconate",
@@ -596,23 +605,24 @@
           "max_amount": "0.010 / 0.010 / ",
           "max_conc_percent": 0.01,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.010 g/100 g; Cosmetics not used for mucosa, leave-on: 0.010 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Chloramine T",
           "cas_no": null,
           "max_amount": "0.30 / 0.10 / ",
           "max_conc_percent": 0.3,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: 0.10 g/100 g; Cosmetics that may be used for mucosa: prohibited (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: 0.10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
           "list_type": "preservative",
-          "min_conc_percent": 0.1
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Chlorxylenol",
           "cas_no": null,
           "max_amount": "0.30 / 0.20 / 0.20",
           "max_conc_percent": 0.3,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: 0.20 g/100 g; Cosmetics that may be used for mucosa: 0.20 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: 0.20 g/100 g; Cosmetics that may be used for mucosa: 0.20 g/100 g",
           "list_type": "preservative",
           "min_conc_percent": 0.2
         },
@@ -622,14 +632,15 @@
           "max_amount": "0.30 / 0.30 / ",
           "max_conc_percent": 0.3,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: 0.30 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Chlorhexidine",
           "cas_no": null,
           "max_amount": "0.10 / 0.050 / 0.050",
           "max_conc_percent": 0.1,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.050 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.050 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g",
           "list_type": "preservative",
           "min_conc_percent": 0.05
         },
@@ -639,7 +650,8 @@
           "max_amount": "0.30 /  / ",
           "max_conc_percent": 0.3,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: prohibited; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Alkylisoquinolinium bromide",
@@ -655,7 +667,8 @@
           "max_amount": "0.80 / 0.80 / ",
           "max_conc_percent": 0.8,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.80 g/100 g; Cosmetics not used for mucosa, leave-on: 0.80 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Thymol",
@@ -679,7 +692,8 @@
           "max_amount": "0.25 / 0.25 / ",
           "max_conc_percent": 0.25,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.25 g/100 g; Cosmetics not used for mucosa, leave-on: 0.25 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Halocarban",
@@ -702,7 +716,7 @@
           "cas_no": null,
           "max_amount": "0.10 / 0.010 / 0.010",
           "max_conc_percent": 0.1,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.010 g/100 g; Cosmetics that may be used for mucosa: 0.010 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.010 g/100 g; Cosmetics that may be used for mucosa: 0.010 g/100 g",
           "list_type": "preservative",
           "min_conc_percent": 0.01
         },
@@ -712,7 +726,8 @@
           "max_amount": "0.05 / 0.05 / ",
           "max_conc_percent": 0.05,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.05 g/100 g; Cosmetics not used for mucosa, leave-on: 0.05 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Iodopropynyl butylcarbamate",
@@ -736,7 +751,8 @@
           "max_amount": "0.01 / 0.01 / ",
           "max_conc_percent": 0.01,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.01 g/100 g; Cosmetics not used for mucosa, leave-on: 0.01 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Methylchloro isothiazolinone and methyl isothiazolinone solution",
@@ -744,7 +760,8 @@
           "max_amount": "0.10 /  / ",
           "max_conc_percent": 0.1,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: prohibited; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "N,N”-Methylenebis[N’-(3-hydroxymethyl-2,5-dioxo-4-imidazolidinyl)urea]",
@@ -752,7 +769,8 @@
           "max_amount": "0.30 /  / ",
           "max_conc_percent": 0.3,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: prohibited; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "p-Dimethylaminostyryl heptyl methyl thiazolium iodide",
@@ -760,7 +778,8 @@
           "max_amount": "0.0015 / 0.0015 / ",
           "max_conc_percent": 0.0015,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 0.0015 g/100 g; Cosmetics not used for mucosa, leave-on: 0.0015 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "preservative"
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
         }
       ],
       "extraction_status": "completed"
@@ -827,14 +846,15 @@
           "max_amount": "5.0 / 5.0 / ",
           "max_conc_percent": 5.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 5.0 g/100 g; Cosmetics not used for mucosa, leave-on: 5.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Octyl salicylate",
           "cas_no": null,
           "max_amount": "10 / 10 / 5.0",
           "max_conc_percent": 10.0,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 5.0 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 5.0 g/100 g",
           "list_type": "uv_filter",
           "min_conc_percent": 5.0
         },
@@ -844,7 +864,8 @@
           "max_amount": "10 / 10 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "2-[4-(diethylamino)-2-hydroxybenzyl] benzoic acid hexylester",
@@ -852,7 +873,8 @@
           "max_amount": "10.0 / 10.0 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10.0 g/100 g; Cosmetics not used for mucosa, leave-on: 10.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Cinoxate",
@@ -868,7 +890,8 @@
           "max_amount": "10 / 10 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Sodium dihydroxydimethoxybenzophenone disulfonate",
@@ -876,7 +899,8 @@
           "max_amount": "10 / 10 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Dihydroxybenzophenone",
@@ -884,7 +908,8 @@
           "max_amount": "10 / 10 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Dimethicodiethyl-benzal malonate",
@@ -900,7 +925,8 @@
           "max_amount": "7.0 / 7.0 / ",
           "max_conc_percent": 7.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 7.0 g/100 g; Cosmetics not used for mucosa, leave-on: 7.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Dimethoxybenzylidenedioxo-imidazolidine 2-ethylhexyl propionate",
@@ -908,14 +934,15 @@
           "max_amount": "3.0 / 3.0 / ",
           "max_conc_percent": 3.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 3.0 g/100 g; Cosmetics not used for mucosa, leave-on: 3.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Tetrahydroxybenzophenone",
           "cas_no": null,
           "max_amount": "10 / 10 / 0.050",
           "max_conc_percent": 10.0,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g",
           "list_type": "uv_filter",
           "min_conc_percent": 0.05
         },
@@ -925,7 +952,8 @@
           "max_amount": "10 / 10 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "2,4,6-Tris [4-(2-ethylhexyloxycarbonyl) anilino] -1,3,5-triazine",
@@ -933,14 +961,15 @@
           "max_amount": "5.0 / 5.0 / ",
           "max_conc_percent": 5.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 5.0 g/100 g; Cosmetics not used for mucosa, leave-on: 5.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Methylbis(trimethylsiloxy)silyl isopentyl trimethoxycinnamonate",
           "cas_no": null,
           "max_amount": "7.5 / 7.5 / 2.5",
           "max_conc_percent": 7.5,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 7.5 g/100 g; Cosmetics not used for mucosa, leave-on: 7.5 g/100 g; Cosmetics that may be used for mucosa: 2.5 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 7.5 g/100 g; Cosmetics not used for mucosa, leave-on: 7.5 g/100 g; Cosmetics that may be used for mucosa: 2.5 g/100 g",
           "list_type": "uv_filter",
           "min_conc_percent": 2.5
         },
@@ -950,7 +979,8 @@
           "max_amount": "15.0 / 15.0 / ",
           "max_conc_percent": 15.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 15.0 g/100 g; Cosmetics not used for mucosa, leave-on: 15.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Amyl p-dimethylaminobenzoate",
@@ -958,14 +988,15 @@
           "max_amount": "10 / 10 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "2-Ethylhexyl p-dimethylaminobenzoate",
           "cas_no": null,
           "max_amount": "10 / 10 / 7.0",
           "max_conc_percent": 10.0,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 7.0 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 7.0 g/100 g",
           "list_type": "uv_filter",
           "min_conc_percent": 7.0
         },
@@ -975,14 +1006,15 @@
           "max_amount": "10 / 10 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "2-Ethylhexyl p-methoxycinnamate",
           "cas_no": null,
           "max_amount": "20 / 20 / 8.0",
           "max_conc_percent": 20.0,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 20 g/100 g; Cosmetics not used for mucosa, leave-on: 20 g/100 g; Cosmetics that may be used for mucosa: 8.0 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 20 g/100 g; Cosmetics not used for mucosa, leave-on: 20 g/100 g; Cosmetics that may be used for mucosa: 8.0 g/100 g",
           "list_type": "uv_filter",
           "min_conc_percent": 8.0
         },
@@ -992,7 +1024,8 @@
           "max_amount": "3.0 / 3.0 / ",
           "max_conc_percent": 3.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 3.0 g/100 g; Cosmetics not used for mucosa, leave-on: 3.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "2-Hydroxy-4-methoxybenzophenone",
@@ -1007,7 +1040,7 @@
           "cas_no": null,
           "max_amount": "10(*3) / 10(*3) / 0.10(*3)",
           "max_conc_percent": 10.0,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.10 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.10 g/100 g",
           "list_type": "uv_filter",
           "min_conc_percent": 0.1
         },
@@ -1016,7 +1049,7 @@
           "cas_no": null,
           "max_amount": "10 / 10 / 1.0",
           "max_conc_percent": 10.0,
-          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 1.0 g/100 g (Max_Conc_Percent = least restrictive type, Min_Conc_Percent = strictest; check the type-specific limit)",
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 1.0 g/100 g",
           "list_type": "uv_filter",
           "min_conc_percent": 1.0
         },
@@ -1026,7 +1059,8 @@
           "max_amount": "3.0 / 3.0 / ",
           "max_conc_percent": 3.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 3.0 g/100 g; Cosmetics not used for mucosa, leave-on: 3.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "Ferulic acid",
@@ -1034,7 +1068,8 @@
           "max_amount": "10 / 10 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "2,2’-methylenebis(6-(2H-benzotriazole-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol",
@@ -1042,7 +1077,8 @@
           "max_amount": "10.0 / 10.0 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10.0 g/100 g; Cosmetics not used for mucosa, leave-on: 10.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         },
         {
           "ingredient_name": "2-Methylphenyl 4-methoxycinnamate",
@@ -1050,7 +1086,8 @@
           "max_amount": "10.0 / 10.0 / ",
           "max_conc_percent": 10.0,
           "conditions": "Cosmetics not used for mucosa, rinse-off: 10.0 g/100 g; Cosmetics not used for mucosa, leave-on: 10.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
-          "list_type": "uv_filter"
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
         }
       ],
       "extraction_status": "completed"

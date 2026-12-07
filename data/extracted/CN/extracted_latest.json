@@ -5,7 +5,7 @@
   "pdf_path": "data/raw/CN/cosmetics_safety_technical_standards_2015.pdf",
   "metadata": {
     "jurisdiction": "CN",
-    "extracted_at": "2026-12-07T06:22:47.534651Z",
+    "extracted_at": "2026-12-07T09:00:50.478888Z",
     "total_ingredients": 1748,
     "extractor": "pdf_table_extractor",
     "extractor_version": "1.0.0",
@@ -11464,7 +11464,7 @@
           "scope": "(a) 氧化型染发产品(b) 烫发产品（含拉直产品）(c) 面部用自动晒黑产品(d) 体用自动晒黑产品(e) 其他产品",
           "max_concentration": "(a) 总量0.67%（以游离SO2计）(b) 总量6.7 %（以游离SO2计）(c) 总量0.45%（以游离SO2计）(d) 总量0.40%（以游离SO2计）(3) 总量 0.2%（以游离 SO2计）",
           "max_conc_percent": 6.7,
-          "min_conc_percent": 0.2,
+          "min_conc_percent": 0.4,
           "conditions": "使用范围: (a) 氧化型染发产品(b) 烫发产品（含拉直产品）(c) 面部用自动晒黑产品(d) 体用自动晒黑产品(e) 其他产品 | 最大允许浓度: (a) 总量0.67%（以游离SO2计）(b) 总量6.7 %（以游离SO2计）(c) 总量0.45%（以游离SO2计）(d) 总量0.40%（以游离SO2计）(3) 总量 0.2%（以游离 SO2计）",
           "source_table": "表3 化妝品限用組分"
         },
@@ -11577,7 +11577,6 @@
           "scope": "抑汗产品",
           "max_concentration": "总量 20%（以无水氯化羟锆铝计）总量5.4%（以锆计）",
           "max_conc_percent": 20.0,
-          "min_conc_percent": 5.4,
           "other_restrictions": "铝原子数与锆原子数之比应在 2 和 10之间; （Al+Zr）的原子数与氯原子数之比应在 0.9 和 2.1 之间; 禁用于喷雾产品",
           "label_requirements": "不得用于受刺激的或受损伤的皮肤",
           "conditions": "使用范围: 抑汗产品 | 最大允许浓度: 总量 20%（以无水氯化羟锆铝计）总量5.4%（以锆计） | 其他限制和要求: 铝原子数与锆原子数之比应在 2 和 10之间; （Al+Zr）的原子数与氯原子数之比应在 0.9 和 2.1 之间; 禁用于喷雾产品 | 标签: 不得用于受刺激的或受损伤的皮肤",
@@ -12242,8 +12241,7 @@
           "cas_no": null,
           "table": "preservatives",
           "max_concentration": "单一酯 0.4%（以酸计）；混合酯总量 0.8%（以酸计）；且其丙酯及其盐类、丁酯及其盐类之和分别不得超过0.14%（以酸计）",
-          "max_conc_percent": 0.8,
-          "min_conc_percent": 0.14,
+          "max_conc_percent": 0.4,
           "conditions": "最大允许浓度: 单一酯 0.4%（以酸计）；混合酯总量 0.8%（以酸计）；且其丙酯及其盐类、丁酯及其盐类之和分别不得超过0.14%（以酸计）",
           "source_table": "表4 化妝品準用防腐劑"
         },
