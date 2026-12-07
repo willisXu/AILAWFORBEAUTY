@@ -1,8 +1,2054 @@
 {
   "jurisdiction": "ASEAN",
   "table_type": "colorants",
-  "version": "2024-2",
-  "generated_at": "2025-11-12T10:59:40.249711",
-  "total_records": 0,
-  "records": []
+  "version": "20261207",
+  "generated_at": "2026-12-07T05:27:16.795059+00:00",
+  "total_records": 157,
+  "records": [
+    {
+      "INCI_Name": "CI 10006",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "10006",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 10020",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "10020",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 10316",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 2 (allowed in all cosmetic products except those applied in the vicinity of the eyes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "10316",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 11680",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "11680",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 11710",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "11710",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 11725",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "11725",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 11920",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "11920",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 12010",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "12010",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 12085",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products); Other limitations: 3% max. concentration in the finished products",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "12085",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 12120",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "12120",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 12370",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "12370",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 12420",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "12420",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 12480",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Brown; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "12480",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 12490",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "12490",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 12700",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "12700",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 13015",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "13015",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 14270",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "14270",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 14700",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "14700",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 14720",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "14720",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 14815",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "14815",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15510",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 2 (allowed in all cosmetic products except those applied in the vicinity of the eyes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15510",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15525",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15525",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15580",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15580",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15620",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15620",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15630",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Max_Conc_Percent": 3.0,
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products); Other limitations: 3% max. concentration in the finished products",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15630",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15800",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15800",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15850",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15850",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15865",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15865",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15880",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15880",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15980",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15980",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 15985",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "15985",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 16035",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "16035",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 16185",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "16185",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 16230",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "16230",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 16255",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "16255",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 16290",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "16290",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 17200",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "17200",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 18050",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "18050",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 18130",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "18130",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 18690",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "18690",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 18736",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "18736",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 18820",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "18820",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 18965",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "18965",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 19140",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "19140",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 20040",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin); Other limitations: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "20040",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 20470",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Black; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "20470",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 21100",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin); Other limitations: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "21100",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 21108",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin); Other limitations: Maximum 3,3’-dimethylbenzidine concentration in the colouring agent: 5 ppm",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "21108",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 21230",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "21230",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 24790",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "24790",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 26100",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes); Other limitations: Purity criteria: aniline  0.2% 2-naphtol  0.2% 4-aminoazobenzene  0.1% 1-(phenylazo)-2-naphtol  3% 1-[2-(phenylazo)phenylazo]-2-naphtalenol  2%",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "26100",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 27755",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Black; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "27755",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 28440",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Black; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "28440",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 40215",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "40215",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 40800",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "40800",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 40820",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "40820",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 40825",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "40825",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 40850",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "40850",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42045",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42045",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42051",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42051",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42053",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42053",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42080",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42080",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42090",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42090",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42100",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42100",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42170",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42170",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42510",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42510",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42520",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin); Other limitations: 5 ppm max. concentration in the finished product",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42520",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 42735",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "42735",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 44045",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "44045",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 44090",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "44090",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45100",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45100",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45190",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45190",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45220",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45220",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45350",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Max_Conc_Percent": 6.0,
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products); Other limitations: 6% max. concentration in the finished product",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45350",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45370",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Not more than 1% 2-(6-hydroxy-3-oxo-3H-xanthen-9-yl) benzoic acid and 2% 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45370",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45380",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Not more than 1% 2-(6-hydroxy-3-oxo-3H-xanthen-9yl) benzoic acid and 2% 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45380",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45396",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products); Other limitations: When used in lipstick, the colouring agent is allowed only in free acid form and in a maximum concentration of 1%",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45396",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45405",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 2 (allowed in all cosmetic products except those applied in the vicinity of the eyes); Other limitations: Not more than 1% 2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid and 2% 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45405",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45410",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Not more than 1% 2-(6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid and 2% 2-(bromo-6-hydroxy-3-oxo-3H-xanthen-9-yl)benzoic acid",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45410",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 45430",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Max_Conc_Percent": 10.0,
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products); Other limitations: 10% max. concentration in Lip products. 0.0025% max. concertation in the Toothpaste and products to be used in contact with mucous membranes of the oral cavity",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "45430",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 47000",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "47000",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 47005",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "47005",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 50325",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "50325",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 50420",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Black; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "50420",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 51319",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "51319",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 58000",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "58000",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 59040",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "59040",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 60724",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "60724",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 60725",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "60725",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 60730",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "60730",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 61565",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "61565",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 61570",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "61570",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 61585",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "61585",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 62045",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "62045",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 69800",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "69800",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 69825",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "69825",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 71105",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "71105",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 73000",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "73000",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 73015",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "73015",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 73360",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "73360",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 73385",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "73385",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 73900",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "73900",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 73915",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "73915",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 74100",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "74100",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 74160",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "74160",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 74180",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "74180",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 74260",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 2 (allowed in all cosmetic products except those applied in the vicinity of the eyes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "74260",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75100",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75100",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75120",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75120",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75125",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75125",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75130",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75130",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75135",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75135",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75170",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75170",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75300",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75300",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75470",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75470",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75480",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Brown; Field of application: column 2 (allowed in all cosmetic products except those applied in the vicinity of the eyes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75480",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 75810",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "75810",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77000",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77000",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77002",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77002",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77004",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77004",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77007",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77007",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77013",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Ultramari ne Green; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77013",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77015",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77015",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77019",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Lustre; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77019",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77120",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77120",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77163",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77163",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77220",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77220",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77231",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77231",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77266",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Black; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Purity >97% with the following impurity profile: Ash content ≤ 0.15%, total Sulphur ≤ 0.65%, total PAH ≤ 500 ppb, and benzo(a)pyrene ≤ 5 ppb, dibenz(a,h)anthracene ≤ 5 ppb, total As ≤ 3 ppm, total Pb ≤ 10 ppm, total Hg ≤ 1 ppm",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77266",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77267",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Black; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77267",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77268",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Black; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77268",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77288",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Free from chromate ion",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77288",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77289",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Free from chromate ion",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77289",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77346",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77346",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77400",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Brown; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77400",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77480",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Brown; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77480",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77489",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77489",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77491",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77491",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77492",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77492",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77499",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Black; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77499",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77510",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Free from cyanide ion",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77510",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77713",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77713",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77742",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Violet; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77742",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77745",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77745",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77820",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77820",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77891",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Titanium dioxide in powder form containing 1 % or more of particles with aerodynamic diameter ≤ 10 µm, to be used in compliance with Annex III, No [338]",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77891",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "CI 77947",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products); Other limitations: Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation.",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "77947",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Lactoflavin",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Yellow; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Lactoflavin",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Caramel",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Brown; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Caramel",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Capsanthin, Capsorubin",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Orange; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Capsanthin, Capsorubin",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Beetroot red",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Beetroot red",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Anthocyanins",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Anthocyanins",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Aluminium, zinc, magnesium and calcium stearates",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: White; Field of application: column 1 (allowed in all cosmetic products)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Aluminium, zinc, magnesium and calcium stearates",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Bromothymol blue",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Bromothymol blue",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Bromocresol green",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Green; Field of application: column 4 (allowed exclusively in cosmetic products intended to come into contact only briefly with the skin)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Bromocresol green",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Acid Red 195",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Red; Field of application: column 3 (allowed exclusively in cosmetic products intended not to come into contact with mucous membranes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Acid Red 195",
+        "jurisdiction": "ASEAN"
+      }
+    },
+    {
+      "INCI_Name": "Guaiazulene",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "colorants",
+      "Conditions": "Colour: Blue; Field of application: column 2 (allowed in all cosmetic products except those applied in the vicinity of the eyes)",
+      "Legal_Basis": "Annex IV",
+      "_original": {
+        "reference_number": "Guaiazulene",
+        "jurisdiction": "ASEAN"
+      }
+    }
+  ]
 }
