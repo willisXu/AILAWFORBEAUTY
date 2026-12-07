@@ -1,7 +1,6 @@
 'use client'
 
-import { useMemo } from 'react'
-import jsPDF from 'jspdf'
+import { useMemo, useState } from 'react'
 
 interface ComplianceMatrixProps {
   results: Record<string, any>
@@ -25,6 +24,7 @@ const statusLabels = {
 
 export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
   const jurisdictions = Object.keys(results)
+  const [exportingPDF, setExportingPDF] = useState(false)
 
   // Get all unique ingredients
   const allIngredients = useMemo(() => {
@@ -37,56 +37,86 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
     return Array.from(ingredientsSet)
   }, [results])
 
-  const exportToPDF = () => {
-    const doc = new jsPDF()
+  // jsPDF and the embedded CJK font (needed for the bilingual rationale text)
+  // are loaded on demand so the main bundle stays small.
+  const exportToPDF = async () => {
+    if (exportingPDF) return
+    setExportingPDF(true)
 
-    doc.setFontSize(16)
-    doc.text('Cosmetics Compliance Report', 14, 15)
+    try {
+      const [{ jsPDF }, { registerPdfFont, toPrintable }] = await Promise.all([
+        import('jspdf'),
+        import('@/lib/pdfFont'),
+      ])
 
-    doc.setFontSize(10)
-    doc.text(`Generated: ${new Date().toLocaleString()}`, 14, 25)
+      const doc = new jsPDF()
+      registerPdfFont(doc)
 
-    let yPos = 35
+      const write = (text: string | string[], x: number, y: number) => {
+        doc.text(Array.isArray(text) ? text.map(toPrintable) : toPrintable(text), x, y)
+      }
+      const label = (status: string) =>
+        statusLabels[status as keyof typeof statusLabels] || status
 
-    jurisdictions.forEach((jurisdiction) => {
-      const jurisdictionResult = results[jurisdiction]
-
-      doc.setFontSize(14)
-      doc.text(`Market: ${jurisdiction}`, 14, yPos)
-      yPos += 7
+      doc.setFontSize(16)
+      write('化妝品成分合規報告 Cosmetics Compliance Report', 14, 15)
 
       doc.setFontSize(10)
-      doc.text(`Overall Status: ${jurisdictionResult.overall_status}`, 14, yPos)
-      yPos += 10
+      write(`產生時間 Generated: ${new Date().toLocaleString()}`, 14, 25)
 
-      jurisdictionResult.ingredient_results.forEach((ir: any) => {
-        if (yPos > 270) {
+      let yPos = 35
+
+      jurisdictions.forEach((jurisdiction) => {
+        const jurisdictionResult = results[jurisdiction]
+
+        if (yPos > 255) {
           doc.addPage()
           yPos = 15
         }
 
-        doc.text(`- ${ir.ingredient_name}: ${ir.status}`, 16, yPos)
+        doc.setFontSize(14)
+        write(`市場 Market: ${jurisdiction}`, 14, yPos)
+        yPos += 7
+
+        doc.setFontSize(10)
+        write(`整體狀態 Overall Status: ${label(jurisdictionResult.overall_status)}`, 14, yPos)
+        yPos += 10
+
+        jurisdictionResult.ingredient_results.forEach((ir: any) => {
+          if (yPos > 270) {
+            doc.addPage()
+            yPos = 15
+          }
+
+          write(`- ${ir.ingredient_name}: ${label(ir.status)}`, 16, yPos)
+          yPos += 5
+
+          if (ir.rationale) {
+            doc.setFontSize(8)
+            const lines: string[] = doc.splitTextToSize(toPrintable(ir.rationale), 170)
+            write(lines, 20, yPos)
+            yPos += lines.length * 4
+            doc.setFontSize(10)
+          }
+
+          yPos += 3
+        })
+
         yPos += 5
-
-        if (ir.rationale) {
-          doc.setFontSize(8)
-          const lines = doc.splitTextToSize(ir.rationale, 170)
-          doc.text(lines, 20, yPos)
-          yPos += lines.length * 4
-          doc.setFontSize(10)
-        }
-
-        yPos += 3
       })
 
-      yPos += 5
-    })
-
-    doc.save('compliance-report.pdf')
+      doc.save('compliance-report.pdf')
+    } catch (error) {
+      console.error('PDF export failed:', error)
+      alert('PDF 匯出失敗 PDF export failed: ' + (error as Error).message)
+    } finally {
+      setExportingPDF(false)
+    }
   }
 
   const exportToCSV = () => {
-    let csv = 'Ingredient,'+jurisdictions.join(',')+'\n'
+    const quote = (value: string) => `"${String(value).replace(/"/g, '""')}"`
+    let csv = ['Ingredient', ...jurisdictions].map(quote).join(',') + '\n'
 
     allIngredients.forEach(ingredient => {
       const row = [ingredient]
@@ -99,7 +129,7 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
         row.push(ingredientResult?.status || 'N/A')
       })
 
-      csv += row.join(',') + '\n'
+      csv += row.map(quote).join(',') + '\n'
     })
 
     const blob = new Blob([csv], { type: 'text/csv' })
@@ -111,7 +141,7 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
   }
 
   return (
-    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
+    <div data-testid="compliance-matrix" className="bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6">
       <div className="flex items-center justify-between mb-6">
         <h2 className="text-2xl font-bold text-gray-900 dark:text-white">
           多市場合規矩陣 Multi-Market Compliance Matrix
@@ -119,16 +149,19 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
 
         <div className="flex space-x-2">
           <button
+            data-testid="export-csv"
             onClick={exportToCSV}
             className="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 transition-colors"
           >
             匯出 CSV Export CSV
           </button>
           <button
+            data-testid="export-pdf"
             onClick={exportToPDF}
-            className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors"
+            disabled={exportingPDF}
+            className="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors disabled:opacity-60 disabled:cursor-wait"
           >
-            匯出 PDF Export PDF
+            {exportingPDF ? '匯出中... Exporting...' : '匯出 PDF Export PDF'}
           </button>
         </div>
       </div>
@@ -142,6 +175,9 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
           return (
             <div
               key={jurisdiction}
+              data-testid="market-summary"
+              data-market={jurisdiction}
+              data-status={jurisdictionResult.overall_status}
               className={`p-4 rounded-lg border-2 ${statusClass}`}
             >
               <div className="text-lg font-bold mb-1">{jurisdiction}</div>
@@ -193,6 +229,10 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
                     return (
                       <td
                         key={jurisdiction}
+                        data-testid="verdict-cell"
+                        data-market={jurisdiction}
+                        data-ingredient={ingredient}
+                        data-status="N/A"
                         className="border border-gray-300 dark:border-gray-600 px-4 py-3 text-center"
                       >
                         N/A
@@ -205,6 +245,10 @@ export default function ComplianceMatrix({ results }: ComplianceMatrixProps) {
                   return (
                     <td
                       key={jurisdiction}
+                      data-testid="verdict-cell"
+                      data-market={jurisdiction}
+                      data-ingredient={ingredient}
+                      data-status={ingredientResult.status}
                       className="border border-gray-300 dark:border-gray-600 px-2 py-2"
                     >
                       <div className={`p-2 rounded text-xs ${statusClass}`}>

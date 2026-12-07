@@ -31,3 +31,10 @@ yarn-error.log*
 # TypeScript
 *.tsbuildinfo
 next-env.d.ts
+
+# Compiled unit tests (npm test)
+.test-dist/
+
+# Playwright end-to-end suite (npm run test:e2e)
+/playwright-report/
+/test-results/

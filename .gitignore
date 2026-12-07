@@ -51,3 +51,10 @@ coverage/
 # Uncomment if files are too large
 # data/raw/**/*.pdf
 # data/raw/**/*.xlsx
+
+# Test scripts
+scripts/test_*.py
+scripts/parsers/fix_parsers.py
+
+# Claude Code harness worktrees
+.claude/

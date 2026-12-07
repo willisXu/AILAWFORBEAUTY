@@ -1,0 +1,931 @@
+{
+  "jurisdiction": "EU",
+  "table_type": "preservatives",
+  "version": "20261207",
+  "generated_at": "2026-12-07T09:04:52.064821+00:00",
+  "total_records": 50,
+  "records": [
+    {
+      "INCI_Name": "AMMONIUM BENZOATE / BUTYL BENZOATE / CALCIUM BENZOATE/ ETHYL BENZOATE / ISOBUTYL BENZOATE / ISOPROPYL BENZOATE / MAGNESIUM BENZOATE / MEA-BENZOATE /METHYL BENZOATE / PHENYL BENZOATE / POTASSIUM BENZOATE / PROPYL BENZOATE",
+      "CAS_No": "1863-63-4",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "Maximum concentration: 0.5% (acid)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "AMMONIUM BENZOATE",
+        "BUTYL BENZOATE",
+        "CALCIUM BENZOATE",
+        "ETHYL BENZOATE",
+        "ISOBUTYL BENZOATE",
+        "ISOPROPYL BENZOATE",
+        "MAGNESIUM BENZOATE",
+        "MEA-BENZOATE",
+        "METHYL BENZOATE",
+        "PHENYL BENZOATE",
+        "POTASSIUM BENZOATE",
+        "PROPYL BENZOATE"
+      ],
+      "_original": {
+        "reference_number": "1a",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "BENZOIC ACID; SODIUM BENZOATE",
+      "CAS_No": "65-85-0",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 2.5,
+      "Min_Conc_Percent": 0.5,
+      "Conditions": "Maximum concentration: a) 2.5% (acid) b) 1.7% (acid) c) 0.5% (acid)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "BENZOIC ACID",
+        "SODIUM BENZOATE",
+        "Benzoic acid and its sodium salt"
+      ],
+      "_original": {
+        "reference_number": "1",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "PROPIONIC ACID / AMMONIUM PROPIONATE / CALCIUM PROPIONATE / MAGNESIUM PROPIONATE / POTASSIUM PROPIONATE / SODIUM PROPIONATE",
+      "CAS_No": "79-09-4",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 2.0,
+      "Conditions": "Maximum concentration: 2% (acid)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "PROPIONIC ACID",
+        "AMMONIUM PROPIONATE",
+        "CALCIUM PROPIONATE",
+        "MAGNESIUM PROPIONATE",
+        "POTASSIUM PROPIONATE",
+        "SODIUM PROPIONATE",
+        "Propionic acid and its salts"
+      ],
+      "_original": {
+        "reference_number": "2",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "SALICYLIC ACID, CALCIUM SALICYLATE, MAGNESIUM SALICYLATE, MEA- SALICYLATE, SODIUM SALICYLATE, POTASSIUM SALICYLATE, TEA- SALICYLATE",
+      "CAS_No": "69-72-7",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "Maximum concentration: Salicylic acid: 0,5 % (acid) Salicylic acid salts: 0,5 % (acid) | Other: Salicylic acid: Not to be used in products for children under 3 years of age. Not to be used in oral products. Not to be used in applications that may lead to exposure of the end-user’s lungs by inhalation. Salicylic acid salts: Not to be used in products for children under 3 years of age, except for shampoos. | Conditions of use/warnings: Salicylic acid: Not to be used for children under 3 years of age** **Solely for products which might be used for children under 3 years of age. Salicylic acid salts: Not to be used for children under 3 years of age*** ***Solely for products which might be used for children under 3 years of age and which remain in prolonged contact with the skin.",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Salicylic acid and its salts",
+        "Salicylic acid"
+      ],
+      "_original": {
+        "reference_number": "3",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "SORBIC ACID / CALCIUM SORBATE / SODIUM SORBATE /POTASSIUM SORBATE",
+      "CAS_No": "110-44-1",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.6,
+      "Conditions": "Maximum concentration: 0.6% (acid)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "SORBIC ACID",
+        "CALCIUM SORBATE",
+        "SODIUM SORBATE",
+        "POTASSIUM SORBATE",
+        "Hexa-2,4-dienoic acid and its salts",
+        "Hexa-2,4-dienoic acid"
+      ],
+      "_original": {
+        "reference_number": "4",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "O-PHENYLPHENOL",
+      "CAS_No": "90-43-7",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.2,
+      "Min_Conc_Percent": 0.15,
+      "Conditions": "Maximum concentration: The use of o-phenylphenol as a preservative should be allowed with a maximum concentration of 0,15 % (as phenol) in leave-on and 0,2 % (as phenol) in rinse-off cosmetic products. Contact with eyes should be avoided. The use of sodium o-phenylphenate, potassium o-phenylphenate and MEA o-phenylphenate as preservatives should not be allowed.",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Biphenyl-2-ol"
+      ],
+      "_original": {
+        "reference_number": "7",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "SODIUM SULFITE / AMMONIUM BISULFITE / AMMONIUM SULFITE/ POTASSIUM SULFITE /POTASSIUM hydrogen SULFITE /SODIUM BISULFITE / SODIUM METABISULFITE / POTASSIUM METABISULFITE",
+      "CAS_No": "7757-83-7",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.2,
+      "Conditions": "Maximum concentration: 0.2% (as free SO2)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "SODIUM SULFITE",
+        "AMMONIUM BISULFITE",
+        "AMMONIUM SULFITE",
+        "POTASSIUM SULFITE",
+        "POTASSIUM hydrogen SULFITE",
+        "SODIUM BISULFITE",
+        "SODIUM METABISULFITE",
+        "POTASSIUM METABISULFITE",
+        "Inorganic sulphites and hydrogensulphites"
+      ],
+      "_original": {
+        "reference_number": "9",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "CHLOROBUTANOL",
+      "CAS_No": "57-15-8",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "Maximum concentration: 0.5% | Other: Not to be used in aerosol dispensers (sprays) | Conditions of use/warnings: Contains Chlorobutanol",
+      "Legal_Basis": "Annex V - Preservatives",
+      "_original": {
+        "reference_number": "11",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "BUTYLPARABEN/PROPYLPARABEN/SODIUM PROPOYLPARABEN/SODIUM BUTYLPARABEN/POTASSIUM BUTYLPARABEN/POTASSIUM PROPYLPARABEN",
+      "CAS_No": "94-26-8",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.14,
+      "Conditions": "Maximum concentration: - 0,14% (as acid) for the sum of the individual concentrations - 0,8% (as acid) for mixtures of substances mentioned in entry 12 and 12a, here the sum of the individual concentrations of butyl and propylparaben and their salts does not exceed 0,14% | Other: Not to be used in leave-on products designed for application on the nappy area of children under three years of age. | Conditions of use/warnings: For leave-on products designed for children under three years of age: \"Do not use on the nappy area\"",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "BUTYLPARABEN",
+        "PROPYLPARABEN",
+        "SODIUM PROPOYLPARABEN",
+        "SODIUM BUTYLPARABEN",
+        "POTASSIUM BUTYLPARABEN",
+        "POTASSIUM PROPYLPARABEN",
+        "Butyl 4-hydroxy benzoate and its salts Propyl 4-hydroxy benzoate and its salts",
+        "Butyl 4-hydroxy benzoate"
+      ],
+      "_original": {
+        "reference_number": "12 a",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "4-HYDROXYBENZOIC ACID /METHYLPARABEN /POTASSIUM ETHYLPARABEN /POTASSIUM PARABEN /SODIUM METHYLPARABEN /SODIUM ETHYLPARABEN /ETHYLPARABEN/SODIUM PARABEN / POTASSIUM METHYLPARABEN / CALCIUM PARABEN",
+      "CAS_No": "99-96-7",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.4,
+      "Conditions": "Maximum concentration: 0,4% (as acid) for single ester 0,8% (as acid) for mixtures of esters",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "4-HYDROXYBENZOIC ACID",
+        "METHYLPARABEN",
+        "POTASSIUM ETHYLPARABEN",
+        "POTASSIUM PARABEN",
+        "SODIUM METHYLPARABEN",
+        "SODIUM ETHYLPARABEN",
+        "ETHYLPARABEN",
+        "SODIUM PARABEN",
+        "POTASSIUM METHYLPARABEN",
+        "CALCIUM PARABEN",
+        "4-Hydroxybenzoic acid and its Methyl- and Ethyl-esters, and their salts"
+      ],
+      "_original": {
+        "reference_number": "12",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "Dehydroacetic acid / SODIUM DEHYDROACETATE",
+      "CAS_No": "520-45-6",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.6,
+      "Conditions": "Maximum concentration: 0.6% (as acid) | Other: Not to be used in aerosol dispensers (sprays)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Dehydroacetic acid",
+        "SODIUM DEHYDROACETATE",
+        "3-Acetyl-6-methylpyran-2,4(3H)-dione and its salts",
+        "3-Acetyl-6-methylpyran-2,4(3H)-dione"
+      ],
+      "_original": {
+        "reference_number": "13",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "Dibromohexamidine isethionate",
+      "CAS_No": "93856-83-8",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidine and its salts (including isethionate)",
+        "3,3'-Dibromo-4,4'-hexamethylenedioxydibenzamidine"
+      ],
+      "_original": {
+        "reference_number": "15",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "THIMEROSAL",
+      "CAS_No": "54-64-8",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.007,
+      "Conditions": "Maximum concentration: 0.007% (of Hg) If mixed with other mercurial compounds authorized by this Regulation, the maximum concentration of Hg remains fixed at 0.007% | Conditions of use/warnings: Contains Thiomersal",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Thiomersal"
+      ],
+      "_original": {
+        "reference_number": "16",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "PHENYL MERCURIC ACETATE /PHENYL MERCURIC BENZOATE",
+      "CAS_No": "62-38-4",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.007,
+      "Conditions": "Maximum concentration: 0.007% (of Hg) If mixed with other mercurial compounds authorized by this Directive, the maximum concentration of Hg remains fixed at 0.007% | Conditions of use/warnings: Contains Phenylmercuric compounds",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "PHENYL MERCURIC ACETATE",
+        "PHENYL MERCURIC BENZOATE",
+        "Phenylmercuric salts (including borate)"
+      ],
+      "_original": {
+        "reference_number": "17",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "UNDECYLENIC ACID / POTASSIUM UNDECYLENATE / SODIUM UNDECYLENATE / CALCIUM UNDECYLENATE / MEA-UNDECYLENATE / TEA-UNDECYLENATE",
+      "CAS_No": "112-38-9",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.2,
+      "Conditions": "Maximum concentration: 0.2% (as acid)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "UNDECYLENIC ACID",
+        "POTASSIUM UNDECYLENATE",
+        "SODIUM UNDECYLENATE",
+        "CALCIUM UNDECYLENATE",
+        "MEA-UNDECYLENATE",
+        "TEA-UNDECYLENATE",
+        "Undec-10-enoic acid and its salts",
+        "Undec-10-enoic acid"
+      ],
+      "_original": {
+        "reference_number": "18",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "Hexetidine",
+      "CAS_No": "141-94-6",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "5-Pyrimidinamine, 1,3-bis(2-ethylhexyl)hexahydro-5-methyl-"
+      ],
+      "_original": {
+        "reference_number": "19",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "5-BROMO-5-NITRO-1,3-DIOXANE",
+      "CAS_No": "30007-47-7",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1% | Other: Avoid formation of nitrosamines",
+      "Legal_Basis": "Annex V - Preservatives",
+      "_original": {
+        "reference_number": "20",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "2-BROMO-2-NITROPROPANE-1,3-DIOL",
+      "CAS_No": "52-51-7",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1% | Other: Avoid formation of nitrosamines",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Bronopol"
+      ],
+      "_original": {
+        "reference_number": "21",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "DICHLOROBENZYL ALCOHOL",
+      "CAS_No": "1777-82-8",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.15,
+      "Conditions": "Maximum concentration: 0.15%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "2,4-Dichlorobenzyl alcohol"
+      ],
+      "_original": {
+        "reference_number": "22",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "Triclocarban",
+      "CAS_No": "101-20-2",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.2,
+      "Conditions": "Maximum concentration: 0,2 % | Other: Purity criteria: 3,3',4,4'-Tetrachloroazobenzene ≤ 1 ppm 3,3',4,4'-Tetrachloroazoxybenzene ≤ 1 ppm Not to be used in toothpaste intended for children under 6 years of age. Cosmetic products containing that substance that do not comply with the conditions may, provided that they comply with the conditions applicable on 23 April 2024, be placed on the Union market until 31 December 2024 and, if they have already been placed on the market before that date, continue to be made available on the Union market until 31 October 2025. | Conditions of use/warnings: For toothpaste containing Triclocarban the following labelling is obligatory: ‘Not to be used for children under 6 years of age’.",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "1-(4-Chlorophenyl)-3-(3,4-dichlorophenyl)urea"
+      ],
+      "_original": {
+        "reference_number": "23",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "Triclosan",
+      "CAS_No": "3380-34-5",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.3,
+      "Conditions": "Maximum concentration: 0.3% | Other: Not to be used in toothpaste intended for children under 3 years of age. Cosmetic products containing that substance that do not comply with the conditions may, provided that they comply with the conditions applicable on 23 April 2024, be placed on the Union market until 31 December 2024 and, if they have already been placed on the market before that date, continue to be made available on the Union market until 31 October 2025. | Conditions of use/warnings: For toothpaste containing Triclosan the following labelling is obligatory: ‘Not to be used for children under 3 years of age’.",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "5-Chloro-2-(2,4-dichlorophenoxy)phenol"
+      ],
+      "_original": {
+        "reference_number": "25",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "CHLOROXYLENOL",
+      "CAS_No": "88-04-0",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "Maximum concentration: 0.5%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "_original": {
+        "reference_number": "26",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "IMIDAZOLIDINYL UREA",
+      "CAS_No": "39236-46-9",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.6,
+      "Conditions": "Maximum concentration: 0.6%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "N,N''-Methylenebis[N'-[3-(hydroxymethyl)-2,5-dioxoimidazolidin-4-yl]urea]"
+      ],
+      "_original": {
+        "reference_number": "27",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "POLYAMINOPROPYL BIGUANIDE",
+      "CAS_No": "32289-58-0",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1% | Other: Not to be used in applications that may lead to exposure of the end-user's lungs by inhalation",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Polyhexamethylene biguanide hydrochloride"
+      ],
+      "_original": {
+        "reference_number": "28",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "PHENOXYETHANOL",
+      "CAS_No": "122-99-6",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "Maximum concentration: 1.0%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "2-Phenoxyethanol"
+      ],
+      "_original": {
+        "reference_number": "29",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "METHENAMINE",
+      "CAS_No": "100-97-0",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.15,
+      "Conditions": "Maximum concentration: 0.15%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "_original": {
+        "reference_number": "30",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "CLIMBAZOLE",
+      "CAS_No": "38083-17-9",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.5,
+      "Min_Conc_Percent": 0.2,
+      "Conditions": "Maximum concentration: (a) 0,2 % (b) 0,2 % (c) 0,2 % (d) 0,5 %",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "1-(4-Chlorophenoxy)-1-(imidazol-1-yl)-3,3-dimethylbutan-2-one"
+      ],
+      "_original": {
+        "reference_number": "32",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "DMDM HYDANTOIN",
+      "CAS_No": "6440-58-0",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.6,
+      "Conditions": "Maximum concentration: 0.6%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "1,3-Bis(hydroxymethyl)-5,5-dimethylimidazolidine-2,4-dione"
+      ],
+      "_original": {
+        "reference_number": "33",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "BENZYL ALCOHOL",
+      "CAS_No": "100-51-6",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "Maximum concentration: 1.0%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "_original": {
+        "reference_number": "34",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon, piroctone olamine",
+      "CAS_No": "50650-76-5",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 1.0,
+      "Min_Conc_Percent": 0.5,
+      "Conditions": "Maximum concentration: a) 1.0% b) 0.5%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon and its monoethanolamine salt",
+        "1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2 pyridon"
+      ],
+      "_original": {
+        "reference_number": "35",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "BROMOCHLOROPHENE",
+      "CAS_No": "15435-29-7",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "2,2'-Methylenebis(6-bromo-4-chlorophenol)"
+      ],
+      "_original": {
+        "reference_number": "37",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "METHYLCHLOROISOTHIAZOLINO NE AND METHYLISOTHIAZOLINONE",
+      "CAS_No": "26172-55-4",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.0015,
+      "Conditions": "Maximum concentration: 0.0015% (of a mixture in the ratio 3:1 of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Mixture of 5-Chloro-2-methyl-isothiazol-3(2H)-one and 2-Methylisothiazol-3(2H)-one with magnesium chloride and magnesium nitrate"
+      ],
+      "_original": {
+        "reference_number": "39",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "CHLORHEXIDINE /CHLORHEXIDINE DIACETATE /CHLORHEXIDINE DIGLUCONATE /CHLORHEXIDINE DIHYDROCHLORIDE",
+      "CAS_No": "55-56-1",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.3,
+      "Conditions": "Maximum concentration: 0.3% (as chlorhexidine)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "CHLORHEXIDINE",
+        "CHLORHEXIDINE DIACETATE",
+        "CHLORHEXIDINE DIGLUCONATE",
+        "CHLORHEXIDINE DIHYDROCHLORIDE",
+        "N,N'-bis(4-chlorophenyl)-3,12-diimino-2,4,11,13-tetraazatetradecanediamidine and its digluconate, diacetate and dihydrochloride",
+        "N,N'-bis(4-chlorophenyl)-3,12-diimino-2,4,11,13-tetraazatetradecanediamidine"
+      ],
+      "_original": {
+        "reference_number": "42",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "PHENOXYISOPROPANOL",
+      "CAS_No": "770-35-4",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 1.0,
+      "Conditions": "Maximum concentration: 1.0%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "1-Phenoxypropan-2-ol"
+      ],
+      "_original": {
+        "reference_number": "43",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "BEHENTRIMONIUM CHLORIDE (1)/ CETRIMONIUM BROMIDE /CETRIMONIUM CHLORIDE (2)/LAURTRIMONIUM BROMIDE /LAURTRIMONIUM CHLORIDE /STEARTRIMONIUM BROMIDE /STEARTRIMONIUM CHLORIDE (2)",
+      "CAS_No": "17301-53-0",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "BEHENTRIMONIUM CHLORIDE",
+        "CETRIMONIUM BROMIDE",
+        "CETRIMONIUM CHLORIDE",
+        "LAURTRIMONIUM BROMIDE",
+        "LAURTRIMONIUM CHLORIDE",
+        "STEARTRIMONIUM BROMIDE",
+        "STEARTRIMONIUM CHLORIDE",
+        "Alkyl (C12-C22) trimethyl ammonium bromide and chloride"
+      ],
+      "_original": {
+        "reference_number": "44",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "DIMETHYL OXAZOLIDINE",
+      "CAS_No": "51200-87-4",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1% | Other: pH > 6",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "4,4-Dimethyl-1,3-oxazolidine"
+      ],
+      "_original": {
+        "reference_number": "45",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "DIAZOLIDINYL UREA",
+      "CAS_No": "78491-02-8",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "Maximum concentration: 0.5%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "N-(Hydroxymethyl)-N-(dihydroxymethyl-1,3-dioxo-2,5-imidazolidinyl-4)-N'-(hydroxymethyl)urea"
+      ],
+      "_original": {
+        "reference_number": "46",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "HEXAMIDINE / HEXAMIDINE DIISETHIONATE / HEXAMIDINE DIPARABEN / HEXAMIDINE PARABEN",
+      "CAS_No": "3811-75-4",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "HEXAMIDINE",
+        "HEXAMIDINE DIISETHIONATE",
+        "HEXAMIDINE DIPARABEN",
+        "HEXAMIDINE PARABEN",
+        "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis(oxy))bis-, and its salts (including isothionate and p-hydroxybenzoate)",
+        "Benzenecarboximidamide, 4,4'-(1,6-hexanediylbis(oxy))bis-"
+      ],
+      "_original": {
+        "reference_number": "47",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "GLUTARAL",
+      "CAS_No": "111-30-8",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1% | Other: Not to be used in aerosols (sprays) | Conditions of use/warnings: Contains glutaral (9)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Glutaraldehyde (Pentane-1,5-dial)"
+      ],
+      "_original": {
+        "reference_number": "48",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "7-ETHYLBICYCLOOXAZOLIDINE",
+      "CAS_No": "7747-35-5",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.3,
+      "Conditions": "Maximum concentration: 0.3% | Other: Not to be used in oral products and in products applied on mucous membranes",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "5-Ethyl-3,7-dioxa-1-azabicyclo[3.3.0] octane"
+      ],
+      "_original": {
+        "reference_number": "49",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "chlorphenesin",
+      "CAS_No": "104-29-0",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.3,
+      "Conditions": "Maximum concentration: 0.3%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "3-(p-Chlorophenoxy)-propane-1,2-diol"
+      ],
+      "_original": {
+        "reference_number": "50",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "SODIUM HYDROXYMETHYLGLYCINATE",
+      "CAS_No": "70161-44-3",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.5,
+      "Conditions": "Maximum concentration: 0.5% | Other: Not to be used if the maximum theoretical concentration of releasable formaldehyde, irrespective of the source, if the mixture as placed on the market is ≥ 0,1 % w/w",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Sodium hydroxymethylamino acetate"
+      ],
+      "_original": {
+        "reference_number": "51",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "SILVER CHLORIDE",
+      "CAS_No": "7783-90-6",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.004,
+      "Conditions": "Maximum concentration: 0.004% (as AgCl) | Other: 20% AgCl (w/w) on TiO2. Not to be used in products for children under 3 years of age, in oral products and in eye and lip products",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Silver chloride deposited on titanium dioxide"
+      ],
+      "_original": {
+        "reference_number": "52",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "BENZALKONIUM CHLORIDE /BENZALKONIUM BROMIDE /BENZALKONIUM SACCHARINATE",
+      "CAS_No": "8001-54-5",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.1,
+      "Conditions": "Maximum concentration: 0.1% (as benzalkonium chloride) | Conditions of use/warnings: Avoid contact with eyes",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "BENZALKONIUM CHLORIDE",
+        "BENZALKONIUM BROMIDE",
+        "BENZALKONIUM SACCHARINATE",
+        "Benzalkonium chloride, bromide and saccharinate"
+      ],
+      "_original": {
+        "reference_number": "54",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "BENZYLHEMIFORMAL",
+      "CAS_No": "14548-60-8",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.15,
+      "Conditions": "Maximum concentration: 0.15%",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "Methanol, (phenylmethoxy)-"
+      ],
+      "_original": {
+        "reference_number": "55",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "IODOPROPYNYL BUTYLCARBAMATE",
+      "CAS_No": "55406-53-6",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.02,
+      "Min_Conc_Percent": 0.0075,
+      "Conditions": "Maximum concentration: a) 0.02% b) 0.01% c) 0.0075% | Other: Not to be used in oral and lip products a) Not to be used in products for children under 3 years of age, except in bath products / shower gels and shampoos b) Not to be used in body lotion and body cream (13) b) and c) Not to be used in products for children under 3 years of age | Conditions of use/warnings: a) Not to be used for children under three years of age (11) b) and c) Not to be used for children under three years of age (12)",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "3-Iodo-2-propynylbutylcarbamate"
+      ],
+      "_original": {
+        "reference_number": "56",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "METHYLISOTHIAZOLINONE",
+      "CAS_No": "2682-20-4",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.0015,
+      "Conditions": "Maximum concentration: 0,0015 % Rinse-off products",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "2-Methyl-2H-isothiazol-3-one"
+      ],
+      "_original": {
+        "reference_number": "57",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "Ethyl-N-alpha-dodecanoyl-L-arginate hydrochloride",
+      "CAS_No": "60372-77-2",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.4,
+      "Min_Conc_Percent": 0.15,
+      "Conditions": "Maximum concentration: (a) 0,15 % (b) 0,4 % | Other: (a) Not to be used in preparations for children under 10 years of age (b) Not to be used in lip products, oral products (other than mouthwashes), and spray products | Conditions of use/warnings: (a) Not to be used for children under 10 years of age",
+      "Legal_Basis": "Annex V - Preservatives",
+      "_original": {
+        "reference_number": "58",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "CITRIC ACID (AND) SILVER CITRATE",
+      "CAS_No": "5949-29-1",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.2,
+      "Conditions": "Maximum concentration: 0,2% corresponding to 0,0024% of silver | Other: Not to be used in oral producrs and eye products",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "1,2,3-Propanetricarboxylic acid, 2-hydroxy-, monohydrate and 1,2,3-Propanetricarboxylic acid, 2-hydroxy-silver(1+) salt, monohydrate"
+      ],
+      "_original": {
+        "reference_number": "59",
+        "jurisdiction": "EU"
+      }
+    },
+    {
+      "INCI_Name": "HYDROXYETHOXY PHENYL BUTANONE, HEPB",
+      "CAS_No": "569646-79-3",
+      "CN_Name": "",
+      "Status": "ALLOWED",
+      "Table_Type": "preservatives",
+      "Max_Conc_Percent": 0.7,
+      "Conditions": "Maximum concentration: 0.7 %",
+      "Legal_Basis": "Annex V - Preservatives",
+      "Aliases": [
+        "4-(3-ethoxy-4-hy droxyphenyl)bu tan-2-one"
+      ],
+      "_original": {
+        "reference_number": "60",
+        "jurisdiction": "EU"
+      }
+    }
+  ]
+}
