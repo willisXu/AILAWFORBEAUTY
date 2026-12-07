@@ -8,13 +8,26 @@ CA (Canada) PDF Extractor
 - 附件4: Cosmetic Ingredient Hotlist
 
 包含：
-- Prohibited Ingredients (禁用成分)
-- Restricted Ingredients (限用成分)
+- Prohibited Ingredients (禁用成分)：Ingredient | CAS | Synonyms and Related Compounds
+- Restricted Ingredients (限用成分)：Chemical | CAS | Synonyms | Conditions of Use by
+  product type | Maximum Concentration Permitted | Warnings and Cautionary Statements
+
+The restricted table is drawn with decorative rules that make pdfplumber's
+default column detection land a few points right of the real cell border (the
+first digit of every CAS number then ends up in the ingredient column). The
+real borders are the tall thin rectangles of the table grid, so they are passed
+to pdfplumber as explicit vertical lines.
 """
 
+import re
 from pathlib import Path
-from typing import Dict, List, Any
+from typing import Dict, List, Any, Optional, Tuple
 from .base_extractor import BasePDFExtractor
+
+
+PROHIBITED_COLUMNS = ["ingredient_name", "cas", "synonyms"]
+RESTRICTED_COLUMNS = ["ingredient_name", "cas", "synonyms", "conditions_of_use", "max_concentration", "warnings"]
+TEXT_FIELDS = ["synonyms", "conditions_of_use", "max_concentration", "warnings"]
 
 
 class CAExtractor(BasePDFExtractor):
@@ -22,6 +35,132 @@ class CAExtractor(BasePDFExtractor):
 
     def __init__(self):
         super().__init__("CA")
+
+    # ------------------------------------------------------------------
+    # Page / table helpers
+    # ------------------------------------------------------------------
+
+    @staticmethod
+    def column_borders(page) -> List[float]:
+        """x positions of the table grid's vertical borders (tall thin rects)."""
+        centres = sorted(set(round((r["x0"] + r["x1"]) / 2, 1)
+                             for r in page.rects if r["height"] > 40 and r["width"] < 3))
+        borders: List[float] = []
+        for x in centres:
+            if not borders or x - borders[-1] > 2:
+                borders.append(x)
+        # The right-hand border is sometimes only drawn as part of the horizontal rules
+        rights = [r["x1"] for r in page.rects if r["width"] > 100 and r["height"] < 3]
+        if borders and rights and max(rights) - borders[-1] > 20:
+            borders.append(round(max(rights), 1))
+        return borders
+
+    def page_tables(self, page) -> List[List[List[Any]]]:
+        borders = self.column_borders(page)
+        if len(borders) >= 3:
+            try:
+                tables = page.extract_tables({
+                    "vertical_strategy": "explicit",
+                    "explicit_vertical_lines": borders,
+                    "horizontal_strategy": "lines",
+                })
+                if tables:
+                    return tables
+            except Exception:  # pragma: no cover - fall back to the default finder
+                pass
+        return page.extract_tables()
+
+    @staticmethod
+    def _norm(text: Any) -> str:
+        return re.sub(r"\s+", " ", str(text or "").replace("\n", " ")).strip().lower()
+
+    def classify_table(self, table: List[List[Any]]) -> Optional[str]:
+        """'prohibited', 'restricted' or None, from the header rows of the table."""
+        joined = " ".join(self._norm(cell) for row in table[:3] for cell in row if cell)
+        if "conditions of use" in joined or "maximum concentration" in joined or "ingredient information" in joined:
+            return "restricted"
+        if "synonyms" in joined and ("ingredient" in joined or "cas" in joined):
+            return "prohibited"
+        return None
+
+    def is_header_row(self, row: List[Any]) -> bool:
+        cells = [self._norm(cell) for cell in row]
+        first = cells[0] if cells else ""
+        if first in ("ingredient", "chemical", "ingredient information", "ing", "c chemical", "c b chemical") \
+                or first.startswith("#"):
+            return True
+        return any(
+            "including but" in cell or "not limited to" in cell or "conditions of use by" in cell
+            or cell.startswith("ingredient information") or cell.startswith("redient informat")
+            for cell in cells
+        )
+
+    @staticmethod
+    def is_footnote_row(name: str) -> bool:
+        """Table footnotes ('1 Cells in this column are left blank when ...') and the date stamp."""
+        if name.lower().startswith("date modified"):
+            return True
+        return bool(re.match(r"^\d\s+[A-Z][a-z]+\s", name)) and len(name) > 40
+
+    # ------------------------------------------------------------------
+    # Records
+    # ------------------------------------------------------------------
+
+    def finalise(self, raw: Dict[str, Any], status: str) -> Dict[str, Any]:
+        name = self.join_lines(raw.get("ingredient_name", ""))
+        cas_numbers = self.extract_all_cas_numbers(raw.get("cas", ""))
+        if not cas_numbers:
+            cas_numbers = self.extract_all_cas_numbers(name)
+        text = {key: self.join_lines(raw.get(key, "")) for key in TEXT_FIELDS}
+
+        record: Dict[str, Any] = {
+            "ingredient_name": name,
+            "cas_no": cas_numbers[0] if cas_numbers else "",
+            "cas_numbers": cas_numbers,
+            "synonyms": text["synonyms"],
+            "status": status,
+        }
+        if status == "restricted":
+            record["conditions_of_use"] = text["conditions_of_use"]
+            record["max_concentration"] = text["max_concentration"]
+            # Only an unambiguous single limit becomes a number; multi-case and
+            # range limits stay text (see BasePDFExtractor.single_percentage)
+            record["max_conc_percent"] = self.single_percentage(text["max_concentration"])
+            record["warnings"] = text["warnings"]
+            parts = []
+            if text["conditions_of_use"]:
+                parts.append(f"Conditions of use: {text['conditions_of_use']}")
+            if text["max_concentration"]:
+                parts.append(f"Maximum concentration permitted: {text['max_concentration']}")
+            if text["warnings"]:
+                parts.append(f"Warnings: {text['warnings']}")
+            record["restriction"] = " | ".join(parts)
+        else:
+            record["restriction"] = ""
+        return record
+
+    @staticmethod
+    def dedupe(records: List[Dict[str, Any]]) -> Tuple[List[Dict[str, Any]], int]:
+        """Merge rows with the same (name, CAS); later duplicates add any new text."""
+        merged: Dict[Tuple[str, str], Dict[str, Any]] = {}
+        order: List[Tuple[str, str]] = []
+        for record in records:
+            key = (re.sub(r"\s+", " ", record["ingredient_name"]).lower(), record.get("cas_no", ""))
+            if key not in merged:
+                merged[key] = record
+                order.append(key)
+                continue
+            kept = merged[key]
+            for field in ("synonyms", "conditions_of_use", "max_concentration", "warnings", "restriction"):
+                extra = record.get(field, "")
+                if extra and extra not in kept.get(field, ""):
+                    kept[field] = f"{kept[field]} | {extra}" if kept.get(field) else extra
+            if kept.get("max_conc_percent") is None and record.get("max_conc_percent") is not None:
+                kept["max_conc_percent"] = record["max_conc_percent"]
+            for cas in record.get("cas_numbers", []):
+                if cas not in kept["cas_numbers"]:
+                    kept["cas_numbers"].append(cas)
+        return [merged[key] for key in order], len(records) - len(order)
 
     def extract(self) -> Dict[str, Any]:
         """
@@ -43,67 +182,20 @@ class CAExtractor(BasePDFExtractor):
         pdf_path = pdf_files[0]
         print(f"📄 處理文件: {pdf_path.name}")
 
+        all_data: Dict[str, Any] = {}
+        total_count = 0
+
         try:
-            # 使用PyPDF2提取文本
-            texts = self.extract_text_pypdf2(pdf_path, start_page=0, end_page=50)
-
-            # 查找表格
-            print("\n掃描PDF內容...")
-
-            # 查找Prohibited
-            prohibited_page = None
-            for i, text in enumerate(texts):
-                if "Prohibited" in text and ("Ingredient" in text or "CAS" in text):
-                    prohibited_page = i
-                    print(f"   ✓ 找到Prohibited清單於第 {i + 1} 頁")
-                    break
-
-            # 查找Restricted
-            restricted_page = None
-            for i, text in enumerate(texts):
-                if "Restricted" in text and ("Ingredient" in text or "CAS" in text):
-                    restricted_page = i
-                    print(f"   ✓ 找到Restricted清單於第 {i + 1} 頁")
-                    break
-
-            # 提取實際表格數據
-            all_data = {}
-
-            # 提取禁用成分
-            if prohibited_page is not None:
-                all_data["prohibited"] = self.extract_prohibited(pdf_path, prohibited_page)
-            else:
-                all_data["prohibited"] = {
-                    "name": "Prohibited Ingredients",
-                    "ingredients_count": 0,
-                    "ingredients": [],
-                    "extraction_status": "not_found"
-                }
-
-            # 提取限用成分
-            if restricted_page is not None:
-                all_data["restricted"] = self.extract_restricted(pdf_path, restricted_page)
-            else:
-                all_data["restricted"] = {
-                    "name": "Restricted Ingredients",
-                    "ingredients_count": 0,
-                    "ingredients": [],
-                    "extraction_status": "not_found"
-                }
-
-            # 計算總數
+            all_data = self.extract_tables(pdf_path)
             total_count = sum(
                 data.get("ingredients_count", 0)
                 for data in all_data.values()
                 if isinstance(data, dict)
             )
-
         except Exception as e:
             print(f"❌ 提取失敗: {str(e)}")
             import traceback
             traceback.print_exc()
-            all_data = {}
-            total_count = 0
 
         # 生成輸出
         output = {
@@ -127,185 +219,74 @@ class CAExtractor(BasePDFExtractor):
 
         return output
 
-    def extract_prohibited(self, pdf_path: Path, start_page: int) -> Dict[str, Any]:
-        """提取禁用成分"""
-        print("\n提取Prohibited Ingredients...")
+    def extract_tables(self, pdf_path: Path) -> Dict[str, Any]:
+        """Sweep every page; each table is classified by its own header row."""
+        import pdfplumber
 
-        try:
-            import pdfplumber
+        raw: Dict[str, List[Dict[str, Any]]] = {"prohibited": [], "restricted": []}
+        first_page: Dict[str, int] = {}
+        header_rows = 0
+        continuation_rows = 0
+        skipped_rows = 0
 
-            ingredients = []
+        with pdfplumber.open(str(pdf_path)) as pdf:
+            for page_num, page in enumerate(pdf.pages):
+                for table in self.page_tables(page):
+                    if not table or len(table) < 2:
+                        continue
+                    section = self.classify_table(table)
+                    if section is None:
+                        continue
+                    first_page.setdefault(section, page_num + 1)
+                    columns = RESTRICTED_COLUMNS if section == "restricted" else PROHIBITED_COLUMNS
+                    records = raw[section]
 
-            with pdfplumber.open(str(pdf_path)) as pdf:
-                # 掃描所有頁面（CA Hotlist可能很長）
-                for page_num in range(start_page, len(pdf.pages)):
-                    page = pdf.pages[page_num]
-                    tables = page.extract_tables()
-
-                    # 如果沒有表格，檢查是否到了Restricted部分
-                    page_text = page.extract_text()
-                    if page_text and "Restricted" in page_text and page_num > start_page + 5:
-                        break
-
-                    for table in tables:
-                        if not table or len(table) < 2:
+                    for row in table:
+                        if self.is_header_row(row):
+                            header_rows += 1
+                            continue
+                        cells = {columns[i]: self.cell_text(row[i]) for i in range(min(len(row), len(columns)))}
+                        cells = {key: value for key, value in cells.items() if value}
+                        if not cells:
                             continue
 
-                        for row in table:
-                            if len(row) < 2:
-                                continue
-
-                            # 跳過表頭
-                            first_col = str(row[0] or "").strip().lower()
-                            if any(keyword in first_col for keyword in ["ingredient name", "cas", "nom de", "prohibited"]):
-                                continue
-
-                            # 提取數據（CA表格通常有：Ingredient Name, CAS Number, Restriction）
-                            ingredient_name = self.clean_text(str(row[0])) if row[0] else ""
-                            cas_no = self.clean_text(str(row[1])) if len(row) > 1 and row[1] else ""
-
-                            # 跳過空行
-                            if not ingredient_name or len(ingredient_name) < 3:
-                                continue
-
-                            # 清理CAS號
-                            if not self.extract_cas_number(cas_no):
-                                # 嘗試從成分名稱提取CAS號
-                                extracted_cas = self.extract_cas_number(ingredient_name)
-                                if extracted_cas:
-                                    cas_no = extracted_cas
-                                else:
-                                    cas_no = cas_no  # 保留原始值
-
-                            # 提取限制信息（如果有第三列）
-                            restriction = ""
-                            if len(row) > 2 and row[2]:
-                                restriction = self.clean_text(str(row[2]))
-
-                            ingredient = {
-                                "ingredient_name": ingredient_name,
-                                "cas_no": cas_no,
-                                "restriction": restriction,
-                                "status": "prohibited"
-                            }
-
-                            ingredients.append(ingredient)
-
-                    # 進度顯示
-                    if (page_num - start_page) % 20 == 0:
-                        print(f"   已掃描到第 {page_num + 1} 頁，找到 {len(ingredients)} 條記錄...")
-
-            print(f"   ✓ 提取完成：{len(ingredients)} 條記錄")
-
-            return {
-                "name": "Prohibited Ingredients",
-                "start_page": start_page + 1,
-                "ingredients_count": len(ingredients),
-                "ingredients": ingredients,
-                "extraction_status": "completed"
-            }
-
-        except ImportError:
-            print("   ⚠️  pdfplumber未安裝")
-            return {
-                "name": "Prohibited Ingredients",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "pending"
-            }
-        except Exception as e:
-            print(f"   ❌ 提取失敗: {str(e)}")
-            return {
-                "name": "Prohibited Ingredients",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "error",
-                "error": str(e)
-            }
-
-    def extract_restricted(self, pdf_path: Path, start_page: int) -> Dict[str, Any]:
-        """提取限用成分"""
-        print("\n提取Restricted Ingredients...")
-
-        try:
-            import pdfplumber
-
-            ingredients = []
-
-            with pdfplumber.open(str(pdf_path)) as pdf:
-                # 從Restricted部分開始掃描到文件結束
-                for page_num in range(start_page, len(pdf.pages)):
-                    page = pdf.pages[page_num]
-                    tables = page.extract_tables()
-
-                    for table in tables:
-                        if not table or len(table) < 2:
+                        name = self.join_lines(cells.get("ingredient_name", ""))
+                        if self.is_footnote_row(name):
+                            skipped_rows += 1
                             continue
 
-                        for row in table:
-                            if len(row) < 3:
-                                continue
+                        if name:
+                            records.append(dict(cells))
+                            continue
 
-                            # 跳過表頭
-                            first_col = str(row[0] or "").strip().lower()
-                            if any(keyword in first_col for keyword in ["ingredient name", "cas", "nom de", "restricted"]):
-                                continue
+                        # Continuation of the previous entry (page break or sub-case a)/b)/c))
+                        if records:
+                            continuation_rows += 1
+                            previous = records[-1]
+                            for key, value in cells.items():
+                                previous[key] = (previous[key] + "\n" + value) if previous.get(key) else value
 
-                            # 提取數據（CA Restricted表格：Ingredient Name, CAS, Restriction）
-                            ingredient_name = self.clean_text(str(row[0])) if row[0] else ""
-                            cas_no = self.clean_text(str(row[1])) if len(row) > 1 and row[1] else ""
-                            restriction = self.clean_text(str(row[2])) if len(row) > 2 and row[2] else ""
+                if page_num % 20 == 0:
+                    print(f"   已掃描到第 {page_num + 1} 頁，禁用 {len(raw['prohibited'])} / 限用 {len(raw['restricted'])} 條...")
 
-                            # 跳過空行
-                            if not ingredient_name or len(ingredient_name) < 3:
-                                continue
-
-                            # 清理CAS號
-                            if not self.extract_cas_number(cas_no):
-                                extracted_cas = self.extract_cas_number(ingredient_name)
-                                if extracted_cas:
-                                    cas_no = extracted_cas
-
-                            ingredient = {
-                                "ingredient_name": ingredient_name,
-                                "cas_no": cas_no,
-                                "restriction": restriction,
-                                "status": "restricted"
-                            }
-
-                            ingredients.append(ingredient)
-
-                    # 進度顯示
-                    if (page_num - start_page) % 20 == 0:
-                        print(f"   已掃描到第 {page_num + 1} 頁，找到 {len(ingredients)} 條記錄...")
-
-            print(f"   ✓ 提取完成：{len(ingredients)} 條記錄")
-
-            return {
-                "name": "Restricted Ingredients",
-                "start_page": start_page + 1,
-                "ingredients_count": len(ingredients),
-                "ingredients": ingredients,
-                "extraction_status": "completed"
+        result: Dict[str, Any] = {}
+        for section, label in (("prohibited", "Prohibited Ingredients"), ("restricted", "Restricted Ingredients")):
+            records = [self.finalise(record, section) for record in raw[section]]
+            records, merged = self.dedupe(records)
+            with_cas = sum(1 for record in records if record["cas_no"])
+            with_limit = sum(1 for record in records if record.get("max_conc_percent") is not None)
+            print(f"   ✓ {label}: {len(records)} 條 (CAS {with_cas}, 最大濃度 {with_limit}, 合併重複 {merged})")
+            result[section] = {
+                "name": label,
+                "start_page": first_page.get(section),
+                "ingredients_count": len(records),
+                "ingredients": records,
+                "extraction_status": "completed" if records else "not_found",
+                "duplicates_merged": merged,
             }
 
-        except ImportError:
-            print("   ⚠️  pdfplumber未安裝")
-            return {
-                "name": "Restricted Ingredients",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "pending"
-            }
-        except Exception as e:
-            print(f"   ❌ 提取失敗: {str(e)}")
-            return {
-                "name": "Restricted Ingredients",
-                "ingredients_count": 0,
-                "ingredients": [],
-                "extraction_status": "error",
-                "error": str(e)
-            }
+        print(f"   表頭列 {header_rows}、續行 {continuation_rows}、註腳列 {skipped_rows} 已處理")
+        return result
 
 
 if __name__ == "__main__":

@@ -87,12 +87,14 @@ def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdic
     """
     # 提取INCI名称（英文名称）
     inci_name = (
-        ingredient.get('ingredient_name_en') or  # CN格式
-        ingredient.get('chemical_name') or  # EU格式
-        ingredient.get('ingredient_name') or  # JP/CA格式
         ingredient.get('INCI_Name') or
+        ingredient.get('inci_name') or  # EU格式：Name of Common Ingredients Glossary（无则已回退为化学名）
+        ingredient.get('ingredient_name_en') or  # CN格式：英文名称（INCI名称栏另存于 Conditions）
+        ingredient.get('chemical_name') or  # EU旧格式
+        ingredient.get('ingredient_name') or  # JP/CA格式
         ''
     )
+    inci_name = re.sub(r'\s+', ' ', str(inci_name)).strip()
 
     # 提取CAS号
     cas_no = ingredient.get('cas_no') or ingredient.get('CAS_No') or ingredient.get('CAS_NO') or ''
@@ -109,10 +111,14 @@ def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdic
     max_amount = ingredient.get('max_amount') or ingredient.get('Max_Conc_Percent') or ''
     conditions = ingredient.get('conditions') or ingredient.get('Conditions') or restrictions or ''
 
-    # 尝试提取浓度百分比
+    # 最大浓度：提取器已按各辖区规则解析出数值时直接采用（可能为 None，表示无单一数值上限）
     max_conc_percent = None
-    if max_amount:
-        # 尝试从字符串中提取数字（例如 "0.5 g" -> 0.5）
+    if 'max_conc_percent' in ingredient:
+        value = ingredient.get('max_conc_percent')
+        if isinstance(value, (int, float)) and not isinstance(value, bool):
+            max_conc_percent = float(value)
+    elif max_amount:
+        # 旧格式：尝试从字符串中提取数字（例如 "0.5 g" -> 0.5）
         match = re.search(r'([\d.]+)', str(max_amount))
         if match:
             try:
@@ -136,8 +142,9 @@ def map_to_frontend_format(ingredient: Dict[str, Any], table_type: str, jurisdic
     if conditions:
         mapped_record['Conditions'] = conditions
 
-    if ingredient.get('source_table'):
-        mapped_record['Legal_Basis'] = ingredient['source_table']
+    legal_basis = ingredient.get('source_table') or ingredient.get('annex')
+    if legal_basis:
+        mapped_record['Legal_Basis'] = legal_basis
 
     # 添加原始数据作为参考（调试用）
     mapped_record['_original'] = {

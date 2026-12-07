@@ -36,6 +36,40 @@ MERGED_TABLE_ORDER = [
 ]
 
 
+# Header label fragments -> column roles for the STSC tables (first match wins).
+# 表2-1/2-2: 序号 | 中文名称 | 英文名称(或拉丁学名)
+# 表3: 序号 | 中文名称 | 英文名称 | INCI名称 | 适用及(或)使用范围 | 最大允许浓度 | 其他限制和要求 | 标签
+# 表4: 序号 | 中文名称 | 英文名称 | INCI名称 | 最大允许浓度 | 使用范围和限制条件 | 标签
+# 表5: 序号 | 中文名称 | 英文名称 | INCI名称 | 最大允许浓度 | 其他限制和要求 | 标签
+# 表6: 序号 | 着色剂索引号 | 着色剂索引通用名 | 颜色 | 通用中文名 | 使用范围(1-4) | 其他限制和要求
+# 表7: 序号 | 中文名称 | INCI名称 | 最大允许浓度(氧化型 / 非氧化型) | 其他限制和要求 | 标签
+CN_HEADER_ROLES = [
+    ("序号", "serial_number"),
+    ("序號", "serial_number"),
+    ("通用中文名", "ingredient_name_cn"),
+    ("中文名称", "ingredient_name_cn"),
+    ("中文名稱", "ingredient_name_cn"),
+    ("英文名称", "ingredient_name_en"),
+    ("拉丁文学名", "ingredient_name_en"),
+    ("inci", "inci_name_listed"),
+    ("generic name", "ci_generic_name"),
+    ("索引通用名", "ci_generic_name"),
+    ("索引号", "ci_number"),
+    ("color index", "ci_number"),
+    ("最大允许浓度", "max_concentration"),
+    ("使用范围", "scope"),
+    ("适用", "scope"),
+    ("其他限制", "other_restrictions"),
+    ("标签", "label_requirements"),
+    ("颜色", "color"),
+]
+
+# Roles whose header spans several sub-columns (the sub-label is kept per column)
+SPANNING_ROLES = {"scope", "max_concentration"}
+NAME_ROLES = ("ingredient_name_cn", "ingredient_name_en", "inci_name_listed", "ci_number", "ci_generic_name")
+HEADER_LABELS = {"中文名称", "中文名稱", "英文名称", "INCI名称", "物质名称", "序号", "序號"}
+
+
 def _serial_number(ingredient: Dict[str, Any]) -> Optional[int]:
     try:
         return int(str(ingredient.get("serial_number", "")).strip())
@@ -239,6 +273,170 @@ class CNExtractor(BasePDFExtractor):
 
         return output
 
+    # ------------------------------------------------------------------
+    # Table structure helpers
+    # ------------------------------------------------------------------
+
+    def is_header_like_row(self, row: List[Any]) -> bool:
+        """
+        True when every non-empty cell is header vocabulary: a column label
+        (序号 / 中文名称 / 最大允许浓度 ...), a bare sub-column number or a
+        product-category label such as 各种化妆品. A data row (even a
+        continuation row without 序号) has other content.
+        """
+        texts = [self.join_lines(self.cell_text(cell)) for cell in row]
+        texts = [text for text in texts if text]
+        if not texts:
+            return False
+        if all(re.fullmatch(r"\d", text) for text in texts):
+            return True  # sub-column numbering row (1 2 3 4) of 表6
+        strong = 0
+        for text in texts:
+            lowered = text.lower()
+            if any(fragment in lowered for fragment in (frag for frag, _ in CN_HEADER_ROLES)) or text in ("物质名称", "限制"):
+                strong += 1
+                continue
+            if re.fullmatch(r"\d", text):
+                continue
+            # product-category sub-labels: 各种化妆品 / 氧化型染发产品 ... (pure CJK, short)
+            if re.search(r"化妆品|产品", text) and len(text) <= 16 and re.fullmatch(r"[一-鿿，、]+", text):
+                continue
+            return False
+        return strong > 0
+
+    def header_row_count(self, table: List[List[Any]]) -> int:
+        """Leading header rows (one to three) before the first data row."""
+        count = 0
+        for row in table:
+            if str(row[0] or "").strip().isdigit() or not self.is_header_like_row(row):
+                break
+            count += 1
+        return count
+
+    def detect_columns(self, table: List[List[Any]], width: int) -> Dict[int, Dict[str, str]]:
+        """
+        column index -> {"role": ..., "label": most specific header label}.
+
+        The STSC tables use two or three header rows (group label, column label,
+        sub-column label). A column whose labels match no role inherits a
+        spanning role (使用范围 / 最大允许浓度) from the column to its left.
+        """
+        header_rows = table[:self.header_row_count(table)]
+        columns: Dict[int, Dict[str, str]] = {}
+        for col in range(width):
+            labels = []
+            for row in header_rows:
+                label = self.join_lines(self.cell_text(row[col])) if col < len(row) else ""
+                if label:
+                    labels.append(label)
+            role = None
+            for label in labels:
+                lowered = label.lower()
+                role = next((r for fragment, r in CN_HEADER_ROLES if fragment in lowered), None)
+                if role:
+                    break
+            sublabel = next((lb for lb in reversed(labels) if not lb.isdigit()), "")
+            if role is None and labels and col > 0 and columns.get(col - 1, {}).get("role") in SPANNING_ROLES:
+                role = columns[col - 1]["role"]
+            if role:
+                columns[col] = {"role": role, "label": sublabel}
+        if not any(info["role"] == "serial_number" for info in columns.values()):
+            columns[0] = {"role": "serial_number", "label": "序号"}
+        return columns
+
+    def clean_name(self, text: str) -> str:
+        return self.strip_footnote_marker(
+            self.clean_text(self.join_lines(self.merge_subscript_lines(text), join_fragments=True)))
+
+    def clean_field(self, text: str) -> str:
+        return self.clean_text(self.join_lines(self.merge_subscript_lines(text)))
+
+    def finalise_row(self, raw: Dict[str, Any], columns: Dict[int, Dict[str, str]]) -> Dict[str, Any]:
+        """Collapse the raw cells of one entry (plus its continuation rows) into a record."""
+        by_role: Dict[str, List[str]] = {}
+        for col, text in sorted(raw["cells"].items()):
+            info = columns.get(col)
+            if not info or not text:
+                continue
+            role, label = info["role"], info["label"]
+            cleaned = self.clean_name(text) if role in NAME_ROLES else self.clean_field(text)
+            if role == "scope" and cleaned in ("＋", "+", "√", "✓"):
+                cleaned = label  # a tick in a 使用范围 sub-column means "allowed in <label>"
+            elif role in SPANNING_ROLES and label and sum(1 for c in columns.values() if c["role"] == role) > 1:
+                cleaned = f"{label}: {cleaned}"
+            by_role.setdefault(role, []).append(cleaned)
+
+        def joined(role: str, sep: str = "; ") -> str:
+            return sep.join(part for part in by_role.get(role, []) if part)
+
+        cn_name = joined("ingredient_name_cn", " ")
+        en_name = joined("ingredient_name_en", " ")
+        inci_listed = joined("inci_name_listed", " ")
+        ci_number = joined("ci_number", " ")
+        ci_generic = joined("ci_generic_name", " ")
+
+        if not en_name:
+            # 表7 has no English column (INCI only); 表6 is keyed by Colour Index number.
+            # A row with no Latin name at all (表7 #75 "其他允许用于染发产品的着色剂") keeps the Chinese text.
+            en_name = inci_listed or ci_number or ci_generic or cn_name
+        if not cn_name:
+            cn_name = ci_number
+
+        cas_no = (self.extract_cas_number(joined("ingredient_name_en", " "))
+                  or self.extract_cas_number(inci_listed)
+                  or self.extract_cas_number(joined("ingredient_name_cn", " ")))
+
+        scope = joined("scope")
+        max_conc_text = joined("max_concentration")
+        other = joined("other_restrictions")
+        label_req = joined("label_requirements")
+        color = joined("color")
+
+        parts = []
+        if ci_generic:
+            parts.append(f"C.I. generic name: {ci_generic}")
+        if color:
+            parts.append(f"颜色: {color}")
+        if scope:
+            parts.append(f"使用范围: {scope}")
+        if max_conc_text:
+            parts.append(f"最大允许浓度: {max_conc_text}")
+        if other:
+            parts.append(f"其他限制和要求: {other}")
+        if label_req:
+            parts.append(f"标签: {label_req}")
+        if inci_listed and inci_listed.lower() != en_name.lower():
+            parts.append(f"INCI名称: {inci_listed}")
+
+        record: Dict[str, Any] = {
+            "serial_number": raw["serial"],
+            "ingredient_name_cn": cn_name,
+            "ingredient_name_en": en_name,
+            "cas_no": cas_no,
+            "table": "prohibited",
+        }
+        if inci_listed:
+            record["inci_name_listed"] = inci_listed
+        if ci_number:
+            record["ci_number"] = ci_number
+        if ci_generic:
+            record["ci_generic_name"] = ci_generic
+        if color:
+            record["color"] = color
+        if scope:
+            record["scope"] = scope
+        if "max_concentration" in by_role:
+            record["max_concentration"] = max_conc_text
+            # First percentage of the limit column (the general / first listed case)
+            record["max_conc_percent"] = self.first_percentage(max_conc_text)
+        if other:
+            record["other_restrictions"] = other
+        if label_req:
+            record["label_requirements"] = label_req
+        if parts:
+            record["conditions"] = " | ".join(parts)
+        return record
+
     def extract_prohibited_table(self, texts: List[str]) -> Dict[str, Any]:
         """提取禁用組分表"""
         print("\n提取表2-1: 化妝品禁用組分...")
@@ -267,10 +465,12 @@ class CNExtractor(BasePDFExtractor):
             pdf_files = self.find_pdf_files()
             pdf_path = pdf_files[0]
 
-            ingredients = []
+            raw_entries: List[Any] = []  # (raw row, column roles) for every entry, in PDF order
+            continuation_rows = 0
 
             with pdfplumber.open(str(pdf_path)) as pdf:
-                # 從第12頁開始到第250頁（估計表格範圍）
+                # 從第12頁開始到第250頁（估計表格範圍）；所有 STSC 表格依序出現，
+                # 每張表的序號重新從 1 起算，之後由 split_merged_tables() 拆分
                 for page_num in range(11, min(250, len(pdf.pages))):
                     page = pdf.pages[page_num]
                     tables = page.extract_tables()
@@ -279,42 +479,50 @@ class CNExtractor(BasePDFExtractor):
                         if not table or len(table) < 2:
                             continue
 
-                        # 檢查是否是目標表格（有序號、中文名稱、英文名稱列）
+                        # 檢查是否是目標表格（表頭以序號開始）
                         header = table[0]
                         if not (len(header) >= 3 and ('序号' in str(header[0]) or '序號' in str(header[0]))):
                             continue
 
+                        width = max(len(row) for row in table)
+                        columns = self.detect_columns(table, width)
+                        serial_col = next(col for col, info in columns.items() if info["role"] == "serial_number")
+                        name_cols = [col for col, info in columns.items() if info["role"] in NAME_ROLES]
+
                         # 提取數據行
-                        for row in table[1:]:
-                            if len(row) < 3:
+                        for row in table[self.header_row_count(table):]:
+                            cells = {col: self.cell_text(row[col]) for col in range(min(len(row), width))}
+                            cells = {col: text for col, text in cells.items() if text}
+                            if not cells:
                                 continue
 
-                            serial_number = self.clean_text(str(row[0])) if row[0] else ""
-                            cn_name = self.clean_text(str(row[1])) if row[1] else ""
-                            en_name = self.clean_text(str(row[2])) if row[2] else ""
+                            serial_number = self.clean_text(cells.get(serial_col, ""))
+                            name_text = " ".join(self.clean_text(cells[col]) for col in name_cols if col in cells)
 
-                            # 跳過空行或表頭重複
-                            if not cn_name or cn_name in ['中文名称', '中文名稱']:
+                            # 跳過表頭重複
+                            if any(self.clean_text(cells.get(col, "")) in HEADER_LABELS for col in name_cols) and not serial_number:
                                 continue
 
-                            # 提取CAS號
-                            cas_no = self.extract_cas_number(en_name)
+                            # 新條目：有序號；或無序號但以 (1)/(2)/(a) 等標記開頭的分項
+                            is_sub_item = bool(re.match(r"^\(\s*[0-9a-z]{1,2}\s*\)", name_text))
+                            if serial_number.isdigit() or (not raw_entries) or is_sub_item:
+                                raw_entries.append(({"serial": serial_number, "cells": cells}, columns))
+                                continue
 
-                            ingredient = {
-                                "serial_number": serial_number,
-                                "ingredient_name_cn": cn_name,
-                                "ingredient_name_en": en_name,
-                                "cas_no": cas_no,
-                                "table": "prohibited"
-                            }
-
-                            ingredients.append(ingredient)
+                            # 無序號：上一條目的續行（跨頁斷行，或同一條目的續列）
+                            if raw_entries:
+                                continuation_rows += 1
+                                target = raw_entries[-1][0]["cells"]
+                                for col, text in cells.items():
+                                    target[col] = (target[col] + "\n" + text) if col in target else text
 
                     # 進度顯示
                     if page_num % 20 == 0:
-                        print(f"   已掃描到第 {page_num + 1} 頁，找到 {len(ingredients)} 條記錄...")
+                        print(f"   已掃描到第 {page_num + 1} 頁，找到 {len(raw_entries)} 條記錄...")
 
-            print(f"   ✓ 提取完成：{len(ingredients)} 條記錄")
+            ingredients = [self.finalise_row(raw, columns) for raw, columns in raw_entries]
+
+            print(f"   ✓ 提取完成：{len(ingredients)} 條記錄（續行 {continuation_rows}）")
 
             return {
                 "table_name": config["name"],
