@@ -1,0 +1,77 @@
+{
+  "$comment": "Accepted npm audit findings for production dependencies, checked by tools/audit-gate.mjs (npm run audit:prod). This app is a static export (next.config.js output: 'export') served from GitHub Pages: no Next.js server, Server Actions, middleware, rewrites or Image Optimization API run in production, so advisories limited to those server-side surfaces do not apply. Every entry must name the advisory, the package, the reason and an expiry date; the gate fails once an entry expires. Fixing the Next.js entries for good means moving to Next.js >= 15.5.29 (App Router on React 19).",
+  "advisories": [
+    {
+      "id": "GHSA-h25m-26qc-wcjf",
+      "package": "next",
+      "reason": "HTTP request deserialization DoS in the Next.js server; static export has no server.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-q4gf-8mx6-v5v3",
+      "package": "next",
+      "reason": "DoS via Server Components requests handled by the Next.js server; static export has no server.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-8h8q-6873-q5fj",
+      "package": "next",
+      "reason": "DoS via Server Components requests handled by the Next.js server; static export has no server.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-c4j6-fc7j-m34r",
+      "package": "next",
+      "reason": "SSRF through WebSocket upgrades proxied by the Next.js server; static export has no server.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-36qx-fr4f-26g5",
+      "package": "next",
+      "reason": "Middleware bypass in Pages Router i18n; this app uses the App Router, has no middleware and no server.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-m99w-x7hq-7vfj",
+      "package": "next",
+      "reason": "DoS in Server Actions; the app defines no Server Actions and ships no server.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-89xv-2m56-2m9x",
+      "package": "next",
+      "reason": "SSRF in Server Actions on custom servers; the app defines no Server Actions and ships no server.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-p9j2-gv94-2wf4",
+      "package": "next",
+      "reason": "SSRF in rewrites evaluated by the Next.js server; next.config.js defines no rewrites and no server runs.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-p293-qw3h-jr36",
+      "package": "next",
+      "reason": "RCE on Windows-hosted Next.js servers; the site is static files on GitHub Pages.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-2xp9-vwfh-vxw4",
+      "package": "next",
+      "reason": "RCE in the Image Optimization API (AVIF); images.unoptimized is set and no server runs.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-2464-fhr4-w9xw",
+      "package": "next",
+      "reason": "RCE in the Image Optimization API (SVG); images.unoptimized is set and no server runs.",
+      "expires": "2027-06-30"
+    },
+    {
+      "id": "GHSA-p3m5-59mp-jv5r",
+      "package": "next",
+      "reason": "DoS in App Router Server Actions; the app defines no Server Actions and ships no server.",
+      "expires": "2027-06-30"
+    }
+  ]
+}
