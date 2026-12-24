@@ -1,33 +1,15 @@
-# Web scraping
-requests>=2.31.0
-beautifulsoup4>=4.12.0
-selenium>=4.15.0
-lxml>=4.9.0
+# Only packages actually imported under scripts/ (kept small so CI installs fast).
+# Re-check with:  grep -rhoE "^\s*(import|from)\s+\w+" scripts --include=*.py | sort -u
 
-# PDF processing
-PyPDF2>=3.0.0
+# PDF processing (extractors/, extract_regulations_from_pdfs.py)
 pdfplumber>=0.10.0
-tabula-py>=2.8.0
+PyPDF2>=3.0.0
 
-# Excel processing
+# Excel export (utils/data_exporter.py)
 openpyxl>=3.1.0
-pandas>=2.1.0
-xlrd>=2.0.0
 
-# Data processing
-numpy>=1.24.0
-python-dateutil>=2.8.0
-
-# Text processing
-regex>=2023.0.0
-jellyfish>=1.0.0  # For fuzzy matching (Jaro-Winkler)
-rapidfuzz>=3.5.0  # Fast fuzzy string matching
-
-# Utilities
+# YAML configuration (parsers/base_parser_v2.py)
 pyyaml>=6.0.0
-jsonschema>=4.20.0
-tqdm>=4.66.0
 
-# Testing
+# Testing (python -m pytest scripts/tests)
 pytest>=7.4.0
-pytest-cov>=4.1.0

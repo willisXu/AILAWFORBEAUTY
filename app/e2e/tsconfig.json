@@ -1,0 +1,15 @@
+{
+  "$comment": "Type check for the Playwright suite only (npm run test:e2e). The Next.js tsconfig excludes e2e/ so these Node-side files never enter the app build.",
+  "compilerOptions": {
+    "target": "es2022",
+    "lib": ["es2022", "dom"],
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": ["./**/*.ts"]
+}

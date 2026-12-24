@@ -168,8 +168,9 @@
       "cas": "65-85-0",
       "chemical_name": "Benzoic Acid",
       "conditions": {
-        "max_pct": 0.5,
-        "specific_conditions": "Maximum 0.5% (as acid)"
+        "max_pct": 2.5,
+        "min_pct": 0.5,
+        "specific_conditions": "a) rinse-off products except oral care 2.5% (as acid); b) oral care products 1.7% (as acid); c) leave-on products 0.5% (as acid)"
       },
       "notes": "",
       "source_ref": "Annex V"

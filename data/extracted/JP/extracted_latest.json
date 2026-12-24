@@ -1,0 +1,1096 @@
+{
+  "jurisdiction": "JP",
+  "source": "MHLW - Ministry of Health, Labour and Welfare",
+  "source_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/keshouhin/",
+  "regulation": "化粧品基準 / Standards for Cosmetics",
+  "pdf_path": "data/raw/JP/附件2-1_日本Standards for Cosmetic Products 010401.pdf",
+  "metadata": {
+    "jurisdiction": "JP",
+    "extracted_at": "2026-12-07T09:01:06.991255Z",
+    "total_ingredients": 130,
+    "extractor": "pdf_table_extractor",
+    "extractor_version": "1.0.0",
+    "source": "MHLW - Ministry of Health, Labour and Welfare",
+    "regulation": "化粧品基準 / Standards for Cosmetics",
+    "published_at": "2000-09-29",
+    "effective_date": "2001-04-01"
+  },
+  "categories": {
+    "prohibited": {
+      "name": "Appendix 1 - Negative List",
+      "pages": [
+        3,
+        4
+      ],
+      "ingredients_count": 30,
+      "ingredients": [
+        {
+          "reference_number": "1",
+          "ingredient_name": "6-Acetoxy-2,4-dimethyl-m-dioxane",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "2",
+          "ingredient_name": "Antihistamines except those of aminoether type (such as diphenhydramine)",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "3",
+          "ingredient_name": "Hormones and those derivatives except estradiol, estrone and ethinylestradiol",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "4",
+          "ingredient_name": "Vinyl chloride monomer",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "5",
+          "ingredient_name": "Methylene chloride",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "6",
+          "ingredient_name": "Bismuth compounds other than bismuth oxychloride",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "7",
+          "ingredient_name": "Hydrogen peroxide",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "8",
+          "ingredient_name": "Cadmium compounds",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "9",
+          "ingredient_name": "Sodium perborate",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "10",
+          "ingredient_name": "Chloroform",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "11",
+          "ingredient_name": "Progrenolone acetate",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "12",
+          "ingredient_name": "Dichlorophene",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "13",
+          "ingredient_name": "Mercury and its compounds",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "14",
+          "ingredient_name": "Strontium compounds",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "15",
+          "ingredient_name": "Sulfamide and its derivatives",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "16",
+          "ingredient_name": "Selenium compounds",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "17",
+          "ingredient_name": "Nitrofuran type compounds",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "18",
+          "ingredient_name": "Hydroquinone monobenzylether",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "19",
+          "ingredient_name": "Halogenated salicylanilide",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "20",
+          "ingredient_name": "Vitamin L1 and Vitamin L2",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "21",
+          "ingredient_name": "Bithionol",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "22",
+          "ingredient_name": "Pilocalpine",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "23",
+          "ingredient_name": "Pyrogallol",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "24",
+          "ingredient_name": "Inorganic fluorine compounds",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "25",
+          "ingredient_name": "Pregnanediol",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "26",
+          "ingredient_name": "Local anesthetics such as procaine",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "27",
+          "ingredient_name": "Hexachlorophen",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "28",
+          "ingredient_name": "Boric acid",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "29",
+          "ingredient_name": "Formalin",
+          "cas_no": null,
+          "list_type": "negative"
+        },
+        {
+          "reference_number": "30",
+          "ingredient_name": "Methyl alcohol",
+          "cas_no": null,
+          "list_type": "negative"
+        }
+      ],
+      "extraction_status": "completed"
+    },
+    "restricted": {
+      "name": "Appendix 2 - Restricted Ingredients",
+      "pages": [
+        4,
+        5
+      ],
+      "ingredients_count": 18,
+      "ingredients": [
+        {
+          "ingredient_name": "Jujube Extract",
+          "cas_no": null,
+          "max_amount": "○ / ○ / 5.0",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: no upper limit; Cosmetics that may be used for mucosa: 5.0 g/100 g",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Thioctic acid",
+          "cas_no": null,
+          "max_amount": "0.01 / 0.01 / ",
+          "max_conc_percent": 0.01,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.01 g/100 g; Cosmetics not used for mucosa, leave-on: 0.01 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Ubidecarenone",
+          "cas_no": null,
+          "max_amount": "0.03 / 0.03 / ",
+          "max_conc_percent": 0.03,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.03 g/100 g; Cosmetics not used for mucosa, leave-on: 0.03 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Aluminum chlorhydroxy allantoinate",
+          "cas_no": null,
+          "max_amount": "1.0 g",
+          "max_conc_percent": 1.0,
+          "conditions": "All cosmetics: 1.0 g/100 g",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Cantharides tincture, ginger tincture or capsicum tincture",
+          "cas_no": null,
+          "max_amount": "1.0 g as total",
+          "max_conc_percent": 1.0,
+          "conditions": "All cosmetics: 1.0 g/100 g as total",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Phenyl salicylate",
+          "cas_no": null,
+          "max_amount": "1.0 g",
+          "max_conc_percent": 1.0,
+          "conditions": "All cosmetics: 1.0 g/100 g",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Polyoxyethylene laurylether (8-10E.O.)",
+          "cas_no": null,
+          "max_amount": "2.0 g",
+          "max_conc_percent": 2.0,
+          "conditions": "All cosmetics: 2.0 g/100 g",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Zirconium",
+          "cas_no": null,
+          "max_amount": "Prohibited",
+          "max_conc_percent": null,
+          "conditions": "Aerosol agents: prohibited",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Thiram",
+          "cas_no": null,
+          "max_amount": "0.50 g; 0.30g",
+          "max_conc_percent": 0.5,
+          "conditions": "Cosmetics to be washed away immediately after use such as soap or shampoo: 0.50 g/100 g; Cosmetics other than those washed away immediately after use such as soap or shampoo: 0.30 g/100 g",
+          "list_type": "restricted",
+          "min_conc_percent": 0.3
+        },
+        {
+          "ingredient_name": "Undecylenic acid monoethanolamide",
+          "cas_no": null,
+          "max_amount": "Prohibited",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: prohibited",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Zinc p-phenolsulfonate",
+          "cas_no": null,
+          "max_amount": "2.0 g",
+          "max_conc_percent": 2.0,
+          "conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: 2.0 g/100 g",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "2-(2-Hydroxy-5-methylphenyl) benzotriazole",
+          "cas_no": null,
+          "max_amount": "7.0 g",
+          "max_conc_percent": 7.0,
+          "conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: 7.0 g/100 g",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Sodium lauroyl sarcosinate",
+          "cas_no": null,
+          "max_amount": "Prohibited; 0.50 g",
+          "max_conc_percent": 0.5,
+          "conditions": "Cosmetics other than those washed away immediately after use such as soap or shampoo: prohibited; Toothpaste: 0.50 g/100 g",
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Cysteamine Hydrochloride",
+          "cas_no": null,
+          "max_amount": "8.63g; Prohibited",
+          "max_conc_percent": 8.63,
+          "conditions": "Hair setting agent to be washed away used in only hair.: 8.63 g/100 g; Cosmetics other than hair setting agent to be washed away used in only hair.: prohibited",
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Estradiol, estrone and ethinylestradiol",
+          "cas_no": null,
+          "max_amount": "20000 IU as total; 50000 IU as total",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics used in cephalic, mucosa part or the oral cavity, and cosmetics used in other parts, containing lower aliphatic monoalcohols (exclude those containing the said alcohols added to dissolve ingredients in the said cosmetics): 20000 IU as total; Cosmetics other than those used in cephalic, mucosa part or the oral cavity, containing no lower aliphatic monoalcohols (include those containing the said alcohols added to dissolve ingredients in the said cosmetics ): 50000 IU as total",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Aminoether type antihistamines",
+          "cas_no": null,
+          "max_amount": "0.010 g; Prohibited",
+          "max_conc_percent": 0.01,
+          "conditions": "Cosmetics used in only cephalic part: 0.010 g/100 g; Cosmetics other than those used only in cephalic part: prohibited",
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Diethylene glycol",
+          "cas_no": null,
+          "max_amount": "Prohibited",
+          "max_conc_percent": null,
+          "conditions": "Toothpaste: prohibited",
+          "list_type": "restricted"
+        },
+        {
+          "ingredient_name": "Sodium pyroborate",
+          "cas_no": null,
+          "max_amount": "0.76 g ( limited not to greater than 1/2 amount of beewax and white beewax); Prohibited",
+          "max_conc_percent": 0.76,
+          "conditions": "Compounds to be used with the purpose of emulsifying beewax or white beewax: 0.76 g/100 g ( limited not to greater than 1/2 amount of beewax and white beewax); Compounds to be used for purposes other than emulsifying beewax or white beewax: prohibited",
+          "list_type": "restricted",
+          "min_conc_percent": 0.0
+        }
+      ],
+      "extraction_status": "completed"
+    },
+    "preservatives": {
+      "name": "Appendix 3 - Preservatives",
+      "pages": [
+        5,
+        6
+      ],
+      "ingredients_count": 48,
+      "ingredients": [
+        {
+          "ingredient_name": "Benzoic acid",
+          "cas_no": null,
+          "max_amount": "0.2",
+          "max_conc_percent": 0.2,
+          "conditions": "All cosmetics: 0.2 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Benzoate",
+          "cas_no": null,
+          "max_amount": "1.0 as total",
+          "max_conc_percent": 1.0,
+          "conditions": "All cosmetics: 1.0 g/100 g as total",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Alkyldiaminoethylglycine hydrochloride",
+          "cas_no": null,
+          "max_amount": "0.20",
+          "max_conc_percent": 0.2,
+          "conditions": "All cosmetics: 0.20 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Photosensitizing dyes",
+          "cas_no": null,
+          "max_amount": "0.0020 as total",
+          "max_conc_percent": 0.002,
+          "conditions": "All cosmetics: 0.0020 g/100 g as total",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Chlorcresol",
+          "cas_no": null,
+          "max_amount": "0.50",
+          "max_conc_percent": 0.5,
+          "conditions": "All cosmetics: 0.50 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Chlorobutanol",
+          "cas_no": null,
+          "max_amount": "0.10",
+          "max_conc_percent": 0.1,
+          "conditions": "All cosmetics: 0.10 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Salicylic acid",
+          "cas_no": null,
+          "max_amount": "0.20",
+          "max_conc_percent": 0.2,
+          "conditions": "All cosmetics: 0.20 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Salicylate",
+          "cas_no": null,
+          "max_amount": "1.0 as total",
+          "max_conc_percent": 1.0,
+          "conditions": "All cosmetics: 1.0 g/100 g as total",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Sorbic acid and sorbate",
+          "cas_no": null,
+          "max_amount": "0.50 as total",
+          "max_conc_percent": 0.5,
+          "conditions": "All cosmetics: 0.50 g/100 g as total",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Dehydroacetic acid and dehydroacetate",
+          "cas_no": null,
+          "max_amount": "0.50 as total",
+          "max_conc_percent": 0.5,
+          "conditions": "All cosmetics: 0.50 g/100 g as total",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Trichlorohydroxydiphenylether (Triclosan)",
+          "cas_no": null,
+          "max_amount": "0.10",
+          "max_conc_percent": 0.1,
+          "conditions": "All cosmetics: 0.10 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "p-Oxybenzoic acid esters and their sodium salts",
+          "cas_no": null,
+          "max_amount": "1.0 as total",
+          "max_conc_percent": 1.0,
+          "conditions": "All cosmetics: 1.0 g/100 g as total",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Phenoxyethanol",
+          "cas_no": null,
+          "max_amount": "1.0",
+          "max_conc_percent": 1.0,
+          "conditions": "All cosmetics: 1.0 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Phenol",
+          "cas_no": null,
+          "max_amount": "0.10",
+          "max_conc_percent": 0.1,
+          "conditions": "All cosmetics: 0.10 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Sodium lauryldiaminoethylglycine",
+          "cas_no": null,
+          "max_amount": "0.030",
+          "max_conc_percent": 0.03,
+          "conditions": "All cosmetics: 0.030 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Resorcin",
+          "cas_no": null,
+          "max_amount": "0.10",
+          "max_conc_percent": 0.1,
+          "conditions": "All cosmetics: 0.10 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Zinc, ammonia and silver substituted zeolite",
+          "cas_no": null,
+          "max_amount": "1.0 / 1.0 / ",
+          "max_conc_percent": 1.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 1.0 g/100 g; Cosmetics not used for mucosa, leave-on: 1.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Pantothenyl ethylether benzoate",
+          "cas_no": null,
+          "max_amount": "○ / 0.30 / 0.30",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.30 g/100 g; Cosmetics that may be used for mucosa: 0.30 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Isopropylmethylphenol",
+          "cas_no": null,
+          "max_amount": "○ / 0.10 / 0.10",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.10 g/100 g; Cosmetics that may be used for mucosa: 0.10 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Cetylpyridinium chloride",
+          "cas_no": null,
+          "max_amount": "5.0 / 1.0 / 0.010",
+          "max_conc_percent": 5.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 5.0 g/100 g; Cosmetics not used for mucosa, leave-on: 1.0 g/100 g; Cosmetics that may be used for mucosa: 0.010 g/100 g",
+          "list_type": "preservative",
+          "min_conc_percent": 0.01
+        },
+        {
+          "ingredient_name": "Benzalkonium chloride",
+          "cas_no": null,
+          "max_amount": "○ / 0.050 / 0.050",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.050 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Benzethonium chloride",
+          "cas_no": null,
+          "max_amount": "0.50 / 0.20 / ",
+          "max_conc_percent": 0.5,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.50 g/100 g; Cosmetics not used for mucosa, leave-on: 0.20 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Chlorhexidine hydrochloride",
+          "cas_no": null,
+          "max_amount": "0.10 / 0.10 / 0.0010",
+          "max_conc_percent": 0.1,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.10 g/100 g; Cosmetics that may be used for mucosa: 0.0010 g/100 g",
+          "list_type": "preservative",
+          "min_conc_percent": 0.001
+        },
+        {
+          "ingredient_name": "o-Phenyl phenol",
+          "cas_no": null,
+          "max_amount": "○ / 0.30 / 0.30",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.30 g/100 g; Cosmetics that may be used for mucosa: 0.30 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Sodium o-phenylphenate",
+          "cas_no": null,
+          "max_amount": "0.15 / 0.15 / ",
+          "max_conc_percent": 0.15,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.15 g/100 g; Cosmetics not used for mucosa, leave-on: 0.15 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Silver-Copper Zeolite",
+          "cas_no": null,
+          "max_amount": "0.5 / 0.5 / ",
+          "max_conc_percent": 0.5,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.5 g/100 g; Cosmetics not used for mucosa, leave-on: 0.5 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Chlorhexidine gluconate",
+          "cas_no": null,
+          "max_amount": "○ / 0.050 / 0.050",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.050 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Cresol",
+          "cas_no": null,
+          "max_amount": "0.010 / 0.010 / ",
+          "max_conc_percent": 0.01,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.010 g/100 g; Cosmetics not used for mucosa, leave-on: 0.010 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Chloramine T",
+          "cas_no": null,
+          "max_amount": "0.30 / 0.10 / ",
+          "max_conc_percent": 0.3,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: 0.10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Chlorxylenol",
+          "cas_no": null,
+          "max_amount": "0.30 / 0.20 / 0.20",
+          "max_conc_percent": 0.3,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: 0.20 g/100 g; Cosmetics that may be used for mucosa: 0.20 g/100 g",
+          "list_type": "preservative",
+          "min_conc_percent": 0.2
+        },
+        {
+          "ingredient_name": "Chlorphenesin",
+          "cas_no": null,
+          "max_amount": "0.30 / 0.30 / ",
+          "max_conc_percent": 0.3,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: 0.30 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Chlorhexidine",
+          "cas_no": null,
+          "max_amount": "0.10 / 0.050 / 0.050",
+          "max_conc_percent": 0.1,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.050 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g",
+          "list_type": "preservative",
+          "min_conc_percent": 0.05
+        },
+        {
+          "ingredient_name": "1,3-Dimethylol-5, 5-dimethylhydantoin",
+          "cas_no": null,
+          "max_amount": "0.30 /  / ",
+          "max_conc_percent": 0.3,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: prohibited; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Alkylisoquinolinium bromide",
+          "cas_no": null,
+          "max_amount": "○ / 0.050 / 0.050",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.050 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Thianthol",
+          "cas_no": null,
+          "max_amount": "0.80 / 0.80 / ",
+          "max_conc_percent": 0.8,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.80 g/100 g; Cosmetics not used for mucosa, leave-on: 0.80 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Thymol",
+          "cas_no": null,
+          "max_amount": "0.050 / 0.050 / ○(*2)",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.050 g/100 g; Cosmetics not used for mucosa, leave-on: 0.050 g/100 g; Cosmetics that may be used for mucosa: no upper limit",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Trichlorocarbanilide",
+          "cas_no": null,
+          "max_amount": "○ / 0.30 / 0.30",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.30 g/100 g; Cosmetics that may be used for mucosa: 0.30 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "p-Chlorphenol",
+          "cas_no": null,
+          "max_amount": "0.25 / 0.25 / ",
+          "max_conc_percent": 0.25,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.25 g/100 g; Cosmetics not used for mucosa, leave-on: 0.25 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Halocarban",
+          "cas_no": null,
+          "max_amount": "○ / 0.30 / 0.30",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.30 g/100 g; Cosmetics that may be used for mucosa: 0.30 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Hinokitiol",
+          "cas_no": null,
+          "max_amount": "○ / 0.10 / 0.050",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 0.10 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Zinc pyrithione",
+          "cas_no": null,
+          "max_amount": "0.10 / 0.010 / 0.010",
+          "max_conc_percent": 0.1,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: 0.010 g/100 g; Cosmetics that may be used for mucosa: 0.010 g/100 g",
+          "list_type": "preservative",
+          "min_conc_percent": 0.01
+        },
+        {
+          "ingredient_name": "Piroctone olamine",
+          "cas_no": null,
+          "max_amount": "0.05 / 0.05 / ",
+          "max_conc_percent": 0.05,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.05 g/100 g; Cosmetics not used for mucosa, leave-on: 0.05 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Iodopropynyl butylcarbamate",
+          "cas_no": null,
+          "max_amount": "0.02 / 0.02 / 0.02",
+          "max_conc_percent": 0.02,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.02 g/100 g; Cosmetics not used for mucosa, leave-on: 0.02 g/100 g; Cosmetics that may be used for mucosa: 0.02 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Polyaminopropyl biguanide",
+          "cas_no": null,
+          "max_amount": "0.1 / 0.1 / 0.1",
+          "max_conc_percent": 0.1,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.1 g/100 g; Cosmetics not used for mucosa, leave-on: 0.1 g/100 g; Cosmetics that may be used for mucosa: 0.1 g/100 g",
+          "list_type": "preservative"
+        },
+        {
+          "ingredient_name": "Methyl isothiazolinone",
+          "cas_no": null,
+          "max_amount": "0.01 / 0.01 / ",
+          "max_conc_percent": 0.01,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.01 g/100 g; Cosmetics not used for mucosa, leave-on: 0.01 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Methylchloro isothiazolinone and methyl isothiazolinone solution",
+          "cas_no": null,
+          "max_amount": "0.10 /  / ",
+          "max_conc_percent": 0.1,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.10 g/100 g; Cosmetics not used for mucosa, leave-on: prohibited; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "N,N”-Methylenebis[N’-(3-hydroxymethyl-2,5-dioxo-4-imidazolidinyl)urea]",
+          "cas_no": null,
+          "max_amount": "0.30 /  / ",
+          "max_conc_percent": 0.3,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.30 g/100 g; Cosmetics not used for mucosa, leave-on: prohibited; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "p-Dimethylaminostyryl heptyl methyl thiazolium iodide",
+          "cas_no": null,
+          "max_amount": "0.0015 / 0.0015 / ",
+          "max_conc_percent": 0.0015,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 0.0015 g/100 g; Cosmetics not used for mucosa, leave-on: 0.0015 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "preservative",
+          "min_conc_percent": 0.0
+        }
+      ],
+      "extraction_status": "completed"
+    },
+    "uv_filters": {
+      "name": "Appendix 4 - UV Filters",
+      "pages": [
+        7,
+        8
+      ],
+      "ingredients_count": 34,
+      "ingredients": [
+        {
+          "ingredient_name": "Homomenthyl salicylate",
+          "cas_no": null,
+          "max_amount": "10",
+          "max_conc_percent": 10.0,
+          "conditions": "All cosmetics: 10 g/100 g",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "2-Cyano-3,3-diphenyl prop-2-enoic acid 2-ethylhexyl ester (octocrylene)",
+          "cas_no": null,
+          "max_amount": "10",
+          "max_conc_percent": 10.0,
+          "conditions": "All cosmetics: 10 g/100 g",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "Glyceryl mono-2-ethylhexanoate di-p-methoxycinnamate",
+          "cas_no": null,
+          "max_amount": "10",
+          "max_conc_percent": 10.0,
+          "conditions": "All cosmetics: 10 g/100 g",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "Tris-Biphenyl Triazine",
+          "cas_no": null,
+          "max_amount": "10.0",
+          "max_conc_percent": 10.0,
+          "conditions": "All cosmetics: 10.0 g/100 g",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "p-Aminobenzoic acid and its esters",
+          "cas_no": null,
+          "max_amount": "4.0 as total",
+          "max_conc_percent": 4.0,
+          "conditions": "All cosmetics: 4.0 g/100 g as total",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "4-tert-Butyl-4’-methoxy dibenzoylmethane",
+          "cas_no": null,
+          "max_amount": "10",
+          "max_conc_percent": 10.0,
+          "conditions": "All cosmetics: 10 g/100 g",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "4- (2-β-glucopyranosiloxy) propoxy-2-hydroxybenzophenone",
+          "cas_no": null,
+          "max_amount": "5.0 / 5.0 / ",
+          "max_conc_percent": 5.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 5.0 g/100 g; Cosmetics not used for mucosa, leave-on: 5.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Octyl salicylate",
+          "cas_no": null,
+          "max_amount": "10 / 10 / 5.0",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 5.0 g/100 g",
+          "list_type": "uv_filter",
+          "min_conc_percent": 5.0
+        },
+        {
+          "ingredient_name": "Methyl-2, 5-diisopropylcinnamate",
+          "cas_no": null,
+          "max_amount": "10 / 10 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "2-[4-(diethylamino)-2-hydroxybenzyl] benzoic acid hexylester",
+          "cas_no": null,
+          "max_amount": "10.0 / 10.0 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10.0 g/100 g; Cosmetics not used for mucosa, leave-on: 10.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Cinoxate",
+          "cas_no": null,
+          "max_amount": "○ / 5.0 / 5.0",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 5.0 g/100 g; Cosmetics that may be used for mucosa: 5.0 g/100 g",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "Dihydroxydimethoxybenzophenone",
+          "cas_no": null,
+          "max_amount": "10 / 10 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Sodium dihydroxydimethoxybenzophenone disulfonate",
+          "cas_no": null,
+          "max_amount": "10 / 10 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Dihydroxybenzophenone",
+          "cas_no": null,
+          "max_amount": "10 / 10 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Dimethicodiethyl-benzal malonate",
+          "cas_no": null,
+          "max_amount": "10.0 / 10.0 / 10.0",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10.0 g/100 g; Cosmetics not used for mucosa, leave-on: 10.0 g/100 g; Cosmetics that may be used for mucosa: 10.0 g/100 g",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "1- (3, 4-dimethoxyphenyl)-4, 4-dimethyl-1, 3-pentanedione",
+          "cas_no": null,
+          "max_amount": "7.0 / 7.0 / ",
+          "max_conc_percent": 7.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 7.0 g/100 g; Cosmetics not used for mucosa, leave-on: 7.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Dimethoxybenzylidenedioxo-imidazolidine 2-ethylhexyl propionate",
+          "cas_no": null,
+          "max_amount": "3.0 / 3.0 / ",
+          "max_conc_percent": 3.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 3.0 g/100 g; Cosmetics not used for mucosa, leave-on: 3.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Tetrahydroxybenzophenone",
+          "cas_no": null,
+          "max_amount": "10 / 10 / 0.050",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.050 g/100 g",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.05
+        },
+        {
+          "ingredient_name": "Terephthalylidene dicamphor sulfonic acid",
+          "cas_no": null,
+          "max_amount": "10 / 10 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "2,4,6-Tris [4-(2-ethylhexyloxycarbonyl) anilino] -1,3,5-triazine",
+          "cas_no": null,
+          "max_amount": "5.0 / 5.0 / ",
+          "max_conc_percent": 5.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 5.0 g/100 g; Cosmetics not used for mucosa, leave-on: 5.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Methylbis(trimethylsiloxy)silyl isopentyl trimethoxycinnamonate",
+          "cas_no": null,
+          "max_amount": "7.5 / 7.5 / 2.5",
+          "max_conc_percent": 7.5,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 7.5 g/100 g; Cosmetics not used for mucosa, leave-on: 7.5 g/100 g; Cosmetics that may be used for mucosa: 2.5 g/100 g",
+          "list_type": "uv_filter",
+          "min_conc_percent": 2.5
+        },
+        {
+          "ingredient_name": "Drometrizole trisiloxane",
+          "cas_no": null,
+          "max_amount": "15.0 / 15.0 / ",
+          "max_conc_percent": 15.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 15.0 g/100 g; Cosmetics not used for mucosa, leave-on: 15.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Amyl p-dimethylaminobenzoate",
+          "cas_no": null,
+          "max_amount": "10 / 10 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "2-Ethylhexyl p-dimethylaminobenzoate",
+          "cas_no": null,
+          "max_amount": "10 / 10 / 7.0",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 7.0 g/100 g",
+          "list_type": "uv_filter",
+          "min_conc_percent": 7.0
+        },
+        {
+          "ingredient_name": "Isopropyl p-methoxycinnamate and diisopropyl cinnamate ester mixture",
+          "cas_no": null,
+          "max_amount": "10 / 10 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "2-Ethylhexyl p-methoxycinnamate",
+          "cas_no": null,
+          "max_amount": "20 / 20 / 8.0",
+          "max_conc_percent": 20.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 20 g/100 g; Cosmetics not used for mucosa, leave-on: 20 g/100 g; Cosmetics that may be used for mucosa: 8.0 g/100 g",
+          "list_type": "uv_filter",
+          "min_conc_percent": 8.0
+        },
+        {
+          "ingredient_name": "2,4-Bis-[{4-(2-ethylhexyloxy)-2-hydroxy}-phenyl]-6-(4-methoxyphenyl)-1,3,5-triazine",
+          "cas_no": null,
+          "max_amount": "3.0 / 3.0 / ",
+          "max_conc_percent": 3.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 3.0 g/100 g; Cosmetics not used for mucosa, leave-on: 3.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "2-Hydroxy-4-methoxybenzophenone",
+          "cas_no": null,
+          "max_amount": "○ / 5.0 / 5.0",
+          "max_conc_percent": null,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: no upper limit; Cosmetics not used for mucosa, leave-on: 5.0 g/100 g; Cosmetics that may be used for mucosa: 5.0 g/100 g",
+          "list_type": "uv_filter"
+        },
+        {
+          "ingredient_name": "Hydroxymethoxybenzophenone sulfonate and its trihydrate",
+          "cas_no": null,
+          "max_amount": "10(*3) / 10(*3) / 0.10(*3)",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 0.10 g/100 g",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.1
+        },
+        {
+          "ingredient_name": "Sodium hydroxymethoxybenzophenone sulfonate",
+          "cas_no": null,
+          "max_amount": "10 / 10 / 1.0",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: 1.0 g/100 g",
+          "list_type": "uv_filter",
+          "min_conc_percent": 1.0
+        },
+        {
+          "ingredient_name": "Phenylbenzimidazole sulfonic acid",
+          "cas_no": null,
+          "max_amount": "3.0 / 3.0 / ",
+          "max_conc_percent": 3.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 3.0 g/100 g; Cosmetics not used for mucosa, leave-on: 3.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "Ferulic acid",
+          "cas_no": null,
+          "max_amount": "10 / 10 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10 g/100 g; Cosmetics not used for mucosa, leave-on: 10 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "2,2’-methylenebis(6-(2H-benzotriazole-2-yl)-4-(1,1,3,3-tetramethylbutyl)phenol",
+          "cas_no": null,
+          "max_amount": "10.0 / 10.0 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10.0 g/100 g; Cosmetics not used for mucosa, leave-on: 10.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        },
+        {
+          "ingredient_name": "2-Methylphenyl 4-methoxycinnamate",
+          "cas_no": null,
+          "max_amount": "10.0 / 10.0 / ",
+          "max_conc_percent": 10.0,
+          "conditions": "Cosmetics not used for mucosa, rinse-off: 10.0 g/100 g; Cosmetics not used for mucosa, leave-on: 10.0 g/100 g; Cosmetics that may be used for mucosa: prohibited",
+          "list_type": "uv_filter",
+          "min_conc_percent": 0.0
+        }
+      ],
+      "extraction_status": "completed"
+    }
+  }
+}

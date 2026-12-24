@@ -29,6 +29,9 @@ jobs:
   process:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
 
     steps:
       - name: Checkout repository
@@ -49,28 +52,30 @@ jobs:
 
       - name: Process uploaded file
         id: process
+        working-directory: scripts
+        env:
+          FILE_PATH: ${{ github.workspace }}/${{ inputs.file_path }}
+          JURISDICTION: ${{ inputs.jurisdiction }}
+          FILE_TYPE: ${{ inputs.file_type }}
+          ANNEX: ${{ inputs.annex }}
+          VERSION: ${{ inputs.version }}
         run: |
-          cd scripts
+          ARGS=("$FILE_PATH" "$JURISDICTION" --output ../processing_result.json)
 
-          # Build command
-          CMD="python process_uploaded_file.py '${{ github.workspace }}/${{ inputs.file_path }}' ${{ inputs.jurisdiction }}"
-
-          if [ -n "${{ inputs.file_type }}" ]; then
-            CMD="$CMD --type ${{ inputs.file_type }}"
+          if [ -n "$FILE_TYPE" ]; then
+            ARGS+=(--type "$FILE_TYPE")
           fi
 
-          if [ -n "${{ inputs.annex }}" ]; then
-            CMD="$CMD --annex ${{ inputs.annex }}"
+          if [ -n "$ANNEX" ]; then
+            ARGS+=(--annex "$ANNEX")
           fi
 
-          if [ -n "${{ inputs.version }}" ]; then
-            CMD="$CMD --version ${{ inputs.version }}"
+          if [ -n "$VERSION" ]; then
+            ARGS+=(--version "$VERSION")
           fi
 
-          CMD="$CMD --output ../processing_result.json"
-
-          echo "Running: $CMD"
-          eval $CMD
+          echo "Running: python process_uploaded_file.py ${ARGS[*]}"
+          python process_uploaded_file.py "${ARGS[@]}"
         continue-on-error: true
 
       - name: Read processing result
@@ -92,72 +97,96 @@ jobs:
 
       - name: Commit processed data
         if: steps.result.outputs.success == 'true'
+        env:
+          JURISDICTION: ${{ inputs.jurisdiction }}
+          ANNEX: ${{ inputs.annex }}
+          FILE_PATH: ${{ inputs.file_path }}
+          STATISTICS: ${{ steps.result.outputs.statistics }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
 
-          # Add both raw data and rules
-          git add data/raw/${{ inputs.jurisdiction }}/uploads/
-          git add data/rules/${{ inputs.jurisdiction }}/
+          # Raw upload, V2 parsed tables (data/parsed/<J>/v2), the frontend
+          # copies the processing script syncs, and any rules output
+          for p in \
+            "data/raw/$JURISDICTION/uploads" \
+            "data/parsed/$JURISDICTION" \
+            "data/rules/$JURISDICTION" \
+            "app/public/data/parsed/$JURISDICTION" \
+            "app/public/data/rules/$JURISDICTION"; do
+            if [ -d "$p" ]; then
+              git add "$p"
+            fi
+          done
 
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
-            COMMIT_MSG="feat: Process uploaded regulation file for ${{ inputs.jurisdiction }}"
+            COMMIT_MSG="feat: Process uploaded regulation file for $JURISDICTION"
 
-            if [ -n "${{ inputs.annex }}" ]; then
-              COMMIT_MSG="$COMMIT_MSG (Annex ${{ inputs.annex }})"
+            if [ -n "$ANNEX" ]; then
+              COMMIT_MSG="$COMMIT_MSG (Annex $ANNEX)"
             fi
 
-            COMMIT_MSG="$COMMIT_MSG
-
-Uploaded file: ${{ inputs.file_path }}
-Processed at: $(date -u +'%Y-%m-%d %H:%M:%S UTC')
-Statistics: ${{ steps.result.outputs.statistics }}"
-
-            git commit -m "$COMMIT_MSG"
+            git commit \
+              -m "$COMMIT_MSG" \
+              -m "Uploaded file: $FILE_PATH" \
+              -m "Processed at: $(date -u +'%Y-%m-%d %H:%M:%S UTC')" \
+              -m "Statistics: $STATISTICS"
             git push
           fi
 
       - name: Create summary
         if: always()
+        env:
+          SUCCESS: ${{ steps.result.outputs.success }}
+          JURISDICTION: ${{ inputs.jurisdiction }}
+          FILE_PATH: ${{ inputs.file_path }}
+          ANNEX: ${{ inputs.annex }}
+          STATISTICS: ${{ steps.result.outputs.statistics }}
         run: |
-          echo "## Processing Result" >> $GITHUB_STEP_SUMMARY
-          echo "" >> $GITHUB_STEP_SUMMARY
+          {
+            echo "## Processing Result"
+            echo ""
 
-          if [ "${{ steps.result.outputs.success }}" = "true" ]; then
-            echo "✅ **Status:** Success" >> $GITHUB_STEP_SUMMARY
-            echo "" >> $GITHUB_STEP_SUMMARY
-            echo "**Jurisdiction:** ${{ inputs.jurisdiction }}" >> $GITHUB_STEP_SUMMARY
-            echo "**File:** ${{ inputs.file_path }}" >> $GITHUB_STEP_SUMMARY
+            if [ "$SUCCESS" = "true" ]; then
+              echo "✅ **Status:** Success"
+              echo ""
+              echo "**Jurisdiction:** $JURISDICTION"
+              echo "**File:** $FILE_PATH"
 
-            if [ -n "${{ inputs.annex }}" ]; then
-              echo "**Annex:** ${{ inputs.annex }}" >> $GITHUB_STEP_SUMMARY
+              if [ -n "$ANNEX" ]; then
+                echo "**Annex:** $ANNEX"
+              fi
+
+              echo ""
+              echo "**Statistics:**"
+              echo '```json'
+              printf '%s\n' "$STATISTICS" | jq '.'
+              echo '```'
+            else
+              echo "❌ **Status:** Failed"
+              echo ""
+              echo "**Jurisdiction:** $JURISDICTION"
+              echo "**File:** $FILE_PATH"
+
+              if [ -f processing_result.json ]; then
+                echo ""
+                echo "**Error:**"
+                echo '```'
+                jq -r '.error // "Unknown error"' processing_result.json
+                echo '```'
+              fi
             fi
-
-            echo "" >> $GITHUB_STEP_SUMMARY
-            echo "**Statistics:**" >> $GITHUB_STEP_SUMMARY
-            echo '```json' >> $GITHUB_STEP_SUMMARY
-            echo '${{ steps.result.outputs.statistics }}' | jq '.' >> $GITHUB_STEP_SUMMARY
-            echo '```' >> $GITHUB_STEP_SUMMARY
-          else
-            echo "❌ **Status:** Failed" >> $GITHUB_STEP_SUMMARY
-            echo "" >> $GITHUB_STEP_SUMMARY
-            echo "**Jurisdiction:** ${{ inputs.jurisdiction }}" >> $GITHUB_STEP_SUMMARY
-            echo "**File:** ${{ inputs.file_path }}" >> $GITHUB_STEP_SUMMARY
-
-            if [ -f processing_result.json ]; then
-              echo "" >> $GITHUB_STEP_SUMMARY
-              echo "**Error:**" >> $GITHUB_STEP_SUMMARY
-              echo '```' >> $GITHUB_STEP_SUMMARY
-              jq -r '.error // "Unknown error"' processing_result.json >> $GITHUB_STEP_SUMMARY
-              echo '```' >> $GITHUB_STEP_SUMMARY
-            fi
-          fi
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Create issue on failure
         if: steps.result.outputs.success != 'true'
         uses: actions/github-script@v7
+        env:
+          JURISDICTION: ${{ inputs.jurisdiction }}
+          FILE_PATH: ${{ inputs.file_path }}
+          ANNEX: ${{ inputs.annex }}
         with:
           script: |
             const fs = require('fs');
@@ -170,15 +199,19 @@ Statistics: ${{ steps.result.outputs.statistics }}"
               errorMsg = 'Failed to read processing result';
             }
 
+            // Inputs come from the unauthenticated upload API: read them from
+            // env rather than interpolating them into this script.
+            const { JURISDICTION, FILE_PATH, ANNEX } = process.env;
+
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: `❌ Regulation File Processing Failed: ${{ inputs.jurisdiction }}`,
+              title: `❌ Regulation File Processing Failed: ${JURISDICTION}`,
               body: `The uploaded regulation file processing failed.
 
-              **Jurisdiction:** ${{ inputs.jurisdiction }}
-              **File:** ${{ inputs.file_path }}
-              **Annex:** ${{ inputs.annex }}
+              **Jurisdiction:** ${JURISDICTION}
+              **File:** ${FILE_PATH}
+              **Annex:** ${ANNEX}
               **Run:** ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}
               **Date:** ${new Date().toISOString()}
 

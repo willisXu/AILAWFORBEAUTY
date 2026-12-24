@@ -121,6 +121,15 @@ JSON 文件應遵循以下結構：
 
 上傳法規文件
 
+> **部署注意 Deployment note:** 此端點為 Vercel Serverless Function（`api/upload-regulation.js`）。
+> GitHub Pages 為純靜態站點，**無法**提供此 API；若前端部署於 GitHub Pages，請在
+> `app/src/config/api.ts` 的 `API_CONFIG.UPLOAD_ENDPOINT` 填入 Vercel 部署的完整 URL
+> （例如 `https://your-project.vercel.app/api/upload-regulation`）。留空時前端會呼叫同源 `/api/upload-regulation`。
+>
+> This endpoint is a Vercel Serverless Function. GitHub Pages is static and cannot serve it; when the
+> frontend is hosted on GitHub Pages, set `API_CONFIG.UPLOAD_ENDPOINT` in `app/src/config/api.ts` to the
+> full URL of your Vercel deployment. When left empty, the frontend calls the same-origin `/api/upload-regulation`.
+
 **請求參數 Request Parameters:**
 
 - `file` (File, required): 要上傳的文件
@@ -187,15 +196,15 @@ data/
 
 ## 解析器 Parsers
 
-系統使用以下解析器處理不同辖區的法規：
+系統使用以下 V2 解析器處理不同辖區的法規（基於多表架構）：
 
-- **EU**: `EUParser` - 處理 EU Regulation (EC) No 1223/2009
-- **ASEAN**: `ASEANParser` - 處理 ASEAN Cosmetic Directive
-- **CN**: `CNParser` - 處理中國化妝品安全技術規範
-- **JP**: `JPParser` - 處理日本化妝品基準
-- **CA**: `CAParser` - 處理加拿大 Cosmetic Ingredient Hotlist
+- **EU**: `EUParserV2` - 處理 EU Regulation (EC) No 1223/2009
+- **ASEAN**: `ASEANParserV2` - 處理 ASEAN Cosmetic Directive
+- **CN**: `CNParserV2` - 處理中國化妝品安全技術規範
+- **JP**: `JPParserV2` - 處理日本化妝品基準
+- **CA**: `CAParserV2` - 處理加拿大 Cosmetic Ingredient Hotlist
 
-每個解析器都繼承自 `BaseParser`，並實現特定於辖區的解析邏輯。
+每個解析器都繼承自 `BaseParserV2`，並實現特定於辖區的解析邏輯。V2 解析器支持多表架構（Prohibited, Restricted, Preservatives, UV_Filters, Colorants, Whitelist）。
 
 ## 錯誤處理 Error Handling
 
@@ -210,19 +219,33 @@ data/
 
 ## 環境變量 Environment Variables
 
-需要配置以下環境變量：
+在 Vercel 專案設定中配置以下環境變量（不要寫進倉庫；`vercel.json` 不再引用 `@secret`）：
 
 ```bash
-# GitHub Personal Access Token (需要 repo 和 workflow 權限)
+# GitHub Personal Access Token (需要 contents 與 actions 的寫入權限)
 GITHUB_TOKEN=your_github_token
 
-# GitHub 分支 (可選，默認為 main)
-GITHUB_BRANCH=main
+# 上傳授權碼（必填）。前端以 x-upload-token 標頭送出；未設定時 API 回 503，不符時回 401
+UPLOAD_TOKEN=a-long-random-secret
+
+# 提交與觸發工作流的分支（必填其一）。未設定時使用 Vercel 的 VERCEL_GIT_COMMIT_REF
+# （本次部署所建置的分支）；兩者皆無時 API 回 503，不會回退到倉庫預設分支
+GITHUB_BRANCH=claude/knowledge-base-onedrive-01GxfSqHywkuYBxiFwVUxszS
+
+# 允許跨網域呼叫的站點來源（可選，逗號分隔；預設 https://willisxu.github.io）
+UPLOAD_ALLOWED_ORIGINS=https://willisxu.github.io
 ```
+
+> 此 API 會以 `GITHUB_TOKEN` 直接提交檔案到倉庫並觸發工作流，因此必須以 `UPLOAD_TOKEN` 保護。
+> 分支刻意不回退到倉庫預設分支：預設分支可能落後、且其工作流版本可能與部署的 API 不一致。
+> The API commits straight into the repository with `GITHUB_TOKEN`, so it is closed until `UPLOAD_TOKEN`
+> is set. It deliberately does not fall back to the repository default branch, which may be stale and carry
+> a different workflow version than the deployed API.
 
 ## 注意事項 Notes
 
-1. **文件大小限制**: 最大 50MB
+1. **文件大小限制**: 應用層限制為 50MB（前端與 API 皆會驗證）。**但 Vercel Serverless Function 的請求主體上限為 4.5MB**，超過時 API 會回傳 HTTP 413；更大的檔案請直接提交到 `data/raw/<jurisdiction>/uploads/` 後手動觸發工作流。
+   Application-level limit is 50MB, but Vercel Serverless Functions cap the request body at 4.5MB (HTTP 413 above that). For larger files, commit them to `data/raw/<jurisdiction>/uploads/` and trigger the workflow manually.
 2. **處理時間**: 通常需要 1-3 分鐘
 3. **並發限制**: GitHub Actions 有並發限制
 4. **版本控制**: 系統自動為每次上傳創建版本
