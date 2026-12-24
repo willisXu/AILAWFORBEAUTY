@@ -1,0 +1,345 @@
+{
+  "jurisdiction": "JP",
+  "table_type": "prohibited",
+  "version": "20261207",
+  "generated_at": "2026-12-07T09:04:52.524973+00:00",
+  "total_records": 30,
+  "records": [
+    {
+      "INCI_Name": "6-Acetoxy-2,4-dimethyl-m-dioxane",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "1",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Antihistamines except those of aminoether type (such as diphenhydramine)",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "2",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Hormones and those derivatives except estradiol, estrone and ethinylestradiol",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "3",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Vinyl chloride monomer",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "4",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Methylene chloride",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "5",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Bismuth compounds other than bismuth oxychloride",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "6",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Hydrogen peroxide",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "7",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Cadmium compounds",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "8",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Sodium perborate",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "9",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Chloroform",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "10",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Progrenolone acetate",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "11",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Dichlorophene",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "12",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Mercury and its compounds",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "Aliases": [
+        "Mercury"
+      ],
+      "_original": {
+        "reference_number": "13",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Strontium compounds",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "14",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Sulfamide and its derivatives",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "Aliases": [
+        "Sulfamide"
+      ],
+      "_original": {
+        "reference_number": "15",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Selenium compounds",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "16",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Nitrofuran type compounds",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "17",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Hydroquinone monobenzylether",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "18",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Halogenated salicylanilide",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "19",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Vitamin L1 and Vitamin L2",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "20",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Bithionol",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "21",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Pilocalpine",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "22",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Pyrogallol",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "23",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Inorganic fluorine compounds",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "24",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Pregnanediol",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "25",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Local anesthetics such as procaine",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "26",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Hexachlorophen",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "27",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Boric acid",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "28",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Formalin",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "29",
+        "jurisdiction": "JP"
+      }
+    },
+    {
+      "INCI_Name": "Methyl alcohol",
+      "CAS_No": "",
+      "CN_Name": "",
+      "Status": "PROHIBITED",
+      "Table_Type": "prohibited",
+      "_original": {
+        "reference_number": "30",
+        "jurisdiction": "JP"
+      }
+    }
+  ]
+}
