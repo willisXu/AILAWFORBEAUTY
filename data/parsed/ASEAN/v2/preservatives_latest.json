@@ -1,8 +1,8 @@
 {
   "jurisdiction": "ASEAN",
   "table_type": "preservatives",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.549094+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:52.902734+00:00",
   "total_records": 53,
   "records": [
     {
@@ -103,6 +103,8 @@
       "Legal_Basis": "Annex VI",
       "Aliases": [
         "Sorbic acid (hexa-2,4-dienoic acid)",
+        "Sorbic acid",
+        "hexa-2,4-dienoic acid",
         "Sorbic acid, Calcium sorbate, Sodium sorbate, Potassium sorbate"
       ],
       "_original": {
@@ -228,6 +230,7 @@
       "Aliases": [
         "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid) and its salts",
         "3-Acetyl-6-methylpyran-2,4 (3H)-dione (Dehydroacetic acid)",
+        "3-Acetyl-6-methylpyran-2,4 (3H)-dione",
         "Dehydroacetic acid"
       ],
       "_original": {
@@ -263,7 +266,9 @@
       "Legal_Basis": "Annex VI",
       "Aliases": [
         "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine) and its salts (including isethionate)",
-        "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine)"
+        "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine (Dibromohexamidine)",
+        "3,3'-Dibromo-4,4'-hexamethylenedioxydi-benzamidine",
+        "Dibromohexamidine"
       ],
       "_original": {
         "reference_number": "15",
@@ -418,6 +423,10 @@
       "Max_Conc_Percent": 0.6,
       "Conditions": "Maximum concentration: 0.6%",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "3,3’-Bis(1-hydroxymethyl-2,5-dioxoimidazolidin-4-yl)-1,1’-methylenediurea",
+        "Imidazolidinyl urea"
+      ],
       "_original": {
         "reference_number": "27",
         "jurisdiction": "ASEAN"
@@ -463,6 +472,10 @@
       "Max_Conc_Percent": 0.15,
       "Conditions": "Maximum concentration: 0.15%",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Hexamethylenetetramine",
+        "methenamine"
+      ],
       "_original": {
         "reference_number": "30",
         "jurisdiction": "ASEAN"
@@ -539,6 +552,10 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "Maximum concentration: 0.1%",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "6,6-Dibromo-4,4-dichloro-2,2’-methylene-diphenol",
+        "Bromochlorophen"
+      ],
       "_original": {
         "reference_number": "37",
         "jurisdiction": "ASEAN"
@@ -664,6 +681,7 @@
       "Aliases": [
         "Hexamidine diisethionate, Hexamidine paraben",
         "1,6-Di(4-amidinophenoxy)-n-hexane (Hexamidine)",
+        "1,6-Di(4-amidinophenoxy)-n-hexane",
         "Hexamidine"
       ],
       "_original": {
@@ -680,6 +698,10 @@
       "Max_Conc_Percent": 0.1,
       "Conditions": "Maximum concentration: 0.1%; Limitations: Prohibited in aerosols (sprays); Label: - Contains glutaraldehyde (where glutaraldehyde concentration in the finished product exceeds 0.05%)",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "Glutaraldehyde",
+        "Pentane-1,5-dial"
+      ],
       "_original": {
         "reference_number": "48",
         "jurisdiction": "ASEAN"
@@ -708,6 +730,10 @@
       "Max_Conc_Percent": 0.3,
       "Conditions": "Maximum concentration: 0.3%",
       "Legal_Basis": "Annex VI",
+      "Aliases": [
+        "3-(p-Chlorophenoxy)-propane-1,2-diol",
+        "chlorphenesin"
+      ],
       "_original": {
         "reference_number": "50",
         "jurisdiction": "ASEAN"

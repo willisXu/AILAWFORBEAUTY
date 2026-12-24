@@ -8,6 +8,7 @@ interface ComplianceMatrixProps {
 
 const statusColors = {
   compliant: 'bg-green-100 text-green-800 border-green-200',
+  not_listed: 'bg-blue-50 text-blue-900 border-blue-200',
   restricted_compliant: 'bg-yellow-100 text-yellow-800 border-yellow-200',
   non_compliant: 'bg-red-100 text-red-800 border-red-200',
   banned: 'bg-red-200 text-red-900 border-red-300',
@@ -16,6 +17,7 @@ const statusColors = {
 
 const statusLabels = {
   compliant: '✓ 合規 Compliant',
+  not_listed: '○ 未發現限制 No Restriction Found',
   restricted_compliant: '⚠ 限用-合規 Restricted-Compliant',
   non_compliant: '✗ 不合規 Non-Compliant',
   banned: '⊗ 禁用 Banned',

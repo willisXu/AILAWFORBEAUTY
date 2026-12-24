@@ -1,8 +1,8 @@
 {
   "jurisdiction": "JP",
   "table_type": "preservatives",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.524973+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:53.109249+00:00",
   "total_records": 48,
   "records": [
     {
@@ -143,6 +143,10 @@
       "Table_Type": "preservatives",
       "Max_Conc_Percent": 0.1,
       "Conditions": "All cosmetics: 0.10 g/100 g",
+      "Aliases": [
+        "Trichlorohydroxydiphenylether",
+        "Triclosan"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"

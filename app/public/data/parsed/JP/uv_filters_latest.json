@@ -1,8 +1,8 @@
 {
   "jurisdiction": "JP",
   "table_type": "uv_filters",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.524973+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:53.109249+00:00",
   "total_records": 34,
   "records": [
     {
@@ -26,6 +26,10 @@
       "Table_Type": "uv_filters",
       "Max_Conc_Percent": 10.0,
       "Conditions": "All cosmetics: 10 g/100 g",
+      "Aliases": [
+        "2-Cyano-3,3-diphenyl prop-2-enoic acid 2-ethylhexyl ester",
+        "octocrylene"
+      ],
       "_original": {
         "reference_number": null,
         "jurisdiction": "JP"
