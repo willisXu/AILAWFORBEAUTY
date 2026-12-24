@@ -267,14 +267,14 @@ describe('synthetic jurisdiction: decision branches', () => {
   test('header-like names are not rules', async () => {
     for (const name of ['Ingredient', 'INCI Name', 'inci name']) {
       const result = await checkIngredient({ name }, 'SYNTH', PRODUCT)
-      assert.equal(result.status, 'compliant', name)
+      assert.equal(result.status, 'not_listed', name)
       assert.equal(result.matched_clauses.length, 0, name)
     }
   })
 
   test('NOT_SPECIFIED records are ignored', async () => {
     const result = await checkIngredient({ name: 'Ghostol', cas_no: '3000-00-9' }, 'SYNTH', PRODUCT)
-    assert.equal(result.status, 'compliant')
+    assert.equal(result.status, 'not_listed')
     assert.equal(result.matched_clauses.length, 0)
   })
 
@@ -336,9 +336,9 @@ describe('synthetic jurisdiction: decision branches', () => {
     assert.deepEqual(unknown.required_fields, ['concentration'])
   })
 
-  test('unknown ingredient -> compliant with no matched clauses', async () => {
+  test('unknown ingredient -> not_listed with no matched clauses', async () => {
     const result = await checkIngredient({ name: 'Aqua', cas_no: '7732-18-5', concentration: 80 }, 'SYNTH', PRODUCT)
-    assert.equal(result.status, 'compliant')
+    assert.equal(result.status, 'not_listed')
     assert.equal(result.matched_clauses.length, 0)
   })
 
@@ -396,19 +396,19 @@ describe('aliases', () => {
 
   test('an alias equal to a header word is not indexed', async () => {
     const result = await checkIngredient({ name: 'Ingredient', concentration: 5 }, 'SYNTH', PRODUCT)
-    assert.equal(result.status, 'compliant')
+    assert.equal(result.status, 'not_listed')
     assert.equal(result.matched_clauses.length, 0)
   })
 
   test('an alias shorter than three characters is not indexed', async () => {
     const result = await checkIngredient({ name: 'AL', concentration: 5 }, 'SYNTH', PRODUCT)
-    assert.equal(result.status, 'compliant')
+    assert.equal(result.status, 'not_listed')
     assert.equal(result.matched_clauses.length, 0)
   })
 
   test('an Aliases field that is not an array of strings is ignored', async () => {
     const result = await checkIngredient({ name: 'Commaol Stringalias', concentration: 5 }, 'SYNTH', PRODUCT)
-    assert.equal(result.status, 'compliant')
+    assert.equal(result.status, 'not_listed')
     assert.equal(result.matched_clauses.length, 0)
     const object = await checkIngredient({ name: 'Objectol', concentration: 5 }, 'SYNTH', PRODUCT)
     assert.equal(object.matched_clauses.length, 0)
@@ -608,8 +608,28 @@ describe('real data files', () => {
     const results = await checkFormulation([{ name: 'Ingredient' }], REAL_JURISDICTIONS, PRODUCT)
     for (const jurisdiction of REAL_JURISDICTIONS) {
       const result = results[jurisdiction].ingredient_results[0]
-      assert.equal(result.status, 'compliant', jurisdiction)
+      assert.equal(result.status, 'not_listed', jurisdiction)
       assert.equal(result.matched_clauses.length, 0, jurisdiction)
+    }
+  })
+
+  test('a name no list mentions is not_listed in every jurisdiction, never compliant', async () => {
+    const results = await checkFormulation([{ name: 'Foobarium xyz', concentration: 1 }], REAL_JURISDICTIONS, PRODUCT)
+    for (const jurisdiction of REAL_JURISDICTIONS) {
+      const result = results[jurisdiction].ingredient_results[0]
+      assert.equal(result.status, 'not_listed', jurisdiction)
+      assert.match(result.rationale, /not a pass/, jurisdiction)
+      assert.equal(results[jurisdiction].overall_status, 'not_listed', jurisdiction)
+    }
+    // China's inventory of used ingredients is a separate requirement
+    assert.match(results.CN.ingredient_results[0].rationale, /IECIC/)
+    assert.doesNotMatch(results.EU.ingredient_results[0].rationale, /IECIC/)
+  })
+
+  test('CN bans substances whose common name is only printed in brackets', async () => {
+    for (const name of ['Hydroquinone', 'RETINOIC ACID', 'Isobutylparaben', 'Benzylparaben', 'Catechol', 'Musk Ambrette']) {
+      const result = await checkIngredient({ name, concentration: 1 }, 'CN', PRODUCT)
+      assert.equal(result.status, 'banned', name)
     }
   })
 
@@ -673,6 +693,7 @@ describe('PDF font subset covers the data and the checker output', () => {
       checkIngredient({ name: 'Rangeol', concentration: 0.1 }, 'SYNTH', PRODUCT),
       checkIngredient({ name: 'Dualol', concentration: 1.5 }, 'SYNTH', PRODUCT),
       checkIngredient({ name: 'Aqua' }, 'SYNTH', PRODUCT),
+      checkIngredient({ name: 'Aqua' }, 'CN', PRODUCT),
     ]
     const results = await Promise.all(cases)
     // checkIngredient throws for an unloadable jurisdiction; checkFormulation reports it
@@ -716,8 +737,8 @@ describe('checkFormulation', () => {
     assert.equal(mixed.SYNTH.ingredient_results[1].status, 'restricted_compliant')
     assert.equal(mixed.SYNTH.overall_status, 'insufficient_info')
 
-    const clean = await checkFormulation([{ name: 'Aqua' }], ['SYNTH'], PRODUCT)
-    assert.equal(clean.SYNTH.overall_status, 'compliant')
+    const unlisted = await checkFormulation([{ name: 'Aqua' }], ['SYNTH'], PRODUCT)
+    assert.equal(unlisted.SYNTH.overall_status, 'not_listed')
   })
 
   test('an unloadable jurisdiction is reported, not skipped, and others still evaluate', async () => {

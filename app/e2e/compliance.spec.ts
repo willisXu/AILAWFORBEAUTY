@@ -6,7 +6,7 @@
  * parsed regulation tables, and render the cross-market comparison. Verdicts
  * are asserted for the EU column, where the fixture ingredients exercise every
  * branch of the checker: banned, restricted within the limit, a product-type
- * band (insufficient_info / verify_product_type_limit), not listed (compliant),
+ * band (insufficient_info / verify_product_type_limit), not listed (not_listed),
  * and a limit-bearing ingredient with a blank concentration (insufficient_info).
  */
 import fs from 'node:fs'
@@ -156,8 +156,9 @@ test.describe('ingredient check', () => {
     await expect(bz3).toContainText('0.5%–6%')
     await expect(bz3).toContainText('verify 2% against the conditions')
 
-    await expect(verdictCell(page, 'EU', 'Aqua')).toHaveAttribute('data-status', 'compliant')
-    await expect(verdictCell(page, 'EU', 'Aqua')).toContainText('No restrictions found')
+    await expect(verdictCell(page, 'EU', 'Aqua')).toHaveAttribute('data-status', 'not_listed')
+    await expect(verdictCell(page, 'EU', 'Aqua')).toContainText('未發現限制 No Restriction Found')
+    await expect(verdictCell(page, 'EU', 'Aqua')).toContainText('This is not a pass')
 
     // Blank "%" cell: EU Annex V caps phenoxyethanol at 1 %, so without a
     // concentration the checker must ask for it rather than pass the row
@@ -198,11 +199,11 @@ test.describe('ingredient check', () => {
     expect(byIngredient.get('Formaldehyde')?.EU).toBe('banned')
     expect(byIngredient.get('Salicylic Acid')?.EU).toBe('restricted_compliant')
     expect(byIngredient.get('Benzophenone-3')?.EU).toBe('insufficient_info')
-    expect(byIngredient.get('Aqua')?.EU).toBe('compliant')
+    expect(byIngredient.get('Aqua')?.EU).toBe('not_listed')
     expect(byIngredient.get('Phenoxyethanol')?.EU).toBe('insufficient_info')
     // Aqua is unlisted everywhere; every other market also gets a real verdict
     for (const market of MARKETS) {
-      expect(byIngredient.get('Aqua')?.[market]).toBe('compliant')
+      expect(byIngredient.get('Aqua')?.[market]).toBe('not_listed')
       expect(byIngredient.get('Formaldehyde')?.[market]).toMatch(/^(banned|restricted_compliant|non_compliant|compliant|insufficient_info)$/)
     }
 

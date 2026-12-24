@@ -23,7 +23,7 @@ export interface Ingredient {
 export interface ComplianceResult {
   ingredient_name: string
   jurisdiction: string
-  status: 'compliant' | 'restricted_compliant' | 'non_compliant' | 'banned' | 'insufficient_info'
+  status: 'compliant' | 'not_listed' | 'restricted_compliant' | 'non_compliant' | 'banned' | 'insufficient_info'
   matched_clauses: Clause[]
   rationale: string
   required_fields?: string[]
@@ -374,6 +374,25 @@ function findMatches(index: JurisdictionIndex, ingredient: Ingredient): Clause[]
 }
 
 /**
+ * Verdict for an ingredient no list mentions. It is not a pass: official texts
+ * often print a chemical name where a formulation uses the INCI name, and a
+ * misspelt or made-up name matches nothing either.
+ */
+function notListedResult(ingredient: Ingredient, jurisdiction: string): ComplianceResult {
+  // China additionally keeps an inventory of used ingredients, which the database does not carry
+  const inventory = jurisdiction === 'CN'
+    ? ' 在中國需確認已收錄於《已使用化妝品原料目錄》 China also requires the ingredient to be in its inventory of used cosmetic ingredients (IECIC).'
+    : ''
+  return {
+    ingredient_name: ingredient.name,
+    jurisdiction,
+    status: 'not_listed',
+    matched_clauses: [],
+    rationale: `未列於此市場的禁用、限用或准用清單，無法判定，請核對名稱與 CAS 號 Not on this market's prohibited, restricted or permitted lists. This is not a pass; verify the name and CAS number.${inventory}`,
+  }
+}
+
+/**
  * Check single ingredient compliance
  */
 export async function checkIngredient(
@@ -384,15 +403,7 @@ export async function checkIngredient(
   const index = await getIndex(jurisdiction)
   const matchedClauses = findMatches(index, ingredient)
 
-  if (matchedClauses.length === 0) {
-    return {
-      ingredient_name: ingredient.name,
-      jurisdiction,
-      status: 'compliant',
-      matched_clauses: [],
-      rationale: '未在資料庫中發現限制 No restrictions found in database'
-    }
-  }
+  if (matchedClauses.length === 0) return notListedResult(ingredient, jurisdiction)
 
   const bannedClause = matchedClauses.find(c => c.category === 'banned')
   if (bannedClause) {
@@ -481,10 +492,11 @@ function uniqueClauses(clauses: Clause[]): Clause[] {
 // Severity order of verdicts; an unresolved verdict outranks a conditional pass
 const STATUS_RANK: Record<ComplianceResult['status'], number> = {
   compliant: 0,
-  restricted_compliant: 1,
-  insufficient_info: 2,
-  non_compliant: 3,
-  banned: 4,
+  not_listed: 1,
+  restricted_compliant: 2,
+  insufficient_info: 3,
+  non_compliant: 4,
+  banned: 5,
 }
 
 /**
@@ -703,11 +715,13 @@ function unavailableResult(ingredient: Ingredient, jurisdiction: string, message
 }
 
 // An ingredient that still needs verification keeps the jurisdiction unresolved:
-// a summary of "restricted-compliant" would read as a completed check.
+// a summary of "restricted-compliant" would read as a completed check. For the
+// same reason one unlisted ingredient is enough to keep the summary off "compliant".
 function summarize(statuses: ComplianceResult['status'][]): string {
   if (statuses.includes('banned') || statuses.includes('non_compliant')) return 'non_compliant'
   if (statuses.includes('insufficient_info')) return 'insufficient_info'
   if (statuses.includes('restricted_compliant')) return 'restricted_compliant'
+  if (statuses.includes('not_listed')) return 'not_listed'
   return 'compliant'
 }
 

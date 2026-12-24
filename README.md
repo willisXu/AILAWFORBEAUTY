@@ -30,12 +30,17 @@ All ingredient matching runs in the browser.
 | `banned` | 成分列於禁用清單 Listed as prohibited |
 | `non_compliant` | 濃度超過上限或產品類型不允許 Exceeds the concentration limit or product type not allowed |
 | `restricted_compliant` | 列於限用清單且符合已知條件 Restricted and within the known conditions |
-| `compliant` | 未列於任何清單，或列於准用清單且符合上限 Not listed, or permitted and within the limit |
+| `compliant` | 列於准用清單且符合上限 Permitted and within the limit |
+| `not_listed` | 未列於這個市場的任何清單，**不等於合規**：官方清單的寫法可能和成分表不同，或名稱填錯，請核對名稱與 CAS 號 Not on any list for this market, which is **not a pass**: the official text may name the substance differently, or the name may be misspelt — verify the name and CAS number |
 | `insufficient_info` | 缺少濃度、資料庫無上限資料、限量依產品類型而異且濃度介於最嚴與最寬值之間、或法規資料無法載入——**需人工核對** Missing concentration, no limit data, a product-type-dependent limit with the concentration between the strictest and the most permissive case, or rules could not be loaded — **verify manually** |
 
-系統不會把「缺少資訊」判成「合規」：空白濃度、准用／限用清單中沒有濃度上限的條目、以及載入失敗的市場，一律回報 `insufficient_info`。
+系統不會把「缺少資訊」判成「合規」：空白濃度、准用／限用清單中沒有濃度上限的條目、以及載入失敗的市場，一律回報 `insufficient_info`；查不到的成分回報 `not_listed`。中國另有《已使用化妝品原料目錄》，資料庫尚未收錄，需另外確認。
 
-The checker never turns missing information into a pass: blank concentrations, list entries without a limit in the database, and markets whose rule files failed to load are all reported as `insufficient_info`.
+The checker never turns missing information into a pass: blank concentrations, list entries without a limit in the database, and markets whose rule files failed to load are all reported as `insufficient_info`, and ingredients no list mentions as `not_listed`. China's inventory of used cosmetic ingredients (IECIC) is not in the database and has to be checked separately.
+
+官方清單常把通用名寫在化學名後面的括號裡，例如中國禁用清單的 `1,4-Dihydroxybenzene (Hydroquinone)`。轉換時括號內外的名稱都會存成別名，用 INCI 名就能查到（規則見 `scripts/convert_extracted_to_parsed.py`）。
+
+Official lists often print the common name in brackets after the chemical name, such as `1,4-Dihydroxybenzene (Hydroquinone)` in China's prohibited list. The converter stores both as aliases, so the INCI name finds the entry (rules in `scripts/convert_extracted_to_parsed.py`).
 
 ### 依產品類型而異的限量 Limits that differ by product type
 
