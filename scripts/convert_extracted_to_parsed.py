@@ -101,6 +101,12 @@ TABLE_MAPPING = {
 #            位点逗号后的空格去掉
 #            （"2-Bromo-2-nitropropane-1, 3-diol" -> "...-1,3-diol"）；OCR 的 "Cl 76050" 改回 "CI 76050"；
 #            色料通用名补上字母与数字间的空格（"DISPERSE YELLOW16"），"PIGMENT RED 101, 102" 展开为两个。
+#   括号名   官方表常把通用名写在化学名后面的括号里："1,4-Dihydroxybenzene (Hydroquinone)"、
+#            "Isobutyl 4-hydroxybenzoate (INCI: Isobutylparaben)"。成分表填的多半是括号里的名称，查不到就等于
+#            漏判禁用成分，所以括号内外各给一个别名（见 _bracket_variants）。不处理的情况：括号里是部位、来源、
+#            状态等说明（"Sophora flavescens Ait. (seed)" 只禁种子，不能让整株都命中）；括号是化学名的一部分
+#            （"... bis (dimethylamino)"）；油与净油后面的物种名；CI 号与色料通用名（同一色料另有用途限定的条目）；
+#            整条带使用条件（"when used as a substance in hair dye products"）。
 #   过滤     去重（不分大小写、保持顺序）；去掉 INCI_Name 本身、短于 3 字符或长于 ALIAS_MAX_LENGTH、
 #            纯数字/标点、括号不配对、表头词、含换行的条目，以及带使用条件的整句（"..., if they contain
 #            > 0.1% butadiene"、"... except ..."，没有人会把它填进成分表）；首尾的脚注标记 "[1]" "(2)" 去掉；
@@ -135,6 +141,23 @@ _NOMENCLATURE_TAG_RE = re.compile(
     re.IGNORECASE)
 # 结尾的缩写 "(IPBC)" "(DEGME)"：名称本体与缩写各成一个变体
 _TRAILING_ABBREVIATION_RE = re.compile(r'^(.+?)\s*\(([A-Z][A-Z0-9-]{1,7})\)$')
+# 结尾括号里的通用名；括号前要有空格，"bis(sulfate)" 这类化学名片段不算
+_TRAILING_BRACKET_RE = re.compile(r'^(.+?)\s+\(([^()]+)\)$')
+_BRACKET_PREFIX_RE = re.compile(r'^(?:INCI\s*:\s*|=\s*)', re.IGNORECASE)
+_BRACKET_SUFFIX_RE = re.compile(r'\s*-\s*(?:ISO|INN|INNM|C[Il1] \d{5})$', re.IGNORECASE)
+# PDF 断行留下的 "beta- Pinene"
+_HYPHEN_SPACE_RE = re.compile(r'(?<=[A-Za-z0-9])-\s+(?=[A-Za-z0-9])')
+# 括号是化学名的一部分，或括号写的是油、净油的来源物种
+_BRACKET_HEAD_EXCLUDED_RE = re.compile(
+    r'(?:\b(?:bis|di|tri|tris|tetra|tetrakis)|-)$|\b(?:oils?|absolute|resinoid|balsam)\b', re.IGNORECASE)
+# 括号里是部位、来源、状态等说明，或登记号，不是名称
+_BRACKET_NOT_A_NAME_RE = re.compile(
+    r'\b(?:additive|alkaloid|branched|containing|e\.?g|essential|extracts?|flowers?|for|from|fruits?|galenical|'
+    r'including|isomers?|leaf|leaves|mixed|nano|notes?|of|oils?|petroleum|polymeric|powder|preparations?|principal|racemic|'
+    r'roots?|seeds?|spp|stabili[sz]ed|such|used|water|with)\b|aceae$|^(?:CAS|EC|EINECS)\b', re.IGNORECASE)
+_COLOUR_NAME_RE = re.compile(
+    r'\bC\.?I\.?\b|\b(?:black|blue|brown|green|orange|red|violet|white|yellow)\s*(?:no\.?\s*)?\d', re.IGNORECASE)
+_PLAIN_WORDS_RE = re.compile(r'^[A-Za-z][A-Za-z -]{3,}$')
 _CAS_NOTE_RE = re.compile(r'\s*\(\s*CAS\s*No\.?[^)]*\)', re.IGNORECASE)
 _FOOTNOTE_RE = re.compile(r'^(?:[\(\[]\d{1,2}[\)\]]\s*)+|(?:\s*[\(\[]\d{1,2}[\)\]])+$')
 _NANO_TAG_RE = re.compile(r'\(\s*(nano)\s*\)', re.IGNORECASE)
@@ -225,6 +248,44 @@ def _clean_alias(text: str) -> str:
     return _normalize_space(text)
 
 
+def _bracket_names(text: str) -> List[str]:
+    """结尾括号里的名称；'(amydricaine, alypine)' 这种纯单词列表才按逗号拆，位点逗号不拆"""
+    names: List[str] = []
+    for part in text.split(';'):
+        pieces = [p.strip() for p in part.split(',')]
+        if len(pieces) < 2 or not all(_PLAIN_WORDS_RE.match(p) for p in pieces):
+            pieces = [part.strip()]
+        for piece in pieces:
+            piece = _BRACKET_SUFFIX_RE.sub('', _BRACKET_PREFIX_RE.sub('', piece)).strip(' ,"“”')
+            piece = _HYPHEN_SPACE_RE.sub('-', piece)
+            if len(re.findall(r'[^\W\d_]', piece)) < 4 or piece.lower() in SALT_FRAGMENT_WORDS:
+                continue
+            if _BRACKET_NOT_A_NAME_RE.search(piece) or _COLOUR_NAME_RE.search(piece):
+                continue
+            names.append(piece)
+    return names
+
+
+def _bracket_variants(name: str) -> List[str]:
+    """'1,4-Dihydroxybenzene (Hydroquinone)' -> 括号外与括号内的名称；括号里不是名称时不产生任何变体"""
+    match = _TRAILING_BRACKET_RE.match(name)
+    if not match:
+        return []
+    head = match.group(1).strip(' ,;')
+    if not _balanced(head) or _BRACKET_HEAD_EXCLUDED_RE.search(head):
+        return []
+    names = _bracket_names(match.group(2))
+    if not names:
+        return []
+    variants = [] if _BRACKET_NOT_A_NAME_RE.search(head) or _COLOUR_NAME_RE.search(head) else [head]
+    for inner in names:
+        variants.append(inner)
+        and_its = _AND_ITS_RE.match(inner)
+        if and_its:
+            variants.append(and_its.group(1).strip(' ,;'))
+    return variants
+
+
 def _alias_variants(name: str) -> List[str]:
     variants = [name]
     match = _AND_ITS_RE.match(name)
@@ -232,6 +293,9 @@ def _alias_variants(name: str) -> List[str]:
         head = match.group(1).strip(' ,;')
         if _balanced(head):
             variants.append(head)
+    if not _CONDITION_CLAUSE_RE.search(name):
+        for candidate in list(variants):
+            variants.extend(_bracket_variants(candidate))
     match = _TRAILING_ABBREVIATION_RE.match(name)
     if match and match.group(2).lower() != 'nano' and _balanced(match.group(1)):
         variants.extend([match.group(1).strip(' ,;'), match.group(2)])

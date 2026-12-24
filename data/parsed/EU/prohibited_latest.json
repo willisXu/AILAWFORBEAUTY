@@ -1,8 +1,8 @@
 {
   "jurisdiction": "EU",
   "table_type": "prohibited",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.064821+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:52.593045+00:00",
   "total_records": 1635,
   "records": [
     {
@@ -26,7 +26,9 @@
       "Conditions": "EC No. 200-128-9",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "(2-Acetoxyethyl)trimethylammonium hydroxide (Acetylcholine)"
+        "(2-Acetoxyethyl)trimethylammonium hydroxide (Acetylcholine)",
+        "(2-Acetoxyethyl)trimethylammonium hydroxide",
+        "Acetylcholine"
       ],
       "_original": {
         "reference_number": "2",
@@ -75,7 +77,9 @@
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
         "[4-(4-Hydroxy-3-iodophenoxy)-3,5-diiodophenyl]acetic acid (Tiratricol) and its salts",
-        "[4-(4-Hydroxy-3-iodophenoxy)-3,5-diiodophenyl]acetic acid (Tiratricol)"
+        "[4-(4-Hydroxy-3-iodophenoxy)-3,5-diiodophenyl]acetic acid (Tiratricol)",
+        "[4-(4-Hydroxy-3-iodophenoxy)-3,5-diiodophenyl]acetic acid",
+        "Tiratricol"
       ],
       "_original": {
         "reference_number": "5",
@@ -746,7 +750,9 @@
       "Conditions": "EC No. 211-411-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "1-Dimethylaminomethyl-1-methylpropyl benzoate (amylocaine)"
+        "1-Dimethylaminomethyl-1-methylpropyl benzoate (amylocaine)",
+        "1-Dimethylaminomethyl-1-methylpropyl benzoate",
+        "amylocaine"
       ],
       "_original": {
         "reference_number": "50",
@@ -761,7 +767,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "2,2,6-Trimethyl-4-piperidyl benzoate (eucaine)"
+        "2,2,6-Trimethyl-4-piperidyl benzoate (eucaine)",
+        "2,2,6-Trimethyl-4-piperidyl benzoate",
+        "eucaine"
       ],
       "_original": {
         "reference_number": "51",
@@ -1162,6 +1170,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "4-Phenylazophenylene-1,3-diamine citrate hydrochloride",
+        "Chrysoidine citrate hydrochloride"
+      ],
       "_original": {
         "reference_number": "81",
         "jurisdiction": "EU"
@@ -1191,6 +1203,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 208-622-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2-Chloro-6-methylpyrimidin-4-yldimethylamine",
+        "crimidine"
+      ],
       "_original": {
         "reference_number": "83",
         "jurisdiction": "EU"
@@ -1336,6 +1352,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 223-003-0",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2-[2-(4-Chlorophenyl)-2-phenylacetyl]indan 1,3-dione",
+        "chlorophacinone"
+      ],
       "_original": {
         "reference_number": "93",
         "jurisdiction": "EU"
@@ -1788,6 +1808,9 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-864- 0",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "1,1-Dichloroethylene"
+      ],
       "_original": {
         "reference_number": "126",
         "jurisdiction": "EU"
@@ -1863,6 +1886,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-271-7",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "O,O'-Diethyl-O-4-nitrophenyl phosphorothioate",
+        "Parathion"
+      ],
       "_original": {
         "reference_number": "131",
         "jurisdiction": "EU"
@@ -2050,7 +2077,10 @@
       "Conditions": "EC No. 213-512-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine)"
+        "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine)",
+        "1,1-Bis(dimethylaminomethyl)propyl benzoate",
+        "amydricaine",
+        "alypine"
       ],
       "_original": {
         "reference_number": "143",
@@ -2302,7 +2332,9 @@
       "Conditions": "EC No. 221-851-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "5,5-Diphenyl-4-imidazolidone (Doxenitoin)"
+        "5,5-Diphenyl-4-imidazolidone (Doxenitoin)",
+        "5,5-Diphenyl-4-imidazolidone",
+        "Doxenitoin"
       ],
       "_original": {
         "reference_number": "160",
@@ -2461,6 +2493,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 206-221-0",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Diethyl 4-nitrophenyl phosphate",
+        "Paraoxon"
+      ],
       "_original": {
         "reference_number": "170",
         "jurisdiction": "EU"
@@ -3226,7 +3262,9 @@
       "Conditions": "EC No. 200-190-7",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "3,4,5-Trimethoxyphenethylamine (Mescaline)"
+        "3,4,5-Trimethoxyphenethylamine (Mescaline)",
+        "3,4,5-Trimethoxyphenethylamine",
+        "Mescaline"
       ],
       "_original": {
         "reference_number": "222",
@@ -3413,6 +3451,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 208-248-3",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "3,4-Dihydro-2-methoxy-2-methyl-4-phenyl-2H,5H-pyrano[3,2-c]-[1]benzopyran-5-one",
+        "cyclocoumarol"
+      ],
       "_original": {
         "reference_number": "234",
         "jurisdiction": "EU"
@@ -3938,7 +3980,9 @@
       "Conditions": "EC No. 201-454-4",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "2-Phenylindan-1,3-dione (Phenindione)"
+        "2-Phenylindan-1,3-dione (Phenindione)",
+        "2-Phenylindan-1,3-dione",
+        "Phenindione"
       ],
       "_original": {
         "reference_number": "271",
@@ -3954,7 +3998,9 @@
       "Conditions": "EC No. 201-998-2",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "Ethylphenacemide (pheneturide)"
+        "Ethylphenacemide (pheneturide)",
+        "Ethylphenacemide",
+        "pheneturide"
       ],
       "_original": {
         "reference_number": "272",
@@ -4018,6 +4064,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 203-495-3",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Tetraethyl pyrophosphate",
+        "TEPP"
+      ],
       "_original": {
         "reference_number": "276",
         "jurisdiction": "EU"
@@ -4133,7 +4183,9 @@
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
         "alpha-Piperidin-2-ylbenzyl acetate, laevorotatory threoform (levofacetoperane) and its salts",
-        "alpha-Piperidin-2-ylbenzyl acetate, laevorotatory threoform (levofacetoperane)"
+        "alpha-Piperidin-2-ylbenzyl acetate, laevorotatory threoform (levofacetoperane)",
+        "alpha-Piperidin-2-ylbenzyl acetate, laevorotatory threoform",
+        "levofacetoperane"
       ],
       "_original": {
         "reference_number": "284",
@@ -4358,6 +4410,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Glucocorticoids",
+        "Corticosteroids"
+      ],
       "_original": {
         "reference_number": "300",
         "jurisdiction": "EU"
@@ -4716,6 +4772,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-930-9",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Trichloronitromethane",
+        "chloropicrine"
+      ],
       "_original": {
         "reference_number": "325",
         "jurisdiction": "EU"
@@ -4729,6 +4789,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-903-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2,2,2-Tribromoethanol",
+        "tribromoethyl alcohol"
+      ],
       "_original": {
         "reference_number": "326",
         "jurisdiction": "EU"
@@ -4863,7 +4927,9 @@
       "Conditions": "EC No. 200-014-9 / 200-673-2",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "Ergocalciferol and Cholecalciferol (vitamins D2 and D3)"
+        "Ergocalciferol and Cholecalciferol (vitamins D2 and D3)",
+        "Ergocalciferol and Cholecalciferol",
+        "vitamins D2 and D3"
       ],
       "_original": {
         "reference_number": "335",
@@ -5025,6 +5091,11 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-422-7",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2-[4-Methoxybenzyl-N-(2-pyridyl)amino]ethyldimethylamine maleate",
+        "Mepyramine maleate",
+        "pyrilamine maleate"
+      ],
       "_original": {
         "reference_number": "346",
         "jurisdiction": "EU"
@@ -5131,6 +5202,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-679-5",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Dimethylformamide",
+        "N,N-Dimethylformamide"
+      ],
       "_original": {
         "reference_number": "355",
         "jurisdiction": "EU"
@@ -5144,6 +5219,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 204-555-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "4-Phenylbut-3-en-2-one",
+        "Benzylideneacetone"
+      ],
       "_original": {
         "reference_number": "356",
         "jurisdiction": "EU"
@@ -5208,6 +5287,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 209-007-5",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "5,5'-Di-isopropyl-2,2'-dimethylbiphenyl-4,4'-diyl dihypoiodite",
+        "thymol iodide"
+      ],
       "_original": {
         "reference_number": "361",
         "jurisdiction": "EU"
@@ -5221,6 +5304,11 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 201-817-7",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "3'-Ethyl-5',6',7',8'-tetrahydro-5',5',8',8'-tetramethyl-2'-acetonaphthone or 7-acetyl-6-ethyl-1,1,4,4-tetramethyl-1,2,3,4-tetrahydronaphthalen",
+        "AETT",
+        "Versalide"
+      ],
       "_original": {
         "reference_number": "362",
         "jurisdiction": "EU"
@@ -5251,7 +5339,9 @@
       "Conditions": "EC No. 202-453-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "4-Methyl-m-phenylenediamine (Toluene-2,4-diamine)"
+        "4-Methyl-m-phenylenediamine (Toluene-2,4-diamine)",
+        "4-Methyl-m-phenylenediamine",
+        "Toluene-2,4-diamine"
       ],
       "_original": {
         "reference_number": "364",
@@ -5315,6 +5405,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 212-579-9",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2,6-Dimethyl-1,3-dioxan-4-yl acetate",
+        "Dimethoxane"
+      ],
       "_original": {
         "reference_number": "368",
         "jurisdiction": "EU"
@@ -5362,7 +5456,9 @@
       "Conditions": "EC No. 200-733-8",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "2,2'-Dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane (Hexachlorophene)"
+        "2,2'-Dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane (Hexachlorophene)",
+        "2,2'-Dihydroxy-3,3',5,5',6,6'-hexachlorodiphenylmethane",
+        "Hexachlorophene"
       ],
       "_original": {
         "reference_number": "371",
@@ -5379,7 +5475,9 @@
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
         "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide (Minoxidil) and its salts",
-        "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide (Minoxidil)"
+        "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide (Minoxidil)",
+        "6-(Piperidinyl)-2,4-pyrimidinediamine-3-oxide",
+        "Minoxidil"
       ],
       "_original": {
         "reference_number": "372",
@@ -5395,7 +5493,9 @@
       "Conditions": "EC No. 201-723-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "3,4',5-Tribromosalicylanilide (Tribromsalan)"
+        "3,4',5-Tribromosalicylanilide (Tribromsalan)",
+        "3,4',5-Tribromosalicylanilide",
+        "Tribromsalan"
       ],
       "_original": {
         "reference_number": "373",
@@ -5426,7 +5526,10 @@
       "Conditions": "EC No. 206-129-0",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "Tretinoin (retinoic acid and its salts)"
+        "Tretinoin (retinoic acid and its salts)",
+        "Tretinoin",
+        "retinoic acid and its salts",
+        "retinoic acid"
       ],
       "_original": {
         "reference_number": "375",
@@ -5442,7 +5545,9 @@
       "Conditions": "EC No. 210-406-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "1-Methoxy-2,4-diaminobenzene (2,4-Diaminoanisole - CI 76050)"
+        "1-Methoxy-2,4-diaminobenzene (2,4-Diaminoanisole - CI 76050)",
+        "1-Methoxy-2,4-diaminobenzene",
+        "2,4-Diaminoanisole"
       ],
       "_original": {
         "reference_number": "376",
@@ -5458,7 +5563,9 @@
       "Conditions": "EC No. 226-161-9",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "1-Methoxy-2,5-diaminobenzene (2,5-Diaminoanisole)"
+        "1-Methoxy-2,5-diaminobenzene (2,5-Diaminoanisole)",
+        "1-Methoxy-2,5-diaminobenzene",
+        "2,5-Diaminoanisole"
       ],
       "_original": {
         "reference_number": "377",
@@ -5504,7 +5611,8 @@
       "Conditions": "EC No. 238-849-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "Amyl 4-dimethylaminobenzoate, mixed isomers (Padimate A)"
+        "Amyl 4-dimethylaminobenzoate, mixed isomers (Padimate A)",
+        "Padimate A"
       ],
       "_original": {
         "reference_number": "381",
@@ -5655,7 +5763,9 @@
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
         "Tetrahydrozoline (Tetryzoline) and its salts",
-        "Tetrahydrozoline (Tetryzoline)"
+        "Tetrahydrozoline (Tetryzoline)",
+        "Tetrahydrozoline",
+        "Tetryzoline"
       ],
       "_original": {
         "reference_number": "394",
@@ -5839,6 +5949,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 204-427-5",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Pyrocatechol",
+        "Catechol"
+      ],
       "_original": {
         "reference_number": "408",
         "jurisdiction": "EU"
@@ -5912,6 +6026,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 212-513-9",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2-Methyl-m-phenylenediamine",
+        "Toluene-2,6-diamine"
+      ],
       "_original": {
         "reference_number": "413",
         "jurisdiction": "EU"
@@ -5925,6 +6043,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 201-493-7",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "4-tert.-Butyl-3-methoxy-2,6-dinitrotoluene",
+        "Musk ambrette"
+      ],
       "_original": {
         "reference_number": "414",
         "jurisdiction": "EU"
@@ -5951,7 +6073,9 @@
       "Conditions": "EC No. 201-004-7",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "3,3-Bis(4-hydroxyphenyl)phthalide (Phenolphthalein)"
+        "3,3-Bis(4-hydroxyphenyl)phthalide (Phenolphthalein)",
+        "3,3-Bis(4-hydroxyphenyl)phthalide",
+        "Phenolphthalein"
       ],
       "_original": {
         "reference_number": "417",
@@ -5967,7 +6091,9 @@
       "Conditions": "EC No. 248-515-1 / 203-258-4",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "3-Imidazol-4-ylacrylic acid (Urocanic acid)"
+        "3-Imidazol-4-ylacrylic acid (Urocanic acid)",
+        "3-Imidazol-4-ylacrylic acid",
+        "Urocanic acid"
       ],
       "_original": {
         "reference_number": "418",
@@ -6007,6 +6133,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 204-149-4",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "1,1,3,3,5-Pentamethyl-4,6-dinitroindane",
+        "Moskene"
+      ],
       "_original": {
         "reference_number": "421",
         "jurisdiction": "EU"
@@ -6020,6 +6150,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 205-651-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "5-tert.-Butyl-1,2,3-trimethyl-4,6-dinitrobenzene",
+        "Musk Tibetene"
+      ],
       "_original": {
         "reference_number": "422",
         "jurisdiction": "EU"
@@ -8857,6 +8991,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 202-853-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "alpha-Chlorotoluene",
+        "Benzyl chloride"
+      ],
       "_original": {
         "reference_number": "650",
         "jurisdiction": "EU"
@@ -8896,6 +9034,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 209-800-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Bromoethylene",
+        "Vinyl bromide"
+      ],
       "_original": {
         "reference_number": "653",
         "jurisdiction": "EU"
@@ -8922,6 +9064,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-879-2",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Methyloxirane",
+        "Propylene oxide"
+      ],
       "_original": {
         "reference_number": "655",
         "jurisdiction": "EU"
@@ -8935,6 +9081,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 203-439-8",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "1-Chloro-2,3-epoxypropane",
+        "Epichlorohydrin"
+      ],
       "_original": {
         "reference_number": "657",
         "jurisdiction": "EU"
@@ -8961,6 +9111,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 204-557-2",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "1,2-Epoxy-3-phenoxypropane",
+        "Phenylglycidyl ether"
+      ],
       "_original": {
         "reference_number": "659",
         "jurisdiction": "EU"
@@ -8974,6 +9128,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 209-128-3",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2,3-Epoxypropan-1-ol",
+        "Glycidol"
+      ],
       "_original": {
         "reference_number": "660",
         "jurisdiction": "EU"
@@ -9000,6 +9158,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 215-979-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2,2'-Bioxirane",
+        "1,2:3,4-Diepoxybutane"
+      ],
       "_original": {
         "reference_number": "662",
         "jurisdiction": "EU"
@@ -9044,7 +9206,9 @@
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
         "2-Methoxyethanol [1] and its acetate (2-Methoxyethyl acetate)",
-        "2-Methoxyethanol [1]"
+        "2-Methoxyethanol [1]",
+        "2-Methoxyethanol [1] and its acetate",
+        "2-Methoxyethyl acetate"
       ],
       "_original": {
         "reference_number": "665",
@@ -9060,7 +9224,9 @@
       "Conditions": "EC No. 203-804-1 / 203-839-2",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "2-Ethoxyethanol"
+        "2-Ethoxyethanol",
+        "2-Ethoxyethanol and its acetate",
+        "2-Ethoxyethyl acetate"
       ],
       "_original": {
         "reference_number": "666",
@@ -9131,6 +9297,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-123-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Urethane",
+        "Ethyl carbamate"
+      ],
       "_original": {
         "reference_number": "671",
         "jurisdiction": "EU"
@@ -9170,6 +9340,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 203-924-4",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "bis(2-Methoxyethyl) ether",
+        "Dimethoxydiglycol"
+      ],
       "_original": {
         "reference_number": "676",
         "jurisdiction": "EU"
@@ -9539,7 +9713,9 @@
       "Conditions": "EC No. 204-355-4",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "3,3'-Dimethoxybenzidine (ortho-Dianisidine)"
+        "3,3'-Dimethoxybenzidine (ortho-Dianisidine)",
+        "3,3'-Dimethoxybenzidine",
+        "ortho-Dianisidine"
       ],
       "_original": {
         "reference_number": "709",
@@ -9737,7 +9913,9 @@
       "Conditions": "EC No. 202-177-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "Biphenyl-4-ylamine (4-Aminobiphenyl)"
+        "Biphenyl-4-ylamine (4-Aminobiphenyl)",
+        "Biphenyl-4-ylamine",
+        "4-Aminobiphenyl"
       ],
       "_original": {
         "reference_number": "726",
@@ -9791,6 +9969,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-878-7",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2-Methylaziridine",
+        "propyleneimine"
+      ],
       "_original": {
         "reference_number": "730",
         "jurisdiction": "EU"
@@ -9804,6 +9986,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 202-506-9",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Imidazolidine-2-thione",
+        "Ethylene thiourea"
+      ],
       "_original": {
         "reference_number": "731",
         "jurisdiction": "EU"
@@ -13770,6 +13956,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 219-196-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Dodecachloropentacyclo[5.2.1.02,6.03,9.05,8]decane",
+        "Mirex"
+      ],
       "_original": {
         "reference_number": "1048",
         "jurisdiction": "EU"
@@ -13848,6 +14038,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 219-991-8",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "5-Ethoxy-3-trichloromethyl-1,2,4-thiadiazole",
+        "Etridiazole"
+      ],
       "_original": {
         "reference_number": "1054",
         "jurisdiction": "EU"
@@ -13956,6 +14150,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 251-835-4",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "3-(4-Isopropylphenyl)-1,1-dimethylurea",
+        "Isoproturon"
+      ],
       "_original": {
         "reference_number": "1061",
         "jurisdiction": "EU"
@@ -14125,6 +14323,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 209-731-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Hexan-2-one",
+        "Methyl butyl ketone"
+      ],
       "_original": {
         "reference_number": "1074",
         "jurisdiction": "EU"
@@ -14154,6 +14356,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 262-302-0",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "N-Cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide",
+        "Furmecyclox"
+      ],
       "_original": {
         "reference_number": "1077",
         "jurisdiction": "EU"
@@ -14391,6 +14597,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-813-2",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Bromomethane",
+        "Methyl bromide"
+      ],
       "_original": {
         "reference_number": "1094",
         "jurisdiction": "EU"
@@ -14404,6 +14614,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-817-4",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Chloromethane",
+        "Methyl chloride"
+      ],
       "_original": {
         "reference_number": "1095",
         "jurisdiction": "EU"
@@ -14417,6 +14631,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-819-5",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Iodomethane",
+        "Methyl iodide"
+      ],
       "_original": {
         "reference_number": "1096",
         "jurisdiction": "EU"
@@ -14430,6 +14648,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 200-825-8",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Bromoethane",
+        "Ethyl bromide"
+      ],
       "_original": {
         "reference_number": "1097",
         "jurisdiction": "EU"
@@ -14482,6 +14704,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 201-126-0",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "3,5,5-Trimethylcyclohex-2-enone",
+        "Isophorone"
+      ],
       "_original": {
         "reference_number": "1101",
         "jurisdiction": "EU"
@@ -14686,6 +14912,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 202-039-0",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2-Methyl-m-phenylene diisocyanate",
+        "Toluene 2,6-diisocyanate"
+      ],
       "_original": {
         "reference_number": "1118",
         "jurisdiction": "EU"
@@ -14699,6 +14929,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 209-544-5",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "4-Methyl-m-phenylene diisocyanate",
+        "Toluene 2,4-diisocyanate"
+      ],
       "_original": {
         "reference_number": "1119",
         "jurisdiction": "EU"
@@ -14712,6 +14946,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 247-722-4",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "m-Tolylidene diisocyanate",
+        "Toluene diisocyanate"
+      ],
       "_original": {
         "reference_number": "1120",
         "jurisdiction": "EU"
@@ -15245,7 +15483,9 @@
       "Conditions": "EC No. 202-977-0",
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
-        "4,4'-Oxydianiline (p-aminophenyl ether)"
+        "4,4'-Oxydianiline (p-aminophenyl ether)",
+        "4,4'-Oxydianiline",
+        "p-aminophenyl ether"
       ],
       "_original": {
         "reference_number": "1160",
@@ -15273,6 +15513,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 204-419-1",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "6-Methoxy-m-toluidine",
+        "p-Cresidine"
+      ],
       "_original": {
         "reference_number": "1162",
         "jurisdiction": "EU"
@@ -15381,6 +15625,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 203-457-6",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Allyl chloride",
+        "3-Chloropropene"
+      ],
       "_original": {
         "reference_number": "1172",
         "jurisdiction": "EU"
@@ -15394,6 +15642,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 203-400-5",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "1,4-Dichlorobenzene",
+        "p-Dichlorobenzene"
+      ],
       "_original": {
         "reference_number": "1173",
         "jurisdiction": "EU"
@@ -15433,6 +15685,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 201-245-8",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Bisphenol A",
+        "4,4'-Isopropylidenediphenol"
+      ],
       "_original": {
         "reference_number": "1176",
         "jurisdiction": "EU"
@@ -15756,6 +16012,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 205-855-5",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "p-Phenetidine",
+        "4-Ethoxyaniline"
+      ],
       "_original": {
         "reference_number": "1203",
         "jurisdiction": "EU"
@@ -18180,6 +18440,8 @@
       "Legal_Basis": "Annex II - Prohibited Substances",
       "Aliases": [
         "Isobutyl 4-hydroxybenzoate (INCI: Isobutylparaben)",
+        "Isobutyl 4-hydroxybenzoate",
+        "Isobutylparaben",
         "Sodium salt or Salts of Isobutylparaben"
       ],
       "_original": {
@@ -18195,6 +18457,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 241-698-9",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Phenyl 4-hydroxybenzoate",
+        "Phenylparaben"
+      ],
       "_original": {
         "reference_number": "1376",
         "jurisdiction": "EU"
@@ -18207,6 +18473,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Benzyl 4-hydroxybenzoate",
+        "Benzylparaben"
+      ],
       "_original": {
         "reference_number": "1377",
         "jurisdiction": "EU"
@@ -18220,6 +18490,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 229-408-9",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Pentyl 4-hydroxybenzoate",
+        "Pentylparaben"
+      ],
       "_original": {
         "reference_number": "1378",
         "jurisdiction": "EU"
@@ -18258,6 +18532,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "2,6-Dihydroxy-4-methyl-benzaldehyde",
+        "atranol"
+      ],
       "_original": {
         "reference_number": "1381",
         "jurisdiction": "EU"
@@ -18309,6 +18587,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 426-020-3",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Cis-1-(3-chloroallyl)-3,5,7- triaza-1-azoniaadamantane chloride",
+        "cis-CTAC"
+      ],
       "_original": {
         "reference_number": "1385",
         "jurisdiction": "EU"
@@ -18742,6 +19024,10 @@
       "Table_Type": "prohibited",
       "Conditions": "EC No. 432-240-0",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "Potassium titanium oxide",
+        "K2Ti6O13"
+      ],
       "_original": {
         "reference_number": "1415",
         "jurisdiction": "EU"
@@ -22220,6 +22506,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "Annex II - Prohibited Substances",
+      "Aliases": [
+        "4-[(tetrahydro-2H-pyran-2-yl)oxy]phenol",
+        "Deoxyarbutin",
+        "Tetrahydropyranyloxy Phenol"
+      ],
       "_original": {
         "reference_number": "1657",
         "jurisdiction": "EU"

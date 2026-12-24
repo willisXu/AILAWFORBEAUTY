@@ -1,8 +1,8 @@
 {
   "jurisdiction": "CN",
   "table_type": "prohibited",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.413868+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:52.479122+00:00",
   "total_records": 1388,
   "records": [
     {
@@ -59,7 +59,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "1-(4-Methoxyphenyl)-1-penten-3-one (α-Methylanisylideneacetone)"
+        "1-(4-Methoxyphenyl)-1-penten-3-one (α-Methylanisylideneacetone)",
+        "1-(4-Methoxyphenyl)-1-penten-3-one",
+        "α-Methylanisylideneacetone"
       ],
       "_original": {
         "reference_number": "4",
@@ -89,7 +91,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "1,1,3,3,5-Pentamethyl-4,6-dinitroindane (Moskene)"
+        "1,1,3,3,5-Pentamethyl-4,6-dinitroindane (Moskene)",
+        "1,1,3,3,5-Pentamethyl-4,6-dinitroindane",
+        "Moskene"
       ],
       "_original": {
         "reference_number": "6",
@@ -120,7 +124,10 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine) and its salts",
-        "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine)"
+        "1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine)",
+        "1,1-Bis(dimethylaminomethyl)propyl benzoate",
+        "amydricaine",
+        "alypine"
       ],
       "_original": {
         "reference_number": "8",
@@ -276,7 +283,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "1,2-Epoxy-3-phenoxypropane (Phenylglycidyl ether)"
+        "1,2-Epoxy-3-phenoxypropane (Phenylglycidyl ether)",
+        "1,2-Epoxy-3-phenoxypropane",
+        "Phenylglycidyl ether"
       ],
       "_original": {
         "reference_number": "18",
@@ -323,7 +332,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "1,3,5-Trihydroxybenzene (Phloroglucinol) and its salts",
-        "1,3,5-Trihydroxybenzene (Phloroglucinol)"
+        "1,3,5-Trihydroxybenzene (Phloroglucinol)",
+        "1,3,5-Trihydroxybenzene",
+        "Phloroglucinol"
       ],
       "_original": {
         "reference_number": "21",
@@ -338,7 +349,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "1,3,5-tris-((2S and 2R)-2,3-Epoxypropyl)-1,3,5-triazine-2,4,6-(1H,3H,5H)-trione (Teroxirone)"
+        "1,3,5-tris-((2S and 2R)-2,3-Epoxypropyl)-1,3,5-triazine-2,4,6-(1H,3H,5H)-trione (Teroxirone)",
+        "1,3,5-tris-((2S and 2R)-2,3-Epoxypropyl)-1,3,5-triazine-2,4,6-(1H,3H,5H)-trione",
+        "Teroxirone"
       ],
       "_original": {
         "reference_number": "22",
@@ -477,7 +490,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "1,4-Dichlorobenzene (p-Dichlorobenzene)"
+        "1,4-Dichlorobenzene (p-Dichlorobenzene)",
+        "1,4-Dichlorobenzene",
+        "p-Dichlorobenzene"
       ],
       "_original": {
         "reference_number": "31",
@@ -522,6 +537,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
+      "Aliases": [
+        "1,4-Dihydroxybenzene",
+        "Hydroquinone"
+      ],
       "_original": {
         "reference_number": "34",
         "jurisdiction": "CN"
@@ -625,7 +644,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "1-Bromopropane (n-Propyl bromide)"
+        "1-Bromopropane (n-Propyl bromide)",
+        "1-Bromopropane",
+        "n-Propyl bromide"
       ],
       "_original": {
         "reference_number": "41",
@@ -655,7 +676,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "1-Chloro-2,3-epoxypropane (Epichlorohydrin)"
+        "1-Chloro-2,3-epoxypropane (Epichlorohydrin)",
+        "1-Chloro-2,3-epoxypropane",
+        "Epichlorohydrin"
       ],
       "_original": {
         "reference_number": "43",
@@ -686,7 +709,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "1-Dimethylaminomethyl-1-methylpropyl benzoate (amylocaine) and its salts",
-        "1-Dimethylaminomethyl-1-methylpropyl benzoate (amylocaine)"
+        "1-Dimethylaminomethyl-1-methylpropyl benzoate (amylocaine)",
+        "1-Dimethylaminomethyl-1-methylpropyl benzoate",
+        "amylocaine"
       ],
       "_original": {
         "reference_number": "45",
@@ -732,7 +757,11 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "1-Hydroxy-2,4-diaminobenzene (2,4-Diaminophenol) and its dihydrochloride salt (2,4-Diaminophenol HCl)",
-        "1-Hydroxy-2,4-diaminobenzene (2,4-Diaminophenol)"
+        "1-Hydroxy-2,4-diaminobenzene (2,4-Diaminophenol)",
+        "1-Hydroxy-2,4-diaminobenzene (2,4-Diaminophenol) and its dihydrochloride salt",
+        "2,4-Diaminophenol HCl",
+        "1-Hydroxy-2,4-diaminobenzene",
+        "2,4-Diaminophenol"
       ],
       "_original": {
         "reference_number": "48",
@@ -748,7 +777,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "1-Methoxy-2,4-diaminobenzene (2,4-diaminoanisole-CI 76050) and its salts",
-        "1-Methoxy-2,4-diaminobenzene (2,4-diaminoanisole-CI 76050)"
+        "1-Methoxy-2,4-diaminobenzene (2,4-diaminoanisole-CI 76050)",
+        "1-Methoxy-2,4-diaminobenzene",
+        "2,4-diaminoanisole"
       ],
       "_original": {
         "reference_number": "49",
@@ -764,7 +795,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "1-Methoxy-2,5-diaminobenzene (2,5-diaminoanisole) and its salts",
-        "1-Methoxy-2,5-diaminobenzene (2,5-diaminoanisole)"
+        "1-Methoxy-2,5-diaminobenzene (2,5-diaminoanisole)",
+        "1-Methoxy-2,5-diaminobenzene",
+        "2,5-diaminoanisole"
       ],
       "_original": {
         "reference_number": "50",
@@ -887,7 +920,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2-(2-(4-Chlorophenyl)-2-phenylacetyl) indane-1,3-dione (chlorophacinone-ISO)"
+        "2-(2-(4-Chlorophenyl)-2-phenylacetyl) indane-1,3-dione (chlorophacinone-ISO)",
+        "2-(2-(4-Chlorophenyl)-2-phenylacetyl) indane-1,3-dione",
+        "chlorophacinone"
       ],
       "_original": {
         "reference_number": "58",
@@ -929,7 +964,10 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2-(2-Methoxyethoxy)ethanol (Diethylene glycol monomethyl ether; DEGME)"
+        "2-(2-Methoxyethoxy)ethanol (Diethylene glycol monomethyl ether; DEGME)",
+        "2-(2-Methoxyethoxy)ethanol",
+        "Diethylene glycol monomethyl ether",
+        "DEGME"
       ],
       "_original": {
         "reference_number": "61",
@@ -960,7 +998,10 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2-(4-Methoxybenzyl-N-(2-pyridyl) amino) ethyldimethylamine maleate (Mepyramine maleate; pyrilamine maleate)"
+        "2-(4-Methoxybenzyl-N-(2-pyridyl) amino) ethyldimethylamine maleate (Mepyramine maleate; pyrilamine maleate)",
+        "2-(4-Methoxybenzyl-N-(2-pyridyl) amino) ethyldimethylamine maleate",
+        "Mepyramine maleate",
+        "pyrilamine maleate"
       ],
       "_original": {
         "reference_number": "63",
@@ -1038,7 +1079,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2,2,2-Tribromoethanol (tribromoethyl alcohol)"
+        "2,2,2-Tribromoethanol (tribromoethyl alcohol)",
+        "2,2,2-Tribromoethanol",
+        "tribromoethyl alcohol"
       ],
       "_original": {
         "reference_number": "68",
@@ -1069,7 +1112,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "2,2,6-Trimethyl-4-piperidyl benzoate (benzamine) and its salts",
-        "2,2,6-Trimethyl-4-piperidyl benzoate (benzamine)"
+        "2,2,6-Trimethyl-4-piperidyl benzoate (benzamine)",
+        "2,2,6-Trimethyl-4-piperidyl benzoate",
+        "benzamine"
       ],
       "_original": {
         "reference_number": "70",
@@ -1084,7 +1129,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2,2’-Bioxirane (1,2:3,4-Diepoxybutane)"
+        "2,2’-Bioxirane (1,2:3,4-Diepoxybutane)",
+        "2,2’-Bioxirane",
+        "1,2:3,4-Diepoxybutane"
       ],
       "_original": {
         "reference_number": "71",
@@ -1222,7 +1269,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2,3-Epoxypropan-1-ol (Glycidol)"
+        "2,3-Epoxypropan-1-ol (Glycidol)",
+        "2,3-Epoxypropan-1-ol",
+        "Glycidol"
       ],
       "_original": {
         "reference_number": "80",
@@ -1453,7 +1502,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2,6-Dimethyl-1,3-dioxan-4-yl acetate (dimethoxane)"
+        "2,6-Dimethyl-1,3-dioxan-4-yl acetate (dimethoxane)",
+        "2,6-Dimethyl-1,3-dioxan-4-yl acetate",
+        "dimethoxane"
       ],
       "_original": {
         "reference_number": "95",
@@ -1512,7 +1563,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "(2-Acetoxyethyl)trimethylammonium (acetylcholine) and its salts",
-        "(2-Acetoxyethyl)trimethylammonium (acetylcholine)"
+        "(2-Acetoxyethyl)trimethylammonium (acetylcholine)",
+        "(2-Acetoxyethyl)trimethylammonium",
+        "acetylcholine"
       ],
       "_original": {
         "reference_number": "99",
@@ -1606,7 +1659,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "2-Aminophenol (o-Aminophenol; CI 76520) and its salts",
-        "2-Aminophenol (o-Aminophenol; CI 76520)"
+        "2-Aminophenol (o-Aminophenol; CI 76520)",
+        "2-Aminophenol",
+        "o-Aminophenol"
       ],
       "_original": {
         "reference_number": "105",
@@ -1667,7 +1722,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2-Chloro-6-methylpyrimidin-4-yldimethylamine (crimidine-ISO)"
+        "2-Chloro-6-methylpyrimidin-4-yldimethylamine (crimidine-ISO)",
+        "2-Chloro-6-methylpyrimidin-4-yldimethylamine",
+        "crimidine"
       ],
       "_original": {
         "reference_number": "109",
@@ -1695,7 +1752,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "2-Ethoxyethanol and its acetate (2-Ethoxyethyl acetate)",
-        "2-Ethoxyethanol"
+        "2-Ethoxyethanol",
+        "2-Ethoxyethanol and its acetate",
+        "2-Ethoxyethyl acetate"
       ],
       "_original": {
         "reference_number": "111",
@@ -1756,7 +1815,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "2-Methoxy-4-nitrophenol (4-Nitroguaiacol) and its salts",
-        "2-Methoxy-4-nitrophenol (4-Nitroguaiacol)"
+        "2-Methoxy-4-nitrophenol (4-Nitroguaiacol)",
+        "2-Methoxy-4-nitrophenol",
+        "4-Nitroguaiacol"
       ],
       "_original": {
         "reference_number": "115",
@@ -1772,7 +1833,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "2-Methoxyethanol and its acetate (2-Methoxyethyl acetate)",
-        "2-Methoxyethanol"
+        "2-Methoxyethanol",
+        "2-Methoxyethanol and its acetate",
+        "2-Methoxyethyl acetate"
       ],
       "_original": {
         "reference_number": "116",
@@ -1804,7 +1867,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "2-Methoxypropanol and its acetate (2-Methoxypropyl acetate)",
-        "2-Methoxypropanol"
+        "2-Methoxypropanol",
+        "2-Methoxypropanol and its acetate",
+        "2-Methoxypropyl acetate"
       ],
       "_original": {
         "reference_number": "118",
@@ -1850,7 +1915,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2-Methyl-m-phenylene diisocyanate (Toluene 2,6-diisocyanate)"
+        "2-Methyl-m-phenylene diisocyanate (Toluene 2,6-diisocyanate)",
+        "2-Methyl-m-phenylene diisocyanate",
+        "Toluene 2,6-diisocyanate"
       ],
       "_original": {
         "reference_number": "121",
@@ -1865,7 +1932,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "2-Methyl-m-phenylenediamine (Toluene-2,6-diamine)"
+        "2-Methyl-m-phenylenediamine (Toluene-2,6-diamine)",
+        "2-Methyl-m-phenylenediamine",
+        "Toluene-2,6-diamine"
       ],
       "_original": {
         "reference_number": "122",
@@ -2121,7 +2190,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "3-(4-Chlorophenyl)-1,1-dimethyluronium trichloroacetate (monuron-TCA)"
+        "3-(4-Chlorophenyl)-1,1-dimethyluronium trichloroacetate (monuron-TCA)",
+        "3-(4-Chlorophenyl)-1,1-dimethyluronium trichloroacetate",
+        "monuron-TCA"
       ],
       "_original": {
         "reference_number": "139",
@@ -2225,7 +2296,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "3,3’-Dimethoxybenzidine (ortho-Dianisidine) and its salts",
-        "3,3’-Dimethoxybenzidine (ortho-Dianisidine)"
+        "3,3’-Dimethoxybenzidine (ortho-Dianisidine)",
+        "3,3’-Dimethoxybenzidine",
+        "ortho-Dianisidine"
       ],
       "_original": {
         "reference_number": "146",
@@ -2255,7 +2328,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "3,3-Bis (4-hydroxyphenyl) phthalide (Phenolphthalein)"
+        "3,3-Bis (4-hydroxyphenyl) phthalide (Phenolphthalein)",
+        "3,3-Bis (4-hydroxyphenyl) phthalide",
+        "Phenolphthalein"
       ],
       "_original": {
         "reference_number": "148",
@@ -2270,7 +2345,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "3,4',5-Tribromosalicylanilide (Tribromsalan)"
+        "3,4',5-Tribromosalicylanilide (Tribromsalan)",
+        "3,4',5-Tribromosalicylanilide",
+        "Tribromsalan"
       ],
       "_original": {
         "reference_number": "149",
@@ -2286,7 +2363,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "3,4,5-Trimethoxyphenethylamine (Mescaline) and its salts",
-        "3,4,5-Trimethoxyphenethylamine (Mescaline)"
+        "3,4,5-Trimethoxyphenethylamine (Mescaline)",
+        "3,4,5-Trimethoxyphenethylamine",
+        "Mescaline"
       ],
       "_original": {
         "reference_number": "150",
@@ -2316,7 +2395,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "3,4-Dihydro-2-methoxy-2-methyl-4-phenyl-2H,5H-pyrano [3,2-c]-[1]benzopyran-5-one (cyclocoumarol)"
+        "3,4-Dihydro-2-methoxy-2-methyl-4-phenyl-2H,5H-pyrano [3,2-c]-[1]benzopyran-5-one (cyclocoumarol)",
+        "3,4-Dihydro-2-methoxy-2-methyl-4-phenyl-2H,5H-pyrano [3,2-c]-[1]benzopyran-5-one",
+        "cyclocoumarol"
       ],
       "_original": {
         "reference_number": "152",
@@ -2393,7 +2474,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "3,5,5-Trimethylcyclohex-2-enone (Isophorone)"
+        "3,5,5-Trimethylcyclohex-2-enone (Isophorone)",
+        "3,5,5-Trimethylcyclohex-2-enone",
+        "Isophorone"
       ],
       "_original": {
         "reference_number": "157",
@@ -2470,7 +2553,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "3,6,10-Trimethyl-3,5,9-undecatrien-2-one (Pseudo-Isomethyl ionone)"
+        "3,6,10-Trimethyl-3,5,9-undecatrien-2-one (Pseudo-Isomethyl ionone)",
+        "3,6,10-Trimethyl-3,5,9-undecatrien-2-one",
+        "Pseudo-Isomethyl ionone"
       ],
       "_original": {
         "reference_number": "162",
@@ -2485,7 +2570,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "3,7-Dimethyl-2-octen-1-ol (6,7-Dihydrogeraniol)"
+        "3,7-Dimethyl-2-octen-1-ol (6,7-Dihydrogeraniol)",
+        "3,7-Dimethyl-2-octen-1-ol",
+        "6,7-Dihydrogeraniol"
       ],
       "_original": {
         "reference_number": "163",
@@ -2500,7 +2587,10 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "3’-Ethyl-5’,6’,7’,8’-tetrahydro-5’,5’,8’,8’-tetramethyl-2’-acetonaphthone or 7-acetyl-6-ethyl-1,1,4,4-tetramethyl-1,2,3,4- tetrahydronaphtalen (AETT; Versalide)"
+        "3’-Ethyl-5’,6’,7’,8’-tetrahydro-5’,5’,8’,8’-tetramethyl-2’-acetonaphthone or 7-acetyl-6-ethyl-1,1,4,4-tetramethyl-1,2,3,4- tetrahydronaphtalen (AETT; Versalide)",
+        "3’-Ethyl-5’,6’,7’,8’-tetrahydro-5’,5’,8’,8’-tetramethyl-2’-acetonaphthone or 7-acetyl-6-ethyl-1,1,4,4-tetramethyl-1,2,3,4- tetrahydronaphtalen",
+        "AETT",
+        "Versalide"
       ],
       "_original": {
         "reference_number": "164",
@@ -2609,7 +2699,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "3-Imidazol-4-ylacrylic acid and its ethyl ester (urocanic acid)",
-        "3-Imidazol-4-ylacrylic acid"
+        "3-Imidazol-4-ylacrylic acid",
+        "3-Imidazol-4-ylacrylic acid and its ethyl ester",
+        "urocanic acid"
       ],
       "_original": {
         "reference_number": "171",
@@ -2686,7 +2778,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "4-(4-Methoxyphenyl)-3-butene-2-one (Anisylidene acetone)"
+        "4-(4-Methoxyphenyl)-3-butene-2-one (Anisylidene acetone)",
+        "4-(4-Methoxyphenyl)-3-butene-2-one",
+        "Anisylidene acetone"
       ],
       "_original": {
         "reference_number": "176",
@@ -2732,7 +2826,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "4,4’-Bi-o-toluidine (ortho-Tolidine)"
+        "4,4’-Bi-o-toluidine (ortho-Tolidine)",
+        "4,4’-Bi-o-toluidine",
+        "ortho-Tolidine"
       ],
       "_original": {
         "reference_number": "179",
@@ -2777,7 +2873,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "4,4’-bis(Dimethylamino)benzophenone (Michler’s ketone)"
+        "4,4’-bis(Dimethylamino)benzophenone (Michler’s ketone)",
+        "4,4’-bis(Dimethylamino)benzophenone",
+        "Michler’s ketone"
       ],
       "_original": {
         "reference_number": "182",
@@ -2881,7 +2979,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "4,4’-Oxydianiline (p-Aminophenyl ether) and its salts",
-        "4,4’-Oxydianiline (p-Aminophenyl ether)"
+        "4,4’-Oxydianiline (p-Aminophenyl ether)",
+        "4,4’-Oxydianiline",
+        "p-Aminophenyl ether"
       ],
       "_original": {
         "reference_number": "189",
@@ -3051,7 +3151,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "4-Aminobenzenesulfonic acid (Sulfanilic acid) and its salts",
-        "4-Aminobenzenesulfonic acid (Sulfanilic acid)"
+        "4-Aminobenzenesulfonic acid (Sulfanilic acid)",
+        "4-Aminobenzenesulfonic acid",
+        "Sulfanilic acid"
       ],
       "_original": {
         "reference_number": "200",
@@ -3161,7 +3263,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "4-Ethylamino-3-nitrobenzoic acid (N-Ethyl-3-Nitro PABA) and its salts",
-        "4-Ethylamino-3-nitrobenzoic acid (N-Ethyl-3-Nitro PABA)"
+        "4-Ethylamino-3-nitrobenzoic acid (N-Ethyl-3-Nitro PABA)",
+        "4-Ethylamino-3-nitrobenzoic acid",
+        "N-Ethyl-3-Nitro PABA"
       ],
       "_original": {
         "reference_number": "207",
@@ -3222,7 +3326,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "4-Methyl-m-phenylene diisocyanate (Toluene 2,4-diisocyanate)"
+        "4-Methyl-m-phenylene diisocyanate (Toluene 2,4-diisocyanate)",
+        "4-Methyl-m-phenylene diisocyanate",
+        "Toluene 2,4-diisocyanate"
       ],
       "_original": {
         "reference_number": "211",
@@ -3238,7 +3344,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "4-Methyl-m-phenylenediamine (Toluene-2,4-diamine) and its salts",
-        "4-Methyl-m-phenylenediamine (Toluene-2,4-diamine)"
+        "4-Methyl-m-phenylenediamine (Toluene-2,4-diamine)",
+        "4-Methyl-m-phenylenediamine",
+        "Toluene-2,4-diamine"
       ],
       "_original": {
         "reference_number": "212",
@@ -3315,6 +3423,8 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "4-Phenylazophenylene-1, 3-diamine citrate hydrochloride (chrysoidine citrate hydrochloride)",
+        "4-Phenylazophenylene-1, 3-diamine citrate hydrochloride",
+        "chrysoidine citrate hydrochloride",
         "4-Phenylazophenylene-1,3-diamine citrate hydrochloride (chrysoidine citrate hydrochloride)"
       ],
       "_original": {
@@ -3330,7 +3440,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "4-Phenylbut-3-en-2-one (Benzylidene acetone)"
+        "4-Phenylbut-3-en-2-one (Benzylidene acetone)",
+        "4-Phenylbut-3-en-2-one",
+        "Benzylidene acetone"
       ],
       "_original": {
         "reference_number": "218",
@@ -3345,7 +3457,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "4-tert-Butyl-3-methoxy-2,6-dinitrotoluene (Musk Ambrette)"
+        "4-tert-Butyl-3-methoxy-2,6-dinitrotoluene (Musk Ambrette)",
+        "4-tert-Butyl-3-methoxy-2,6-dinitrotoluene",
+        "Musk Ambrette"
       ],
       "_original": {
         "reference_number": "219",
@@ -3451,7 +3565,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "5,5'-Diisopropyl-2,2'-dimethylbiphenyl-4,4'-diyl dihypoiodite (thymol iodide)"
+        "5,5'-Diisopropyl-2,2'-dimethylbiphenyl-4,4'-diyl dihypoiodite (thymol iodide)",
+        "5,5'-Diisopropyl-2,2'-dimethylbiphenyl-4,4'-diyl dihypoiodite",
+        "thymol iodide"
       ],
       "_original": {
         "reference_number": "226",
@@ -3527,7 +3643,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "5-Ethoxy-3-trichloromethyl-1,2,4-thiadiazole (Etridiazole)"
+        "5-Ethoxy-3-trichloromethyl-1,2,4-thiadiazole (Etridiazole)",
+        "5-Ethoxy-3-trichloromethyl-1,2,4-thiadiazole",
+        "Etridiazole"
       ],
       "_original": {
         "reference_number": "231",
@@ -3558,7 +3676,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "5-Methyl-2,3-hexanedione (Acetyl isovaleryl)"
+        "5-Methyl-2,3-hexanedione (Acetyl isovaleryl)",
+        "5-Methyl-2,3-hexanedione",
+        "Acetyl isovaleryl"
       ],
       "_original": {
         "reference_number": "233",
@@ -3604,6 +3724,8 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "5-tert-Butyl-1, 2, 3-trimethyl-4, 6 –dinitrobenzene (Musk Tibetene)",
+        "5-tert-Butyl-1, 2, 3-trimethyl-4, 6 –dinitrobenzene",
+        "Musk Tibetene",
         "5-tert-Butyl-1,2, 3-trimethyl-4,6 –dinitrobenzene (Musk Tibetene)"
       ],
       "_original": {
@@ -3646,7 +3768,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "6,10-Dimethyl-3,5,9-undecatrien-2-one (Pseudoionone)"
+        "6,10-Dimethyl-3,5,9-undecatrien-2-one (Pseudoionone)",
+        "6,10-Dimethyl-3,5,9-undecatrien-2-one",
+        "Pseudoionone"
       ],
       "_original": {
         "reference_number": "239",
@@ -3801,7 +3925,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "7-(2-Hydroxy-3-(2-hydroxyethyl-N-methylamino) propyl) theophylline (xanthinol)"
+        "7-(2-Hydroxy-3-(2-hydroxyethyl-N-methylamino) propyl) theophylline (xanthinol)",
+        "7-(2-Hydroxy-3-(2-hydroxyethyl-N-methylamino) propyl) theophylline",
+        "xanthinol"
       ],
       "_original": {
         "reference_number": "249",
@@ -3816,7 +3942,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "7,11-Dimethyl-4,6,10-dodecatrien-3-one (Pseudomethylionone)"
+        "7,11-Dimethyl-4,6,10-dodecatrien-3-one (Pseudomethylionone)",
+        "7,11-Dimethyl-4,6,10-dodecatrien-3-one",
+        "Pseudomethylionone"
       ],
       "_original": {
         "reference_number": "250",
@@ -3952,7 +4080,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "α-Chlorotoluene (Benzyl chloride)"
+        "α-Chlorotoluene (Benzyl chloride)",
+        "α-Chlorotoluene",
+        "Benzyl chloride"
       ],
       "_original": {
         "reference_number": "259",
@@ -4372,7 +4502,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Allyl chloride (3-chloropropene)"
+        "Allyl chloride (3-chloropropene)",
+        "Allyl chloride",
+        "3-chloropropene"
       ],
       "_original": {
         "reference_number": "290",
@@ -4464,7 +4596,8 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Amyl 4-dimethylaminobenzoate, mixed isomers (padimate A)"
+        "Amyl 4-dimethylaminobenzoate, mixed isomers (padimate A)",
+        "padimate A"
       ],
       "_original": {
         "reference_number": "296",
@@ -5110,7 +5243,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Benzo[def]chrysene (=benzo[a]pyrene)"
+        "Benzo[def]chrysene (=benzo[a]pyrene)",
+        "Benzo[def]chrysene",
+        "benzo[a]pyrene"
       ],
       "_original": {
         "reference_number": "340",
@@ -5197,6 +5332,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
+      "Aliases": [
+        "Benzyl 4-hydroxybenzoate",
+        "Benzylparaben"
+      ],
       "_original": {
         "reference_number": "346",
         "jurisdiction": "CN"
@@ -5320,7 +5459,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "Biphenyl-4-ylamine (4-Aminobiphenyl) and its salts",
-        "Biphenyl-4-ylamine (4-Aminobiphenyl)"
+        "Biphenyl-4-ylamine (4-Aminobiphenyl)",
+        "Biphenyl-4-ylamine",
+        "4-Aminobiphenyl"
       ],
       "_original": {
         "reference_number": "354",
@@ -5335,7 +5476,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Bis (2-ethylhexyl) phthalate (Diethylhexyl phthalate)"
+        "Bis (2-ethylhexyl) phthalate (Diethylhexyl phthalate)",
+        "Bis (2-ethylhexyl) phthalate",
+        "Diethylhexyl phthalate"
       ],
       "_original": {
         "reference_number": "355",
@@ -5365,7 +5508,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Bis (2-methyoxyethyl) ether (Dimethoxydiglycol)"
+        "Bis (2-methyoxyethyl) ether (Dimethoxydiglycol)",
+        "Bis (2-methyoxyethyl) ether",
+        "Dimethoxydiglycol"
       ],
       "_original": {
         "reference_number": "357",
@@ -5410,7 +5555,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Bisphenol A (4,4’-Isopropylidenediphenol)"
+        "Bisphenol A (4,4’-Isopropylidenediphenol)",
+        "Bisphenol A",
+        "4,4’-Isopropylidenediphenol"
       ],
       "_original": {
         "reference_number": "360",
@@ -5485,7 +5632,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Bromoethane (ethyl bromide)"
+        "Bromoethane (ethyl bromide)",
+        "Bromoethane",
+        "ethyl bromide"
       ],
       "_original": {
         "reference_number": "365",
@@ -5500,7 +5649,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Bromoethylene (Vinyl bromide)"
+        "Bromoethylene (Vinyl bromide)",
+        "Bromoethylene",
+        "Vinyl bromide"
       ],
       "_original": {
         "reference_number": "366",
@@ -5515,7 +5666,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Bromomethane (Methyl bromide)"
+        "Bromomethane (Methyl bromide)",
+        "Bromomethane",
+        "Methyl bromide"
       ],
       "_original": {
         "reference_number": "367",
@@ -6057,7 +6210,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Chloromethane (Methyl chloride)"
+        "Chloromethane (Methyl chloride)",
+        "Chloromethane",
+        "Methyl chloride"
       ],
       "_original": {
         "reference_number": "403",
@@ -7061,7 +7216,8 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Dichloroethylenes (acetylene chlorides) e.g. Vinylidene chloride (1,1-Dichloroethylene)"
+        "Dichloroethylenes (acetylene chlorides) e.g. Vinylidene chloride (1,1-Dichloroethylene)",
+        "1,1-Dichloroethylene"
       ],
       "_original": {
         "reference_number": "471",
@@ -7121,7 +7277,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Diethyl 4-nitrophenyl phosphate (Paraoxon)"
+        "Diethyl 4-nitrophenyl phosphate (Paraoxon)",
+        "Diethyl 4-nitrophenyl phosphate",
+        "Paraoxon"
       ],
       "_original": {
         "reference_number": "475",
@@ -7318,7 +7476,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Dimethylformamide (N,N-Dimethylformamide)"
+        "Dimethylformamide (N,N-Dimethylformamide)",
+        "Dimethylformamide",
+        "N,N-Dimethylformamide"
       ],
       "_original": {
         "reference_number": "488",
@@ -8761,7 +8921,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Dodecachloropentacyclo[5.2.1.02,6.03,9.05,8]decane (Mirex)"
+        "Dodecachloropentacyclo[5.2.1.02,6.03,9.05,8]decane (Mirex)",
+        "Dodecachloropentacyclo[5.2.1.02,6.03,9.05,8]decane",
+        "Mirex"
       ],
       "_original": {
         "reference_number": "594",
@@ -8868,7 +9030,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Ergocalciferol and cholecalciferol (vitamins D2 and D3)"
+        "Ergocalciferol and cholecalciferol (vitamins D2 and D3)",
+        "Ergocalciferol and cholecalciferol",
+        "vitamins D2 and D3"
       ],
       "_original": {
         "reference_number": "601",
@@ -9071,7 +9235,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Ethylphenacemide (pheneturide)"
+        "Ethylphenacemide (pheneturide)",
+        "Ethylphenacemide",
+        "pheneturide"
       ],
       "_original": {
         "reference_number": "614",
@@ -11233,6 +11399,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
+      "Aliases": [
+        "Glucocorticoids",
+        "Corticosteroids"
+      ],
       "_original": {
         "reference_number": "783",
         "jurisdiction": "CN"
@@ -11528,7 +11698,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Hexan-2-one (Methyl butyl ketone)"
+        "Hexan-2-one (Methyl butyl ketone)",
+        "Hexan-2-one",
+        "Methyl butyl ketone"
       ],
       "_original": {
         "reference_number": "803",
@@ -12201,7 +12373,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Imidazolidine-2-thione (Ethylene thiourea)"
+        "Imidazolidine-2-thione (Ethylene thiourea)",
+        "Imidazolidine-2-thione",
+        "Ethylene thiourea"
       ],
       "_original": {
         "reference_number": "854",
@@ -12273,7 +12447,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Iodomethane (Methyl iodide)"
+        "Iodomethane (Methyl iodide)",
+        "Iodomethane",
+        "Methyl iodide"
       ],
       "_original": {
         "reference_number": "859",
@@ -12331,6 +12507,8 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "Isobutyl 4-hydroxybenzoate (INCI: Isobutylparaben)",
+        "Isobutyl 4-hydroxybenzoate",
+        "Isobutylparaben",
         "Sodium salt or Salts of Isobutylparaben"
       ],
       "_original": {
@@ -13162,7 +13340,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Methyloxirane (Propylene oxide)"
+        "Methyloxirane (Propylene oxide)",
+        "Methyloxirane",
+        "Propylene oxide"
       ],
       "_original": {
         "reference_number": "921",
@@ -13393,7 +13573,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "m-Tolylidene diisocyanate (Toluene diisocyanate)"
+        "m-Tolylidene diisocyanate (Toluene diisocyanate)",
+        "m-Tolylidene diisocyanate",
+        "Toluene diisocyanate"
       ],
       "_original": {
         "reference_number": "936",
@@ -13528,7 +13710,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "N-(trichloromethylthio)-4-cyclohexene-1,2-dicarboximide (captan-ISO)"
+        "N-(trichloromethylthio)-4-cyclohexene-1,2-dicarboximide (captan-ISO)",
+        "N-(trichloromethylthio)-4-cyclohexene-1,2-dicarboximide",
+        "captan"
       ],
       "_original": {
         "reference_number": "945",
@@ -13543,7 +13727,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "N-(trichloromethylthio)phthalimide (Folpet)"
+        "N-(trichloromethylthio)phthalimide (Folpet)",
+        "N-(trichloromethylthio)phthalimide",
+        "Folpet"
       ],
       "_original": {
         "reference_number": "946",
@@ -13967,7 +14153,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "N-cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide (Furmecyclox)"
+        "N-cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide (Furmecyclox)",
+        "N-cyclohexyl-N-methoxy-2,5-dimethyl-3-furamide",
+        "Furmecyclox"
       ],
       "_original": {
         "reference_number": "975",
@@ -14437,7 +14625,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "O,O’-diethyl-O-4-nitrophenyl phosphorothioate (parathion-ISO)"
+        "O,O’-diethyl-O-4-nitrophenyl phosphorothioate (parathion-ISO)",
+        "O,O’-diethyl-O-4-nitrophenyl phosphorothioate",
+        "parathion"
       ],
       "_original": {
         "reference_number": "1006",
@@ -14908,6 +15098,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
+      "Aliases": [
+        "Pentyl 4-hydroxybenzoate",
+        "Pentylparaben"
+      ],
       "_original": {
         "reference_number": "1039",
         "jurisdiction": "CN"
@@ -15251,6 +15445,10 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
+      "Aliases": [
+        "Phenyl 4-hydroxybenzoate",
+        "Phenylparaben"
+      ],
       "_original": {
         "reference_number": "1064",
         "jurisdiction": "CN"
@@ -15532,7 +15730,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "p-Phenetidine (4-ethoxyaniline)"
+        "p-Phenetidine (4-ethoxyaniline)",
+        "p-Phenetidine",
+        "4-ethoxyaniline"
       ],
       "_original": {
         "reference_number": "1084",
@@ -15754,7 +15954,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Pyrocatechol (Catechol)"
+        "Pyrocatechol (Catechol)",
+        "Pyrocatechol",
+        "Catechol"
       ],
       "_original": {
         "reference_number": "1099",
@@ -16437,6 +16639,9 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
+      "Aliases": [
+        "xanthates"
+      ],
       "_original": {
         "reference_number": "1148",
         "jurisdiction": "CN"
@@ -17907,7 +18112,9 @@
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
         "Tretinoin (retinoic acid) and its salts",
-        "Tretinoin (retinoic acid)"
+        "Tretinoin (retinoic acid)",
+        "Tretinoin",
+        "retinoic acid"
       ],
       "_original": {
         "reference_number": "1255",
@@ -17999,7 +18206,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Trichloronitromethane (chloropicrine)"
+        "Trichloronitromethane (chloropicrine)",
+        "Trichloronitromethane",
+        "chloropicrine"
       ],
       "_original": {
         "reference_number": "1261",
@@ -18074,7 +18283,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Trioxymethylene (1,3,5-trioxan)"
+        "Trioxymethylene (1,3,5-trioxan)",
+        "Trioxymethylene",
+        "1,3,5-trioxan"
       ],
       "_original": {
         "reference_number": "1266",
@@ -18188,7 +18399,9 @@
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-1 化妝品禁用組分",
       "Aliases": [
-        "Urethane (Ethyl carbamate)"
+        "Urethane (Ethyl carbamate)",
+        "Urethane",
+        "Ethyl carbamate"
       ],
       "_original": {
         "reference_number": "1274",
@@ -18523,7 +18736,11 @@
       "Legal_Basis": "表2-2 化妝品禁用植（動）物組分",
       "Aliases": [
         "Amorphophallus rivieri Durieu (Amorphophallus konjac)",
-        "Amorphophallus sinensisBelval (Amorphophallus kiusianus)"
+        "Amorphophallus rivieri Durieu",
+        "Amorphophallus konjac",
+        "Amorphophallus sinensisBelval (Amorphophallus kiusianus)",
+        "Amorphophallus sinensisBelval",
+        "Amorphophallus kiusianus"
       ],
       "_original": {
         "reference_number": "7",
@@ -18695,6 +18912,11 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Legal_Basis": "表2-2 化妝品禁用植（動）物組分",
+      "Aliases": [
+        "Cantharis vesicatoria",
+        "Mylabris phalerata Pallas.",
+        "Mylabris cichorii linnaeus"
+      ],
       "_original": {
         "reference_number": "20",
         "jurisdiction": "CN"

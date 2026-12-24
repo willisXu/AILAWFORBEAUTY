@@ -1,8 +1,8 @@
 {
   "jurisdiction": "CN",
   "table_type": "preservatives",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.413868+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:52.479122+00:00",
   "total_records": 51,
   "records": [
     {
@@ -410,6 +410,8 @@
       "Conditions": "使用范围: 禁用于喷雾产品 | 最大允许浓度: 0.1% | 标签: 含戊二醛（当成品中戊二醛浓度超过0.05%时） | INCI名称: Glutaral",
       "Legal_Basis": "表4 化妝品準用防腐劑",
       "Aliases": [
+        "Glutaraldehyde",
+        "Pentane-1,5-dial",
         "Glutaral"
       ],
       "_original": {
@@ -760,7 +762,9 @@
       "Conditions": "最大允许浓度: 总量0.6%（以酸计）",
       "Legal_Basis": "表4 化妝品準用防腐劑",
       "Aliases": [
-        "Sorbic acid (hexa-2,4-dienoic acid)"
+        "Sorbic acid (hexa-2,4-dienoic acid)",
+        "Sorbic acid",
+        "hexa-2,4-dienoic acid"
       ],
       "_original": {
         "reference_number": "46",

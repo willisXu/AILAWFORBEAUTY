@@ -1,8 +1,8 @@
 {
   "jurisdiction": "CA",
   "table_type": "prohibited",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.380012+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:53.082439+00:00",
   "total_records": 493,
   "records": [
     {
@@ -1136,7 +1136,8 @@
       "Status": "PROHIBITED",
       "Table_Type": "prohibited",
       "Aliases": [
-        "Malachite green",
+        "malachite green and its salts",
+        "malachite green",
         "CI 42000",
         "CI42000",
         "malachite green hydrochloride",
@@ -5802,7 +5803,11 @@
       "Aliases": [
         "TDIs",
         "2,4-diisocyanato-1-methyl-benzene (2,4-toluene diisocyanate)",
+        "2,4-diisocyanato-1-methyl-benzene",
+        "2,4-toluene diisocyanate",
         "2,6-diisocyanato-1-methyl-benzene (2,6 toluene diisocyanate)",
+        "2,6-diisocyanato-1-methyl-benzene",
+        "2,6 toluene diisocyanate",
         "1,3-diisocyanatomethyl-benzene (mixed isomers of toluene diisocyanate)"
       ],
       "_original": {

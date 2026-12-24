@@ -55,8 +55,9 @@ class SplittingTests(unittest.TestCase):
         self.assertEqual(aliases('CI 42053/ FAST GREEN FCF'), ['CI 42053', 'CI42053', 'FAST GREEN FCF'])
 
     def test_no_split_inside_parentheses(self):
+        # the ';' inside the brackets does not split the cell; the bracketed name is still found
         self.assertEqual(aliases('2-Aminophenol (o-Aminophenol; CI 76520) and its salts'),
-                         ['2-Aminophenol (o-Aminophenol; CI 76520)'])
+                         ['2-Aminophenol (o-Aminophenol; CI 76520)', '2-Aminophenol', 'o-Aminophenol'])
 
     def test_cas_notes_are_removed_before_splitting(self):
         self.assertEqual(aliases('Aristolochic acid and its salts(CAS No. 475-80-9 / CAS No. 15918-62-4)'),
@@ -106,7 +107,8 @@ class SoftSplitTests(unittest.TestCase):
 class VariantTests(unittest.TestCase):
     def test_and_its_salts_gives_the_head(self):
         self.assertEqual(aliases('Lead and its compounds'), ['Lead'])
-        self.assertEqual(aliases('Basic Green 4 (malachite green and its salts)'), [])
+        self.assertEqual(aliases('Basic Green 4 (malachite green and its salts)'),
+                         ['malachite green and its salts', 'malachite green'])
 
     def test_nano_record_only_accepts_nano_aliases(self):
         self.assertEqual(aliases('Hydroxyapatite (nano)', 'Hydroxyapatite'), ['Hydroxyapatite [nano]'])
@@ -125,6 +127,43 @@ class VariantTests(unittest.TestCase):
         self.assertEqual(aliases('6-Methoxy-m-toluidine; (p-Cresidine)'), ['6-Methoxy-m-toluidine', 'p-Cresidine'])
         self.assertEqual(aliases('(1) Boric acid'), ['Boric acid'])
         self.assertEqual(aliases('Nickel boride (NiB) [1]; Dinickel boride [2]'), ['Nickel boride (NiB)', 'Dinickel boride'])
+
+
+class BracketedNameTests(unittest.TestCase):
+    """官方表把通用名写在化学名后面的括号里；成分表填的是通用名，查不到就会漏判禁用成分"""
+
+    def test_common_name_after_the_chemical_name(self):
+        self.assertEqual(aliases('1,4-Dihydroxybenzene (Hydroquinone)'), ['1,4-Dihydroxybenzene', 'Hydroquinone'])
+        self.assertEqual(aliases('Isobutyl 4-hydroxybenzoate (INCI: Isobutylparaben)'),
+                         ['Isobutyl 4-hydroxybenzoate', 'Isobutylparaben'])
+        self.assertEqual(aliases('2-Chloro-6-methylpyrimidin-4-yldimethylamine (crimidine-ISO)'),
+                         ['2-Chloro-6-methylpyrimidin-4-yldimethylamine', 'crimidine'])
+
+    def test_brackets_before_and_its_salts(self):
+        self.assertEqual(aliases('Tretinoin (retinoic acid) and its salts'),
+                         ['Tretinoin (retinoic acid)', 'Tretinoin', 'retinoic acid'])
+
+    def test_several_names_in_one_bracket(self):
+        self.assertEqual(aliases('1,1-Bis(dimethylaminomethyl)propyl benzoate (amydricaine, alypine)'),
+                         ['1,1-Bis(dimethylaminomethyl)propyl benzoate', 'amydricaine', 'alypine'])
+        self.assertEqual(aliases("2,2'-Bioxirane (1,2:3,4-Diepoxybutane)"), ["2,2'-Bioxirane", '1,2:3,4-Diepoxybutane'])
+
+    def test_plant_parts_and_descriptions_are_not_names(self):
+        # only the seed is prohibited: the plant itself must not become an alias
+        self.assertEqual(aliases('Sophora flavescens Ait. (seed)'), [])
+        for name in ('Fig leaf absolute (Ficus carica)', 'Turpentine gum (Pinus spp.)', 'Chloroprene (stabilized)',
+                     'Lobelia L, (Campanulaceae)', 'Limonene (see note 17)',
+                     'Aconitine (principal alkaloid of Aconitum napellus L.)'):
+            self.assertEqual(aliases(name), [], name)
+
+    def test_brackets_that_belong_to_the_chemical_name(self):
+        self.assertEqual(aliases('Phenothiazin-5-ium, 3,7-bis (dimethylamino)'), [])
+        self.assertEqual(aliases('Nickel bis(sulfamidate)'), [])
+
+    def test_colour_names_and_conditional_rows(self):
+        # the same colour can be permitted for other uses; its CI entry decides
+        self.assertEqual(aliases('1,4,5,8-Tetraaminoanthraquinone (Disperse Blue 1)'), [])
+        self.assertEqual(aliases('4-Aminophenol (p-Aminophenol) when used as a substance in hair dye products'), [])
 
 
 class FilterTests(unittest.TestCase):
@@ -172,6 +211,11 @@ class RealDataTests(unittest.TestCase):
         rows = tables.get('preservatives', {}).get('ingredients') or tables['prohibited']['ingredients']
         record = self.find(rows, 'CN', lambda r: r['INCI_Name'] == '2-Phenoxyethanol')
         self.assertIn('Phenoxyethanol', record['Aliases'])
+
+    def test_cn_hydroquinone(self):
+        rows = self.load('CN')['tables']['prohibited']['ingredients']
+        record = self.find(rows, 'CN', lambda r: r['INCI_Name'] == '1,4-Dihydroxybenzene (Hydroquinone)')
+        self.assertIn('Hydroquinone', record['Aliases'])
 
     def test_eu_sodium_benzoate(self):
         rows = self.load('EU')['annexes']['preservatives']['ingredients']

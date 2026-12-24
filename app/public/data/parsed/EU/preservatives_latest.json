@@ -1,8 +1,8 @@
 {
   "jurisdiction": "EU",
   "table_type": "preservatives",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.064821+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:52.593045+00:00",
   "total_records": 50,
   "records": [
     {
@@ -731,7 +731,9 @@
       "Conditions": "Maximum concentration: 0.1% | Other: Not to be used in aerosols (sprays) | Conditions of use/warnings: Contains glutaral (9)",
       "Legal_Basis": "Annex V - Preservatives",
       "Aliases": [
-        "Glutaraldehyde (Pentane-1,5-dial)"
+        "Glutaraldehyde (Pentane-1,5-dial)",
+        "Glutaraldehyde",
+        "Pentane-1,5-dial"
       ],
       "_original": {
         "reference_number": "48",

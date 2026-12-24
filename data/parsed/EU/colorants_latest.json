@@ -1,8 +1,8 @@
 {
   "jurisdiction": "EU",
   "table_type": "colorants",
-  "version": "20261207",
-  "generated_at": "2026-12-07T09:04:52.064821+00:00",
+  "version": "20261224",
+  "generated_at": "2026-12-24T06:28:52.593045+00:00",
   "total_records": 143,
   "records": [
     {
@@ -1878,7 +1878,9 @@
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
         "CI75810",
-        "Trisodium (2S-trans)-[18-carboxy-20-(carboxymethyl)-13-ethyl-2,3-dihydro-3,7,12,17-tetramethyl-8-vinyl-21H,23H-porphine-2-propionato(5-)-N21,N22,N23,N24]cuprate(3-) (Chlorophylls)"
+        "Trisodium (2S-trans)-[18-carboxy-20-(carboxymethyl)-13-ethyl-2,3-dihydro-3,7,12,17-tetramethyl-8-vinyl-21H,23H-porphine-2-propionato(5-)-N21,N22,N23,N24]cuprate(3-) (Chlorophylls)",
+        "Trisodium (2S-trans)-[18-carboxy-20-(carboxymethyl)-13-ethyl-2,3-dihydro-3,7,12,17-tetramethyl-8-vinyl-21H,23H-porphine-2-propionato(5-)-N21,N22,N23,N24]cuprate(3-)",
+        "Chlorophylls"
       ],
       "_original": {
         "reference_number": "116",
@@ -2394,7 +2396,13 @@
       "Conditions": "Colour: Red | Other: Purity criteria as set out in Commission Directive 95/45/EC (E163)",
       "Legal_Basis": "Annex IV - Colorants",
       "Aliases": [
-        "Anthocyanins (Cyanidin, Peonidin, Malvidin, Delphinidin, Petunidin, Pelargonidin)"
+        "Anthocyanins (Cyanidin, Peonidin, Malvidin, Delphinidin, Petunidin, Pelargonidin)",
+        "Cyanidin",
+        "Peonidin",
+        "Malvidin",
+        "Delphinidin",
+        "Petunidin",
+        "Pelargonidin"
       ],
       "_original": {
         "reference_number": "149",
